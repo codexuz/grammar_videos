@@ -1,0 +1,680 @@
+{
+ "unit": 120,
+ "section": "Conjunctions and prepositions",
+ "sectionUz": "Bog‘lovchilar va predloglar",
+ "title": "By and until; by the time …",
+ "level": "B2",
+ "summary": "By, until va by the time yordamida muddat va davomiylikni to‘g‘ri ifodalay olasiz.",
+ "explanation": "<p>By ish bajarilishi kerak bo‘lgan oxirgi vaqtni, until esa holat yoki ish davom etadigan vaqt chegarasini bildiradi. By the time biror voqea sodir bo‘lgunga qadar boshqa ish bajarilganini ko‘rsatadi.</p> <h3>By: ishni belgilangan paytgacha tugatish</h3> <p>By biror ish kechiktirmay bajarilishi kerak bo‘lgan eng oxirgi vaqtni bildiradi. Bu ish aynan shu paytda emas, undan oldin ham bajarilishi mumkin.</p>\n<ul><li>Please send the application by Friday.<br><em>Iltimos, arizani jumagacha yuboring.</em></li><li>I need to be home by six.<br><em>Soat oltigacha uyda bo‘lishim kerak.</em></li></ul>\n<h3>Until: ish yoki holat davom etadigan vaqt</h3>\n<p>Until ish yoki holat qaysi vaqtgacha davom etishini ko‘rsatadi; o‘sha vaqtga yetganda u tugaydi. Undan keyin vaqt yoki voqea kelishi mumkin.</p>\n<ul><li>We waited until the bus arrived.<br><em>Avtobus kelguncha kutdik.</em></li><li>The library is open until nine.<br><em>Kutubxona soat to‘qqizgacha ochiq.</em></li></ul>\n<h3>By the time: bir voqeagacha bajarilgan ish</h3>\n<p>By the time ortidan ega va fe’l kelib, “... paytga kelib” ma’nosini beradi. O‘tmishdagi voqealarda undan oldinroq tugagan ish uchun ko‘pincha Past perfect ishlatiladi; kelajak haqida gapirganda by the time gapida Present simple, asosiy gapda esa Future perfect kelishi mumkin.</p>\n<ul><li>By the time I arrived, the shop had closed.<br><em>Men yetib borgunimcha do‘kon yopilgan edi.</em></li><li>By the time you get home, I will have cooked dinner.<br><em>Uyga yetib kelguningizcha men kechki ovqatni tayyorlab bo‘lgan bo‘laman.</em></li></ul>\n<h3>Ma’nodagi farqni aniqlash</h3>\n<p>Bir ishning tugash muddatini aytsangiz, by ishlating; ish yoki holat davom etishining oxirgi nuqtasini aytsangiz, until ishlating. Masalan, stolni tushgacha bo‘shatish — muddat, undan tushgacha foydalanish esa davomiylikdir.</p>\n<ul><li>You can use my desk until noon.<br><em>Tushgacha stolimdan foydalanishingiz mumkin.</em></li><li>You must clear my desk by noon.<br><em>Tushgacha stolimni bo‘shatishingiz kerak.</em></li></ul>\n<h3>Asosiy qoliplar</h3>\n<table><thead><tr><th>Ma’no</th><th>Qolip</th><th>Namuna</th></tr></thead><tbody><tr><td>Oxirgi muddat</td><td>by + vaqt</td><td>by Friday</td></tr><tr><td>Davom etish chegarasi</td><td>until + vaqt yoki voqea</td><td>until the bus arrives</td></tr><tr><td>Kelajakdagi voqeagacha</td><td>By the time + Present simple, ... will have + past participle</td><td>By the time she arrives, I will have finished.</td></tr><tr><td>O‘tmishdagi voqea paytiga kelib</td><td>By the time + Past simple, ... had + past participle</td><td>By the time she arrived, I had finished.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>By — “eng kechi bilan”, until — “...gacha davom etadi” deb eslab qoling.</li><li>By the time gapida kelajak ma’nosi bo‘lsa ham, odatda will emas, Present simple ishlatiladi.</li><li>By the time bilan o‘tmishdagi ketma-ketlikni ko‘rsatsangiz, avval tugagan ish uchun Past perfect ishlating.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Please finish the form until Friday.</s><br>✓ <strong>Please finish the form by Friday.</strong><br>Formani tugatish oxirgi muddatini bildiradi, shuning uchun by kerak.</li><li>✗ <s>We waited by the rain stopped.</s><br>✓ <strong>We waited until the rain stopped.</strong><br>Kutish yomg‘ir to‘xtaguncha davom etgan, shu sabab until ishlatiladi.</li><li>✗ <s>By the time I arrived, they have left.</s><br>✓ <strong>By the time I arrived, they had left.</strong><br>Ularning ketishi mening yetib kelishimdan oldin bo‘lgan, shuning uchun Past perfect kerak.</li><li>✗ <s>By the time she will get home, I’ll be asleep.</s><br>✓ <strong>By the time she gets home, I’ll be asleep.</strong><br>Kelajakni bildirgan by the time gapida Present simple ishlatiladi.</li><li>✗ <s>The café is open by midnight.</s><br>✓ <strong>The café is open until midnight.</strong><br>Caféning qaysi vaqtgacha ochiqligi davomiylikni bildiradi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We need to book the room ___ Wednesday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "by"
+       },
+       {
+        "key": "B",
+        "text": "by the time"
+       },
+       {
+        "key": "C",
+        "text": "until"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Xonani band qilish uchun oxirgi muddat aytilyapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Mariam stayed in the office ___ her colleague finished.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "until"
+       },
+       {
+        "key": "B",
+        "text": "by the time"
+       },
+       {
+        "key": "C",
+        "text": "by"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Uning ofisda qolishi hamkasbi ishini tugatguncha davom etdi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ the time we arrived, the caretaker had locked the doors.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "By"
+       },
+       {
+        "key": "B",
+        "text": "Until"
+       },
+       {
+        "key": "C",
+        "text": "At"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "By the time “...paytga kelib” ma’nosini beradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "By the time the taxi ___, we’ll be ready.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "arrived"
+       },
+       {
+        "key": "B",
+        "text": "will arrive"
+       },
+       {
+        "key": "C",
+        "text": "arrives"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Kelajakni bildirgan by the time gapida Present simple ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "By the time I got to the station, the train ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had left"
+       },
+       {
+        "key": "B",
+        "text": "has left"
+       },
+       {
+        "key": "C",
+        "text": "will leave"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Poyezd men yetib kelishimdan oldin ketgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please keep the soup warm ___ I get back.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "by the time"
+       },
+       {
+        "key": "B",
+        "text": "by"
+       },
+       {
+        "key": "C",
+        "text": "until"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Sho‘rvani iliq saqlash qaytib kelgunimcha davom etadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They must pay the deposit ___ the 12th.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "by the time"
+       },
+       {
+        "key": "B",
+        "text": "by"
+       },
+       {
+        "key": "C",
+        "text": "until"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "To‘lov uchun oxirgi sana aytilyapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "By the time the lesson ends, we ___ all the exercises.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had completed"
+       },
+       {
+        "key": "B",
+        "text": "will have completed"
+       },
+       {
+        "key": "C",
+        "text": "complete"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Dars tugashidan oldin ish tugallanishini Future perfect ko‘rsatadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The application must be submitted ___ Monday. (by)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "by"
+     ],
+     "explanation": "Arizani topshirishning oxirgi muddati aytilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We talked ___ the café closed. (until)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "until"
+     ],
+     "explanation": "Suhbat café yopilguncha davom etgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ the time the film started, we had found our seats. (By)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "By"
+     ],
+     "explanation": "Bu qolip film boshlangan paytga kelib ish bajarilganini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "By the time Laylo ___ home, I’ll have called. (get)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "gets"
+     ],
+     "explanation": "Kelajak ma’nosidagi by the time gapida Present simple kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "By the time I arrived, they ___. (leave)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had left"
+     ],
+     "explanation": "Ular men kelishimdan oldin ketgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We can use the meeting room ___ four p.m. (until)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "until"
+     ],
+     "explanation": "Xonadan foydalanish qaysi vaqtgacha davom etishi aytilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please have the tickets ready ___ ten a.m. (by)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "by"
+     ],
+     "explanation": "Chiptalar tayyor bo‘lishi kerak bo‘lgan oxirgi vaqt ko‘rsatilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "By the time the rain ___, we’ll be at home. (stop)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "stops"
+     ],
+     "explanation": "Kelajak haqida gapirilsa ham, by the time gapida Present simple ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "email",
+       "the",
+       "final",
+       "version",
+       "by",
+       "Thursday"
+      ],
+      "distractors": [
+       "until"
+      ]
+     },
+     "acceptedAnswers": [
+      "Please email the final version by Thursday."
+     ],
+     "explanation": "By Thursday ishning oxirgi muddatini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Wait",
+       "here",
+       "until",
+       "the",
+       "rain",
+       "stops"
+      ],
+      "distractors": [
+       "by"
+      ]
+     },
+     "acceptedAnswers": [
+      "Wait here until the rain stops."
+     ],
+     "explanation": "Kutish yomg‘ir to‘xtaguncha davom etadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "By",
+       "the",
+       "time",
+       "we",
+       "arrived,",
+       "the",
+       "concert",
+       "had",
+       "ended"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "By the time we arrived, the concert had ended."
+     ],
+     "explanation": "Konsert biz kelishimizdan oldin tugagan, shuning uchun had ended ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "will",
+       "have",
+       "finished",
+       "by",
+       "the",
+       "time",
+       "you",
+       "call"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She will have finished by the time you call."
+     ],
+     "explanation": "Kelajakdagi by the time gapida Present simple, asosiy gapda Future perfect kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Keep",
+       "the",
+       "receipt",
+       "until",
+       "you",
+       "get",
+       "home"
+      ],
+      "distractors": [
+       "by"
+      ]
+     },
+     "acceptedAnswers": [
+      "Keep the receipt until you get home."
+     ],
+     "explanation": "Chekni saqlash uyga yetib borguncha davom etadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "team",
+       "must",
+       "decide",
+       "by",
+       "the",
+       "end",
+       "of",
+       "today"
+      ],
+      "distractors": [
+       "until"
+      ]
+     },
+     "acceptedAnswers": [
+      "The team must decide by the end of today."
+     ],
+     "explanation": "Qaror qabul qilish uchun oxirgi muddat ko‘rsatilgan."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Please finish the form until Friday.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "by"
+     ],
+     "explanation": "Vazifani tugatish uchun oxirgi muddat by bilan ifodalanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We waited by the manager returned.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "until"
+     ],
+     "explanation": "Kutish menejer qaytguncha davom etgan."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "By the time she called, I have left.",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "Ketish qo‘ng‘iroqdan oldin bo‘lgan, shu bois had left kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "By the time we get there yesterday, the show had started.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "got"
+     ],
+     "explanation": "Yesterday o‘tmishni bildiradi, shuning uchun Past simple shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He stayed at the library by nine.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "until"
+     ],
+     "explanation": "Uning kutubxonada qolishi soat to‘qqizgacha davom etgan."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "By the time you arrive, I will cooked dinner.",
+     "config": {
+      "errorIndex": 7,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have cooked"
+     ],
+     "explanation": "By the time kelajakdagi paytni ko‘rsatganda, undan oldin tugaydigan ish Future perfectda bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir gapni ma’nosiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "by — oxirgi muddat"
+       },
+       {
+        "id": "c2",
+        "label": "until — davom etish chegarasi"
+       },
+       {
+        "id": "c3",
+        "label": "by the time — bir paytga kelib"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "Please return the keys by noon.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "The shop is open until eight.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "By the time we arrived, the match had begun.",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "Finish the report by Tuesday.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "I’ll stay here until you come back.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "By the time she calls, I’ll have left.",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "The parcel must arrive by the 20th.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "They talked until the meeting ended.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "By the time the guests arrived, we had cooked dinner.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Hisobotni jumagacha topshiring.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Submit the report by Friday.",
+      "Please submit the report by Friday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Avtobus kelguncha kutdik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We waited until the bus came.",
+      "We waited until the bus arrived."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men yetib borgunimcha do‘kon yopilgan edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "By the time I arrived, the shop had closed.",
+      "By the time I got there, the shop had closed."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Uyga kelguningcha ovqatni tayyorlab bo‘laman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I will have cooked dinner by the time you get home.",
+      "I’ll have cooked dinner by the time you get home."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Soat oltigacha shu yerda qol.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Stay here until six.",
+      "Stay here until six o’clock."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

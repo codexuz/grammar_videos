@@ -1,0 +1,667 @@
+{
+ "unit": 87,
+ "section": "Pronouns and determiners",
+ "sectionUz": "Olmoshlar va aniqlovchilar",
+ "title": "Much, many, little, few, a lot, plenty",
+ "level": "B1",
+ "summary": "Miqdor bildiruvchi so‘zlarni sanaladigan va sanalmaydigan otlar bilan to‘g‘ri ishlatasiz.",
+ "explanation": "<p>Much, many, little, few, a lot of va plenty of miqdorni ifodalaydi. Ularni to‘g‘ri tanlash uchun ot sanaladiganmi yoki sanalmaydiganmi, shuni bilish muhim.</p> <h3>Much va many</h3> <p>Many sanaladigan ko‘plikdagi otlar bilan, much esa sanalmaydigan otlar bilan ishlatiladi. Ular ayniqsa savol va inkor gaplarda ko‘p uchraydi.</p>\n<ul><li>How many messages did you get?<br><em>Qancha xabar olding?</em></li><li>We don't have much time.<br><em>Vaqtimiz ko‘p emas.</em></li></ul>\n<h3>A lot of va plenty of</h3>\n<p>A lot of ham, plenty of ham sanaladigan va sanalmaydigan otlar bilan keladi. A lot of odatiy “ko‘p” ma’nosini beradi, plenty of esa “yetarlicha ko‘p” degan ma’noni ta’kidlaydi.</p>\n<ul><li>A lot of students use this library.<br><em>Ko‘p talaba bu kutubxonadan foydalanadi.</em></li><li>We have plenty of water.<br><em>Suvimiz yetarlicha ko‘p.</em></li></ul>\n<h3>Little, a little, few va a few</h3>\n<p>Little sanalmaydigan otlar, few esa sanaladigan ko‘plikdagi otlar bilan ishlatiladi; a qo‘shimchasi ma’noni yumshatadi. Little va few odatda “juda kam, deyarli yo‘q” degan salbiy ohangni, a little va a few esa “ozgina, bir nechta” degan ijobiyroq ma’noni beradi.</p>\n<ul><li>There is a little milk in the fridge.<br><em>Muzlatkichda ozgina sut bor.</em></li><li>I have few free evenings this month.<br><em>Bu oy bo‘sh oqshomlarim juda kam.</em></li></ul>\n<h3>Too much, too many va miqdor so‘rash</h3>\n<p>Much va many ot oldidan kelishi bilan birga, how much va how many shaklida miqdor so‘rash uchun ham ishlatiladi. Too much sanalmaydigan ot bilan, too many esa sanaladigan ko‘plikdagi ot bilan “haddan tashqari ko‘p” ma’nosini beradi.</p>\n<ul><li>There are too many cars on this street.<br><em>Bu ko‘chada mashinalar haddan tashqari ko‘p.</em></li><li>How much sugar do you want?<br><em>Qancha shakar xohlaysiz?</em></li></ul>\n<h3>Miqdor bildiruvchi so‘zlar</h3>\n<table><thead><tr><th>So‘z yoki birikma</th><th>Sanaladigan ko‘plikdagi ot</th><th>Sanalmaydigan ot</th></tr></thead><tbody><tr><td>many</td><td>many books</td><td>—</td></tr><tr><td>much</td><td>—</td><td>much water</td></tr><tr><td>few / a few</td><td>few chairs / a few chairs</td><td>—</td></tr><tr><td>little / a little</td><td>—</td><td>little time / a little time</td></tr><tr><td>a lot of / plenty of</td><td>a lot of friends / plenty of friends</td><td>a lot of work / plenty of work</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Otni sanash mumkin bo‘lsa, many, few yoki a few ni tanlang.</li><li>Otni alohida sanab bo‘lmasa, much, little yoki a little ni tanlang.</li><li>A lot of va plenty of dan keyin of ni qoldirmang.</li><li>A little va a few “oz bo‘lsa ham bor” degan fikrni bildiradi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>How much books did you buy?</s><br>✓ <strong>How many books did you buy?</strong><br>Books sanaladigan ko‘plikdagi ot, shuning uchun many kerak.</li><li>✗ <s>There isn't many milk left.</s><br>✓ <strong>There isn't much milk left.</strong><br>Milk sanalmaydigan ot bo‘lgani uchun much ishlatiladi.</li><li>✗ <s>We have a few time before the bus comes.</s><br>✓ <strong>We have a little time before the bus comes.</strong><br>Time bu ma’noda sanalmaydigan ot, shuning uchun a little kerak.</li><li>✗ <s>She has little close friends in Tashkent.</s><br>✓ <strong>She has few close friends in Tashkent.</strong><br>Friends sanaladigan ko‘plikdagi ot, shuning uchun few ishlatiladi.</li><li>✗ <s>They have plenty chairs in the hall.</s><br>✓ <strong>They have plenty of chairs in the hall.</strong><br>Ot oldidan kelganda plenty dan keyin of qo‘yiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "How ___ photos did you take?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "much"
+       },
+       {
+        "key": "B",
+        "text": "many"
+       },
+       {
+        "key": "C",
+        "text": "little"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Photos sanaladigan ko‘plikdagi ot."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We haven't got ___ information yet.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "many"
+       },
+       {
+        "key": "B",
+        "text": "much"
+       },
+       {
+        "key": "C",
+        "text": "few"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Information sanalmaydigan ot."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ people came to the event; the room was full.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "A little"
+       },
+       {
+        "key": "B",
+        "text": "A lot of"
+       },
+       {
+        "key": "C",
+        "text": "Much"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "People sanaladigan ko‘plikdagi ot va a lot of bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There's ___ tea left, enough for one cup.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a few"
+       },
+       {
+        "key": "B",
+        "text": "many"
+       },
+       {
+        "key": "C",
+        "text": "a little"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Tea sanalmaydigan ot, a little esa oz miqdor borligini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We have ___ chairs for everyone, so nobody needs to stand.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "much"
+       },
+       {
+        "key": "B",
+        "text": "plenty of"
+       },
+       {
+        "key": "C",
+        "text": "little"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Chairs sanaladigan ko‘plikdagi ot; plenty of yetarli miqdorni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There is too ___ noise to concentrate.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "few"
+       },
+       {
+        "key": "B",
+        "text": "many"
+       },
+       {
+        "key": "C",
+        "text": "much"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Noise sanalmaydigan ot, too much esa haddan tashqari ko‘p degani."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There are very ___ buses after midnight.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "little"
+       },
+       {
+        "key": "B",
+        "text": "much"
+       },
+       {
+        "key": "C",
+        "text": "few"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Buses sanaladigan ko‘plikdagi ot; very few juda kam degani."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ water should I pour into the bowl?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "How many"
+       },
+       {
+        "key": "B",
+        "text": "How much"
+       },
+       {
+        "key": "C",
+        "text": "How few"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Water sanalmaydigan ot, miqdori how much bilan so‘raladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "How ___ chairs are left? (many)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "many"
+     ],
+     "explanation": "Chairs sanaladigan ko‘plikdagi ot."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "How ___ salt should I add? (much)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "much"
+     ],
+     "explanation": "Salt sanalmaydigan ot."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She has ___ close friends she can trust. (a few)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "a few"
+     ],
+     "explanation": "A few sanaladigan ko‘plikdagi ot bilan ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There is very ___ coffee in the pot. (little)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "little"
+     ],
+     "explanation": "Coffee sanalmaydigan ot va very little juda kam miqdorni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We have ___ space for everyone. (plenty)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "plenty of"
+     ],
+     "explanation": "Plenty dan keyin ot kelganda of ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They bought ___ oranges at the market. (a lot)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "a lot of"
+     ],
+     "explanation": "A lot of sanaladigan ko‘plikdagi ot bilan ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I don't get ___ sleep on weekdays. (much)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "much"
+     ],
+     "explanation": "Sleep bu ma’noda sanalmaydigan ot."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There were too ___ cars on the narrow road. (many)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "many"
+     ],
+     "explanation": "Cars sanaladigan ko‘plikdagi ot, too many esa haddan tashqari ko‘p degani."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "have",
+       "a",
+       "lot",
+       "of",
+       "work",
+       "this",
+       "week"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We have a lot of work this week."
+     ],
+     "explanation": "A lot of sanalmaydigan work otidan oldin kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "How",
+       "many",
+       "emails",
+       "did",
+       "you",
+       "get",
+       "today"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "How many emails did you get today?"
+     ],
+     "explanation": "Sanaladigan emails otining miqdori how many bilan so‘ralgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There's",
+       "very",
+       "little",
+       "space",
+       "in",
+       "this",
+       "cupboard"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "There's very little space in this cupboard."
+     ],
+     "explanation": "Space sanalmaydi; very little uning juda kamligini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "invited",
+       "a",
+       "few",
+       "neighbors",
+       "for",
+       "dinner"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They invited a few neighbors for dinner."
+     ],
+     "explanation": "A few sanaladigan ko‘plikdagi neighbors bilan ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "have",
+       "plenty",
+       "of",
+       "time",
+       "before",
+       "the",
+       "film"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We have plenty of time before the film."
+     ],
+     "explanation": "Plenty of sanalmaydigan time otidan oldin kelib, yetarli miqdorni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Too",
+       "much",
+       "noise",
+       "makes",
+       "it",
+       "hard",
+       "to",
+       "sleep"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Too much noise makes it hard to sleep."
+     ],
+     "explanation": "Noise sanalmaydigan ot, shuning uchun too much ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "How much pages are in the book?",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "many"
+     ],
+     "explanation": "Pages sanaladigan ko‘plikdagi ot."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We don't have many bread for lunch.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "much"
+     ],
+     "explanation": "Bread sanalmaydigan ot."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She has a little cousins nearby.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "few"
+     ],
+     "explanation": "Cousins sanaladigan ko‘plikdagi ot, shuning uchun a few kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There is too many traffic today.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "much"
+     ],
+     "explanation": "Traffic sanalmaydigan ot."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We need a few more patience.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "little"
+     ],
+     "explanation": "Patience sanalmaydigan ot, shuning uchun a little ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They have plenty chairs in the hall.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "plenty of"
+     ],
+     "explanation": "Plenty ot oldidan kelganda plenty of shakli kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "So‘z va birikmalarni ular bilan ishlatiladigan ot turiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Sanaladigan ko‘plikdagi otlar"
+       },
+       {
+        "id": "c2",
+        "label": "Sanalmaydigan otlar"
+       },
+       {
+        "id": "c3",
+        "label": "Har ikkisi bilan"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "many",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "few",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "a few",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "too many",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "much",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "little",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "a little",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "a lot of",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "plenty of",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu ishga ko‘p vaqt ketadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This work takes a lot of time.",
+      "This work takes much time."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qancha odam yig‘ilishga keldi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "How many people came to the meeting?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Menda ozgina pul bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I have a little money."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu yo‘nalishda avtobuslar juda kam.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There are very few buses on this route."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bizda hamma uchun yetarlicha joy bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We have plenty of room for everyone.",
+      "We have plenty of space for everyone."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

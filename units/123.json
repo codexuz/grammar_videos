@@ -1,0 +1,665 @@
+{
+ "unit": 123,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "In/at/on (position) 1",
+ "level": "B1",
+ "summary": "Joylashuvni aytganda in, at va on predloglarini to‘g‘ri tanlaysiz.",
+ "explanation": "<p>Joylashuvni ifodalashda <strong>in</strong>, <strong>at</strong> va <strong>on</strong> ko‘pincha bir-birining o‘rnida ishlatilmaydi. Tanlov joyning ichida ekanimizga, uni nuqta sifatida ko‘rishimizga yoki biror sirt ustida ekanimizga bog‘liq.</p>\n<h3>In: ichkarida yoki bir hududda</h3>\n<p><strong>In</strong> yopiq joy ichidagi narsalar yoki odamlar uchun ishlatiladi. Shahar, mamlakat va boshqa hududlar haqida gapirganda ham <strong>in</strong> qo‘llanadi.</p>\n<ul><li>My glasses are in the kitchen.<br><em>Ko‘zoynagim oshxonada.</em></li><li>Dilshod lives in Samarkand.<br><em>Dilshod Samarqandda yashaydi.</em></li></ul>\n<h3>At: muayyan joy yoki faoliyat nuqtasi</h3>\n<p><strong>At</strong> joyni aniq bir nuqta yoki boriladigan manzil sifatida ko‘rsatadi. <strong>At home</strong>, <strong>at work</strong> va <strong>at school</strong> kabi birikmalarni yaxlit holda eslab qoling.</p>\n<ul><li>We are waiting at the bus stop.<br><em>Biz avtobus bekatida kutyapmiz.</em></li><li>Malika is at work today.<br><em>Malika bugun ishda.</em></li></ul>\n<h3>On: sirt ustida yoki sirtga birikkan</h3>\n<p><strong>On</strong> biror narsa sirtning ustida turganda yoki unga yopishtirilganida ishlatiladi. Stol, devor, pol va eshik kabi sirtlarni tasavvur qiling.</p>\n<ul><li>Your phone is on the table.<br><em>Telefoningiz stol ustida.</em></li><li>There is a notice on the door.<br><em>Eshikda e’lon bor.</em></li></ul>\n<h3>Ichkaridagi joy va manzil nuqtasini farqlash</h3>\n<p>Bir joyni manzil yoki uchrashuv nuqtasi sifatida ko‘rsatsangiz, odatda <strong>at</strong> ishlatasiz. Binoning ichida ekaningizni ta’kidlasangiz, <strong>in</strong> tanlanadi. Vaziyatga qarab bir joy uchun ikkala predlog ham ishlatilishi mumkin.</p>\n<ul><li>I’m at the library to meet a friend.<br><em>Do‘stim bilan uchrashish uchun kutubxonaga keldim.</em></li><li>The children are in the library.<br><em>Bolalar kutubxona ichida.</em></li></ul>\n<h3>Joylashuvni ifodalovchi predloglar</h3>\n<table><thead><tr><th>Predlog</th><th>Asosiy ma’no</th><th>Misol</th></tr></thead><tbody><tr><td>in</td><td>ichida; hududda</td><td>in a room; in Bukhara</td></tr><tr><td>at</td><td>muayyan joy yoki nuqtada</td><td>at the station; at work</td></tr><tr><td>on</td><td>sirt ustida yoki sirtga birikkan</td><td>on the floor; on the wall</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Joyning ichki qismini ko‘z oldingizga keltirsangiz, ko‘pincha <strong>in</strong> kerak bo‘ladi.</li><li>Joyni manzil yoki boriladigan nuqta sifatida ko‘rsatsangiz, <strong>at</strong>ni tanlang.</li><li>Narsa biror sirtga tegib yoki birikib tursa, odatda <strong>on</strong> ishlatiladi.</li><li><strong>At home</strong>, <strong>at work</strong> va <strong>at school</strong> birikmalarini alohida yodlang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>My wallet is at my bag.</s><br>✓ <strong>My wallet is in my bag.</strong><br>Hamyon sumkaning ichida bo‘lgani uchun <strong>in</strong> ishlatiladi.</li><li>✗ <s>There is a photo in the wall.</s><br>✓ <strong>There is a photo on the wall.</strong><br>Surat devor sirtiga osilgan, shuning uchun <strong>on</strong> kerak.</li><li>✗ <s>We met in the station.</s><br>✓ <strong>We met at the station.</strong><br>Bu gapda bekat uchrashuv nuqtasi sifatida ko‘rsatilgan.</li><li>✗ <s>My parents are on home.</s><br>✓ <strong>My parents are at home.</strong><br><strong>At home</strong> — odatiy va yodlab olinadigan birikma.</li><li>✗ <s>He lives at Tashkent.</s><br>✓ <strong>He lives in Tashkent.</strong><br>Shahar nomlari oldidan joylashuv ma’nosida <strong>in</strong> ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The milk is ___ the fridge.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Sut muzlatkichning ichida, shu sababli in kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We left our coats ___ the chairs.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Kiyimlar stullar sirtida turgani uchun on ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I’ll meet you ___ the main entrance.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Kirish joyi uchrashuv nuqtasi sifatida berilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My cousins live ___ Kazakhstan.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "at"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Mamlakat nomi oldidan in ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There’s a small crack ___ the window.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "at"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Darz deraza sirtida ko‘rinib turibdi, shuning uchun on kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Aziza isn’t ___ school today.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "At school maktabda bo‘lishni bildiradigan odatiy birikma."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children are playing ___ the garden.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "at"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bolalar bog‘ hududining ichida o‘ynayapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Your name is ___ the first page.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "at"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ism sahifa sirtida yozilgan, shu bois on ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The documents are ___ (in) my backpack.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Hujjatlar ryukzak ichida."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Let’s wait ___ (at) the front door.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Eshik bu yerda uchrashish nuqtasi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There’s a stain ___ (on) your shirt.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Dog‘ ko‘ylak sirtida."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My brother was born ___ (in) Bukhara.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Shahar nomi oldidan in ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I saw Lobar ___ (at) the airport.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Aeroport bu gapda uchrashuv joyi sifatida kelgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children are ___ (in) the swimming pool.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Bolalar basseyn ichida."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There’s a map ___ (on) the classroom wall.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Xarita devor sirtiga osilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My parents are ___ (at) home this evening.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "At home odatiy birikma hisoblanadi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "keys",
+       "are",
+       "in",
+       "the",
+       "kitchen",
+       "drawer"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "My keys are in the kitchen drawer."
+     ],
+     "explanation": "Kalitlar tortma ichida, shuning uchun in ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "waited",
+       "at",
+       "the",
+       "station",
+       "for",
+       "an",
+       "hour"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We waited at the station for an hour."
+     ],
+     "explanation": "Bekat bu yerda kutish nuqtasi sifatida berilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "A",
+       "bright",
+       "poster",
+       "is",
+       "on",
+       "the",
+       "bedroom",
+       "wall"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "A bright poster is on the bedroom wall."
+     ],
+     "explanation": "Plakat devor sirtiga ilingan, shu sababli on kerak."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "aunt",
+       "lives",
+       "in",
+       "a",
+       "small",
+       "village"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "My aunt lives in a small village."
+     ],
+     "explanation": "Qishloq ichida yashashni aytganda in ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Farida",
+       "is",
+       "at",
+       "work",
+       "until",
+       "six"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Farida is at work until six."
+     ],
+     "explanation": "At work — ishda bo‘lishni bildiradigan birikma."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There",
+       "is",
+       "a",
+       "cup",
+       "on",
+       "the",
+       "desk"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "There is a cup on the desk."
+     ],
+     "explanation": "Piyola stol sirtida turgani uchun on tanlanadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Our passports are at the drawer.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Pasportlar tortmaning ichida, shuning uchun in ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There’s a clock in the wall.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Soat devor sirtiga osilgan."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We are on home now.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "At home to‘g‘ri birikma."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Sardor studies on Tashkent.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Shahar nomi oldidan in qo‘yiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The children are at the classroom.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Bolalar sinfxonaning ichida, demak in kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Your glasses are in the bedside table.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Ko‘zoynak stolning ustida turgani uchun on ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir birikmani mos predlog guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "in"
+       },
+       {
+        "id": "c2",
+        "label": "at"
+       },
+       {
+        "id": "c3",
+        "label": "on"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "the bathroom",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "the city centre",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "the cupboard",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "the bus stop",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "home",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "the office",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "the ceiling",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "the floor",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "the screen",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kalitlarim sumkam ichida.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "My keys are in my bag."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz aeroportda kutib turdik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We waited at the airport."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Devorda katta xarita bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There is a large map on the wall.",
+      "There’s a large map on the wall."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Opam Buxoroda yashaydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "My sister lives in Bukhara."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bugun ular ishda emas.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They are not at work today.",
+      "They aren’t at work today."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

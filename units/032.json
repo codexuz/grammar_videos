@@ -1,0 +1,660 @@
+{
+ "unit": 32,
+ "section": "Modals",
+ "sectionUz": "Modal fe’llar",
+ "title": "Must, mustn't, needn't",
+ "level": "B1",
+ "summary": "Must, mustn’t va needn’t bilan majburiyat, taqiq va zarurat yo‘qligini ifodalashni o‘rganasiz.",
+ "explanation": "<p>Must kuchli majburiyatni, mustn’t taqiqni, needn’t esa biror ishni qilish shart emasligini bildiradi. Ularning ma’nosini farqlash muhim: needn’t ruxsat berishni emas, zarurat yo‘qligini anglatadi.</p> <h3>Must: kuchli majburiyat</h3> <p><strong>Must</strong> muhim qoida yoki kuchli zarurat tufayli biror ishni qilish kerakligini bildiradi. Undan keyin fe’lning oddiy shakli keladi; fe’lga -s qo‘shilmaydi.</p>\n<ul><li>You must wear a seat belt.<br><em>Xavfsizlik kamarini taqishingiz shart.</em></li><li>I must finish this report today.<br><em>Bu hisobotni bugun tugatishim kerak.</em></li></ul>\n<h3>Mustn’t: qat’iy taqiq</h3>\n<p><strong>Mustn’t</strong> — <strong>must not</strong> shaklining qisqartmasi — biror ishni qilish taqiqlanganini bildiradi. Bu “qilish shart emas” degani emas, balki “qilmaslik kerak” degani.</p>\n<ul><li>You mustn’t touch the wet paint.<br><em>Ho‘l bo‘yoqqa tegmang.</em></li><li>Visitors mustn’t feed the animals.<br><em>Tashrif buyuruvchilar hayvonlarga ovqat bermasligi kerak.</em></li></ul>\n<h3>Needn’t: qilish shart emas</h3>\n<p><strong>Needn’t</strong> biror ishni qilish zarur emasligini bildiradi; bu ishni qilish taqiqlangan degani emas. Undan keyin fe’lning oddiy shakli keladi, <strong>to</strong> ishlatilmaydi.</p>\n<ul><li>You needn’t bring any food.<br><em>Hech qanday ovqat olib kelishingiz shart emas.</em></li><li>We needn’t hurry; the train leaves at six.<br><em>Shoshilishimiz shart emas; poyezd soat oltida jo‘naydi.</em></li></ul>\n<h3>Shakllar va so‘z tartibi</h3>\n<p>Must, mustn’t va needn’t barcha shaxslarda bir xil shaklda ishlatiladi. Savolda <strong>must</strong> egadan oldinga chiqadi, inkor shakllarida esa <strong>not</strong> modal fe’ldan keyin keladi.</p>\n<ul><li>Must I sign this form now?<br><em>Bu shaklga hozir imzo qo‘yishim kerakmi?</em></li><li>You mustn’t leave your bag here.<br><em>Sumkangizni bu yerda qoldirmang.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Ma’no</th><th>Darak shakli</th><th>Inkor shakli</th><th>Savol shakli</th></tr></thead><tbody><tr><td>Majburiyat</td><td>You must leave now.</td><td>—</td><td>Must you leave now?</td></tr><tr><td>Taqiq</td><td>—</td><td>You mustn’t leave.</td><td>Mustn’t you leave?</td></tr><tr><td>Zarurat yo‘q</td><td>You needn’t leave.</td><td>—</td><td>Needn’t you leave?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Must va needn’t dan keyin fe’lning oddiy shaklini qo‘llang: <strong>must go</strong>, <strong>needn’t wait</strong>.</li><li><strong>Mustn’t</strong> — taqiq; <strong>needn’t</strong> — qilish shart emas.</li><li>He, she va it bilan ham modal fe’lga -s qo‘shmang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She musts call the doctor.</s><br>✓ <strong>She must call the doctor.</strong><br>Must barcha shaxslarda o‘zgarmaydi va unga -s qo‘shilmaydi.</li><li>✗ <s>You must to show your ticket.</s><br>✓ <strong>You must show your ticket.</strong><br>Must dan keyin to siz fe’lning oddiy shakli keladi.</li><li>✗ <s>We needn’t to book a table.</s><br>✓ <strong>We needn’t book a table.</strong><br>Needn’t dan keyin ham to ishlatilmaydi.</li><li>✗ <s>You mustn’t bring a towel; the hotel provides one.</s><br>✓ <strong>You needn’t bring a towel; the hotel provides one.</strong><br>Mehmonxona sochiq bergani uchun uni olib kelish taqiqlanmagan, shunchaki shart emas.</li><li>✗ <s>You needn’t park in front of the fire exit.</s><br>✓ <strong>You mustn’t park in front of the fire exit.</strong><br>Favqulodda chiqish oldida mashina qo‘yish taqiqlanganini mustn’t bildiradi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "All passengers ___ show their boarding passes.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "must"
+       },
+       {
+        "key": "B",
+        "text": "mustn’t"
+       },
+       {
+        "key": "C",
+        "text": "needn’t"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Yo‘lovchilar hujjatini ko‘rsatishi talab qilinadi, shuning uchun must kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You ___ use your phone during the exam.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "needn’t"
+       },
+       {
+        "key": "B",
+        "text": "mustn’t"
+       },
+       {
+        "key": "C",
+        "text": "must"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Imtihon paytida telefondan foydalanish taqiqlangan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The café gives us lunch, so we ___ bring food.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "mustn’t"
+       },
+       {
+        "key": "B",
+        "text": "needn’t"
+       },
+       {
+        "key": "C",
+        "text": "must"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Tushlik berilgani uchun ovqat olib kelish shart emas."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ remember to lock the back door tonight.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "needn’t"
+       },
+       {
+        "key": "B",
+        "text": "must"
+       },
+       {
+        "key": "C",
+        "text": "mustn’t"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Eshikni qulflash kerakligi aytilgan, shu bois must mos."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Museum visitors ___ take photographs in this room.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "mustn’t"
+       },
+       {
+        "key": "B",
+        "text": "needn’t"
+       },
+       {
+        "key": "C",
+        "text": "must"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu xonada suratga olishga ruxsat yo‘q."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There are plenty of chairs; you ___ bring one.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "needn’t"
+       },
+       {
+        "key": "B",
+        "text": "mustn’t"
+       },
+       {
+        "key": "C",
+        "text": "must"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Stullar yetarli bo‘lgani uchun yana bittasini olib kelish shart emas."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Drivers ___ stop when the traffic light is red.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "must"
+       },
+       {
+        "key": "B",
+        "text": "needn’t"
+       },
+       {
+        "key": "C",
+        "text": "mustn’t"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Qizil chiroqda to‘xtash majburiy."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You ___ open that box; it contains confidential files.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "needn’t"
+       },
+       {
+        "key": "B",
+        "text": "mustn’t"
+       },
+       {
+        "key": "C",
+        "text": "must"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Maxfiy hujjatlar bor qutini ochish taqiqlangan."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "All visitors ___ (show) their tickets at the entrance.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "must show"
+     ],
+     "explanation": "Kirishda chipta ko‘rsatish talab qilinadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You ___ (touch) the wires; they are dangerous.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "mustn’t touch",
+      "must not touch"
+     ],
+     "explanation": "Xavfli simlarga tegish taqiqlangan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The shop gives out free bags, so we ___ (bring) our own.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "needn’t bring",
+      "need not bring"
+     ],
+     "explanation": "Bepul xalta berilgani uchun o‘zimiznikini olib kelish zarur emas."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Every team member ___ (wear) a badge at the event.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "must wear"
+     ],
+     "explanation": "Tadbirda nishon taqish majburiy."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You ___ (feed) the ducks here; there is a clear sign.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "mustn’t feed",
+      "must not feed"
+     ],
+     "explanation": "Belgida o‘rdaklarga ovqat berish taqiqlangani ko‘rsatilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (buy) milk; there is enough in the fridge.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "needn’t buy",
+      "need not buy"
+     ],
+     "explanation": "Muzlatkichda sut yetarli, shuning uchun sotib olish shart emas."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Passengers ___ (keep) their seat belts fastened during take-off.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "must keep"
+     ],
+     "explanation": "Parvoz boshlanayotganda kamar taqib o‘tirish talab qilinadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You ___ (park) beside the fire exit; emergency crews need access.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "mustn’t park",
+      "must not park"
+     ],
+     "explanation": "Favqulodda chiqish yo‘lini to‘sib qo‘yish taqiqlangan."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "You",
+       "must",
+       "keep",
+       "your",
+       "passport",
+       "in",
+       "a",
+       "safe",
+       "place"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "You must keep your passport in a safe place."
+     ],
+     "explanation": "Must dan so‘ng fe’lning oddiy shakli keladi, to qo‘yilmaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "mustn’t",
+       "leave",
+       "the",
+       "gate",
+       "open",
+       "at",
+       "night"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We mustn’t leave the gate open at night."
+     ],
+     "explanation": "Mustn’t taqiqni bildiradi va undan keyin leave shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "You",
+       "needn’t",
+       "print",
+       "the",
+       "tickets;",
+       "they",
+       "are",
+       "on",
+       "your",
+       "phone"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "You needn’t print the tickets; they are on your phone."
+     ],
+     "explanation": "Needn’t dan keyin print fe’li to siz ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "All",
+       "guests",
+       "must",
+       "sign",
+       "their",
+       "names",
+       "at",
+       "reception"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "All guests must sign their names at reception."
+     ],
+     "explanation": "Must ega va fe’l orasida kelib, majburiyatni ifodalaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "People",
+       "mustn’t",
+       "swim",
+       "near",
+       "the",
+       "old",
+       "bridge"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "People mustn’t swim near the old bridge."
+     ],
+     "explanation": "Mustn’t swim bu joyda suzish taqiqlanganini anglatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "needn’t",
+       "cook",
+       "tonight;",
+       "my",
+       "brother",
+       "ordered",
+       "dinner"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "I needn’t cook tonight; my brother ordered dinner."
+     ],
+     "explanation": "Needn’t cook kechki ovqat tayyorlash zarur emasligini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She musts bring her student card.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "must"
+     ],
+     "explanation": "Must he, she va it bilan ham o‘zgarmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "You needn’t enter the laboratory; it is forbidden.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "mustn’t"
+     ],
+     "explanation": "Kirish taqiqlangan bo‘lsa, needn’t emas, mustn’t ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "You mustn’t bring a pen; we have plenty to share.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "needn’t"
+     ],
+     "explanation": "Ruchka olib kelish shart emas, lekin bu taqiq emas."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He needn’t pays for the delivery.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "pay"
+     ],
+     "explanation": "Needn’t dan keyingi fe’l oddiy shaklda bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir gapni bildirgan ma’nosiga ko‘ra guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Majburiyat (must)"
+       },
+       {
+        "id": "c2",
+        "label": "Taqiq (mustn’t)"
+       },
+       {
+        "id": "c3",
+        "label": "Shart emas (needn’t)"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "You must show your ID at reception.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "We mustn’t feed the horses.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "You needn’t bring a sleeping bag.",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "I must call my dentist today.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "Visitors mustn’t enter the staff room.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "She needn’t print the email.",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "All cyclists must wear helmets here.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "You mustn’t leave bags unattended.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "We needn’t leave before sunrise.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Siz bu hujjatni bugun topshirishingiz shart.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "You must submit this document today."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu xonada suratga olish mumkin emas.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "You mustn’t take photographs in this room.",
+      "You must not take photographs in this room."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ertaga erta turishingiz shart emas.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "You needn’t get up early tomorrow.",
+      "You need not get up early tomorrow."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu yo‘lakda velosiped haydash taqiqlangan.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "You mustn’t ride a bicycle in this corridor.",
+      "You must not ride a bicycle in this corridor."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men hozir unga javob berishim kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I must answer him now.",
+      "I must answer her now.",
+      "I must answer them now."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

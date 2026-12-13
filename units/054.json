@@ -1,0 +1,670 @@
+{
+ "unit": 54,
+ "section": "-ing and to …",
+ "sectionUz": "-ing va to …",
+ "title": "Verb + to … (decide to … / forget to … etc.)",
+ "level": "B1",
+ "summary": "Muayyan fe’llardan keyin to + fe’lning boshlang‘ich shaklini to‘g‘ri ishlata olasiz.",
+ "explanation": "<p>Ingliz tilida ayrim fe’llardan keyin boshqa fe’l to + uning boshlang‘ich shaklida keladi. Bu shakl qaror, reja, va’da yoki biror ishni bajarishga urinish haqida gapirganda juda ko‘p ishlatiladi.</p>\n<h3>Asosiy tuzilish</h3>\n<p>Bu tuzilishda birinchi fe’ldan keyin <strong>to + fe’lning boshlang‘ich shakli</strong> keladi. Ikkinchi fe’lga -s qo‘shilmaydi va uning oldidan boshqa yordamchi fe’l qo‘yilmaydi.</p>\n<ul><li>We decided to walk home.<br><em>Biz uyga piyoda ketishga qaror qildik.</em></li><li>I hope to see you soon.<br><em>Sizni yaqinda ko‘rishga umid qilaman.</em></li></ul>\n<h3>Qaror, reja va niyat</h3>\n<p><strong>Decide, plan, hope</strong> va <strong>expect</strong> kabi fe’llardan keyin ko‘pincha to + fe’l keladi. Bunday fe’llar qaror yoki kelajakdagi niyatni ifodalashga yordam beradi.</p>\n<ul><li>Malika plans to study in Tashkent.<br><em>Malika Toshkentda o‘qishni rejalashtiryapti.</em></li><li>They expect to arrive before noon.<br><em>Ular tushgacha yetib kelishni kutishyapti.</em></li></ul>\n<h3>Taklif, va’da va natija</h3>\n<p><strong>Offer, promise, agree, refuse</strong> va <strong>manage</strong> ham odatda to + fe’l bilan ishlatiladi. <strong>Manage to do</strong> biror ishni uddalashni, <strong>refuse to do</strong> esa uni qilishdan bosh tortishni bildiradi.</p>\n<ul><li>Otabek offered to carry my bag.<br><em>Otabek sumkamni ko‘tarib berishni taklif qildi.</em></li><li>We managed to find the station.<br><em>Biz vokzalni topishga muvaffaq bo‘ldik.</em></li></ul>\n<h3>Inkor va unutib qo‘ymaslik</h3>\n<p>Inkor shaklida <strong>not</strong> to so‘zidan oldin keladi: not to do. <strong>Forget to do</strong> biror ishni qilishni unutmoq, <strong>remember to do</strong> esa uni qilishni eslamoq degani.</p>\n<ul><li>She promised not to be late.<br><em>U kech qolmaslikka va’da berdi.</em></li><li>I remembered to lock the door.<br><em>Eshikni qulflashni esladim.</em></li></ul>\n<h3>Verb + to + fe’l shakli</h3>\n<table><thead><tr><th>Shakl</th><th>Misol</th></tr></thead><tbody><tr><td>Darak</td><td>I plan to call her.</td></tr><tr><td>Inkor</td><td>I don’t plan to call her.</td></tr><tr><td>So‘roq</td><td>Do you plan to call her?</td></tr><tr><td>To bilan inkor</td><td>I plan not to call her.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>To dan keyin fe’lning boshlang‘ich shaklini ishlating: to go, to learn, to help.</li><li>Birinchi fe’l zamonga qarab o‘zgaradi, lekin to dan keyingi fe’l o‘zgarmaydi.</li><li>Inkor ma’nosi kerak bo‘lsa, not so‘zini to dan oldin qo‘ying: not to forget.</li><li>Savolda yordamchi fe’l birinchi fe’lga tegishli bo‘ladi: Do you hope to win?</li></ul>",
+ "mistakes": "<ul><li>✗ <s>We decided going home early.</s><br>✓ <strong>We decided to go home early.</strong><br>Decide fe’lidan keyin to va fe’lning boshlang‘ich shakli keladi.</li><li>✗ <s>She promised call me later.</s><br>✓ <strong>She promised to call me later.</strong><br>Promise dan keyin keyingi fe’l oldidan to ishlatiladi.</li><li>✗ <s>They managed finding the address.</s><br>✓ <strong>They managed to find the address.</strong><br>Manage fe’lidan keyingi fe’l to bilan boshlanadi.</li><li>✗ <s>He refused to answering the question.</s><br>✓ <strong>He refused to answer the question.</strong><br>To dan keyin fe’lning boshlang‘ich shakli ishlatiladi.</li><li>✗ <s>I forgot to brought my keys.</s><br>✓ <strong>I forgot to bring my keys.</strong><br>To dan keyin o‘tgan zamon shakli emas, boshlang‘ich shakl keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We decided ___ the earlier bus.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "taking"
+       },
+       {
+        "key": "B",
+        "text": "take"
+       },
+       {
+        "key": "C",
+        "text": "to take"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Decide dan keyin to + fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She offered ___ our bags.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to carry"
+       },
+       {
+        "key": "B",
+        "text": "carrying"
+       },
+       {
+        "key": "C",
+        "text": "carry"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Offer fe’lidan keyin to carry shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I hope ___ you again soon.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "seeing"
+       },
+       {
+        "key": "B",
+        "text": "to see"
+       },
+       {
+        "key": "C",
+        "text": "see"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Hope dan keyin to + fe’l keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They refused ___ the form.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "signed"
+       },
+       {
+        "key": "B",
+        "text": "signing"
+       },
+       {
+        "key": "C",
+        "text": "to sign"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Refuse dan keyin to va boshlang‘ich shakl ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nodira managed ___ the door.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "open"
+       },
+       {
+        "key": "B",
+        "text": "to open"
+       },
+       {
+        "key": "C",
+        "text": "opening"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Manage to do biror ishni uddalashni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He promised ___ on time.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to arrive"
+       },
+       {
+        "key": "B",
+        "text": "arrives"
+       },
+       {
+        "key": "C",
+        "text": "arriving"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Promise dan keyin to arrive shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I can’t afford ___ a taxi every day.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to take"
+       },
+       {
+        "key": "B",
+        "text": "take"
+       },
+       {
+        "key": "C",
+        "text": "taking"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Afford dan keyin to + fe’lning boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Did you forget ___ the lights?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "turn off"
+       },
+       {
+        "key": "B",
+        "text": "turning off"
+       },
+       {
+        "key": "C",
+        "text": "to turn off"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Forget to do biror ishni qilishni unutmoq degani."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We agreed ___ (meet) at the café.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to meet"
+     ],
+     "explanation": "Agree dan keyin to + fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Murod can’t afford ___ (buy) a new laptop.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to buy"
+     ],
+     "explanation": "Afford dan keyin to buy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She promised ___ (send) the file today.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to send"
+     ],
+     "explanation": "Promise dan keyin to send keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I hope ___ (visit) Bukhara this year.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to visit"
+     ],
+     "explanation": "Hope dan keyin to visit ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They refused ___ (wait) any longer.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to wait"
+     ],
+     "explanation": "Refuse dan keyin to wait shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He learned ___ (cook) from his grandmother.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to cook"
+     ],
+     "explanation": "Learn dan keyin to cook ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The driver failed ___ (notice) the sign.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to notice"
+     ],
+     "explanation": "Fail dan keyin to + boshlang‘ich shakl keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please remember ___ (bring) your ticket.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to bring"
+     ],
+     "explanation": "Remember to bring chiptani olib kelishni esdan chiqarmaslikni bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "decided",
+       "to",
+       "leave",
+       "before",
+       "the",
+       "rain",
+       "started"
+      ],
+      "distractors": [
+       "not"
+      ]
+     },
+     "acceptedAnswers": [
+      "We decided to leave before the rain started."
+     ],
+     "explanation": "Decided dan keyin to leave keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Malika",
+       "hopes",
+       "to",
+       "study",
+       "in",
+       "Canada",
+       "next",
+       "year"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Malika hopes to study in Canada next year."
+     ],
+     "explanation": "Hope fe’lidan keyin to study ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Akmal",
+       "offered",
+       "to",
+       "carry",
+       "my",
+       "heavy",
+       "bag"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Akmal offered to carry my heavy bag."
+     ],
+     "explanation": "Offered dan keyin to carry keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "managed",
+       "to",
+       "find",
+       "the",
+       "station",
+       "without",
+       "help"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They managed to find the station without help."
+     ],
+     "explanation": "Managed to find biror ishni uddalashni anglatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "company",
+       "agreed",
+       "to",
+       "repair",
+       "our",
+       "old",
+       "heater"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The company agreed to repair our old heater."
+     ],
+     "explanation": "Agreed dan keyin to repair ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "remember",
+       "to",
+       "lock",
+       "the",
+       "front",
+       "door"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Please remember to lock the front door."
+     ],
+     "explanation": "Remember to lock eshikni qulflashni esdan chiqarmaslikni bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I decided going home early.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to go"
+     ],
+     "explanation": "Decide dan keyin to va fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She promised call me after lunch.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to call"
+     ],
+     "explanation": "Promise dan keyin to call shaklini ishlating."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They hope visiting Samarkand this summer.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to visit"
+     ],
+     "explanation": "Hope dan keyingi fe’l to bilan keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He refused to answering the question.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "answer"
+     ],
+     "explanation": "To dan keyin fe’lning boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We managed finding the correct address.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to find"
+     ],
+     "explanation": "Manage dan keyin to find shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Aziza forgot bring her notebook.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to bring"
+     ],
+     "explanation": "Forget dan keyin to bring ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni mos guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "to + fe’l"
+       },
+       {
+        "id": "c2",
+        "label": "not to + fe’l"
+       },
+       {
+        "id": "c3",
+        "label": "Noto‘g‘ri shakl"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "to wait",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "not to worry",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "to check",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "not to forget",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "to sends",
+        "category": "c3"
+       },
+       {
+        "id": "i6",
+        "text": "not call",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "to arrive",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "not to be",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "to asks",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men ertaroq ketishga qaror qildim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I decided to leave earlier."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U menga yordam berishni taklif qildi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She offered to help me.",
+      "He offered to help me."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz manzilni topishga muvaffaq bo‘ldik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We managed to find the address."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U hujjatni imzolashdan bosh tortdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He refused to sign the document.",
+      "She refused to sign the document."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular ertaga qo‘ng‘iroq qilishga va’da berishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They promised to call tomorrow."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

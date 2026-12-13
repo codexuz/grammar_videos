@@ -1,0 +1,16 @@
+# secrets
+.env
+.env.*
+
+# third-party reference videos (copyrighted, >100MB)
+/*.mp4
+
+# dependencies / caches / scratch
+node_modules/
+work/
+video/out/
+*.log
+
+# renders (large binaries) — publish to YouTube, not git
+out/*.mp4
+out/stills/

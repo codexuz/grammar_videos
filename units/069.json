@@ -1,0 +1,699 @@
+{
+ "unit": 69,
+ "section": "Articles and nouns",
+ "sectionUz": "Artikllar va otlar",
+ "title": "Countable and uncountable 1",
+ "level": "B1",
+ "summary": "Sanaladigan va sanalmaydigan otlarni farqlab, ular bilan to‘g‘ri artikl va fe’l shaklini ishlatasiz.",
+ "explanation": "<p>Ingliz tilida otlar sanaladigan yoki sanalmaydigan bo‘lishi mumkin. Bu farq birlik va ko‘plik shakllarini, shuningdek a/an artiklini to‘g‘ri tanlashga yordam beradi.</p> <h3>Sanaladigan otlar</h3> <p>Alohida sanash mumkin bo‘lgan narsalar sanaladigan otlardir. Birlikdagi sanaladigan ot oldidan odatda <strong>a/an</strong> keladi, ko‘plikda esa ot ko‘pincha <strong>-s</strong> yoki <strong>-es</strong> oladi.</p>\n<ul><li>I packed a sandwich for lunch.<br><em>Tushlik uchun sendvich olib qo‘ydim.</em></li><li>Two buses stop near our school.<br><em>Maktabimiz yaqinida ikkita avtobus to‘xtaydi.</em></li></ul>\n<h3>Sanalmaydigan otlar</h3>\n<p>Suyuqlik, modda yoki umumiy tushunchani bildiradigan ayrim otlar sanalmaydi. Ular odatda ko‘plik shaklida kelmaydi va oldidan <strong>a/an</strong> qo‘yilmaydi; bunday ot bilan birlikdagi fe’l ishlatiladi.</p>\n<ul><li>We need some rice for dinner.<br><em>Kechki ovqatga biroz guruch kerak.</em></li><li>The advice sounds helpful.<br><em>Bu maslahat foydali ko‘rinadi.</em></li></ul>\n<h3>Ot turi fe’lga ta’sir qiladi</h3>\n<p>Ko‘plikdagi sanaladigan ot bilan <strong>are</strong> kabi ko‘plik fe’li ishlatiladi. Sanalmaydigan ot esa ko‘rinishidan ko‘p narsani anglatsa ham birlikdagi fe’lni oladi.</p>\n<ul><li>These keys are on the table.<br><em>Bu kalitlar stol ustida.</em></li><li>This furniture is very old.<br><em>Bu mebel juda eski.</em></li></ul>\n<h3>Ma’noga qarab sanaladigan ot</h3>\n<p>Ba’zi otlar nimani anglatishiga qarab sanaladigan yoki sanalmaydigan bo‘lishi mumkin. Ichimlik nomi umumiy ma’noda sanalmaydi, ammo bir finjon yoki porsiyani anglatsa, sanaladigan birlik ot bo‘lib keladi.</p>\n<ul><li>I ordered a coffee after lunch.<br><em>Tushlikdan keyin bir finjon qahva buyurtma qildim.</em></li><li>Coffee keeps me awake.<br><em>Qahva meni uyqudan qoldiradi.</em></li></ul>\n<h3>Ot turi va uning shakli</h3>\n<table><thead><tr><th>Ot turi</th><th>Birlik</th><th>Ko‘plik</th><th>A/an</th></tr></thead><tbody><tr><td>Sanaladigan</td><td>a chair</td><td>chairs</td><td>Birlikda ishlatiladi</td></tr><tr><td>Sanalmaydigan</td><td>furniture</td><td>Odatda ko‘plik shakli yo‘q</td><td>Ishlatilmaydi</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Alohida donalab sanasangiz bo‘ladigan ot odatda sanaladigan bo‘ladi.</li><li>Sanalmaydigan ot oldidan birlikdagi fe’l ishlatiladi: <strong>Information is...</strong></li><li><strong>Furniture</strong>, <strong>advice</strong> va <strong>information</strong> ingliz tilida sanalmaydigan otlardir.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She gave me an useful advice.</s><br>✓ <strong>She gave me some useful advice.</strong><br><strong>Advice</strong> sanalmaydigan ot, shuning uchun uning oldidan <strong>an</strong> kelmaydi.</li><li>✗ <s>There are three child in the yard.</s><br>✓ <strong>There are three children in the yard.</strong><br><strong>Child</strong> otining ko‘plik shakli <strong>children</strong> bo‘ladi.</li><li>✗ <s>The furniture are very old.</s><br>✓ <strong>The furniture is very old.</strong><br><strong>Furniture</strong> sanalmaydigan ot bo‘lgani uchun birlikdagi fe’l bilan ishlatiladi.</li><li>✗ <s>He is a honest man.</s><br>✓ <strong>He is an honest man.</strong><br>Unli tovush bilan boshlanadigan birlik ot oldidan <strong>an</strong> ishlatiladi.</li><li>✗ <s>These information is important.</s><br>✓ <strong>This information is important.</strong><br><strong>Information</strong> sanalmaydi, shuning uchun birlikdagi <strong>this</strong> bilan keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I saw ___ elephant near the river.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "some"
+       },
+       {
+        "key": "B",
+        "text": "many"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       },
+       {
+        "key": "D",
+        "text": "an"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Birlikdagi sanaladigan ot unli tovush bilan boshlangani uchun an kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There are four ___ on the desk.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "dictionary"
+       },
+       {
+        "key": "B",
+        "text": "furniture"
+       },
+       {
+        "key": "C",
+        "text": "dictionaries"
+       },
+       {
+        "key": "D",
+        "text": "information"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Four sanaladigan otning ko‘plik shaklini talab qiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The ___ is very heavy.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "suitcases"
+       },
+       {
+        "key": "B",
+        "text": "luggages"
+       },
+       {
+        "key": "C",
+        "text": "bags"
+       },
+       {
+        "key": "D",
+        "text": "luggage"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Bu gapda luggage sanalmaydigan ot bo‘lib, birlikdagi fe’l bilan ishlatilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My sister bought two ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "furniture"
+       },
+       {
+        "key": "B",
+        "text": "water"
+       },
+       {
+        "key": "C",
+        "text": "dress"
+       },
+       {
+        "key": "D",
+        "text": "dresses"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Two dan keyin sanaladigan ot ko‘plikda keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This ___ tastes sweet.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "honeys"
+       },
+       {
+        "key": "B",
+        "text": "many honey"
+       },
+       {
+        "key": "C",
+        "text": "honey"
+       },
+       {
+        "key": "D",
+        "text": "an honey"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Honey sanalmaydigan ot va bu gapda birlikdagi fe’l bilan ishlatilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There ___ a lamp beside the sofa.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "were"
+       },
+       {
+        "key": "B",
+        "text": "be"
+       },
+       {
+        "key": "C",
+        "text": "are"
+       },
+       {
+        "key": "D",
+        "text": "is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "A lamp birlikdagi sanaladigan ot, shuning uchun is ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I need ___ advice about the course.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "many"
+       },
+       {
+        "key": "B",
+        "text": "an"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       },
+       {
+        "key": "D",
+        "text": "some"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Advice sanalmaydigan ot va uning oldidan some kelishi mumkin."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Those ___ belong to Nodira.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "information"
+       },
+       {
+        "key": "B",
+        "text": "keys"
+       },
+       {
+        "key": "C",
+        "text": "bread"
+       },
+       {
+        "key": "D",
+        "text": "key"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Those ko‘plikdagi sanaladigan ot bilan ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There ___ (be) two empty seats by the window.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are"
+     ],
+     "explanation": "Ko‘plikdagi seats bilan are ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I bought ___ (a) umbrella at the station.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "an"
+     ],
+     "explanation": "Umbrella unli tovush bilan boshlanadigan birlik sanaladigan ot."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The ___ (child) are playing in the garden.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "children"
+     ],
+     "explanation": "Child otining ko‘plik shakli children."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Some ___ (information) is missing from the form.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "information"
+     ],
+     "explanation": "Information sanalmaydigan ot bo‘lgani uchun ko‘plik shakli yo‘q."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This ___ (be) useful equipment for the team.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Equipment sanalmaydigan ot, shuning uchun is keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He needs ___ (a) new passport for the trip.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "Passport birlikdagi sanaladigan ot va undosh tovush bilan boshlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We saw three ___ (fox) near the road.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "foxes"
+     ],
+     "explanation": "Three dan keyin ot ko‘plikda keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Milk ___ (be) good for some recipes.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Milk sanalmaydigan ot bo‘lib, birlikdagi fe’l bilan ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "An",
+       "old",
+       "man",
+       "found",
+       "a",
+       "silver",
+       "coin"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "An old man found a silver coin."
+     ],
+     "explanation": "Birlikdagi sanaladigan otlar oldidan an va a keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "These",
+       "chairs",
+       "are",
+       "made",
+       "of",
+       "wood"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "These chairs are made of wood."
+     ],
+     "explanation": "Ko‘plikdagi chairs bilan are ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "need",
+       "some",
+       "fresh",
+       "bread",
+       "for",
+       "lunch"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We need some fresh bread for lunch."
+     ],
+     "explanation": "Bread sanalmaydigan ot bo‘lgani uchun ko‘plik qo‘shimchasini olmaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Three",
+       "children",
+       "are",
+       "playing",
+       "near",
+       "the",
+       "fountain"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Three children are playing near the fountain."
+     ],
+     "explanation": "Three dan keyin child otining ko‘plik shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Her",
+       "new",
+       "laptop",
+       "is",
+       "on",
+       "the",
+       "desk"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Her new laptop is on the desk."
+     ],
+     "explanation": "Birlikdagi sanaladigan laptop bilan is ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "bought",
+       "two",
+       "tomatoes",
+       "at",
+       "the",
+       "market"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I bought two tomatoes at the market."
+     ],
+     "explanation": "Two dan keyin tomato ko‘plik shaklida keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We bought furnitures for the new office.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "furniture"
+     ],
+     "explanation": "Furniture sanalmaydigan ot bo‘lib, odatda ko‘plik shaklida ishlatilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The equipment are ready for use.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Equipment sanalmaydigan ot bo‘lgani uchun birlikdagi fe’l oladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I saw three bird in the garden.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "birds"
+     ],
+     "explanation": "Sanaladigan ot three dan keyin ko‘plikda kelishi kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She is a engineer at the hospital.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "an"
+     ],
+     "explanation": "Engineer unli tovush bilan boshlanadi, shu sababli an kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He gave me three advices about work.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "pieces of advice"
+     ],
+     "explanation": "Advice sanalmaydi; uni sanash uchun pieces of advice deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "These information is important for everyone.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "This"
+     ],
+     "explanation": "Information sanalmaydigan ot, shuning uchun this bilan ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Otlarni sanaladigan va sanalmaydigan guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Sanaladigan"
+       },
+       {
+        "id": "c2",
+        "label": "Sanalmaydigan"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "bottle",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "luggage",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "suggestion",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "bread",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "coin",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "homework",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "village",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "traffic",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "key",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "equipment",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Xonada uchta stul bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There are three chairs in the room.",
+      "There are three chairs in the room"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Menga bir dona tuxum kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I need an egg.",
+      "I need one egg."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular yangi mebel sotib olishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They bought new furniture.",
+      "They have bought new furniture."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu xabar foydali ma’lumot beradi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This message gives useful information.",
+      "This message gives some useful information."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Stolda ikkita kalit yotibdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There are two keys on the table.",
+      "Two keys are on the table."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,666 @@
+{
+ "unit": 47,
+ "section": "Reported speech",
+ "sectionUz": "O‘zlashtirma gap",
+ "title": "Reported speech 1 (he said that …)",
+ "level": "B2",
+ "summary": "Reported speech orqali birovning aytgan gapini o‘zlashtirma gapda ifodalashni o‘rganasiz.",
+ "explanation": "<p>Reported speech birovning gapini aynan ko‘chirmay, o‘z so‘zimiz bilan yetkazish uchun ishlatiladi. O‘tgan zamondagi reporting verbdan keyin fe’l zamoni va ayrim olmoshlar ko‘pincha o‘zgaradi.</p>\n<h3>Darak gapni yetkazish</h3>\n<p>Reported speechda odatda qo‘shtirnoq ishlatilmaydi va gap tartibi oddiy darak gap tartibida bo‘ladi. <strong>That</strong> so‘zi ko‘pincha ishlatiladi, ammo uni tushirib qoldirish ham mumkin.</p>\n<ul><li>Nargiza said, “I need a break.” → Nargiza said (that) she needed a break.<br><em>Nargiza: “Menga biroz dam olish kerak”, dedi. → Nargiza biroz dam olishi kerakligini aytdi.</em></li><li>Akmal said, “The café is open.” → Akmal said (that) the café was open.<br><em>Akmal: “Kafe ochiq”, dedi. → Akmal kafe ochiq ekanini aytdi.</em></li></ul>\n<h3>Zamonning orqaga siljishi</h3>\n<p>Reporting verb o‘tgan zamonda bo‘lsa, asl gapdagi fe’l odatda bir zamon orqaga siljiydi. Shu sababli Present Simple ko‘pincha Past Simplega, Present Continuous esa Past Continuousga o‘zgaradi.</p>\n<ul><li>Dilnoza said, “I’m waiting for the bus.” → Dilnoza said (that) she was waiting for the bus.<br><em>Dilnoza: “Men avtobus kutyapman”, dedi. → Dilnoza avtobus kutayotganini aytdi.</em></li><li>Otabek said, “I lost my card.” → Otabek said (that) he had lost his card.<br><em>Otabek: “Kartamni yo‘qotdim”, dedi. → Otabek kartasini yo‘qotganini aytdi.</em></li></ul>\n<h3>Modal fe’llarning o‘zgarishi</h3>\n<p><strong>Will</strong> odatda <strong>would</strong>ga, <strong>can</strong> esa <strong>could</strong>ga o‘zgaradi. Bu o‘zgarish gapni o‘tgan zamondagi aytish holatiga moslaydi.</p>\n<ul><li>Madina said, “I’ll call you tonight.” → Madina said (that) she would call me that night.<br><em>Madina: “Bugun kechqurun senga qo‘ng‘iroq qilaman”, dedi. → Madina o‘sha kechqurun menga qo‘ng‘iroq qilishini aytdi.</em></li><li>Sardor said, “I can fix it.” → Sardor said (that) he could fix it.<br><em>Sardor: “Buni tuzata olaman”, dedi. → Sardor buni tuzata olishini aytdi.</em></li></ul>\n<h3>Olmoshlar, vaqt va say/tell</h3>\n<p>Kim gapirayotgani va kimga gapirilayotganiga qarab <strong>I</strong>, <strong>you</strong> kabi olmoshlarni moslang; vaqt va joy bildiruvchi so‘zlar ham o‘zgarishi mumkin. <strong>Say</strong>dan keyin tinglovchi bevosita kelmaydi, <strong>tell</strong>dan keyin esa odatda <strong>me</strong> yoki <strong>us</strong> kabi obyekt kerak bo‘ladi.</p>\n<ul><li>Zarina said, “I’ll meet you here tomorrow.” → Zarina said (that) she would meet me there the next day.<br><em>Zarina: “Ertaga shu yerda uchrashamiz”, dedi. → Zarina ertasi kuni o‘sha yerda men bilan uchrashishini aytdi.</em></li><li>Javohir told us, “I’m busy.” → Javohir told us (that) he was busy.<br><em>Javohir bizga: “Bandman”, dedi. → Javohir bizga bandligini aytdi.</em></li></ul>\n<h3>Ko‘p uchraydigan o‘zgarishlar</h3>\n<table><thead><tr><th>Asl gapdagi shakl</th><th>Reported speechdagi shakl</th></tr></thead><tbody><tr><td>Present Simple</td><td>Past Simple</td></tr><tr><td>Present Continuous</td><td>Past Continuous</td></tr><tr><td>Past Simple</td><td>Past Perfect</td></tr><tr><td>Present Perfect</td><td>Past Perfect</td></tr><tr><td>will</td><td>would</td></tr><tr><td>can</td><td>could</td></tr><tr><td>say + (that) gap</td><td>tell + obyekt + (that) gap</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>O‘tgan zamondagi reporting verbdan keyin fe’l zamonini odatda bir pog‘ona orqaga suring.</li><li>That ishlatilmasa ham bo‘ladi, lekin undan keyingi gapda so‘z tartibi o‘zgarmaydi.</li><li>Say me demang: say ishlating yoki tell me shaklini tanlang.</li><li>Olmoshni o‘zgartirishdan oldin gapiruvchi va tinglovchini aniqlang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>He said me that he was late.</s><br>✓ <strong>He told me that he was late.</strong><br>Tinglovchini bevosita ko‘rsatganda telldan keyin obyekt keladi.</li><li>✗ <s>Bek told that he was at home.</s><br>✓ <strong>Bek said that he was at home.</strong><br>Tell fe’lidan keyin kimga aytilgani ko‘rsatilishi kerak.</li><li>✗ <s>Malika said that she are tired.</s><br>✓ <strong>Malika said that she was tired.</strong><br>O‘tgan zamondagi saiddan keyin bu gapda zamon orqaga siljiydi.</li><li>✗ <s>Jasur said that he will help us.</s><br>✓ <strong>Jasur said that he would help us.</strong><br>Reported speechda will odatda wouldga o‘zgaradi.</li><li>✗ <s>Kamola said that she has lost her key.</s><br>✓ <strong>Kamola said that she had lost her key.</strong><br>Past reporting verbdan keyin Present Perfect odatda Past Perfectga o‘tadi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Murod said, “I live near the station.” → Murod said that he ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had live near the station"
+       },
+       {
+        "key": "B",
+        "text": "lives near the station"
+       },
+       {
+        "key": "C",
+        "text": "lived near the station"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Present Simple bu yerda Past Simplega o‘zgaradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nina said, “I’m cooking dinner.” → Nina said that she ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "was cooking dinner"
+       },
+       {
+        "key": "B",
+        "text": "had cooked dinner"
+       },
+       {
+        "key": "C",
+        "text": "is cooking dinner"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Present Continuous Past Continuousga o‘tadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Aziz said, “I saw the film.” → Aziz said that he ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has seen the film"
+       },
+       {
+        "key": "B",
+        "text": "saw the film"
+       },
+       {
+        "key": "C",
+        "text": "had seen the film"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Past Simple odatda Past Perfectga siljiydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Lola said, “I have finished my work.” → Lola said that she ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had finished her work"
+       },
+       {
+        "key": "B",
+        "text": "has finished her work"
+       },
+       {
+        "key": "C",
+        "text": "finished her work"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Present Perfect o‘tgan zamonli hisobotda Past Perfect bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Timur said, “I will email you.” → Timur said that he ___ me.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would email"
+       },
+       {
+        "key": "B",
+        "text": "will email"
+       },
+       {
+        "key": "C",
+        "text": "emailed"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Reported speechda will odatda wouldga aylanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Saida said, “I can help.” → Saida said that she ___ help.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "could"
+       },
+       {
+        "key": "B",
+        "text": "can"
+       },
+       {
+        "key": "C",
+        "text": "would"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu shaklda can fe’li couldga o‘zgaradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Ali said, “I’ll meet you here tomorrow.” → Ali said that he would meet me ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "here tomorrow"
+       },
+       {
+        "key": "B",
+        "text": "there yesterday"
+       },
+       {
+        "key": "C",
+        "text": "there the next day"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Vaziyat o‘zgarganda here va tomorrow mos ravishda there va the next day bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Mina ___ me that she was ready.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "said"
+       },
+       {
+        "key": "B",
+        "text": "told"
+       },
+       {
+        "key": "C",
+        "text": "spoke"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Tinglovchi me tell fe’lidan keyin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Akmal said, “I work near the station.” He said that he ___ (work) near the station.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "worked"
+     ],
+     "explanation": "Present Simple Past Simplega siljiydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Nilufar said, “I am waiting outside.” She said that she ___ (wait) outside.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was waiting"
+     ],
+     "explanation": "Present Continuous Past Continuousga aylanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Bekzod said, “I lost my wallet.” He said that he ___ (lose) his wallet.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had lost"
+     ],
+     "explanation": "Past Simple odatda Past Perfectga o‘tadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Zebo said, “I will send the photo.” She said that she ___ (send) the photo.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "would send"
+     ],
+     "explanation": "Will fe’li reported speechda would bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Rustam said, “I can carry this box.” He said that he ___ (carry) that box.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "could carry"
+     ],
+     "explanation": "Can fe’li couldga o‘zgaradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Madina said, “I don’t know the answer.” She said that she ___ (know) the answer.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "didn't know",
+      "didn’t know"
+     ],
+     "explanation": "Present Simple inkor shakli Past Simple inkorga siljiydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Timur said, “We are staying here.” He said that they ___ (stay) there.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "were staying"
+     ],
+     "explanation": "Present Continuous Past Continuousga o‘tadi, we esa they bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Saida said, “I have finished the report.” She said that she ___ (finish) the report.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had finished"
+     ],
+     "explanation": "Present Perfect Past Perfectga o‘zgaradi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Laylo",
+       "said",
+       "that",
+       "she",
+       "was",
+       "feeling",
+       "much",
+       "better"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Laylo said that she was feeling much better."
+     ],
+     "explanation": "Thatdan keyin ega va fe’l oddiy darak gap tartibida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Farhod",
+       "told",
+       "me",
+       "that",
+       "he",
+       "had",
+       "booked",
+       "a",
+       "table"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Farhod told me that he had booked a table."
+     ],
+     "explanation": "Tell fe’lidan keyin me obyekti, so‘ng thatli gap keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Madina",
+       "said",
+       "that",
+       "she",
+       "would",
+       "call",
+       "after",
+       "lunch"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Madina said that she would call after lunch."
+     ],
+     "explanation": "Reported speechda will o‘rniga would ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziz",
+       "said",
+       "that",
+       "he",
+       "could",
+       "fix",
+       "the",
+       "old",
+       "laptop"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Aziz said that he could fix the old laptop."
+     ],
+     "explanation": "Could fe’li egadan keyin asosiy fe’ldan oldin turadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Umar",
+       "said",
+       "that",
+       "the",
+       "shop",
+       "was",
+       "closed"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Umar said that the shop was closed."
+     ],
+     "explanation": "Thatdan keyin darak gap tartibi saqlanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Zarina",
+       "told",
+       "us",
+       "that",
+       "she",
+       "was",
+       "leaving",
+       "early"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Zarina told us that she was leaving early."
+     ],
+     "explanation": "Tell us shaklidan keyin xabar mazmuni keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Malika said that she are tired.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "was"
+     ],
+     "explanation": "O‘tgan zamondagi saiddan keyin fe’l zamoni orqaga siljiydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Bek told that he was at home.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "said"
+     ],
+     "explanation": "Bu gapda tinglovchi aytilmagan, shuning uchun said ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Rano said me that she was ready.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "told"
+     ],
+     "explanation": "Me kabi obyekt tell fe’lidan keyin keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Jasur said that he will help us.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "would"
+     ],
+     "explanation": "Reported speechda will odatda wouldga o‘zgaradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They said that they can finish it.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "could"
+     ],
+     "explanation": "O‘tgan zamondagi saiddan keyin can odatda could bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Kamola said that she has lost her key.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "Present Perfect bu gapda Past Perfectga o‘tishi kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni Direct speech yoki Reported speech guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Direct speech"
+       },
+       {
+        "id": "c2",
+        "label": "Reported speech"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "“I feel better,” said Kamol.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Kamol said that he felt better.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "“We will arrive at noon,” they said.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "They said that they would arrive at noon.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "“I can carry the bags,” said Dilbar.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "Dilbar said that she could carry the bags.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "“The shop is closed,” said Anvar.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "Anvar said that the shop was closed.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U bandligini aytdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He said that he was busy.",
+      "She said that she was busy."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Javlon ertasi kuni kelishini aytdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Javlon said that he would come the next day.",
+      "Javlon said he would come the next day."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Zuhra kitobni yo‘qotganini aytdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Zuhra said that she had lost the book.",
+      "Zuhra said she had lost the book."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bizga yordam bera olishini aytishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They said that they could help us.",
+      "They told us that they could help."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Malika avtobus kutayotganini aytdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Malika said that she was waiting for the bus.",
+      "Malika said she was waiting for the bus."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

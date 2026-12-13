@@ -1,0 +1,677 @@
+{
+ "unit": 49,
+ "section": "Questions and auxiliary verbs",
+ "sectionUz": "Savollar va yordamchi fe’llar",
+ "title": "Questions 1",
+ "level": "B1",
+ "summary": "Yordamchi fe’llar va so‘roq so‘zlari yordamida ingliz tilida to‘g‘ri savol tuzing.",
+ "explanation": "<p>Ingliz tilida savol tuzishda yordamchi fe’l odatda egadan oldin keladi. Savol so‘zlari va ega haqida so‘raladigan savollarda so‘z tartibining qanday o‘zgarishini bilib olasiz.</p>\n<h3>Yes/no savollar</h3>\n<p>Yes/no savolda yordamchi fe’l egadan oldin keladi. Present Simple va Past Simple zamonlarida asosiy fe’l be bo‘lmasa, do, does yoki did ishlatiladi.</p>\n<ul><li>Do you live near the station?<br><em>Siz bekat yaqinida yashaysizmi?</em></li><li>Did Malika call you yesterday?<br><em>Malika kecha sizga qo‘ng‘iroq qildimi?</em></li></ul>\n<h3>Savol so‘zlari va yordamchi fe’l</h3>\n<p>What, where, when, why, who va how kabi savol so‘zlari odatda savol boshida turadi. Keyin yordamchi fe’l, so‘ng ega keladi; be va modal fe’llar ham egadan oldinga o‘tadi.</p>\n<ul><li>Where is the nearest pharmacy?<br><em>Eng yaqin dorixona qayerda?</em></li><li>Why can’t we park here?<br><em>Nega bu yerda mashina qo‘ya olmaymiz?</em></li></ul>\n<h3>Ega va to‘ldiruvchi haqida savollar</h3>\n<p>Savol so‘zi gapning egasi bo‘lsa, odatiy so‘z tartibi saqlanadi va do, does yoki did kerak bo‘lmaydi. Savol so‘zi to‘ldiruvchini bildirsa, yordamchi fe’l egadan oldin keladi.</p>\n<ul><li>Who sent you this message?<br><em>Sizga bu xabarni kim yubordi?</em></li><li>Who did you invite to dinner?<br><em>Kechki ovqatga kimni taklif qildingiz?</em></li></ul>\n<h3>Savol oxiridagi predlog</h3>\n<p>Kundalik ingliz tilida for, at yoki with kabi predloglar ko‘pincha savol oxirida keladi. Predlogdan oldin kim yoki nima nazarda tutilganini bildiruvchi savol so‘zi ishlatiladi.</p>\n<ul><li>Who are you waiting for?<br><em>Siz kimni kutyapsiz?</em></li><li>Which hotel did they stay at?<br><em>Ular qaysi mehmonxonada turishdi?</em></li></ul>\n<h3>Savol tuzish qoliplari</h3>\n<table><thead><tr><th>Savol turi</th><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>Yes/no, Present Simple</td><td>Do/Does + ega + fe’l?</td><td>Does he work here?</td></tr><tr><td>Yes/no, Past Simple</td><td>Did + ega + fe’l?</td><td>Did they arrive?</td></tr><tr><td>Savol so‘zi bilan</td><td>Savol so‘zi + yordamchi fe’l + ega + fe’l?</td><td>Where do you work?</td></tr><tr><td>Ega haqida savol</td><td>Who/What + fe’l?</td><td>Who opened the door?</td></tr><tr><td>Be yoki modal bilan</td><td>Be/Modal + ega + ...?</td><td>Are you ready?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Savolda do yoki did ishlatilsa, undan keyingi asosiy fe’lning birinchi shaklini qo‘llang.</li><li>Savol so‘zi gapning egasi bo‘lsa, do/does/did qo‘shmang.</li><li>Be yoki can kabi modal fe’l bo‘lsa, savol uchun do-support kerak emas.</li><li>Kundalik savollarda predlog ko‘pincha gap oxirida keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Where you work?</s><br>✓ <strong>Where do you work?</strong><br>Present Simple savolida be bo‘lmasa, yordamchi do kerak.</li><li>✗ <s>Does Aziza speaks English?</s><br>✓ <strong>Does Aziza speak English?</strong><br>Does dan keyingi asosiy fe’l birinchi shaklda bo‘ladi.</li><li>✗ <s>Did they arrived before noon?</s><br>✓ <strong>Did they arrive before noon?</strong><br>Did o‘tgan zamonni bildiradi, shuning uchun asosiy fe’l birinchi shaklda qoladi.</li><li>✗ <s>Who did opened the window?</s><br>✓ <strong>Who opened the window?</strong><br>Who gapning egasi bo‘lgani uchun bu savolda did ishlatilmaydi.</li><li>✗ <s>What you are looking at?</s><br>✓ <strong>What are you looking at?</strong><br>Savol so‘zidan keyin yordamchi fe’l, undan keyin ega keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ your parents speak Russian?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Does"
+       },
+       {
+        "key": "B",
+        "text": "Are"
+       },
+       {
+        "key": "C",
+        "text": "Do"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Parents ko‘plikdagi ega, Present Simple savolida do ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Where ___ the bus stop?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "do"
+       },
+       {
+        "key": "B",
+        "text": "is"
+       },
+       {
+        "key": "C",
+        "text": "does"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu gapda be fe’li kerak va u egadan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you meet Samira at the concert?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Were"
+       },
+       {
+        "key": "B",
+        "text": "Does"
+       },
+       {
+        "key": "C",
+        "text": "Did"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "O‘tgan zamondagi meet savolida did ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Who ___ the last piece of cake?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "did eat"
+       },
+       {
+        "key": "B",
+        "text": "ate"
+       },
+       {
+        "key": "C",
+        "text": "does ate"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Who gapning egasi bo‘lgani uchun did ishlatilmaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Which shoes ___ you buy?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "does"
+       },
+       {
+        "key": "B",
+        "text": "did"
+       },
+       {
+        "key": "C",
+        "text": "were"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "O‘tgan zamondagi to‘ldiruvchi savolida did egadan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Who ___ you travelling with?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "did"
+       },
+       {
+        "key": "B",
+        "text": "are"
+       },
+       {
+        "key": "C",
+        "text": "do"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Present Continuous savolida are egadan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "How often ___ your neighbours have visitors?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "does"
+       },
+       {
+        "key": "B",
+        "text": "are"
+       },
+       {
+        "key": "C",
+        "text": "do"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Neighbours ko‘plikda, shuning uchun Present Simple savolida do kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ can help me carry these bags?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Who can"
+       },
+       {
+        "key": "B",
+        "text": "Who"
+       },
+       {
+        "key": "C",
+        "text": "Does who"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu yerda who ega, modal can undan keyin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (you / need) a paper bag?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Do you need"
+     ],
+     "explanation": "You bilan Present Simple savolida do ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Where ___ (your cousin / work)?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "does your cousin work"
+     ],
+     "explanation": "Birlikdagi ega bilan does ishlatiladi va work birinchi shaklda qoladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (they / arrive) before the rain started?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Did they arrive"
+     ],
+     "explanation": "O‘tgan zamon savolida did va fe’lning birinchi shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Why ___ she ___ (be) so quiet today?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is; be"
+     ],
+     "explanation": "Be fe’li savolda egadan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Who ___ (bring) the fruit yesterday?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "brought"
+     ],
+     "explanation": "Who gapning egasi, shuning uchun do yoki did qo‘shilmaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "What ___ (Murod / choose) from the menu?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "did Murod choose"
+     ],
+     "explanation": "What to‘ldiruvchini so‘raydi, shuning uchun did egadan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Who ___ you ___ (wait) for outside?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are; waiting"
+     ],
+     "explanation": "Present Continuous savolida are egadan oldin, waiting esa undan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Which bus ___ (go) to the airport?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "goes"
+     ],
+     "explanation": "Which bus gapning egasi, shuning uchun fe’lga birlikdagi -s qo‘shiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Where",
+       "does",
+       "your",
+       "sister",
+       "keep",
+       "the",
+       "spare",
+       "keys"
+      ],
+      "distractors": [
+       "do"
+      ]
+     },
+     "acceptedAnswers": [
+      "Where does your sister keep the spare keys?"
+     ],
+     "explanation": "Where dan keyin yordamchi does va ega your sister keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Who",
+       "sent",
+       "you",
+       "this",
+       "useful",
+       "link",
+       "yesterday"
+      ],
+      "distractors": [
+       "did"
+      ]
+     },
+     "acceptedAnswers": [
+      "Who sent you this useful link yesterday?"
+     ],
+     "explanation": "Who gapning egasi bo‘lgani uchun did qo‘shilmaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "How",
+       "often",
+       "do",
+       "they",
+       "visit",
+       "their",
+       "grandparents"
+      ],
+      "distractors": [
+       "does"
+      ]
+     },
+     "acceptedAnswers": [
+      "How often do they visit their grandparents?"
+     ],
+     "explanation": "They egasi bilan Present Simple savolida do ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Which",
+       "jacket",
+       "did",
+       "you",
+       "wear",
+       "to",
+       "the",
+       "wedding"
+      ],
+      "distractors": [
+       "wore"
+      ]
+     },
+     "acceptedAnswers": [
+      "Which jacket did you wear to the wedding?"
+     ],
+     "explanation": "Did dan keyin wear fe’lining birinchi shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Who",
+       "is",
+       "waiting",
+       "outside",
+       "the",
+       "main",
+       "entrance"
+      ],
+      "distractors": [
+       "does"
+      ]
+     },
+     "acceptedAnswers": [
+      "Who is waiting outside the main entrance?"
+     ],
+     "explanation": "Be fe’li is egadan oldin keladi; who bu savolda ega."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Why",
+       "was",
+       "the",
+       "meeting",
+       "moved",
+       "to",
+       "Friday"
+      ],
+      "distractors": [
+       "did"
+      ]
+     },
+     "acceptedAnswers": [
+      "Why was the meeting moved to Friday?"
+     ],
+     "explanation": "Was yordamchi fe’li egadan oldin kelib savol tartibini hosil qiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Do your brother drive to work?",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Does"
+     ],
+     "explanation": "Your brother birlikdagi ega, shuning uchun does kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Did they bought fresh bread?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "buy"
+     ],
+     "explanation": "Did dan keyin asosiy fe’lning birinchi shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Who did you met at the market?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "meet"
+     ],
+     "explanation": "Did yordamchi fe’lidan keyin meet shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "How much time does it takes?",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "take"
+     ],
+     "explanation": "Does dan keyin asosiy fe’lga -s qo‘shilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Where are the children play?",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "do"
+     ],
+     "explanation": "Present Simple savolida play fe’li bilan do ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "How often does your team practices?",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "practise"
+     ],
+     "explanation": "Does dan keyingi fe’l birinchi shaklda bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Savollarni yordamchi fe’l ishlatilishiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Do/does/did savoli"
+       },
+       {
+        "id": "c2",
+        "label": "Be yoki modal bilan savol"
+       },
+       {
+        "id": "c3",
+        "label": "Ega haqida savol"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "Do you know the answer?",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Does this café serve breakfast?",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "Did Nargiza send the email?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Are we leaving now?",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Can he fix the printer?",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "Is the library open today?",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "Who called you this morning?",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "What made that strange noise?",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "Which student won the competition?",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Siz bu yerda ishlaysizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Do you work here?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Nega u hozir kulmoqda?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Why is she laughing now?",
+      "Why is he laughing now?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Senga kim qo‘ng‘iroq qildi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Who called you?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qaysi avtobus aeroportga boradi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Which bus goes to the airport?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular kimni kutishyapti?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Who are they waiting for?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

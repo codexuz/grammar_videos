@@ -1,0 +1,669 @@
+{
+ "unit": 129,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "Noun + preposition (reason for, cause of etc.)",
+ "level": "B2",
+ "summary": "Keng tarqalgan otlarni mos predloglar bilan ishlatib, fikrni aniq ifodalaysiz.",
+ "explanation": "<p>Ingliz tilida ayrim otlar muayyan predloglar bilan birga ishlatiladi. Bu birikmalarni yaxlit holda o‘rganish gaplarni tabiiy va grammatik jihatdan to‘g‘ri tuzishga yordam beradi.</p>\n<h3>Sabab, ehtiyoj va talab</h3>\n<p>Sababni bildiruvchi <strong>reason</strong> odatda <strong>for</strong>, sababning o‘zini bildiruvchi <strong>cause</strong> esa <strong>of</strong> bilan keladi. <strong>Need</strong> va <strong>demand</strong> otlaridan keyin ko‘pincha <strong>for</strong> ishlatiladi.</p>\n<ul><li>The reason for the delay was bad weather.<br><em>Kechikishga yomon ob-havo sabab bo‘ldi.</em></li><li>There is a growing need for affordable housing.<br><em>Hamyonbop uy-joyga ehtiyoj ortib bormoqda.</em></li></ul>\n<h3>Yechim va javob</h3>\n<p><strong>Solution</strong> va <strong>answer</strong> otlaridan keyin odatda <strong>to</strong> keladi. Bu yerda <strong>to</strong> yo‘nalishni emas, ot bilan birga ishlatiladigan predlogni bildiradi.</p>\n<ul><li>We still need a solution to this problem.<br><em>Bu muammoga hali ham yechim topishimiz kerak.</em></li><li>I finally found the answer to her question.<br><em>Nihoyat, uning savoliga javob topdim.</em></li></ul>\n<h3>Ta’sir</h3>\n<p><strong>Effect</strong> va <strong>impact</strong> otlaridan keyin ta’sir ko‘rsatilayotgan narsa oldidan <strong>on</strong> ishlatiladi. <strong>Impact</strong>dan oldin ta’sir manbasini aytish uchun <strong>of</strong> ham kelishi mumkin.</p>\n<ul><li>The new rule had little effect on small shops.<br><em>Yangi qoida kichik do‘konlarga uncha ta’sir qilmadi.</em></li><li>The report examines the impact of noise on sleep.<br><em>Hisobot shovqinning uyquga ta’sirini o‘rganadi.</em></li></ul>\n<h3>O‘zgarish va munosabat</h3>\n<p><strong>Increase</strong> va <strong>rise</strong> otlari miqdordagi o‘zgarishni bildirganda odatda <strong>in</strong> bilan keladi. Odamlar o‘rtasidagi munosabatni aytishda <strong>relationship with</strong> yoki ikki tomon nomi aniq ko‘rsatilsa, <strong>relationship between</strong> ishlatiladi.</p>\n<ul><li>There was a sudden increase in online orders.<br><em>Onlayn buyurtmalar birdan ko‘payib ketdi.</em></li><li>Her relationship with her manager is professional.<br><em>Uning rahbari bilan munosabati rasmiy.</em></li></ul>\n<h3>Ko‘p uchraydigan ot + predlog birikmalari</h3>\n<table><thead><tr><th>Ot</th><th>Predlog</th><th>Ma’no</th></tr></thead><tbody><tr><td>reason</td><td>for</td><td>biror narsaning sababi</td></tr><tr><td>cause</td><td>of</td><td>biror narsaga sabab bo‘lgan narsa</td></tr><tr><td>need / demand</td><td>for</td><td>ehtiyoj / talab</td></tr><tr><td>solution / answer</td><td>to</td><td>yechim / javob</td></tr><tr><td>effect / impact</td><td>on</td><td>ta’sir</td></tr><tr><td>increase / rise</td><td>in</td><td>miqdordagi o‘sish</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Otni predlogi bilan birga yodlang: alohida so‘z sifatida emas, birikma sifatida o‘rganing.</li><li><strong>Reason for</strong> va <strong>cause of</strong> birikmalarini adashtirmang.</li><li><strong>Solution to</strong> va <strong>answer to</strong> dagi <strong>to</strong>ni eslab qoling.</li><li>O‘sish yoki ko‘payish haqida gapirganda ko‘pincha <strong>increase in</strong> ishlatiladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>The main reason of the delay was bad weather.</s><br>✓ <strong>The main reason for the delay was bad weather.</strong><br><strong>Reason</strong> otidan keyin sababni ko‘rsatishda <strong>for</strong> ishlatiladi.</li><li>✗ <s>Police are investigating the cause for the crash.</s><br>✓ <strong>Police are investigating the cause of the crash.</strong><br><strong>Cause</strong> otidan keyin sabab bo‘lgan hodisani ko‘rsatishda <strong>of</strong> keladi.</li><li>✗ <s>We need an answer of this question.</s><br>✓ <strong>We need an answer to this question.</strong><br><strong>Answer</strong> otining odatiy predlogi <strong>to</strong>.</li><li>✗ <s>The change had a positive effect to local businesses.</s><br>✓ <strong>The change had a positive effect on local businesses.</strong><br><strong>Effect</strong>dan keyin ta’sir ko‘rsatilgan narsa oldidan <strong>on</strong> ishlatiladi.</li><li>✗ <s>There was a rise of house prices this year.</s><br>✓ <strong>There was a rise in house prices this year.</strong><br>Narxlardagi o‘sishni bildirish uchun <strong>rise in</strong> birikmasi ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There is no ___ for another meeting.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "cause"
+       },
+       {
+        "key": "B",
+        "text": "need"
+       },
+       {
+        "key": "C",
+        "text": "effect"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Need otidan keyin odatda for keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Scientists are studying the effect ___ sleep.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ta’sir ko‘rsatilayotgan narsa oldidan on ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We still need a solution ___ the traffic problem.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "To‘g‘ri birikma — solution to."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There was a sudden increase ___ online orders.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Miqdordagi o‘sish increase in bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "What was the cause ___ the delay?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hodisaning sababini aytganda cause of ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The report gives a reason ___ the change.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Sababni ko‘rsatuvchi ot bilan for ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There is strong demand ___ affordable housing.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "To‘g‘ri birikma — demand for."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Her relationship ___ her manager is professional.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of"
+       },
+       {
+        "key": "B",
+        "text": "with"
+       },
+       {
+        "key": "C",
+        "text": "between"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bir kishi bilan munosabat relationship with orqali ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The main reason ___ his absence was illness. (reason)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Reason otidan keyin sababni ko‘rsatishda for keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The cause ___ the fire remains unknown. (cause)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Yong‘inga sabab bo‘lgan hodisani cause of bilan bog‘laymiz."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They discussed the need ___ better lighting. (need)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Biror narsaga ehtiyoj need for bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "No easy solution ___ this issue has been found. (solution)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Muammoga yechim solution to deyiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The impact ___ the new rule was immediate. (impact)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Ta’sir manbasi impact of bilan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The new rule had an impact ___ local shops. (impact)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Ta’sir ko‘rsatilgan tomon impact on dan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There has been a rise ___ food prices. (rise)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Narxlardagi o‘sish rise in bilan aytiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The connection ___ sleep and memory is well documented. (connection)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "between"
+     ],
+     "explanation": "Ikki narsa o‘rtasidagi bog‘liqlik connection between deyiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There",
+       "is",
+       "a",
+       "growing",
+       "need",
+       "for",
+       "affordable",
+       "housing"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "There is a growing need for affordable housing."
+     ],
+     "explanation": "Need otidan keyin for keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "cause",
+       "of",
+       "the",
+       "problem",
+       "remains",
+       "unclear"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The cause of the problem remains unclear."
+     ],
+     "explanation": "Cause of birikmasi muammoning sababini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "need",
+       "a",
+       "practical",
+       "solution",
+       "to",
+       "this",
+       "issue"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We need a practical solution to this issue."
+     ],
+     "explanation": "Solution otidan keyin to ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "new",
+       "policy",
+       "had",
+       "little",
+       "effect",
+       "on",
+       "sales"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The new policy had little effect on sales."
+     ],
+     "explanation": "Ta’sir ko‘rsatilgan narsa effect on dan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There",
+       "was",
+       "a",
+       "sharp",
+       "increase",
+       "in",
+       "fuel",
+       "prices"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "There was a sharp increase in fuel prices."
+     ],
+     "explanation": "Narxlardagi o‘sish increase in bilan ifodalanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Their",
+       "relationship",
+       "with",
+       "the",
+       "neighbors",
+       "improved",
+       "recently"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Their relationship with the neighbors improved recently."
+     ],
+     "explanation": "Kim bilandir munosabatni aytishda relationship with ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The main reason of the delay was bad weather.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Reason otidan keyin sabab uchun for keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Police are investigating the cause for the crash.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Cause otidan keyin bu ma’noda of ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We need an answer of this question.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Savolga beriladigan javob answer to deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The change had a positive effect to local businesses.",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Effect ko‘rsatilgan narsadan oldin on keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Demand of fresh water is rising.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Biror narsaga talab demand for bilan aytiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There was a strong connection of exercise and mood.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "between"
+     ],
+     "explanation": "Ikki narsa o‘rtasidagi bog‘liqlik connection between deyiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir birikmani unda ishlatilgan predlogga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "for / of"
+       },
+       {
+        "id": "c2",
+        "label": "to / on"
+       },
+       {
+        "id": "c3",
+        "label": "in / with / between"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "a reason for the delay",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "demand for fresh water",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "the cause of the problem",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "the solution to this issue",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "the effect on local shops",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "an answer to my question",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "a rise in prices",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "a relationship with her manager",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "a connection between sleep and memory",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ko‘proq hamshiralarga ehtiyoj bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There is a need for more nurses."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu muammoga yechim topishimiz kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We need a solution to this problem."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Narxlarda keskin o‘sish bo‘ldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There was a sharp increase in prices.",
+      "There was a sharp rise in prices."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qaror mahalliy do‘konlarga ta’sir qildi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The decision had an effect on local shops.",
+      "The decision had an impact on local shops."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular o‘rtasidagi munosabat yaxshilandi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The relationship between them improved.",
+      "Their relationship improved."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

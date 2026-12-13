@@ -1,0 +1,659 @@
+{
+ "unit": 31,
+ "section": "Modals",
+ "sectionUz": "Modal fe’llar",
+ "title": "Have to and must",
+ "level": "B1",
+ "summary": "Have to va must yordamida majburiyatni ifodalashni va ularning shakllarini tanlashni o‘rganasiz.",
+ "explanation": "<p>Have to va must biror ishni qilish zarurligini bildiradi. Ularni to‘g‘ri tanlash uchun majburiyatning manbai va gapning zamoniga e’tibor bering.</p>\n<h3>Majburiyatni ifodalash</h3>\n<p>Ikkala shakl ham majburiyat yoki zaruratni bildiradi. <strong>Have to</strong> ko‘pincha qoida yoki tashqi vaziyat talabini, <strong>must</strong> esa gapiruvchining qat’iy fikri yoki kuchli zaruratni ta’kidlaydi. Biroq hozirgi zamondagi ijobiy gaplarda ular ko‘pincha bir-birining o‘rnida ishlatiladi.</p>\n<ul><li>I have to wear a uniform at work.<br><em>Ishda forma kiyishim kerak.</em></li><li>I must call my mother tonight.<br><em>Bugun kechqurun onamga albatta qo‘ng‘iroq qilishim kerak.</em></li></ul>\n<h3>Have to: shaxsga qarab o‘zgaradi</h3>\n<p><strong>Have to</strong> fe’li ega va zamonga qarab o‘zgaradi: he, she yoki it bilan hozirgi zamonda <strong>has to</strong> ishlatiladi. Savolda <strong>do/does</strong> yordamchi fe’li keladi, undan keyin ega va <strong>have to</strong> qo‘yiladi. Shu sababli uchinchi shaxs savolida ham <strong>have</strong> shakli ishlatiladi.</p>\n<ul><li>Mina has to take the train every morning.<br><em>Mina har kuni ertalab poyezdda borishi kerak.</em></li><li>Do you have to bring your own laptop?<br><em>O‘zingizning noutbukingizni olib kelishingiz kerakmi?</em></li></ul>\n<h3>Must: o‘zgarmaydigan shakl</h3>\n<p><strong>Must</strong> barcha egalar bilan bir xil shaklda ishlatiladi va undan keyin fe’lning oddiy shakli keladi. <strong>Must</strong>dan keyin <strong>to</strong> qo‘yilmaydi. Savolda <strong>must</strong> egadan oldinga chiqadi.</p>\n<ul><li>You must keep your ticket until the end.<br><em>Chiptangizni oxirigacha saqlashingiz shart.</em></li><li>Must I show my passport at check-in?<br><em>Ro‘yxatdan o‘tishda pasportimni ko‘rsatishim shartmi?</em></li></ul>\n<h3>O‘tgan va kelasi zamon</h3>\n<p><strong>Must</strong>ning o‘tgan yoki kelasi zamon shakli yo‘q. O‘tgan zamondagi zarurat uchun <strong>had to</strong>, kelajakdagi zarurat uchun esa <strong>will have to</strong> ishlatiladi. Vaqt aniq ko‘rsatilgan bo‘lsa, gapning zamoniga mos shaklni tanlang.</p>\n<ul><li>We had to wait for an hour yesterday.<br><em>Kecha bir soat kutishimizga to‘g‘ri keldi.</em></li><li>They will have to renew their passports next year.<br><em>Kelasi yili ular pasportlarini yangilashlari kerak bo‘ladi.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Vaziyat</th><th>Have to</th><th>Must</th></tr></thead><tbody><tr><td>Hozirgi zamon, ijobiy</td><td>I have to; she has to</td><td>I must; she must</td></tr><tr><td>Hozirgi zamon, savol</td><td>Do you have to?; Does she have to?</td><td>Must I?; Must she?</td></tr><tr><td>O‘tgan zamon</td><td>I had to</td><td>Bu zamonda ishlatilmaydi</td></tr><tr><td>Kelasi zamon</td><td>I will have to</td><td>Bu zamonda ishlatilmaydi</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>He, she, it bilan hozirgi zamonda <strong>has to</strong> deb yozing.</li><li><strong>Must</strong>dan keyin <strong>to</strong> qo‘ymang: <strong>must go</strong>.</li><li>O‘tgan yoki kelasi zamon zarurati uchun <strong>had to</strong> yoki <strong>will have to</strong>ni tanlang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She have to wear safety glasses.</s><br>✓ <strong>She has to wear safety glasses.</strong><br>Hozirgi zamonda he, she va it bilan <strong>has to</strong> ishlatiladi.</li><li>✗ <s>I must to call my dentist today.</s><br>✓ <strong>I must call my dentist today.</strong><br><strong>Must</strong>dan keyin fe’lning oddiy shakli <strong>to</strong> qo‘shimchasiz keladi.</li><li>✗ <s>Did you had to leave early?</s><br>✓ <strong>Did you have to leave early?</strong><br><strong>Did</strong>dan keyin <strong>have to</strong>ning oddiy shakli ishlatiladi.</li><li>✗ <s>He don't have to bring lunch.</s><br>✓ <strong>He doesn't have to bring lunch.</strong><br>He bilan inkor gapda <strong>doesn't</strong> ishlatiladi.</li><li>✗ <s>Must they signs this form?</s><br>✓ <strong>Must they sign this form?</strong><br><strong>Must</strong>dan keyin asosiy fe’lning oddiy shakli keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Mina ___ (have to) take the bus every day.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had to"
+       },
+       {
+        "key": "B",
+        "text": "has to"
+       },
+       {
+        "key": "C",
+        "text": "have to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Mina — uchinchi shaxs birlik, shuning uchun has to kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Yesterday, we ___ wait outside for an hour.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "must"
+       },
+       {
+        "key": "B",
+        "text": "had to"
+       },
+       {
+        "key": "C",
+        "text": "have to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Yesterday o‘tgan vaqtni bildiradi; o‘tgan zamonda had to ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Next month, I ___ renew my visa.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will have to"
+       },
+       {
+        "key": "B",
+        "text": "had to"
+       },
+       {
+        "key": "C",
+        "text": "has to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Next month kelajakdagi zaruratni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you have to wear a badge here every day?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Do"
+       },
+       {
+        "key": "B",
+        "text": "Did"
+       },
+       {
+        "key": "C",
+        "text": "Does"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hozirgi zamondagi you bilan savol Do yordamida tuziladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The rule says everyone ___ show an ID card.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "musts"
+       },
+       {
+        "key": "B",
+        "text": "must to"
+       },
+       {
+        "key": "C",
+        "text": "must"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Must o‘zgarmaydi va undan keyin to kelmaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ I show my passport at check-in?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Must"
+       },
+       {
+        "key": "B",
+        "text": "Has to"
+       },
+       {
+        "key": "C",
+        "text": "Do"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Must bilan tuzilgan savolda u egadan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Our flight is early, so we ___ leave at dawn.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had to"
+       },
+       {
+        "key": "B",
+        "text": "has to"
+       },
+       {
+        "key": "C",
+        "text": "have to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "We bilan hozirgi zamonda have to ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The school requires it: Ali ___ (have to) wear a uniform.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will have to"
+       },
+       {
+        "key": "B",
+        "text": "has to"
+       },
+       {
+        "key": "C",
+        "text": "have to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Hozirgi zamonda Ali bilan has to kerak."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (have to) take the bus every morning.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have to"
+     ],
+     "explanation": "I bilan hozirgi zamonda have to ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Aziz ___ (have to) finish the report by Friday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has to"
+     ],
+     "explanation": "Aziz uchinchi shaxs birlik bo‘lgani uchun has to kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (have to) cancel the picnic yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had to"
+     ],
+     "explanation": "Yesterday sababli o‘tgan zamon shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Do you ___ (have to) wear a badge here?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have to"
+     ],
+     "explanation": "Dodan keyin ega bilan have to keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I must ___ (show) my ticket at the gate.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "show"
+     ],
+     "explanation": "Mustdan keyin fe’lning oddiy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "All visitors ___ (must) keep their phones silent.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "must"
+     ],
+     "explanation": "Must barcha egalar bilan bir xil shaklda qoladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "By next month, we ___ (have to) move to a larger office.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will have to"
+     ],
+     "explanation": "By next month kelajakdagi zaruratni ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (must) I sign every page?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Must"
+     ],
+     "explanation": "Must savolda egadan oldin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "have",
+       "to",
+       "book",
+       "our",
+       "train",
+       "tickets",
+       "early"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We have to book our train tickets early."
+     ],
+     "explanation": "We bilan have to ishlatiladi, undan keyin fe’l keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Lola",
+       "has",
+       "to",
+       "take",
+       "medicine",
+       "after",
+       "dinner"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Lola has to take medicine after dinner."
+     ],
+     "explanation": "Lola uchinchi shaxs birlik bo‘lgani uchun has to kerak."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "had",
+       "to",
+       "wait",
+       "outside",
+       "for",
+       "ten",
+       "minutes"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They had to wait outside for ten minutes."
+     ],
+     "explanation": "O‘tgan zamondagi zarurat had to bilan ifodalanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Do",
+       "you",
+       "have",
+       "to",
+       "bring",
+       "your",
+       "own",
+       "laptop"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Do you have to bring your own laptop?"
+     ],
+     "explanation": "Have to savolida Do egadan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Must",
+       "I",
+       "show",
+       "my",
+       "passport",
+       "at",
+       "check-in"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Must I show my passport at check-in?"
+     ],
+     "explanation": "Must savolda egadan oldin, asosiy fe’l esa undan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "will",
+       "have",
+       "to",
+       "leave",
+       "before",
+       "sunrise"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We will have to leave before sunrise."
+     ],
+     "explanation": "Kelajakdagi zarurat will have to bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She have to wear safety glasses.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "has"
+     ],
+     "explanation": "Hozirgi zamonda she bilan has to ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I musts call my dentist today.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "must"
+     ],
+     "explanation": "Must shaxsga qarab o‘zgarmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Did you had to leave early?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Diddan keyin have shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He don't have to bring lunch.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "doesn't"
+     ],
+     "explanation": "He bilan inkor gapda doesn't ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We has to check the address.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "We bilan have to ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Must they signs this form?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "sign"
+     ],
+     "explanation": "Mustdan keyin fe’lning oddiy shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir gapni ishlatilgan shakliga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Have to shakli"
+       },
+       {
+        "id": "c2",
+        "label": "Must shakli"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I have to wear a helmet.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Maya has to call the office.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "We had to wait outside.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Do they have to book in advance?",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "I must wear a helmet.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "Maya must call the office.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "We must wait outside.",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "Must they book in advance?",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu hisobotni bugun tugatishim kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I have to finish this report today.",
+      "I must finish this report today."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Dilnoza har kuni avtobusda borishi kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Dilnoza has to take the bus every day.",
+      "Dilnoza must take the bus every day."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kecha biz ertaroq qaytishimizga to‘g‘ri keldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We had to come back earlier yesterday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ertaga ular yangi nishon taqishlari kerak bo‘ladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They will have to wear a new badge tomorrow."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu xonaga kirish uchun ruxsat so‘rashim kerakmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Do I have to ask permission to enter this room?",
+      "Must I ask permission to enter this room?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

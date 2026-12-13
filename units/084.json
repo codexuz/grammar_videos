@@ -1,0 +1,685 @@
+{
+ "unit": 84,
+ "section": "Pronouns and determiners",
+ "sectionUz": "Olmoshlar va aniqlovchilar",
+ "title": "There … and it …",
+ "level": "B1",
+ "summary": "There va it bilan mavjudlik, joy, ob-havo, vaqt va masofani ifodalashni o‘rganasiz.",
+ "explanation": "<p>Ingliz tilida <strong>there</strong> biror narsa yoki kishi mavjudligini tanishtiradi, <strong>it</strong> esa ob-havo, vaqt, masofa yoki vaziyat haqida gapirganda ishlatiladi. Ularni farqlash gapning ma’nosini to‘g‘ri ifodalashga yordam beradi.</p>\n<h3>Mavjudlikni bildirish: there</h3>\n<p><strong>There is</strong> birlikdagi ot, <strong>there are</strong> esa ko‘plikdagi ot bilan ishlatiladi. Bu shakl joyda yoki vaziyatda kimdir yoxud nimadir borligini tanishtiradi; <strong>there</strong> bu yerda «u yerda» degan ma’noni bermaydi.</p>\n<ul><li>There is a small clinic near the station.<br><em>Vokzal yaqinida kichik klinika bor.</em></li><li>There are two messages on your phone.<br><em>Telefoningizda ikkita xabar bor.</em></li></ul>\n<h3>There shakllari va gap tartibi</h3>\n<p><strong>There</strong> bilan fe’l keyingi otning birlik-ko‘pligiga va zamonga moslashadi: hozirgi zamonda <strong>is/are</strong>, o‘tgan zamonda <strong>was/were</strong>. Savolda <strong>is/are/was/were</strong> gap boshiga chiqadi, inkorda esa undan keyin <strong>not</strong> keladi.</p>\n<ul><li>There was a loud noise upstairs last night.<br><em>Kecha tunda yuqori qavatdan baland tovush eshitildi.</em></li><li>Are there any seats near the window?<br><em>Deraza yonida o‘rindiqlar bormi?</em></li></ul>\n<h3>Ob-havo, vaqt va masofa: it</h3>\n<p>Ob-havo, harorat, vaqt va masofani ifodalovchi gaplarda odatda <strong>it</strong> ishlatiladi. Bu holatlarda <strong>it</strong> muayyan bir narsaga ishora qilmaydi; u inglizcha gapda ega o‘rnini to‘ldiradi.</p>\n<ul><li>It is very windy in Bukhara today.<br><em>Bugun Buxoroda juda shamol.</em></li><li>It takes twenty minutes to walk there.<br><em>U yerga piyoda borish yigirma daqiqa oladi.</em></li></ul>\n<h3>Ma’lum narsa yoki vaziyat: it</h3>\n<p><strong>It</strong> suhbatdoshlar biladigan narsa yoki avval aytilgan vaziyatga ishora qilishi mumkin. Bunday paytda o‘zbekchaga «u» yoki «bu» deb tarjima qilinadi; ob-havo va vaqt haqidagi gaplarda esa odatda alohida tarjima qilinmaydi.</p>\n<ul><li>It is on the kitchen table.<br><em>U oshxona stolining ustida.</em></li><li>It was a difficult decision for Malika.<br><em>Bu Malika uchun qiyin qaror bo‘ldi.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Vazifa</th><th>Tasdiq</th><th>Inkor</th><th>Savol</th></tr></thead><tbody><tr><td>Mavjudlik, birlik</td><td>There is a café nearby.</td><td>There isn’t a café nearby.</td><td>Is there a café nearby?</td></tr><tr><td>Mavjudlik, ko‘plik</td><td>There are two cafés nearby.</td><td>There aren’t two cafés nearby.</td><td>Are there two cafés nearby?</td></tr><tr><td>Ob-havo yoki vaqt</td><td>It is cold. / It was late.</td><td>It isn’t cold. / It wasn’t late.</td><td>Is it cold? / Was it late?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Mavjudlikni tanishtirsangiz, <strong>there is/are</strong> shaklini tanlang.</li><li>Ob-havo, vaqt yoki masofa haqida gapirsangiz, odatda <strong>it</strong> ishlating.</li><li><strong>There</strong> dan keyingi ot birlik bo‘lsa <strong>is</strong>, ko‘plik bo‘lsa <strong>are</strong> keladi.</li><li><strong>It</strong> aniq narsaga ishora qilsa, o‘zbekchaga «u» yoki «bu» deb tarjima qilish mumkin.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>There are a new shop near here.</s><br>✓ <strong>There is a new shop near here.</strong><br>Keyingi ot birlikdagi <strong>a new shop</strong> bo‘lgani uchun <strong>is</strong> ishlatiladi.</li><li>✗ <s>It is three people in the hall.</s><br>✓ <strong>There are three people in the hall.</strong><br>Odamlar borligini aytishda <strong>there are</strong> kerak.</li><li>✗ <s>There is very cold today.</s><br>✓ <strong>It is very cold today.</strong><br>Ob-havo haqida gapirganda <strong>it is</strong> ishlatiladi.</li><li>✗ <s>It are getting dark.</s><br>✓ <strong>It is getting dark.</strong><br>Bu gapda <strong>it</strong> bilan birlik shakli <strong>is</strong> keladi.</li><li>✗ <s>Is there a bus stop nearby?</s><br>✓ <strong>Is there a bus stop nearby?</strong><br>Bu gap to‘g‘ri: savolda <strong>is</strong> ega bo‘lgan <strong>there</strong> dan oldin keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ a bakery across the road.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "There are"
+       },
+       {
+        "key": "B",
+        "text": "There is"
+       },
+       {
+        "key": "C",
+        "text": "It is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Birlikdagi novvoyxona borligini tanishtirish uchun there is kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ getting dark, so let’s go home.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "It is"
+       },
+       {
+        "key": "B",
+        "text": "There is"
+       },
+       {
+        "key": "C",
+        "text": "There are"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Qorong‘i tusha boshlashi haqida it is bilan aytiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ four people in the waiting room.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "There are"
+       },
+       {
+        "key": "B",
+        "text": "It is"
+       },
+       {
+        "key": "C",
+        "text": "There is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ko‘plikdagi odamlar mavjudligini there are bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ a long way from Tashkent to Nukus.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "There are"
+       },
+       {
+        "key": "B",
+        "text": "It is"
+       },
+       {
+        "key": "C",
+        "text": "There is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Masofani ifodalashda it is ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ a loud bang from the kitchen a moment ago.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "It was"
+       },
+       {
+        "key": "B",
+        "text": "There were"
+       },
+       {
+        "key": "C",
+        "text": "There was"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "O‘tgan zamonda bitta tovush bo‘lganini there was bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ extremely warm in this room.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "There are"
+       },
+       {
+        "key": "B",
+        "text": "It is"
+       },
+       {
+        "key": "C",
+        "text": "There is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Xona haroratini tasvirlashda it is kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ two new episodes online yesterday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "There were"
+       },
+       {
+        "key": "B",
+        "text": "There was"
+       },
+       {
+        "key": "C",
+        "text": "It was"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ko‘plikdagi qismlar o‘tgan zamonda mavjud bo‘lganini there were bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ almost midnight.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "There are"
+       },
+       {
+        "key": "B",
+        "text": "It is"
+       },
+       {
+        "key": "C",
+        "text": "There is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Vaqtni aytishda it is ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (be) a post office nearby.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "There is",
+      "There's"
+     ],
+     "explanation": "Yaqin joyda bitta pochta borligini there is bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (be) very foggy this morning.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "It is",
+      "It's"
+     ],
+     "explanation": "Ob-havo haqida it is bilan gapiriladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (be) four chairs in the kitchen.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "There are"
+     ],
+     "explanation": "To‘rtta stul ko‘plik bo‘lgani uchun there are ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (take) about twenty minutes to cycle there.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "It takes"
+     ],
+     "explanation": "Ishga ketadigan vaqt it takes bilan aytiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (be) a strange sound coming from the attic.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "There is",
+      "There's"
+     ],
+     "explanation": "Bitta tovush borligini tanishtirish uchun there is kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (be) getting late.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "It is",
+      "It's"
+     ],
+     "explanation": "Vaqt kech bo‘layotganini it is bilan ifodalaymiz."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (be) no one at reception.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "There is",
+      "There's"
+     ],
+     "explanation": "Qabulxonada hech kim yo‘qligini there is no one shakli bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (be) a long queue outside the shop yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "There was"
+     ],
+     "explanation": "O‘tgan zamondagi birlik uchun there was ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There",
+       "is",
+       "a",
+       "bakery",
+       "across",
+       "the",
+       "road"
+      ],
+      "distractors": [
+       "are"
+      ]
+     },
+     "acceptedAnswers": [
+      "There is a bakery across the road."
+     ],
+     "explanation": "Birlikdagi joyni tanishtirganda there is ot oldidan keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "It",
+       "was",
+       "unusually",
+       "quiet",
+       "after",
+       "the",
+       "meeting"
+      ],
+      "distractors": [
+       "There"
+      ]
+     },
+     "acceptedAnswers": [
+      "It was unusually quiet after the meeting."
+     ],
+     "explanation": "Vaziyatni tasvirlayotgan it gap boshida turadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There",
+       "are",
+       "two",
+       "clean",
+       "towels",
+       "in",
+       "the",
+       "bathroom"
+      ],
+      "distractors": [
+       "is"
+      ]
+     },
+     "acceptedAnswers": [
+      "There are two clean towels in the bathroom."
+     ],
+     "explanation": "Ko‘plikdagi ot oldidan there are ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "It",
+       "takes",
+       "fifteen",
+       "minutes",
+       "to",
+       "reach",
+       "the",
+       "museum"
+      ],
+      "distractors": [
+       "There"
+      ]
+     },
+     "acceptedAnswers": [
+      "It takes fifteen minutes to reach the museum."
+     ],
+     "explanation": "Biror ishga ketadigan vaqtni it takes bilan ifodalash mumkin."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There",
+       "were",
+       "several",
+       "guests",
+       "at",
+       "the",
+       "wedding"
+      ],
+      "distractors": [
+       "was"
+      ]
+     },
+     "acceptedAnswers": [
+      "There were several guests at the wedding."
+     ],
+     "explanation": "O‘tgan zamondagi ko‘plik uchun there were kerak."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "It",
+       "is",
+       "already",
+       "too",
+       "late",
+       "to",
+       "call"
+      ],
+      "distractors": [
+       "There"
+      ]
+     },
+     "acceptedAnswers": [
+      "It is already too late to call."
+     ],
+     "explanation": "Vaqt yoki vaziyatni baholashda it is gap boshida keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There are a new bookstore near the park.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Birlikdagi a new bookstore bilan is ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It are raining heavily in Andijan.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "It bilan is raining shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There is three taxis outside the hotel.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "are"
+     ],
+     "explanation": "Three taxis ko‘plik bo‘lgani uchun are ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It has a long way to the airport.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Masofani bildirish uchun it is a long way deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There were a lot of traffic this morning.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "was"
+     ],
+     "explanation": "Traffic bu yerda sanalmaydigan birlik ot, shuning uchun was kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There is very cold in the mountains today.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "It"
+     ],
+     "explanation": "Ob-havo holatini bildirish uchun gap it bilan boshlanadi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni vazifasiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "There: mavjudlik"
+       },
+       {
+        "id": "c2",
+        "label": "It: ob-havo, vaqt yoki masofa"
+       },
+       {
+        "id": "c3",
+        "label": "It: narsa yoki vaziyat"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "There is a small clinic near the station.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "There were several delays this morning.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "It is humid in Khiva today.",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "It is nearly midnight.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "It takes ten minutes to walk to the river.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "It was a difficult decision.",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "It looks expensive.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "There is a message on your phone.",
+        "category": "c1"
+       },
+       {
+        "id": "i9",
+        "text": "There are two cafés on this street.",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Xonamizda uchta deraza bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There are three windows in our room."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bugun juda shamolli.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It is very windy today.",
+      "It's very windy today."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu yerdan vokzalgacha uzoq.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It is a long way from here to the station.",
+      "It's a long way from here to the station."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Hovlida kimdir bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There is someone in the yard.",
+      "There's someone in the yard."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Soat sakkiz bo‘ldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It is eight o'clock.",
+      "It's eight o'clock."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,677 @@
+{
+ "unit": 15,
+ "section": "Present perfect and past",
+ "sectionUz": "Present perfect va o‘tgan zamon",
+ "title": "Past perfect (I had done)",
+ "level": "B2",
+ "summary": "O‘tmishdagi ikki voqea orasida qaysi biri oldin bo‘lganini Past perfect bilan ifodalaysiz.",
+ "explanation": "<p>Past perfect o‘tmishdagi bir vaqtdan yoki voqeadan ham oldin sodir bo‘lgan ishni ko‘rsatadi. U voqealar ketma-ketligini aniq ifodalashga yordam beradi.</p> <h3>O‘tmishdagi oldinroq voqea</h3> <p>Past perfect <strong>had</strong> va fe’lning <strong>past participle</strong> shakli bilan tuziladi. O‘tmishdagi ikki voqeani aytganda, oldin sodir bo‘lgan voqea ko‘pincha Past perfect’da, keyingisi esa Past simple’da keladi. Misol:.</p>\n<ul><li>The train had left before we reached the station.<br><em>Biz bekatga yetib borgunimizcha poyezd jo‘nab ketgan edi.</em></li><li>Aziza had locked the door when she noticed the broken window.<br><em>Aziza singan derazani payqaganida, eshikni qulflab bo‘lgan edi.</em></li></ul>\n<h3>Tasdiq, inkor va savol shakllari</h3>\n<p>Tasdiq gapda <strong>had</strong> barcha shaxslar bilan bir xil ishlatiladi, undan keyin fe’lning <strong>past participle</strong> shakli keladi. Inkor shakli <strong>had not</strong> yoki qisqa <strong>hadn’t</strong> bilan, savol esa <strong>had</strong>ni egadan oldinga qo‘yib yasaladi. Misol:.</p>\n<ul><li>We hadn’t seen that café before.<br><em>Biz u kafeni avval ko‘rmagandik.</em></li><li>Had you met Jamshid before the meeting?<br><em>Uchrashuvdan oldin Jamshid bilan tanishganmidingiz?</em></li></ul>\n<h3>Vaqtni ko‘rsatuvchi iboralar</h3>\n<p><strong>Before</strong>, <strong>after</strong> va <strong>by the time</strong> voqealar orasidagi vaqt munosabatini ko‘rsatishi mumkin. Oldinroq bo‘lgan ishni Past perfect bilan ifodalash ayniqsa keyingi voqea yoki vaqtni ta’kidlash kerak bo‘lganda foydali. Misol:.</p>\n<ul><li>By the time the doctor arrived, the pain had stopped.<br><em>Shifokor yetib kelgunicha og‘riq bosilgan edi.</em></li><li>After I had sent the form, I called the office.<br><em>Arizani yuborgach, idoraga qo‘ng‘iroq qildim.</em></li></ul>\n<h3>Past perfect har doim ham kerak emas</h3>\n<p>Agar gapda bitta o‘tmish voqeasi aytilsa va undan oldingi boshqa vaqt yoki voqea bilan bog‘lanish bo‘lmasa, odatda Past simple ishlatiladi. Ikki voqeaning tartibi aniq bo‘lsa, Past simple ham ularni tushunarli ifodalashi mumkin; Past perfect esa oldinroq bo‘lgan ishni alohida ta’kidlaydi. Misol:.</p>\n<ul><li>We arrived, ate lunch, and went for a walk.<br><em>Yetib keldik, tushlik qildik va sayrga chiqdik.</em></li><li>I had already eaten when Diyor invited me to lunch.<br><em>Diyor meni tushlikka taklif qilganida, men ovqatlanib bo‘lgan edim.</em></li></ul>\n<h3>Past perfect shakllari</h3>\n<table><thead><tr><th>Shakl</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Tasdiq</td><td>Ega + had + past participle</td><td>They had finished.</td></tr><tr><td>Inkor</td><td>Ega + had not + past participle</td><td>They hadn’t finished.</td></tr><tr><td>Savol</td><td>Had + ega + past participle?</td><td>Had they finished?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Had barcha shaxslar bilan o‘zgarmaydi: I had, she had, they had.</li><li>Had’dan keyin fe’lning o‘tgan zamon shakli emas, past participle shakli keladi: had gone, had seen.</li><li>Ikki o‘tmish voqeasi bo‘lsa, qaysi biri oldin bo‘lganini aniqlang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She had went home before dark.</s><br>✓ <strong>She had gone home before dark.</strong><br>Had’dan keyin go fe’lining past participle shakli gone ishlatiladi.</li><li>✗ <s>We didn't had enough time.</s><br>✓ <strong>We didn't have enough time.</strong><br>Bitta o‘tmish holatini aytishda Past simple ishlatiladi; Past perfect shakli esa hadn’t had bo‘ladi.</li><li>✗ <s>Had you saw the message before the call?</s><br>✓ <strong>Had you seen the message before the call?</strong><br>Savolda ham had’dan keyin fe’lning past participle shakli keladi.</li><li>✗ <s>He had not ate before the journey.</s><br>✓ <strong>He had not eaten before the journey.</strong><br>Eat fe’lining past participle shakli eaten.</li><li>✗ <s>By the time we arrived, the shop closed.</s><br>✓ <strong>By the time we arrived, the shop had closed.</strong><br>Do‘kon biz yetib kelishimizdan oldin yopilganini ko‘rsatish uchun had closed deyiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "When we got home, the rain ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "was stop"
+       },
+       {
+        "key": "B",
+        "text": "has stopped"
+       },
+       {
+        "key": "C",
+        "text": "had stopped"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Yomg‘ir uyga kelishimizdan oldin to‘xtagan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nodira ___ the email before her manager called.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "was sent"
+       },
+       {
+        "key": "B",
+        "text": "has send"
+       },
+       {
+        "key": "C",
+        "text": "had sent"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Xat menejer qo‘ng‘iroq qilishidan oldin yuborilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "By the time class began, I ___ my notes.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "was prepare"
+       },
+       {
+        "key": "B",
+        "text": "have prepared"
+       },
+       {
+        "key": "C",
+        "text": "had prepared"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Qaydlar dars boshlanishidan oldin tayyorlangan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They ___ that village before their trip last year.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had never visited"
+       },
+       {
+        "key": "B",
+        "text": "were never visited"
+       },
+       {
+        "key": "C",
+        "text": "have never visit"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "O‘tgan yilgi safardan oldingi tajriba nazarda tutilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you ___ the museum before you moved to Tashkent?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Had / visited"
+       },
+       {
+        "key": "B",
+        "text": "Did / visited"
+       },
+       {
+        "key": "C",
+        "text": "Have / visited"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Savolda oldingi o‘tmish tajribasi so‘ralmoqda."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I couldn’t enter because I ___ my pass at home.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had left"
+       },
+       {
+        "key": "B",
+        "text": "have left"
+       },
+       {
+        "key": "C",
+        "text": "was leave"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ruxsatnoma uyda qolishi kira olmasligimdan oldin sodir bo‘lgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Before the guests arrived, we ___ the table.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "were set"
+       },
+       {
+        "key": "B",
+        "text": "had set"
+       },
+       {
+        "key": "C",
+        "text": "have set"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Mehmonlar kelishidan avval stol tayyorlangan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The film had already started when we ___ the cinema.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had reach"
+       },
+       {
+        "key": "B",
+        "text": "reached"
+       },
+       {
+        "key": "C",
+        "text": "have reached"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Kino boshlanishidan keyin biz kinoteatrga yetib bordik."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "By the time the taxi came, we ___ (pack) our bags.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had packed"
+     ],
+     "explanation": "Sumkalar taksi kelishidan oldin yig‘ib bo‘lingan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Murod ___ (not read) the instructions before he started.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had not read",
+      "hadn't read"
+     ],
+     "explanation": "Yo‘riqnoma ish boshlashdan oldin o‘qilmagan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (you / meet) the new teacher before the first lesson?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Had you met"
+     ],
+     "explanation": "Savolda had egadan oldin, meet fe’lining past participle shakli esa undan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "When I opened the fridge, my brother ___ (eat) the cake.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had eaten"
+     ],
+     "explanation": "Tort muzlatkich ochilishidan oldin yeb bo‘lingan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The guests ___ (already / leave) when we arrived.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had already left"
+     ],
+     "explanation": "Mehmonlar biz yetib kelishimizdan oldin ketgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She ___ (not hear) the news before her friend called.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had not heard",
+      "hadn't heard"
+     ],
+     "explanation": "Xabar do‘sti qo‘ng‘iroq qilishidan oldin eshitilmagan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "By 9 a.m., the team ___ (choose) a name for the project.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had chosen"
+     ],
+     "explanation": "Loyiha nomi soat to‘qqizgacha tanlab bo‘lingan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Had the bus ___ (leave) before you reached the stop?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "left"
+     ],
+     "explanation": "Savolda had allaqachon kelgani uchun bo‘sh joyga past participle qo‘yiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "shop",
+       "had",
+       "closed",
+       "before",
+       "we",
+       "arrived"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The shop had closed before we arrived."
+     ],
+     "explanation": "Oldin yopilgan ish had closed bilan, keyingi voqea Past simple’da berilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Malika",
+       "had",
+       "saved",
+       "the",
+       "file",
+       "before",
+       "the",
+       "laptop",
+       "crashed"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Malika had saved the file before the laptop crashed."
+     ],
+     "explanation": "Fayl saqlanishi noutbuk buzilishidan oldin bo‘lgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "had",
+       "not",
+       "met",
+       "him",
+       "before",
+       "that",
+       "evening"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I had not met him before that evening."
+     ],
+     "explanation": "Inkor shakli had not va past participle bilan tuziladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Had",
+       "you",
+       "seen",
+       "this",
+       "bridge",
+       "before",
+       "you",
+       "moved"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Had you seen this bridge before you moved?"
+     ],
+     "explanation": "Savolda had egadan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "By",
+       "sunrise,",
+       "the",
+       "workers",
+       "had",
+       "repaired",
+       "the",
+       "road"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "By sunrise, the workers had repaired the road."
+     ],
+     "explanation": "Yo‘l quyosh chiqquncha ta’mirlanganini had repaired ko‘rsatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "had",
+       "already",
+       "booked",
+       "a",
+       "table",
+       "when",
+       "I",
+       "called"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She had already booked a table when I called."
+     ],
+     "explanation": "Stol band qilish qo‘ng‘iroqdan oldin tugagan."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They had went home before the storm.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "gone"
+     ],
+     "explanation": "Had’dan keyin go fe’lining past participle shakli gone keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I had not saw that building before.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "seen"
+     ],
+     "explanation": "See fe’lining past participle shakli seen."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Had you ate before the long drive?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "eaten"
+     ],
+     "explanation": "Eat fe’lining past participle shakli eaten."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "By noon, he had finish the report.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "finished"
+     ],
+     "explanation": "Finish muntazam fe’l bo‘lgani uchun past participle shakliga -ed qo‘shiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We had never be to Bukhara before.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "been"
+     ],
+     "explanation": "Be fe’lining past participle shakli been."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The film had already start when we arrived.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "started"
+     ],
+     "explanation": "Had’dan keyin start fe’lining past participle shakli started ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni Past perfect yoki Past simple guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Past perfect"
+       },
+       {
+        "id": "c2",
+        "label": "Past simple"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "had finished",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "called the doctor",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "had never seen",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "arrived at noon",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "had lost the key",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "opened the window",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "had already eaten",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "went to the market",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "had not heard the news",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "wrote a short note",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz kelgunimizcha avtobus ketib bo‘lgandi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The bus had left before we arrived.",
+      "The bus had already left by the time we arrived."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U qo‘ng‘iroq qilganida, men uxlab qolgan edim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I had fallen asleep when she called.",
+      "I had already fallen asleep when she called."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Dars boshlanishidan oldin ular vazifani tugatishgandi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They had finished the assignment before the lesson started.",
+      "They had completed the assignment before the lesson began."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu filmni avval ko‘rmagandim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I had not seen this film before.",
+      "I hadn't seen this film before."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular ko‘chishdan oldin bu shaharga kelishganmidi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Had they visited this city before they moved?",
+      "Had they been to this city before they moved?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

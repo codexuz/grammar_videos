@@ -1,0 +1,673 @@
+{
+ "unit": 89,
+ "section": "Pronouns and determiners",
+ "sectionUz": "Olmoshlar va aniqlovchilar",
+ "title": "Both / both of; neither / neither of; either / either of",
+ "level": "B2",
+ "summary": "Both, neither va either shakllarini ikki kishi yoki narsaga nisbatan to‘g‘ri ishlatasiz.",
+ "explanation": "<p>Both, neither va either ikki kishi yoki narsa haqida gapirganda ularning barchasini yoki bittasini nazarda tutishimizga yordam beradi. Ulardan keyin ot kelishiga yoki of ishlatilishiga qarab gap tuzilishi o‘zgaradi.</p> <h3>Ma’nodagi farq</h3> <p>Both ikki kishining yoki narsaning ikkalasini ham bildiradi; neither ikkalasidan hech birini, either esa ikkalasidan bittasini anglatadi. Either odatda ikki imkoniyatdan birini tanlash mumkinligini bildiradi.</p>\n<ul><li>Both shops are open.<br><em>Ikkala do‘kon ham ochiq.</em></li><li>Neither answer is correct.<br><em>Javoblarning ikkalasi ham to‘g‘ri emas.</em></li></ul>\n<h3>Of ishlatilishi</h3>\n<p>Ko‘plikdagi otdan oldin both, either yoki neither ishlatilishi mumkin; either va neither bilan ot birlikda keladi. Aniqlovchili ko‘plik ot oldidan of ishlatish mumkin yoki uni tushirib qoldirish mumkin, ammo olmoshdan oldin of kerak.</p>\n<ul><li>Both my cousins live nearby.<br><em>Ikkala amakivachcham ham yaqin joyda yashaydi.</em></li><li>I have spoken to both of them.<br><em>Men ularning ikkalasi bilan ham gaplashdim.</em></li></ul>\n<h3>Both of, neither of va either of</h3>\n<p>Both of, neither of va either of dan keyin olmosh yoki the, these, my kabi aniqlovchili ko‘plik ot keladi. Bu shakllarda of ni tushirib qoldirmang. Rasmiy ingliz tilida neither of va either of dan keyin fe’l odatda birlikda keladi.</p>\n<ul><li>Neither of the lifts is working.<br><em>Liftlarning ikkalasi ham ishlamayapti.</em></li><li>Either of these buses goes to the airport.<br><em>Bu avtobuslarning istalgan biri aeroportga boradi.</em></li></ul>\n<h3>Fe’l bilan moslashuvi</h3>\n<p>Both ega bo‘lib kelsa, undan keyin ko‘plikdagi fe’l ishlatiladi. Neither of va either of bilan rasmiy uslubda birlikdagi fe’l qo‘llanadi; either of bo‘lsa, fe’l shakli grammatik jihatdan birlik bo‘lsa ham, ma’no ikki imkoniyatdan bittasiga taalluqli bo‘ladi.</p>\n<ul><li>Both of us are ready.<br><em>Ikkalamiz ham tayyormiz.</em></li><li>Neither of them knows the password.<br><em>Ularning hech biri parolni bilmaydi.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Ma’no</th><th>Ot bilan</th><th>Of bilan</th></tr></thead><tbody><tr><td>Ikkalasi ham</td><td>both + ko‘plikdagi ot</td><td>both of + aniqlovchili ko‘plikdagi ot / olmosh</td></tr><tr><td>Ikkalasidan hech biri</td><td>neither + birlikdagi ot</td><td>neither of + aniqlovchili ko‘plikdagi ot / olmosh</td></tr><tr><td>Ikkalasidan biri</td><td>either + birlikdagi ot</td><td>either of + aniqlovchili ko‘plikdagi ot / olmosh</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Olmosh oldidan of ni unutmang: both of them, neither of us, either of you.</li><li>Either va neither dan keyingi oddiy otni birlikda ishlating: either route, neither answer.</li><li>Both birgalikda ikkalasini bildiradi; either ulardan bittasini, neither esa hech birini bildiradi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I spoke to both them yesterday.</s><br>✓ <strong>I spoke to both of them yesterday.</strong><br>Olmosh oldidan both dan keyin of ishlatiladi.</li><li>✗ <s>Both my cousins is studying medicine.</s><br>✓ <strong>Both my cousins are studying medicine.</strong><br>Both bilan ko‘plikdagi ega kelgani uchun fe’l ham ko‘plikda bo‘ladi.</li><li>✗ <s>Neither of these answers are convincing.</s><br>✓ <strong>Neither of these answers is convincing.</strong><br>Rasmiy uslubda neither of dan keyin birlikdagi fe’l ishlatiladi.</li><li>✗ <s>Either of the roads lead to the village.</s><br>✓ <strong>Either of the roads leads to the village.</strong><br>Rasmiy qo‘llanishda either of birlikdagi fe’lni talab qiladi.</li><li>✗ <s>Neither child have a ticket.</s><br>✓ <strong>Neither child has a ticket.</strong><br>Neither dan keyingi ot birlikda, fe’l esa birlik shaklida bo‘ladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ my teammates are ready; every one of them has arrived.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Either"
+       },
+       {
+        "key": "B",
+        "text": "Neither"
+       },
+       {
+        "key": "C",
+        "text": "Both"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Gapda jamoaning ikkala a’zosi ham tayyorligi aytilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ of the two doors leads outside; the other opens onto a closet.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Either"
+       },
+       {
+        "key": "B",
+        "text": "Both"
+       },
+       {
+        "key": "C",
+        "text": "Neither"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Tashqariga chiqadigan eshik ikki eshikdan bittasi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ of these explanations is clear; I still do not understand the topic.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Neither"
+       },
+       {
+        "key": "B",
+        "text": "Both"
+       },
+       {
+        "key": "C",
+        "text": "Either"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Gapga ko‘ra, tushuntirishlarning hech biri aniq emas."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I invited ___ of them, and both friends came to dinner.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "either"
+       },
+       {
+        "key": "B",
+        "text": "neither"
+       },
+       {
+        "key": "C",
+        "text": "both"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ikkala do‘st ham kelgan, demak ikkalasi taklif qilingan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You can take ___ route; both roads reach the station.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "both"
+       },
+       {
+        "key": "B",
+        "text": "neither"
+       },
+       {
+        "key": "C",
+        "text": "either"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Yo‘llardan istalgan bittasini tanlash mumkin."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ of my two sisters lives in Tashkent; one lives in Bukhara, the other in Qarshi.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Either"
+       },
+       {
+        "key": "B",
+        "text": "Neither"
+       },
+       {
+        "key": "C",
+        "text": "Both"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Opa-singillarning hech biri Toshkentda yashamasligi aytilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ of the two keys fits this lock; I tried them both.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Both"
+       },
+       {
+        "key": "B",
+        "text": "Neither"
+       },
+       {
+        "key": "C",
+        "text": "Either"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ikkala kalit ham qulfga mos kelmaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ of my parents has a car: my mother does not, and my father does not.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Both"
+       },
+       {
+        "key": "B",
+        "text": "Neither"
+       },
+       {
+        "key": "C",
+        "text": "Either"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ota-onaning ikkalasida ham mashina yo‘q."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (both) my uncles work in Qarshi.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Both",
+      "Both of"
+     ],
+     "explanation": "Aniqlovchili ko‘plikdagi ot oldidan both of ishlatish yoki of ni tushirish mumkin."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I have spoken to ___ (both) of them today.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "both"
+     ],
+     "explanation": "Them olmoshi oldidan of keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (neither) of the two lamps gives enough light.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Neither"
+     ],
+     "explanation": "Neither of dan keyin rasmiy uslubda birlikdagi gives kelgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (either) jacket will suit you; choose one.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Either"
+     ],
+     "explanation": "Tanlash uchun ikkita kurtkaning istalgan biri mos."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (both) answers are acceptable.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Both"
+     ],
+     "explanation": "Ikkala javob ham maqbul bo‘lgani uchun both ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (either) of these two trains stops at the airport.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Either"
+     ],
+     "explanation": "Either of dan keyin aniqlovchili ko‘plikdagi ot keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Neither of my friends ___ (know) the address.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "knows"
+     ],
+     "explanation": "Rasmiy qo‘llanishda neither of dan keyin birlikdagi fe’l ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Both of the children ___ (be) asleep.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are"
+     ],
+     "explanation": "Both of bilan kelgan ega ko‘plikda bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Both",
+       "of",
+       "my",
+       "cousins",
+       "work",
+       "at",
+       "the",
+       "clinic"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Both of my cousins work at the clinic."
+     ],
+     "explanation": "Both of dan keyin my cousins kabi aniqlovchili ko‘plikdagi ot keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Neither",
+       "option",
+       "seems",
+       "practical",
+       "for",
+       "our",
+       "small",
+       "team"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Neither option seems practical for our small team."
+     ],
+     "explanation": "Neither dan keyin birlikdagi option oti ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Either",
+       "of",
+       "these",
+       "buses",
+       "stops",
+       "near",
+       "the",
+       "museum"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Either of these buses stops near the museum."
+     ],
+     "explanation": "Either of dan keyin these buses keladi, fe’l esa birlikda."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Both",
+       "the",
+       "new",
+       "cafés",
+       "stay",
+       "open",
+       "until",
+       "midnight"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Both the new cafés stay open until midnight."
+     ],
+     "explanation": "Both aniqlovchili ko‘plikdagi ot oldidan of siz kelishi mumkin."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Neither",
+       "of",
+       "them",
+       "knows",
+       "the",
+       "correct",
+       "password"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Neither of them knows the correct password."
+     ],
+     "explanation": "Olmosh oldidan of ishlatiladi; rasmiy shaklda knows birlikda keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "You",
+       "may",
+       "choose",
+       "either",
+       "seat",
+       "beside",
+       "the",
+       "window"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "You may choose either seat beside the window."
+     ],
+     "explanation": "Either dan keyin tanlanayotgan birlikdagi seat oti kelgan."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Both my cousins is studying medicine.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "are"
+     ],
+     "explanation": "Both bilan kelgan ko‘plikdagi ega uchun are ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Neither of these answers are convincing.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Rasmiy ingliz tilida neither of dan keyin birlikdagi fe’l keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Either of the roads lead to the village.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "leads"
+     ],
+     "explanation": "Rasmiy uslubda either of birlikdagi fe’l bilan ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She called both them after the meeting.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "both of"
+     ],
+     "explanation": "Both olmoshdan oldin kelganda of talab qilinadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Neither child have a ticket.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "has"
+     ],
+     "explanation": "Neither child birlikdagi ega hisoblanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Both of my neighbors lives upstairs.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "live"
+     ],
+     "explanation": "Both of dan keyingi ega ko‘plikda bo‘lgani uchun fe’l ham ko‘plikda keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir iborani bildirgan ma’nosiga ko‘ra guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Ikkalasi ham"
+       },
+       {
+        "id": "c2",
+        "label": "Ikkalasidan hech biri"
+       },
+       {
+        "id": "c3",
+        "label": "Ikkalasidan biri"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "Both rooms are ready.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Both of us have tickets.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "Both the cafés open early.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Neither answer is useful.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Neither of them lives here.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "Neither route seems safe.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "Either road reaches the lake.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "Either of these dates works.",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "You can choose either seat.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ikkala ukam ham velosiped minadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Both my younger brothers ride bikes.",
+      "Both of my younger brothers ride bikes."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ikki taklifdan hech biri menga yoqmadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Neither of the two suggestions appealed to me.",
+      "Neither suggestion appealed to me."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ikki yo‘ldan birini tanlashingiz mumkin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "You can choose either of the two routes.",
+      "You can choose either route."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ikkala kalit ham bu eshikni ochadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Both keys open this door.",
+      "Both of the keys open this door."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men ularning ikkalasini ham tanimayman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I know neither of them.",
+      "I do not know either of them."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

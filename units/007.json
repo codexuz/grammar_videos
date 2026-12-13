@@ -1,0 +1,668 @@
+{
+ "unit": 7,
+ "section": "Present perfect and past",
+ "sectionUz": "Present perfect va o‘tgan zamon",
+ "title": "Present perfect 1 (I have done)",
+ "level": "B1",
+ "summary": "Present perfectni tajriba, yaqinda bo‘lgan ish va hozirgi natijani ifodalashda ishlata olasiz.",
+ "explanation": "<p>Present perfect o‘tmishda sodir bo‘lgan ishni hozirgi vaqt bilan bog‘laydi. Ishning aniq qachon bo‘lgani muhim bo‘lmasa yoki uning natijasi hozir sezilsa, bu zamon ishlatiladi.</p>\n<h3>Hayotiy tajriba</h3>\n<p>Vaqti aniq aytilmagan hayotiy tajribalar haqida <strong>have/has + past participle</strong> ishlatiladi. Bu zamon ish qachon bo‘lganini emas, bunday tajriba bor-yo‘qligini ta’kidlaydi. <strong>I have tried Uzbek plov.</strong> — Men o‘zbek palovini tatib ko‘rganman. <strong>Has Dilnoza ever flown in a helicopter?</strong> — Dilnoza hech vertolyotda uchganmi?</p>\n<ul><li>We have visited Bukhara twice.<br><em>Biz Buxoroga ikki marta borganmiz.</em></li><li>Have you ever met a famous person?<br><em>Hech mashhur odam bilan uchrashganmisiz?</em></li></ul>\n<h3>Hozirgi natijasi bor ish</h3>\n<p>O‘tmishda bajarilgan ishning natijasi hozir muhim bo‘lsa, Present perfect ishlatiladi. Natija yoki o‘zgarish hozirgi vaziyatga ta’sir qiladi, ammo ishning aniq vaqti ko‘rsatilmaydi. <strong>I have lost my bus card.</strong> — Avtobus kartamni yo‘qotib qo‘ydim. <strong>Aziz has broken his glasses.</strong> — Aziz ko‘zoynagini sindirib qo‘ygan.</p>\n<ul><li>The guests have arrived.<br><em>Mehmonlar yetib kelishdi.</em></li><li>I have finished the report.<br><em>Hisobotni tugatdim.</em></li></ul>\n<h3>Just, already va yet</h3>\n<p><strong>Just</strong> yaqinda bajarilgan ishni, <strong>already</strong> kutilganidan oldin bajarilgan ishni bildiradi. Odatda ikkalasi ham <strong>have/has</strong> bilan past participle orasida keladi. <strong>Yet</strong> ko‘pincha inkor va so‘roq gaplarning oxirida ishlatiladi: <strong>We haven’t eaten yet.</strong> — Biz hali ovqatlanmadik.</p>\n<ul><li>Malika has just called me.<br><em>Malika hozirgina menga qo‘ng‘iroq qildi.</em></li><li>Have you booked the tickets yet?<br><em>Chiptalarni hali band qildingizmi?</em></li><li>I have already sent the email.<br><em>Men xatni allaqachon yubordim.</em></li></ul>\n<h3>Present perfect va Past simple</h3>\n<p>Ishning qachon bo‘lgani aytilsa yoki vaqt tugagan bo‘lsa, Past simple ishlatiladi. <strong>Yesterday, last week, in 2022</strong> kabi aniq o‘tgan vaqt ko‘rsatkichlari bilan Present perfect ishlatilmaydi. <strong>We saw that film last Friday.</strong> — Biz o‘sha filmni o‘tgan juma ko‘rdik.</p>\n<ul><li>I have read that book.<br><em>Men o‘sha kitobni o‘qiganman.</em></li><li>I read that book in July.<br><em>Men o‘sha kitobni iyulda o‘qidim.</em></li></ul>\n<h3>Present perfect shakli</h3>\n<table><thead><tr><th>Gap turi</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Darak</td><td>Ega + have/has + past participle</td><td>She has finished.</td></tr><tr><td>Inkor</td><td>Ega + haven’t/hasn’t + past participle</td><td>We haven’t finished.</td></tr><tr><td>So‘roq</td><td>Have/Has + ega + past participle?</td><td>Have they finished?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>I, you, we, they bilan have; he, she, it bilan has ishlating.</li><li>So‘roq gapda have yoki has egadan oldin keladi.</li><li>Fe’lning past participle shaklini ishlating: masalan, done, seen, gone.</li><li>Aniq o‘tgan vaqt aytilsa, Present perfect emas, Past simple tanlang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She have finished her homework.</s><br>✓ <strong>She has finished her homework.</strong><br>She bilan have emas, has ishlatiladi.</li><li>✗ <s>I have saw this film.</s><br>✓ <strong>I have seen this film.</strong><br>Have dan keyin fe’lning past participle shakli kerak.</li><li>✗ <s>They have went home.</s><br>✓ <strong>They have gone home.</strong><br>Go fe’lining past participle shakli gone bo‘ladi.</li><li>✗ <s>Did you ever visit Khiva?</s><br>✓ <strong>Have you ever visited Khiva?</strong><br>Vaqti aniq ko‘rsatilmagan hayotiy tajriba haqida so‘ralyapti.</li><li>✗ <s>I have met him yesterday.</s><br>✓ <strong>I met him yesterday.</strong><br>Yesterday aniq o‘tgan vaqtni bildirgani uchun Past simple kerak.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I have never ___ in a hot-air balloon.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "flown"
+       },
+       {
+        "key": "B",
+        "text": "flew"
+       },
+       {
+        "key": "C",
+        "text": "fly"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Present perfectdan keyin fly fe’lining past participle shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ your brother ever tried skiing?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Have"
+       },
+       {
+        "key": "B",
+        "text": "Has"
+       },
+       {
+        "key": "C",
+        "text": "Did"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Your brother birlikdagi ega, shuning uchun Has ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The train ___ just arrived.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have"
+       },
+       {
+        "key": "B",
+        "text": "has"
+       },
+       {
+        "key": "C",
+        "text": "is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "The train birlikdagi ega bo‘lgani uchun has kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We haven't ___ the new café yet.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "visit"
+       },
+       {
+        "key": "B",
+        "text": "visiting"
+       },
+       {
+        "key": "C",
+        "text": "visited"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Haven’t dan keyin past participle ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nodira ___ her phone, so she can't call us.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has lost"
+       },
+       {
+        "key": "B",
+        "text": "loses"
+       },
+       {
+        "key": "C",
+        "text": "lost"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Telefon yo‘qolgani hozirgi vaziyatga ta’sir qilyapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ Kamol at the market last Sunday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have seen"
+       },
+       {
+        "key": "B",
+        "text": "saw"
+       },
+       {
+        "key": "C",
+        "text": "has seen"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Last Sunday aniq o‘tgan vaqt, shu sabab Past simple kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you sent the message yet?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Have"
+       },
+       {
+        "key": "B",
+        "text": "Has"
+       },
+       {
+        "key": "C",
+        "text": "Did"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "You bilan Present perfect so‘rog‘ida Have ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Murod has ___ his lunch already.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "ate"
+       },
+       {
+        "key": "B",
+        "text": "eat"
+       },
+       {
+        "key": "C",
+        "text": "eaten"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Has dan keyin eat fe’lining past participle shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (never / ride) a horse.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have never ridden"
+     ],
+     "explanation": "Hayotiy tajriba haqida gap ketgani uchun Present perfect ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (you / ever / see) the Aral Sea?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Have you ever seen"
+     ],
+     "explanation": "Ever bilan tuzilgan tajriba so‘rog‘ida have egadan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Aziza ___ (just / send) the photos.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has just sent"
+     ],
+     "explanation": "Aziza bilan has, yaqinda bajarilgan ish uchun just ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (not / choose) a restaurant yet.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "haven't chosen",
+      "have not chosen"
+     ],
+     "explanation": "Yet bilan kelgan inkor gapda have not va past participle ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My friends ___ (already / arrive) at the station.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have already arrived"
+     ],
+     "explanation": "My friends bilan have ishlatiladi, already esa asosiy fe’ldan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (not / read) this article before.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "haven't read",
+      "have not read"
+     ],
+     "explanation": "Bu gapda vaqt aniq ko‘rsatilmagan va inkor shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (Bekzod / finish) his lunch yet?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Has Bekzod finished"
+     ],
+     "explanation": "So‘roq gapda birlikdagi ega bilan has oldinga chiqadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children ___ (break) the window, so the room is cold.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have broken"
+     ],
+     "explanation": "O‘tmishdagi ishning natijasi hozir sezilyapti."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "have",
+       "already",
+       "booked",
+       "our",
+       "train",
+       "tickets"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I have already booked our train tickets."
+     ],
+     "explanation": "Already odatda have dan keyin, past participledan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Has",
+       "your",
+       "cousin",
+       "ever",
+       "visited",
+       "Tashkent"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Has your cousin ever visited Tashkent?"
+     ],
+     "explanation": "So‘roq gapda has egadan oldinga chiqadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "have",
+       "just",
+       "finished",
+       "our",
+       "English",
+       "lesson"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We have just finished our English lesson."
+     ],
+     "explanation": "Just have bilan past participle orasida turadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "parents",
+       "haven't",
+       "seen",
+       "this",
+       "new",
+       "museum",
+       "yet"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "My parents haven't seen this new museum yet."
+     ],
+     "explanation": "Yet inkor gapning oxirida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Have",
+       "you",
+       "ever",
+       "eaten",
+       "Korean",
+       "food"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Have you ever eaten Korean food?"
+     ],
+     "explanation": "Ever tajriba haqida so‘rashda qo‘llanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Madina",
+       "has",
+       "lost",
+       "her",
+       "house",
+       "keys",
+       "again"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Madina has lost her house keys again."
+     ],
+     "explanation": "Madina bilan has, undan keyin esa lost ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My sister have just arrived.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "has"
+     ],
+     "explanation": "My sister birlikdagi ega bo‘lgani uchun has kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Have you ever ate sushi?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "eaten"
+     ],
+     "explanation": "Have dan keyin eat fe’lining past participle shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We haven't wrote to the hotel yet.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "written"
+     ],
+     "explanation": "Write fe’lining past participle shakli written bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I have finished the book last night.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "finished"
+     ],
+     "explanation": "Last night aniq o‘tgan vaqt bo‘lgani uchun Past simple kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He has just went outside.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "gone"
+     ],
+     "explanation": "Has dan keyin go fe’lining past participle shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They hasn't paid for the meal yet.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "haven't"
+     ],
+     "explanation": "They bilan inkor shaklida haven't ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni Present perfect yoki Past simple guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Present perfect"
+       },
+       {
+        "id": "c2",
+        "label": "Past simple"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I have tried Turkish coffee.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "We went to Qarshi in May.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Has Lola called you yet?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "They bought a new table yesterday.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "My uncle has just returned from Namangan.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "I saw that play last month.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "Have you ever used this app?",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "Our teacher gave us a quiz on Monday.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "The shop has already closed.",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "Aziz called me an hour ago.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu taomni hech tatib ko‘rmaganman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I have never tried this dish.",
+      "I've never tried this dish."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular hali mehmonxonani tanlashmadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They haven't chosen a hotel yet.",
+      "They have not chosen a hotel yet."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Zarina hozirgina ishga yetib keldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Zarina has just arrived at work."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Akmal hech qachon tog‘da chang‘i uchganmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Has Akmal ever skied in the mountains?",
+      "Has Akmal ever gone skiing in the mountains?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu xabarni allaqachon o‘qib bo‘ldim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I have already read this message.",
+      "I've already read this message."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

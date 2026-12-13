@@ -1,0 +1,686 @@
+{
+ "unit": 25,
+ "section": "Future",
+ "sectionUz": "Kelasi zamon",
+ "title": "When I do / when I've done; if and when",
+ "level": "B2",
+ "summary": "Kelajak haqida gapirganda when, before, until va if dan keyin fe’lni to‘g‘ri ishlatasiz.",
+ "explanation": "<p>Kelajakdagi vaqt yoki shartni bildiruvchi ergash gaplarda odatda will emas, Present Simple yoki Present Perfect ishlatiladi. Bu qoida reja, va’da va ehtimoliy vaziyatlarni tabiiy ifodalashga yordam beradi.</p> <h3>Kelajak ma’nosida Present Simple</h3> <p>Kelajakdagi vaqtni bildirgan <strong>when</strong>, <strong>before</strong>, <strong>after</strong>, <strong>until</strong>, <strong>as soon as</strong> va <strong>once</strong> dan keyin odatda Present Simple ishlatiladi. Bu qoida gap kelajak haqida bo‘lsa ham amal qiladi.</p>\n<ul><li>When the meeting ends, we’ll go for lunch.<br><em>Yig‘ilish tugagach, tushlikka boramiz.</em></li><li>I’ll wait here until the bus arrives.<br><em>Avtobus kelguncha shu yerda kutaman.</em></li></ul>\n<h3>Present Perfect: ish tugaganini ta’kidlash</h3>\n<p>Vaqt ergash gapida Present Perfect ish asosiy gapdagi voqeadan oldin to‘liq tugashini ta’kidlaydi. Ko‘p vaziyatlarda Present Simple ham mumkin, ammo Present Perfect tugallanganlikni aniqroq ko‘rsatadi.</p>\n<ul><li>After I’ve checked the figures, I’ll send the report.<br><em>Raqamlarni tekshirib bo‘lgach, hisobotni yuboraman.</em></li><li>Once you’ve booked the tickets, let me know.<br><em>Chiptalarni band qilib bo‘lgach, menga xabar ber.</em></li></ul>\n<h3>If va when farqi</h3>\n<p><strong>If</strong> voqea bo‘lishi aniq emasligini bildiradi; uni “agar” deb tushunish mumkin. <strong>When</strong> esa voqea sodir bo‘lishi kutilayotganini yoki rejalashtirilganini anglatadi.</p>\n<ul><li>If I have time tomorrow, I’ll call you.<br><em>Ertaga vaqtim bo‘lsa, senga qo‘ng‘iroq qilaman.</em></li><li>When I get to Samarkand, I’ll send you a photo.<br><em>Samarqandga yetib borganimda, senga surat yuboraman.</em></li></ul>\n<h3>Gap tartibi va vergul</h3>\n<p>Vaqt yoki if ergash gapi gap boshida kelsa, undan keyin vergul qo‘yiladi. Ergash gap asosiy gapdan keyin kelsa, odatda vergul kerak bo‘lmaydi.</p>\n<ul><li>Before the library closes, we’ll return these books.<br><em>Kutubxona yopilishidan oldin bu kitoblarni qaytaramiz.</em></li><li>We’ll return these books before the library closes.<br><em>Bu kitoblarni kutubxona yopilishidan oldin qaytaramiz.</em></li></ul>\n<h3>Kelajak ma’nosidagi vaqt va shart gaplar</h3>\n<table><thead><tr><th>Vazifa</th><th>Tuzilma</th><th>Namuna</th></tr></thead><tbody><tr><td>Oddiy vaqt yoki shart</td><td>when/if + Present Simple, will + fe’l</td><td>When she arrives, we’ll start.</td></tr><tr><td>Ish tugashini ta’kidlash</td><td>after/when + Present Perfect, will + fe’l</td><td>After she has arrived, we’ll start.</td></tr><tr><td>Asosiy gapdagi savol</td><td>What will + ega + fe’l + when/if + Present Simple?</td><td>What will you do if it rains?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Kelajak haqida gapirsangiz ham, vaqt yoki if ergash gapida odatda will ishlatmang.</li><li>Ish asosiy voqeadan oldin to‘liq tugashini urg‘ulash uchun Present Perfect tanlang.</li><li>If — ehtimoliy shart; when — kutilayotgan yoki rejalashtirilgan vaqt.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I’ll call you when I will arrive.</s><br>✓ <strong>I’ll call you when I arrive.</strong><br>Kelajakdagi vaqt ergash gapida odatda will emas, Present Simple ishlatiladi.</li><li>✗ <s>If it will rain tomorrow, we’ll stay home.</s><br>✓ <strong>If it rains tomorrow, we’ll stay home.</strong><br>Kelajakdagi if-shartida ham odatda Present Simple kerak.</li><li>✗ <s>We’ll wait until the shop will close.</s><br>✓ <strong>We’ll wait until the shop closes.</strong><br>Until dan keyingi kelajak ma’nosidagi ergash gapda will ishlatilmaydi.</li><li>✗ <s>Once you have finish the form, send it.</s><br>✓ <strong>Once you have finished the form, send it.</strong><br>Present Perfect tarkibida fe’lning past participle shakli keladi.</li><li>✗ <s>When I will have time, I’ll visit you.</s><br>✓ <strong>When I have time, I’ll visit you.</strong><br>When bilan boshlangan kelajak ergash gapida Present Simple ishlatamiz.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I’ll send the address when I ___ it.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will find"
+       },
+       {
+        "key": "B",
+        "text": "found"
+       },
+       {
+        "key": "C",
+        "text": "find"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "When ergash gapida kelajak ma’nosi uchun Present Simple ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We won’t leave until the rain ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "stopped"
+       },
+       {
+        "key": "B",
+        "text": "will stop"
+       },
+       {
+        "key": "C",
+        "text": "stops"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Until dan keyin kelajak ma’nosidagi Present Simple keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Once you ___ the form, you can submit it online.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will complete"
+       },
+       {
+        "key": "B",
+        "text": "completed"
+       },
+       {
+        "key": "C",
+        "text": "have completed"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Formani topshirishdan oldin tugatish kerakligi Present Perfect bilan ko‘rsatilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If Kamola ___ free tomorrow, she’ll join us.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is"
+       },
+       {
+        "key": "B",
+        "text": "will be"
+       },
+       {
+        "key": "C",
+        "text": "was"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "If-shartida kelajak haqida gapirganda Present Simple ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You’re not sure whether you’ll need a ride. ___ you need one, message me.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "When"
+       },
+       {
+        "key": "B",
+        "text": "If"
+       },
+       {
+        "key": "C",
+        "text": "Until"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Safar kerak bo‘lishi aniq emas, shuning uchun if mos."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The website will show your result as soon as it ___ your answer.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will process"
+       },
+       {
+        "key": "B",
+        "text": "processed"
+       },
+       {
+        "key": "C",
+        "text": "processes"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "As soon as dan keyin kelajak ma’nosida Present Simple ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I’ll wait outside until the film ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "ends"
+       },
+       {
+        "key": "B",
+        "text": "will end"
+       },
+       {
+        "key": "C",
+        "text": "ended"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Until dan keyin Present Simple ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "After they ___ the keys, they can enter.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have collected"
+       },
+       {
+        "key": "B",
+        "text": "collected"
+       },
+       {
+        "key": "C",
+        "text": "will collect"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Kalitlarni yig‘ib bo‘lish harakatning oldin tugashini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Call me as soon as the bus ___ (arrive).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "arrives"
+     ],
+     "explanation": "As soon as dan keyin kelajak ma’nosida Present Simple keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Wait here until your name ___ (appear) on the screen.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "appears"
+     ],
+     "explanation": "Your name birlikdagi ega, shuning uchun fe’lga -s qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If it ___ (snow) tomorrow, school may close.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "snows"
+     ],
+     "explanation": "Kelajakdagi if-shartida Present Simple ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Once you ___ (receive) the confirmation email, call me.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "receive",
+      "have received"
+     ],
+     "explanation": "Bu yerda Present Simple ham, ish tugaganini ko‘rsatuvchi Present Perfect ham tabiiy."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Don’t start the engine until I ___ (say) so.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "say",
+      "have said"
+     ],
+     "explanation": "Present Simple mumkin, Present Perfect esa gapirish tugaganini ta’kidlaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "After she ___ (finish) her shift, she’ll meet us.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "finishes",
+      "has finished"
+     ],
+     "explanation": "Present Simple vaqtni bildiradi, Present Perfect esa ish tugaganini urg‘ulaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I’ll tell you when I ___ (know) the result.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "know"
+     ],
+     "explanation": "When dan keyin kelajak ma’nosida Present Simple ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If the office ___ (be) closed tomorrow, call this number.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Kelajakdagi if-shartida be fe’lining Present Simple shakli kerak."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "When",
+       "the",
+       "shop",
+       "opens,",
+       "we’ll",
+       "buy",
+       "fresh",
+       "bread"
+      ],
+      "distractors": [
+       "will",
+       "then"
+      ]
+     },
+     "acceptedAnswers": [
+      "When the shop opens, we’ll buy fresh bread."
+     ],
+     "explanation": "When ergash gapida opens shakli keladi, will esa asosiy gapda ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I’ll",
+       "text",
+       "you",
+       "as",
+       "soon",
+       "as",
+       "I",
+       "land"
+      ],
+      "distractors": [
+       "will",
+       "when"
+      ]
+     },
+     "acceptedAnswers": [
+      "I’ll text you as soon as I land."
+     ],
+     "explanation": "As soon as dan keyingi fe’l Present Simple shaklida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "If",
+       "it",
+       "gets",
+       "colder",
+       "tonight,",
+       "we’ll",
+       "close",
+       "the",
+       "windows"
+      ],
+      "distractors": [
+       "will",
+       "when"
+      ]
+     },
+     "acceptedAnswers": [
+      "If it gets colder tonight, we’ll close the windows."
+     ],
+     "explanation": "Shartni bildirgan if ergash gapida gets ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "After",
+       "Mina",
+       "has",
+       "finished",
+       "work,",
+       "she’ll",
+       "meet",
+       "us"
+      ],
+      "distractors": [
+       "will",
+       "have"
+      ]
+     },
+     "acceptedAnswers": [
+      "After Mina has finished work, she’ll meet us."
+     ],
+     "explanation": "Has finished ishning uchrashuvdan oldin tugashini ko‘rsatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We’ll",
+       "stay",
+       "here",
+       "until",
+       "the",
+       "bus",
+       "arrives"
+      ],
+      "distractors": [
+       "will",
+       "when"
+      ]
+     },
+     "acceptedAnswers": [
+      "We’ll stay here until the bus arrives."
+     ],
+     "explanation": "Until dan keyin arrives shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "When",
+       "you",
+       "have",
+       "checked",
+       "the",
+       "figures,",
+       "send",
+       "me",
+       "the",
+       "file"
+      ],
+      "distractors": [
+       "will",
+       "has"
+      ]
+     },
+     "acceptedAnswers": [
+      "When you have checked the figures, send me the file."
+     ],
+     "explanation": "Have checked tekshirish tugaganidan keyingi harakatni bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "When I will ready, I’ll send the email.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "am"
+     ],
+     "explanation": "When ergash gapida be fe’lining Present Simple shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "If it rain later, we’ll take a taxi.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "rains"
+     ],
+     "explanation": "It egasi bilan Present Simple fe’liga -s qo‘shiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Wait until the soup will cold.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Until dan keyin kelajak ma’nosida Present Simple ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Once she has ate, we can leave.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "eaten"
+     ],
+     "explanation": "Present Perfect da has dan keyin past participle keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I’ll wait here until you came back.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "come"
+     ],
+     "explanation": "Until ergash gapida kelajak ma’nosi uchun Present Simple kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "When the package arrive, text me.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "arrives"
+     ],
+     "explanation": "The package birlikdagi ega bo‘lgani uchun fe’lga -s qo‘shiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gap bo‘laklarini tegishli guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Vaqt yoki if ergash gapi"
+       },
+       {
+        "id": "c2",
+        "label": "Asosiy gap"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "When the lesson ends",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "we’ll go for coffee",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "If the road is clear",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "you can call me",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "after Dad gets home",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "the children will start dinner",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "until the shop closes",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "I’ll save your seat",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U kelganda, menga qo‘ng‘iroq qil.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Call me when he comes.",
+      "Call me when she comes."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Uyga yetib borgach, ovqatni boshlaymiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "When we get home, we’ll start dinner.",
+      "Once we get home, we’ll start dinner."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Agar ertaga vaqt topsam, senga yozaman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "If I have time tomorrow, I’ll text you.",
+      "If I have time tomorrow, I’ll message you."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Hisobotni tugatganingdan keyin, uni yubor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "After you have finished the report, send it.",
+      "After you finish the report, send it."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular kelishsa, biz xursand bo‘lamiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "If they come, we’ll be happy."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

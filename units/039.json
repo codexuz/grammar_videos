@@ -1,0 +1,678 @@
+{
+ "unit": 39,
+ "section": "if and wish",
+ "sectionUz": "if va wish",
+ "title": "If I knew … I wish I knew …",
+ "level": "B2",
+ "summary": "Hozirgi yoki kelajakdagi xayoliy vaziyatlarni if va wish bilan ifodalashni o‘rganasiz.",
+ "explanation": "<p>Bu qoliplar haqiqatga to‘g‘ri kelmaydigan yoki amalga oshishi ehtimoli kam bo‘lgan vaziyatlar haqida gapirishga yordam beradi. If bilan shartni, wish bilan esa hozirgi holatdan norozilik yoki o‘zgarish istagini bildiramiz.</p> <h3>Xayoliy shart: if + Past Simple</h3> <p>Hozirgi yoki kelajakdagi xayoliy vaziyatlarda shart qismida <strong>if + Past Simple</strong>, natija qismida esa <strong>would</strong>, <strong>could</strong> yoki <strong>might</strong> ishlatiladi. Bu yerda Past Simple o‘tgan zamonni emas, haqiqatdan uzoqroq vaziyatni bildiradi.</p>\n<ul><li>If I had more time, I would learn to cook.<br><em>Vaqtim ko‘proq bo‘lsa, ovqat pishirishni o‘rganardim.</em></li><li>If Malika lived closer, we could meet more often.<br><em>Malika yaqinroqda yashaganida, tez-tez uchrasha olardik.</em></li></ul>\n<h3>If bilan be fe’li</h3>\n<p>Xayoliy shartlarda <strong>be</strong> fe’lining shakli odatda barcha shaxslar bilan <strong>were</strong> bo‘ladi. Ayniqsa, maslahat berishda <strong>If I were you</strong> qolipi ko‘p ishlatiladi.</p>\n<ul><li>If I were you, I would ask for help.<br><em>Men sening o‘rningda bo‘lsam, yordam so‘rardim.</em></li><li>If the café were open, we could have lunch there.<br><em>Kafe ochiq bo‘lsa, u yerda tushlik qila olardik.</em></li></ul>\n<h3>Hozirgi holat haqidagi wish</h3>\n<p><strong>Wish + Past Simple</strong> hozirgi holat boshqacha bo‘lishini istaganimizda ishlatiladi. Bu qolipda Past Simple o‘tgan zamonni emas, hozirgi haqiqatga zid istakni ko‘rsatadi.</p>\n<ul><li>I wish I knew the answer.<br><em>Qaniydi javobni bilsam.</em></li><li>Diyor wishes he had a quieter room.<br><em>Diyor xonasi tinchroq bo‘lishini xohlaydi.</em></li></ul>\n<h3>Wish + could yoki would</h3>\n<p><strong>Wish + could</strong> biror ishni qilish qobiliyati yoki imkoniyati yo‘qligidan afsuslanganda qo‘llanadi. <strong>Wish + would</strong> esa ko‘pincha boshqa odam yoki vaziyat o‘zgarishini, ayniqsa hozirgi holat bezovta qilayotganini bildiradi.</p>\n<ul><li>I wish I could play the guitar.<br><em>Qaniydi gitara chala olsam.</em></li><li>I wish this traffic would move.<br><em>Qaniydi bu tirbandlik siljisa.</em></li></ul>\n<h3>Asosiy qoliplar</h3>\n<table><thead><tr><th>Vazifa</th><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>Xayoliy shart va natija</td><td>If + Past Simple, would/could/might + fe’lning boshlang‘ich shakli</td><td>If I knew, I would tell you.</td></tr><tr><td>Hozirgi holatni o‘zgartirish istagi</td><td>wish + Past Simple</td><td>I wish I had more time.</td></tr><tr><td>Qobiliyat yoki imkoniyat istagi</td><td>wish + could + fe’lning boshlang‘ich shakli</td><td>I wish I could stay.</td></tr><tr><td>O‘zgarish istagi</td><td>wish + would + fe’lning boshlang‘ich shakli</td><td>I wish it would stop.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Xayoliy shartning if qismida would ishlatmang: if + Past Simple shaklini tanlang.</li><li>If I were you qolipini maslahat berishda tayyor ibora sifatida eslab qoling.</li><li>Wishdan keyin hozirgi holat haqidagi istaklarda Past Simple ishlatiladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>If I would have a car, I would drive to work.</s><br>✓ <strong>If I had a car, I would drive to work.</strong><br>Xayoliy shartning if qismida would emas, Past Simple ishlatiladi.</li><li>✗ <s>I wish I know the answer.</s><br>✓ <strong>I wish I knew the answer.</strong><br>Hozirgi holat boshqacha bo‘lishini istaganda wishdan keyin Past Simple keladi.</li><li>✗ <s>If I was you, I would wait.</s><br>✓ <strong>If I were you, I would wait.</strong><br>Maslahat beruvchi xayoliy qolipda odatda were ishlatiladi.</li><li>✗ <s>She wishes she can join us.</s><br>✓ <strong>She wishes she could join us.</strong><br>Hozirgi imkoniyat haqidagi istak wish + could bilan ifodalanadi.</li><li>✗ <s>I wish the bus would arrives soon.</s><br>✓ <strong>I wish the bus would arrive soon.</strong><br>Woulddan keyin fe’lning boshlang‘ich shakli keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If I ___ closer, I would walk to work.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would live"
+       },
+       {
+        "key": "B",
+        "text": "live"
+       },
+       {
+        "key": "C",
+        "text": "lived"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Xayoliy shartning if qismida Past Simple kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If Madina ___ the answer, she would tell us.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would know"
+       },
+       {
+        "key": "B",
+        "text": "knows"
+       },
+       {
+        "key": "C",
+        "text": "knew"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "If qismida knew xayoliy hozirgi shartni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If I ___ you, I would apologize.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "were"
+       },
+       {
+        "key": "B",
+        "text": "was"
+       },
+       {
+        "key": "C",
+        "text": "am"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Maslahat berishda If I were you qolipi ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I wish I ___ more free time.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would have"
+       },
+       {
+        "key": "B",
+        "text": "had"
+       },
+       {
+        "key": "C",
+        "text": "have"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Hozirgi holat haqidagi istak wish + Past Simple bilan tuziladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I wish the traffic ___ moving.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will start"
+       },
+       {
+        "key": "B",
+        "text": "would start"
+       },
+       {
+        "key": "C",
+        "text": "starts"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Vaziyat o‘zgarishini istaganda wish + would ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I wish I ___ drive a car.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would"
+       },
+       {
+        "key": "B",
+        "text": "can"
+       },
+       {
+        "key": "C",
+        "text": "could"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Qobiliyat yoki imkoniyat istagi wish + could bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If he ___ more energy, he could join us.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has"
+       },
+       {
+        "key": "B",
+        "text": "had"
+       },
+       {
+        "key": "C",
+        "text": "would have"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "If qismidagi xayoliy hozirgi shartga had mos keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I wish I ___ closer to my family.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would live"
+       },
+       {
+        "key": "B",
+        "text": "live"
+       },
+       {
+        "key": "C",
+        "text": "lived"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Hozirgi yashash joyi haqidagi istak wish + Past Simple bilan keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If I ___ (know) her address, I would send a card.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "knew"
+     ],
+     "explanation": "Xayoliy shartning if qismida Past Simple kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He ___ (be) happier if he worked fewer hours.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "would be"
+     ],
+     "explanation": "Xayoliy shart natijasida would + fe’lning boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I wish I ___ (have) a garden.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "Hozirgi holat haqidagi istak wish + Past Simple bilan tuziladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If I ___ (be) in your position, I would ask for help.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "were"
+     ],
+     "explanation": "Xayoliy shartda be fe’lining odatiy shakli were."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She wishes she ___ (can) come to the party.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "could"
+     ],
+     "explanation": "Imkoniyat haqidagi istak wish + could bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I wish I ___ (know) how to swim.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "knew"
+     ],
+     "explanation": "Hozir bilmayotgan narsani istash uchun wish + Past Simple ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If they ___ (live) nearer, we could visit them often.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "lived"
+     ],
+     "explanation": "If qismidagi xayoliy hozirgi shart Past Simple bilan beriladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I wish I ___ (have) a little more patience.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "Hozirgi xususiyat haqidagi istak wish + Past Simple bilan keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "If",
+       "I",
+       "knew",
+       "her",
+       "number,",
+       "I",
+       "would",
+       "call"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "If I knew her number, I would call."
+     ],
+     "explanation": "If qismida knew, natija qismida would call ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "wish",
+       "I",
+       "had",
+       "a",
+       "quieter",
+       "place",
+       "to",
+       "study"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I wish I had a quieter place to study."
+     ],
+     "explanation": "Hozirgi holat haqidagi istak wish + Past Simple bilan tuziladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "If",
+       "Aziz",
+       "were",
+       "here,",
+       "he",
+       "could",
+       "help",
+       "us"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "If Aziz were here, he could help us."
+     ],
+     "explanation": "Be fe’li xayoliy shartda were shaklida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "wishes",
+       "she",
+       "could",
+       "speak",
+       "Korean",
+       "fluently"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She wishes she could speak Korean fluently."
+     ],
+     "explanation": "Qobiliyat haqidagi istak wish + could bilan ifodalanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "wish",
+       "the",
+       "rain",
+       "would",
+       "stop",
+       "before",
+       "our",
+       "walk"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I wish the rain would stop before our walk."
+     ],
+     "explanation": "Vaziyat o‘zgarishini istash uchun wish + would ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "If",
+       "we",
+       "lived",
+       "near",
+       "the",
+       "station,",
+       "we",
+       "would",
+       "travel",
+       "more"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "If we lived near the station, we would travel more."
+     ],
+     "explanation": "Xayoliy shartda Past Simple, natijada would + fe’l keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "If I have more time, I would learn Arabic.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "Xayoliy shartning if qismida Past Simple ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I wish I know the answer.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "knew"
+     ],
+     "explanation": "Hozirgi istak wish + Past Simple qolipida bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "If I was you, I would wait.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "were"
+     ],
+     "explanation": "Maslahat berishda odatda If I were you deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She wishes she can join us.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "could"
+     ],
+     "explanation": "Hozirgi imkoniyat haqidagi istakda could ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We wish our flat is bigger.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "were"
+     ],
+     "explanation": "Hozirgi holatni boshqacha istaganda wishdan keyin Past Simple keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I wish the bus would arrives soon.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "arrive"
+     ],
+     "explanation": "Woulddan keyin fe’lning boshlang‘ich shakli ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir gapni ifodalagan ma’nosiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "If bilan xayoliy shart"
+       },
+       {
+        "id": "c2",
+        "label": "Wish bilan hozirgi istak"
+       },
+       {
+        "id": "c3",
+        "label": "Wish bilan o‘zgarish istagi"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "If I knew his name, I would call him.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "If we had a map, we could find the lake.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "If Lola were here, she might know.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "I wish I had more free time.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "He wishes he lived by the sea.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "I wish I could speak Italian.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "I wish the rain would stop.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "She wishes the neighbours would be quieter.",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "We wish the bus would come soon.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kattaroq uyim bo‘lsa, it boqardim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "If I had a bigger house, I would get a dog.",
+      "If I had a bigger house, I'd get a dog."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qaniydi pianino chalishni bilsam.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I wish I could play the piano.",
+      "I wish I could play piano."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men sening o‘rningda bo‘lsam, unga qo‘ng‘iroq qilardim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "If I were you, I would call him.",
+      "If I were you, I'd call him.",
+      "If I were you, I would call her.",
+      "If I were you, I'd call her."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qaniydi avtobus tezroq kelsa.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I wish the bus would come sooner.",
+      "I wish the bus would arrive sooner."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qaniydi bu yer tinchroq bo‘lsa.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I wish it were quieter here.",
+      "I wish it was quieter here."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

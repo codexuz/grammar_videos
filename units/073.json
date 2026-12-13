@@ -1,0 +1,687 @@
+{
+ "unit": 73,
+ "section": "Articles and nouns",
+ "sectionUz": "Artikllar va otlar",
+ "title": "The 1",
+ "level": "B1",
+ "summary": "Aniq, oldindan ma’lum va yagona narsalar haqida gapirganda the artiklidan foydalanishni o‘rganasiz.",
+ "explanation": "<p>The tinglovchi qaysi narsa nazarda tutilayotganini bilsa yoki narsa yagona bo‘lsa, ot oldidan ishlatiladi. Bu qoidalar birlikdagi, ko‘plikdagi va sanalmaydigan otlar bilan qo‘llanadi.</p>\n<h3>Qaysi narsa ekani aniq bo‘lsa</h3>\n<p>Gapiruvchi va tinglovchi qaysi narsa nazarda tutilayotganini bilsa, uning oldidan <strong>the</strong> qo‘yiladi. Narsani vaziyat yoki otga qo‘shilgan aniqlovchi, masalan, <strong>in the kitchen</strong>, aniq qilib ko‘rsatishi mumkin.</p>\n<ul><li>Could you open the window?<br><em>Derazani ochib yubora olasizmi?</em></li><li>The window in the kitchen is stuck.<br><em>Oshxonadagi deraza tiqilib qolgan.</em></li></ul>\n<h3>Narsa avval tilga olingan bo‘lsa</h3>\n<p>Biror narsani birinchi marta tanishtirganda u hali tinglovchiga aniq bo‘lmaydi. Keyingi gapda o‘sha narsa yana tilga olinsa, endi qaysi narsa ekani ma’lum bo‘ladi va <strong>the</strong> ishlatiladi.</p>\n<ul><li>I saw a dog outside. The dog was very friendly.<br><em>Tashqarida bir itni ko‘rdim. U juda yuvosh ekan.</em></li><li>We bought a lamp. The lamp is beside the sofa.<br><em>Biz chiroq sotib oldik. Chiroq divan yonida turibdi.</em></li></ul>\n<h3>Yagona yoki hammaga ma’lum narsa</h3>\n<p>Dunyoda bitta deb qaraladigan yoki umumiy bilim sifatida hammaga ma’lum narsalar bilan <strong>the</strong> ishlatiladi. Bu qoida otning birlik yoki ko‘plikda ekaniga bog‘liq emas.</p>\n<ul><li>The moon looks bright tonight.<br><em>Bugun kechasi oy yorqin ko‘rinyapti.</em></li><li>The world is changing quickly.<br><em>Dunyo tez o‘zgaryapti.</em></li></ul>\n<h3>Orttirma daraja va the same</h3>\n<p>Sifatning orttirma darajasi oldidan odatda <strong>the</strong> keladi, chunki gap bir guruh ichidagi eng yuqori darajani bildiradi. <strong>The same</strong> esa «aynan o‘sha» degan ma’noni anglatadi.</p>\n<ul><li>Nodira is the youngest person in our group.<br><em>Nodira guruhimizdagi eng yosh odam.</em></li><li>We took the same bus home.<br><em>Uyga o‘sha avtobusda qaytdik.</em></li></ul>\n<h3>The ishlatiladigan keng tarqalgan holatlar</h3>\n<table><thead><tr><th>Holat</th><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>Aniq narsa</td><td>the + ot</td><td>the window</td></tr><tr><td>Avval tilga olingan narsa</td><td>the + ot</td><td>the dog</td></tr><tr><td>Yagona yoki hammaga ma’lum narsa</td><td>the + ot</td><td>the moon</td></tr><tr><td>Orttirma daraja yoki aynan o‘sha narsa</td><td>the + sifat / same</td><td>the tallest; the same</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>O‘zingizdan «Tinglovchi qaysi narsani nazarda tutayotganimni bila oladimi?» deb so‘rang.</li><li>Bir narsani avval tanishtirib, keyin yana aytsangiz, ikkinchi safar odatda the ishlating.</li><li>The same birikmasini ajratib yodlang: u doim the bilan keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Please close a door.</s><br>✓ <strong>Please close the door.</strong><br>Vaziyatda qaysi eshik nazarda tutilayotgani ma’lum, shuning uchun the kerak.</li><li>✗ <s>The sun is a star.</s><br>✓ <strong>The sun is a star.</strong><br>Bu gap to‘g‘ri: yagona quyosh oldidan the keladi.</li><li>✗ <s>This is same restaurant we visited.</s><br>✓ <strong>This is the same restaurant we visited.</strong><br>Same oldidan the ishlatiladi.</li><li>✗ <s>It was a best day of my holiday.</s><br>✓ <strong>It was the best day of my holiday.</strong><br>Orttirma darajadagi best oldidan the keladi.</li><li>✗ <s>The a dog was waiting outside.</s><br>✓ <strong>A dog was waiting outside.</strong><br>Narsa ilk bor tilga olinmoqda, shu sababli bu gapda the kerak emas.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Could you turn off ___ light?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the"
+       },
+       {
+        "key": "B",
+        "text": "—"
+       },
+       {
+        "key": "C",
+        "text": "an"
+       },
+       {
+        "key": "D",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Xonadagi qaysi chiroq nazarda tutilayotgani vaziyatdan ma’lum."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We stopped at a café. ___ café was crowded.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "The"
+       },
+       {
+        "key": "C",
+        "text": "—"
+       },
+       {
+        "key": "D",
+        "text": "An"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Café avvalgi gapda tilga olingan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The Earth goes around ___ sun.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "—"
+       },
+       {
+        "key": "B",
+        "text": "the"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       },
+       {
+        "key": "D",
+        "text": "an"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Sun bu yerda yagona quyoshni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Maya is ___ tallest player on our team.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "—"
+       },
+       {
+        "key": "B",
+        "text": "a"
+       },
+       {
+        "key": "C",
+        "text": "the"
+       },
+       {
+        "key": "D",
+        "text": "an"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Tallest orttirma darajadagi sifat."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Have you seen ___ message I sent this morning?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "—"
+       },
+       {
+        "key": "B",
+        "text": "an"
+       },
+       {
+        "key": "C",
+        "text": "the"
+       },
+       {
+        "key": "D",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "I sent this morning birikmasi qaysi xabar ekanini aniqlashtiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This is ___ same street where we met.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a"
+       },
+       {
+        "key": "B",
+        "text": "—"
+       },
+       {
+        "key": "C",
+        "text": "the"
+       },
+       {
+        "key": "D",
+        "text": "an"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Same oldidan the qo‘yiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My uncle bought ___ old car yesterday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the"
+       },
+       {
+        "key": "B",
+        "text": "a"
+       },
+       {
+        "key": "C",
+        "text": "—"
+       },
+       {
+        "key": "D",
+        "text": "an"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Bu mashina ilk bor tanishtirilmoqda va old unli tovush bilan boshlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I can’t find ___ glasses you left here.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "an"
+       },
+       {
+        "key": "B",
+        "text": "a"
+       },
+       {
+        "key": "C",
+        "text": "—"
+       },
+       {
+        "key": "D",
+        "text": "the"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "You left here qaysi ko‘zoynak ekani haqida aniq ma’lumot beradi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Could you close ___ (window) before you leave?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the window"
+     ],
+     "explanation": "Vaziyatda qaysi deraza nazarda tutilayotgani aniq."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I found ___ (phone) you lost yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the phone"
+     ],
+     "explanation": "You lost yesterday birikmasi qaysi telefonligini ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (moon) was hidden behind the clouds.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The moon"
+     ],
+     "explanation": "Moon bu yerda yagona oyni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This is ___ (same café) we visited last summer.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the same café"
+     ],
+     "explanation": "Same oldidan the keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "That was ___ (best meal) of our trip.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the best meal"
+     ],
+     "explanation": "Best orttirma darajasi oldidan the ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She is ___ (youngest child) in her family.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the youngest child"
+     ],
+     "explanation": "Youngest orttirma darajadagi sifat."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We watched ___ (film) you recommended.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the film"
+     ],
+     "explanation": "You recommended filmni aniq qilib ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (stars) looked unusually bright last night.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The stars"
+     ],
+     "explanation": "Gapda ayni kechada ko‘rinib turgan yulduzlar nazarda tutiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "keys",
+       "are",
+       "on",
+       "the",
+       "kitchen",
+       "table"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The keys are on the kitchen table."
+     ],
+     "explanation": "The keys va the kitchen table bu vaziyatda aniq narsalarni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "moon",
+       "appeared",
+       "above",
+       "the",
+       "hills"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The moon appeared above the hills."
+     ],
+     "explanation": "Yagona oy oldidan the ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "chose",
+       "the",
+       "cheapest",
+       "room",
+       "in",
+       "the",
+       "hotel"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We chose the cheapest room in the hotel."
+     ],
+     "explanation": "Cheapest orttirma darajadagi sifat, shuning uchun oldidan the keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "teacher",
+       "returned",
+       "the",
+       "book",
+       "I",
+       "borrowed"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The teacher returned the book I borrowed."
+     ],
+     "explanation": "I borrowed qaysi kitob ekani haqida aniqlik kiritadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "That",
+       "was",
+       "the",
+       "funniest",
+       "story",
+       "at",
+       "dinner"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "That was the funniest story at dinner."
+     ],
+     "explanation": "Funniest orttirma darajasi oldidan the qo‘yiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "booked",
+       "the",
+       "same",
+       "hotel",
+       "near",
+       "Samarkand"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They booked the same hotel near Samarkand."
+     ],
+     "explanation": "Same birikmasi the bilan ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Please turn off a light in the hallway.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "In the hallway birikmasi qaysi chiroq nazarda tutilayotganini aniqlaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The Earth moves around a sun.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Bu gapda yagona quyosh nazarda tutiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This is a same jacket I saw yesterday.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Same oldidan the ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It was a most exciting match of the season.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Most exciting orttirma darajadagi birikma."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I put the my passport in this drawer.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "my"
+     ],
+     "explanation": "Egalik bildiruvchi my ot oldidan kelganda the kerak bo‘lmaydi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni the ishlatiladigan va the ishlatilmaydigan guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "The ishlatiladi"
+       },
+       {
+        "id": "c2",
+        "label": "The ishlatilmaydi"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "the front door",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "our front door",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "the brightest star",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "my brightest star",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "the same answer",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "this same answer",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "the sun",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "Mars",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "the book on my desk",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "my book on the desk",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Iltimos, derazani yoping.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Please close the window.",
+      "Please shut the window."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kecha men ko‘rgan film juda kulgili edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The film I watched yesterday was very funny.",
+      "The movie I watched yesterday was very funny."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Oy bulutlar orasidan ko‘rindi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The moon appeared through the clouds.",
+      "The moon came out from behind the clouds."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu safardagi eng yaxshi kun edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It was the best day of the trip.",
+      "That was the best day of the trip."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular aynan o‘sha avtobusga chiqishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They got on the same bus.",
+      "They boarded the same bus."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

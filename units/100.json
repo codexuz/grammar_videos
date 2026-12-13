@@ -1,0 +1,679 @@
+{
+ "unit": 100,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "Adjectives and adverbs 1 (quick/quickly)",
+ "level": "B1",
+ "summary": "Sifat va ravishlarni farqlab, harakatni qanday bajarilishini ingliz tilida ifodalay olasiz.",
+ "explanation": "<p>Sifat otni, ravish esa ko‘pincha fe’l bildirgan harakatni tavsiflaydi. Ularni farqlash uchun gapda qaysi so‘zni tasvirlayotganiga qarang.</p> <h3>Sifat otni tasvirlaydi</h3> <p>Sifat otning qandayligini bildiradi va odatda otdan oldin keladi. Bu misollarda quick va careful so‘zlari answer hamda explanation otlarini tasvirlaydi.</p>\n<ul><li>We need a quick answer.<br><em>Bizga tez javob kerak.</em></li><li>Kamola gave a careful explanation.<br><em>Kamola tushunarli va puxta izoh berdi.</em></li></ul>\n<h3>Ravish fe’lni tasvirlaydi</h3>\n<p>Ravish harakat qanday bajarilganini bildiradi va ko‘pincha fe’l bilan ishlatiladi. Bu gaplarda quickly va quietly javob berish hamda tinglash harakatlarini tasvirlaydi.</p>\n<ul><li>Nodira answered quickly.<br><em>Nodira tez javob berdi.</em></li><li>The children listened quietly.<br><em>Bolalar jim tinglashdi.</em></li></ul>\n<h3>Ko‘p ravishlar -ly bilan yasaladi</h3>\n<p>Ko‘p hollarda sifatga -ly qo‘shib ravish yasaladi: careful → carefully. Sifat -y bilan tugasa, ko‘pincha -y o‘rniga -ily yoziladi: easy → easily.</p>\n<ul><li>The driver stopped carefully.<br><em>Haydovchi ehtiyotkorlik bilan to‘xtadi.</em></li><li>Rashid explained the problem simply.<br><em>Rashid muammoni sodda qilib tushuntirdi.</em></li></ul>\n<h3>Ravishning gapdagi o‘rni</h3>\n<p>Ravish fe’ldan oldin yoki fe’l va uning to‘ldiruvchisidan keyin kelishi mumkin. Ravishning o‘rni o‘zgarsa ham, u harakatning qanday bajarilganini bildiradi.</p>\n<ul><li>Maya carefully opened the box.<br><em>Maya qutini ehtiyotkorlik bilan ochdi.</em></li><li>He read the message slowly.<br><em>U xabarni sekin o‘qidi.</em></li></ul>\n<h3>Sifat va ravishning vazifasi</h3>\n<table><thead><tr><th>Vazifasi</th><th>Shakli</th><th>Misol</th></tr></thead><tbody><tr><td>Otni tasvirlaydi</td><td>sifat</td><td>a quick answer — tez javob</td></tr><tr><td>Harakatni tasvirlaydi</td><td>ravish</td><td>answered quickly — tez javob berdi</td></tr><tr><td>Sifatga -ly qo‘shiladi</td><td>careful → carefully</td><td>drove carefully — ehtiyotkorlik bilan haydadi</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>So‘z otni tasvirlasa, odatda sifat ishlating; harakatni tasvirlasa, ravish tanlang.</li><li>Quick — sifat, quickly esa ravish: ikkalasini vazifasiga qarab tanlang.</li><li>Ravish yasashda sifat oxiridagi harflarni tekshiring: easy → easily.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>The courier delivered the package quick.</s><br>✓ <strong>The courier delivered the package quickly.</strong><br>Quickly fe’l bildirgan yetkazish harakatini tasvirlaydigan ravishdir.</li><li>✗ <s>Aylin is a carefully student.</s><br>✓ <strong>Aylin is a careful student.</strong><br>Student otini tasvirlash uchun carefully ravishi emas, careful sifati kerak.</li><li>✗ <s>They spoke very quiet during the film.</s><br>✓ <strong>They spoke very quietly during the film.</strong><br>Quietly gapirish harakatining qanday bajarilganini bildiradi.</li><li>✗ <s>Our team worked efficient all morning.</s><br>✓ <strong>Our team worked efficiently all morning.</strong><br>Worked fe’lini tasvirlash uchun efficiently ravishi ishlatiladi.</li><li>✗ <s>She completed the exercise easy.</s><br>✓ <strong>She completed the exercise easily.</strong><br>Easy sifatining ravish shakli easily bo‘ladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We need a ___ answer before noon.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "quick"
+       },
+       {
+        "key": "B",
+        "text": "quickly"
+       },
+       {
+        "key": "C",
+        "text": "quickness"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Answer otini tasvirlayotgani uchun quick sifati kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The receptionist greeted every visitor ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "politely"
+       },
+       {
+        "key": "B",
+        "text": "politeness"
+       },
+       {
+        "key": "C",
+        "text": "polite"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Greeted harakatini tasvirlayotgani uchun politely ravishi kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Arman gave us a ___ reply.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "helpful"
+       },
+       {
+        "key": "B",
+        "text": "help"
+       },
+       {
+        "key": "C",
+        "text": "helpfully"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Reply otining oldida helpful sifati keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please check the figures ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "carefulness"
+       },
+       {
+        "key": "B",
+        "text": "careful"
+       },
+       {
+        "key": "C",
+        "text": "carefully"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Check harakatining qanday bajarilishini carefully bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The guide spoke ___ to the group.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "clarity"
+       },
+       {
+        "key": "B",
+        "text": "clearly"
+       },
+       {
+        "key": "C",
+        "text": "clear"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Spoke fe’lini clearly ravishi tasvirlaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "That was a ___ solution to the problem.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "simple"
+       },
+       {
+        "key": "B",
+        "text": "simplify"
+       },
+       {
+        "key": "C",
+        "text": "simply"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Solution otini simple sifati tasvirlaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The nurse listened ___ to the child.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "patience"
+       },
+       {
+        "key": "B",
+        "text": "patiently"
+       },
+       {
+        "key": "C",
+        "text": "patient"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Listened harakatini patiently ravishi tasvirlaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Murod explained the rules ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "simply"
+       },
+       {
+        "key": "B",
+        "text": "simplicity"
+       },
+       {
+        "key": "C",
+        "text": "simple"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Explained fe’lini simply ravishi tasvirlaydi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The manager explained the change ___ (calm).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "calmly"
+     ],
+     "explanation": "Explained fe’lini calmly ravishi tasvirlaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We need a ___ (quick) answer.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "quick"
+     ],
+     "explanation": "Answer otining oldida quick sifati ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Lola finished the form ___ (careful).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "carefully"
+     ],
+     "explanation": "Finished harakatini carefully ravishi tasvirlaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They chose a ___ (safe) route.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "safe"
+     ],
+     "explanation": "Route otini safe sifati tasvirlaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children spoke ___ (quiet) in the library.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "quietly"
+     ],
+     "explanation": "Spoke fe’lini quietly ravishi tasvirlaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He gave a ___ (helpful) suggestion.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "helpful"
+     ],
+     "explanation": "Suggestion otining oldida helpful sifati keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our teacher corrected the sentence ___ (patient).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "patiently"
+     ],
+     "explanation": "Corrected harakatini patiently ravishi tasvirlaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It was a ___ (simple) solution.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "simple"
+     ],
+     "explanation": "Solution otini simple sifati tasvirlaydi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "young",
+       "chef",
+       "chopped",
+       "the",
+       "onions",
+       "carefully"
+      ],
+      "distractors": [
+       "careful"
+      ]
+     },
+     "acceptedAnswers": [
+      "The young chef chopped the onions carefully."
+     ],
+     "explanation": "Carefully ravishi chopped fe’lidan keyingi harakatni tasvirlaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Malika",
+       "quickly",
+       "found",
+       "her",
+       "missing",
+       "blue",
+       "notebook"
+      ],
+      "distractors": [
+       "quick"
+      ]
+     },
+     "acceptedAnswers": [
+      "Malika quickly found her missing blue notebook."
+     ],
+     "explanation": "Quickly ravishi found fe’lidan oldin kelib, topish harakatini tasvirlaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Our",
+       "careful",
+       "guide",
+       "explained",
+       "the",
+       "route",
+       "clearly"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Our careful guide explained the route clearly."
+     ],
+     "explanation": "Careful guide otini, clearly esa explained fe’lini tasvirlaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "children",
+       "listened",
+       "quietly",
+       "during",
+       "the",
+       "short",
+       "story"
+      ],
+      "distractors": [
+       "quiet"
+      ]
+     },
+     "acceptedAnswers": [
+      "The children listened quietly during the short story."
+     ],
+     "explanation": "Quietly tinglash harakatining qanday bajarilganini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Farid",
+       "gave",
+       "a",
+       "polite",
+       "and",
+       "helpful",
+       "answer"
+      ],
+      "distractors": [
+       "politely"
+      ]
+     },
+     "acceptedAnswers": [
+      "Farid gave a polite and helpful answer."
+     ],
+     "explanation": "Polite va helpful so‘zlari answer otini tasvirlaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "A",
+       "small",
+       "bird",
+       "flew",
+       "quickly",
+       "across",
+       "the",
+       "garden"
+      ],
+      "distractors": [
+       "quick"
+      ]
+     },
+     "acceptedAnswers": [
+      "A small bird flew quickly across the garden."
+     ],
+     "explanation": "Quickly uchish harakatini tasvirlaydigan ravishdir."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The courier delivered the package quick.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "quickly"
+     ],
+     "explanation": "Yetkazish harakatini tasvirlash uchun quickly ravishi kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Aylin is a carefully student.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "careful"
+     ],
+     "explanation": "Student otini sifat tasvirlaydi, shuning uchun careful ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They spoke very quiet during the film.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "quietly"
+     ],
+     "explanation": "Spoke fe’lini tasvirlash uchun quietly ravishi kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Our team worked efficient all morning.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "efficiently"
+     ],
+     "explanation": "Worked harakatini efficiently ravishi tasvirlaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She completed the exercise easy.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "easily"
+     ],
+     "explanation": "Easy sifatining ravish shakli easily bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The speaker gave a clearly answer.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "clear"
+     ],
+     "explanation": "Answer otini ravish emas, clear sifati tasvirlaydi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Qalin ma’noli so‘z sifatmi yoki ravishmi, guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Sifat"
+       },
+       {
+        "id": "c2",
+        "label": "Ravish"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "a quick reply",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "answered quickly",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "a careful driver",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "drove carefully",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "a simple question",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "explained simply",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "a quiet room",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "waited quietly",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "a helpful answer",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "responded politely",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U tez javob berdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He answered quickly.",
+      "She answered quickly.",
+      "They answered quickly."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Malika eshikni ehtiyotkorlik bilan yopdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Malika closed the door carefully."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu foydali maslahat.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This is helpful advice.",
+      "It's helpful advice."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular kutubxonada jim gaplashishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They spoke quietly in the library."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Haydovchi mashinani ehtiyotkorlik bilan haydadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The driver drove carefully.",
+      "The driver drove the car carefully."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

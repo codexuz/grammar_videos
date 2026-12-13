@@ -1,0 +1,667 @@
+{
+ "unit": 44,
+ "section": "Passive",
+ "sectionUz": "Majhul nisbat",
+ "title": "Passive 3",
+ "level": "B2",
+ "summary": "Ikki obyektli va predlogli fe’llarni passive gaplarda to‘g‘ri ishlatishni o‘rganasiz.",
+ "explanation": "<p>Ba’zi fe’llarda gapning to‘ldiruvchisi yoki predlogdan keyingi so‘z passive gapning egasiga aylanadi. Bunda fe’lning ma’nosini saqlab, so‘z tartibini to‘g‘ri tuzish muhim.</p>\n<h3>Ikki obyektli fe’llar</h3>\n<p>Offer, give, send va tell kabi ayrim fe’llardan keyin ikkita obyekt kelishi mumkin: kimga va nimani. Passive gapda odatda «kimga» bildirgan obyekt egaga aylanadi; ikkinchi obyekt esa fe’ldan keyin qoladi. Ingliz tilida shu mazmunni ikki xil tartibda ifodalash mumkin.</p>\n<ul><li>The manager offered Malika a full-time job.<br><em>Menejer Malikaga to‘liq stavkali ish taklif qildi.</em></li><li>Malika was offered a full-time job.<br><em>Malikaga to‘liq stavkali ish taklif qilindi.</em></li></ul>\n<h3>Qaysi obyektni ega qilish</h3>\n<p>Ikkita obyektli fe’l qatnashgan gapda ikkala obyekt ham passive gapning egasi bo‘la oladi. Agar «kimga?» degan savolga javobdagi obyekt ega bo‘lsa, undan keyin narsa yoki ma’lumotni bildirgan obyekt keladi. Agar narsa ega bo‘lsa, qabul qiluvchini ko‘pincha <strong>to</strong> bilan ko‘rsatamiz.</p>\n<ul><li>A new badge was given to each visitor.<br><em>Har bir tashrif buyuruvchiga yangi nishon berildi.</em></li><li>Each visitor was given a new badge.<br><em>Har bir tashrif buyuruvchiga yangi nishon berildi.</em></li></ul>\n<h3>Predlogli fe’llar</h3>\n<p>Fe’l predlog bilan ishlatilsa, passive gapda predlog fe’l bilan birga qoladi. Ega vazifasiga fe’l-predlog birikmasidan keyin keladigan obyekt o‘tadi. <strong>Look after</strong>, <strong>talk about</strong> va <strong>listen to</strong> kabi birikmalarda predlogni tushirib qoldirmang.</p>\n<ul><li>The nurses looked after the patient all night.<br><em>Hamshiralar bemorga tun bo‘yi qarashdi.</em></li><li>The patient was looked after all night.<br><em>Bemorga tun bo‘yi qaraldi.</em></li></ul>\n<h3>Predlogni boshqa fe’llar bilan ishlatish</h3>\n<p>Ba’zi fe’llar o‘zbekchada predlogli birikmaga o‘xshasa-da, inglizchada ulardan keyin predlog kelmaydi. Masalan, <strong>discuss</strong> fe’lining obyektini predlogsiz ishlatamiz, shu sababli uning passive shaklida ham ortiqcha predlog qo‘shilmaydi. Har bir fe’lning inglizcha tuzilishini alohida yodda tuting.</p>\n<ul><li>The committee discussed the proposal.<br><em>Qo‘mita taklifni muhokama qildi.</em></li><li>The proposal was discussed at the meeting.<br><em>Taklif yig‘ilishda muhokama qilindi.</em></li></ul>\n<h3>Ikki obyektli va predlogli passive shakllar</h3>\n<table><thead><tr><th>Tuzilish</th><th>Misol</th></tr></thead><tbody><tr><td>Oluvchi + be + past participle + narsa</td><td>The guide was sent a message.</td></tr><tr><td>Narsa + be + past participle + to + oluvchi</td><td>A message was sent to the guide.</td></tr><tr><td>Obyekt + be + past participle + predlog</td><td>The song was listened to.</td></tr><tr><td>Obyekt + be + past participle (predlogsiz fe’l)</td><td>The topic was discussed.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Ikki obyekt bo‘lsa, qaysi birini gapning egasi qilishni tanlang.</li><li>Narsa ega bo‘lganda qabul qiluvchini ko‘pincha <strong>to</strong> bilan bog‘lang.</li><li>Predlogli fe’l passive bo‘lganda, predlogni fe’lning yonida qoldiring.</li><li><strong>Discuss</strong> kabi predlogsiz ishlatiladigan fe’llarga ortiqcha predlog qo‘shmang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>A new laptop was given me.</s><br>✓ <strong>A new laptop was given to me.</strong><br>Narsa ega bo‘lganda qabul qiluvchidan oldin odatda <strong>to</strong> ishlatiladi.</li><li>✗ <s>The patient was looked by a doctor.</s><br>✓ <strong>The patient was looked after by a doctor.</strong><br><strong>Look after</strong> birikmasidagi predlog passive shaklda ham qoladi.</li><li>✗ <s>The film was talked in class.</s><br>✓ <strong>The film was talked about in class.</strong><br><strong>Talk about</strong> fe’l birikmasida predlogni tushirib bo‘lmaydi.</li><li>✗ <s>The issue was discussed about at lunch.</s><br>✓ <strong>The issue was discussed at lunch.</strong><br><strong>Discuss</strong> fe’lidan keyin obyektni predlogsiz ishlatamiz.</li><li>✗ <s>The staff were explained the new rules.</s><br>✓ <strong>The new rules were explained to the staff.</strong><br><strong>Explain</strong> fe’li bilan qoidani ega qilish uchun shu tartibni ishlating.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Malika ___ a place on the course.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "was offered to"
+       },
+       {
+        "key": "B",
+        "text": "offered"
+       },
+       {
+        "key": "C",
+        "text": "was offered"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Oluvchi ega bo‘lsa, undan keyin narsa predlogsiz keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "A place on the course was offered ___ Malika.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "with"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Narsadan keyin oluvchini ko‘rsatish uchun to ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The lost child was ___ by a police officer.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "looked at"
+       },
+       {
+        "key": "B",
+        "text": "looked for"
+       },
+       {
+        "key": "C",
+        "text": "looked after"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Bola unga qarash ma’nosida look after bilan ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The proposal was discussed ___ the committee.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "by"
+       },
+       {
+        "key": "B",
+        "text": "about"
+       },
+       {
+        "key": "C",
+        "text": "to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu yerda qo‘mita ish-harakatni bajargan, discuss esa ortiqcha predlog olmaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The guests were introduced ___ our new guide.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "with"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "about"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Introduce someone to someone birikmasida to ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Several questions were asked ___ the interview.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "about"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "during"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "During savollar qaysi paytda berilganini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children were told ___ the change.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "about"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Yangilik haqida aytish uchun tell someone about something ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This old bridge was built ___ local workers.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to"
+       },
+       {
+        "key": "B",
+        "text": "with"
+       },
+       {
+        "key": "C",
+        "text": "by"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ish-harakatni bajargan shaxs yoki guruhni by bilan ko‘rsatamiz."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "A refund ___ (offer) to us after the delay.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was offered"
+     ],
+     "explanation": "Refund narsa sifatida ega bo‘lgani uchun to us undan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The new staff ___ (give) a short tour.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "were given"
+     ],
+     "explanation": "Oluvchi ega bo‘lsa, give dan keyin berilgan narsa keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The injured cyclist ___ (look after) by two volunteers.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was looked after"
+     ],
+     "explanation": "Look after birikmasining predlogi passive shaklda saqlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The budget ___ (talk about) at the meeting.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was talked about"
+     ],
+     "explanation": "Talk about birikmasidagi predlog gap oxirida qoladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The documents ___ (send) to the wrong address.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "were sent"
+     ],
+     "explanation": "Ko‘plikdagi documents bilan were ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The problem ___ (explain) to every student.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was explained"
+     ],
+     "explanation": "Explain fe’li bilan muammo ega, talabalar esa to orqali keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The final song ___ (listen to) by the whole class.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was listened to"
+     ],
+     "explanation": "Listen to birikmasidagi predlog tushirib qoldirilmaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "A seat near the window ___ (offer) to Dilshod.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was offered"
+     ],
+     "explanation": "Birlikdagi a seat bilan was offered ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "driver",
+       "was",
+       "sent",
+       "a",
+       "new",
+       "route"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The driver was sent a new route."
+     ],
+     "explanation": "Oluvchi ega bo‘lsa, undan keyin berilgan narsa keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "A",
+       "warm",
+       "meal",
+       "was",
+       "brought",
+       "to",
+       "the",
+       "hikers"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "A warm meal was brought to the hikers."
+     ],
+     "explanation": "Narsa ega, oluvchidan oldin to ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "missing",
+       "child",
+       "was",
+       "looked",
+       "after",
+       "carefully"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The missing child was looked after carefully."
+     ],
+     "explanation": "Look after birikmasining predlogi fe’l bilan qoladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "main",
+       "issue",
+       "was",
+       "talked",
+       "about",
+       "openly"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The main issue was talked about openly."
+     ],
+     "explanation": "Talk about birikmasida predlog obyektga bog‘lanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "A",
+       "spare",
+       "key",
+       "was",
+       "given",
+       "to",
+       "the",
+       "neighbours"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "A spare key was given to the neighbours."
+     ],
+     "explanation": "Narsa ega bo‘lgani uchun oluvchi to bilan keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "final",
+       "decision",
+       "was",
+       "announced",
+       "by",
+       "the",
+       "director"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The final decision was announced by the director."
+     ],
+     "explanation": "Ish-harakatni bajargan shaxs by bilan ko‘rsatilgan."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "A prize was awarded for Amina.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Mukofot kimga berilganini aytganda to ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The visitors were introduced with our guide.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Introduce fe’li bu ma’noda to predlogi bilan keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The issue was discussed to the committee.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "with"
+     ],
+     "explanation": "Muhokama kim bilan bo‘lganini aytishda with ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This song was listened by my grandmother.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Listen fe’li to predlogi bilan ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The matter was talked to during lunch.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "about"
+     ],
+     "explanation": "Biror mavzu haqida gapirish uchun talk about ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "A complaint was made from the customer.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "by"
+     ],
+     "explanation": "Shikoyatni kim bildirganini ko‘rsatishda by ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni tuzilishiga ko‘ra guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Ikki obyektli passive"
+       },
+       {
+        "id": "c2",
+        "label": "Predlogli fe’l passive"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "The students were given extra time.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "A parcel was sent to my aunt.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "The visitors were shown the garden.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "The injured dog was looked after.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "The question was spoken about later.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "The old song was listened to again.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "The winner was offered a scholarship.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "The children were laughed at by nobody.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "A warning was given to the driver.",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "The missing wallet was searched for all day.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bizga yangi jadval yuborildi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We were sent a new schedule.",
+      "A new schedule was sent to us."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Har bir mehmon kichik sovg‘a oldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Each guest was given a small gift."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bemor tun bo‘yi kuzatib turildi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The patient was looked after all night."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu masala ertalab muhokama qilindi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This issue was discussed in the morning."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qo‘shiqni butun sinf tingladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The song was listened to by the whole class."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

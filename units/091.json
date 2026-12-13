@@ -1,0 +1,677 @@
+{
+ "unit": 91,
+ "section": "Pronouns and determiners",
+ "sectionUz": "Olmoshlar va aniqlovchilar",
+ "title": "Each and every",
+ "level": "B2",
+ "summary": "Each va every bilan shaxs yoki narsalarni alohida ta’kidlab, to‘g‘ri gap tuzishni o‘rganasiz.",
+ "explanation": "<p>Each va every bir guruhdagi odamlar yoki narsalarni bildiradi, lekin ularni qanday ko‘rishimizda farq bor. Ularning ortidan odatda birlikdagi ot va birlikdagi fe’l keladi.</p>\n<h3>Each: alohida-alohida</h3>\n<p><strong>Each</strong> guruh a’zolarini bittadan, alohida ko‘rib chiqayotganimizni bildiradi. Undan keyin birlikdagi ot ishlatiladi; <strong>each of</strong> dan keyin esa ko‘plikdagi ot yoki olmosh keladi, ammo fe’l birlikda qoladi.</p>\n<ul><li>Each student has a locker.<br><em>Har bir o‘quvchining shkafi bor.</em></li><li>Each of the guests received a name tag.<br><em>Mehmonlarning har biri ism yozilgan nishon oldi.</em></li></ul>\n<h3>Every: butun guruhni ko‘zda tutish</h3>\n<p><strong>Every</strong> guruhdagi barcha a’zolarni umumiy tarzda nazarda tutadi va undan keyin birlikdagi ot keladi. <strong>Every</strong> yolg‘iz ishlatilmaydi; ko‘plikdagi ot yoki olmosh bilan birga kelishi kerak bo‘lsa, <strong>every one of</strong> ishlatiladi.</p>\n<ul><li>Every room has a window.<br><em>Har bir xonada deraza bor.</em></li><li>Every one of these keys opens the front door.<br><em>Bu kalitlarning har biri kirish eshigini ochadi.</em></li></ul>\n<h3>Fe’l bilan moslashuvi</h3>\n<p><strong>Each</strong> yoki <strong>every</strong> bilan boshlangan egadan keyin fe’l birlikda keladi. Shuning uchun hozirgi zamonda <strong>he/she/it</strong> bilan ishlatiladigan fe’l shaklini tanlang.</p>\n<ul><li>Each of the buses stops near the market.<br><em>Avtobuslarning har biri bozor yaqinida to‘xtaydi.</em></li><li>Every employee needs an access card.<br><em>Har bir xodimga kirish kartasi kerak.</em></li></ul>\n<h3>Each fe’ldan keyin</h3>\n<p><strong>Each</strong> ko‘plikdagi ega yoki olmoshdan keyin ham kelib, guruh a’zolarini bittadan ta’kidlaydi. Bu holatda fe’l asosiy egaga moslashadi: <strong>the children</strong> bilan ko‘plik, <strong>we</strong> bilan ham ko‘plik shakli ishlatiladi.</p>\n<ul><li>The children each chose a different book.<br><em>Bolalarning har biri boshqa kitob tanladi.</em></li><li>We each have our own desk.<br><em>Har birimizning o‘z stolimiz bor.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Tuzilma</th><th>Fe’l shakli</th><th>Namuna</th></tr></thead><tbody><tr><td>Each + birlikdagi ot</td><td>Birlik</td><td>Each guest gets a map.</td></tr><tr><td>Every + birlikdagi ot</td><td>Birlik</td><td>Every guest gets a map.</td></tr><tr><td>Each of + ko‘plikdagi ot/olmosh</td><td>Birlik</td><td>Each of them gets a map.</td></tr><tr><td>Every one of + ko‘plikdagi ot/olmosh</td><td>Birlik</td><td>Every one of them gets a map.</td></tr><tr><td>Ko‘plikdagi ega + each</td><td>Ega bilan moslashadi</td><td>They each get a map.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Each va every dan keyin odatda birlikdagi ot qo‘ying: <strong>each page</strong>, <strong>every page</strong>.</li><li><strong>Each of</strong> yoki <strong>every one of</strong> dan keyin ko‘plikdagi ot kelsa ham, fe’l birlikda bo‘ladi.</li><li><strong>Each</strong> ko‘plikdagi ega yoki olmoshdan keyin kelsa, fe’l o‘sha egaga moslashadi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Every passengers needs a ticket.</s><br>✓ <strong>Every passenger needs a ticket.</strong><br><strong>Every</strong> dan keyin birlikdagi ot ishlatiladi.</li><li>✗ <s>Each of the players are ready.</s><br>✓ <strong>Each of the players is ready.</strong><br><strong>Each of</strong> bilan kelgan ega birlik ma’nosida bo‘ladi.</li><li>✗ <s>Every of the rooms has a balcony.</s><br>✓ <strong>Every one of the rooms has a balcony.</strong><br><strong>Every</strong> bu tuzilmada yolg‘iz kelmaydi; <strong>every one of</strong> ishlatiladi.</li><li>✗ <s>Each of us have a copy.</s><br>✓ <strong>Each of us has a copy.</strong><br><strong>Each of us</strong> birlikdagi ega hisoblanadi.</li><li>✗ <s>The students each has a locker.</s><br>✓ <strong>The students each have a locker.</strong><br><strong>Each</strong> ko‘plikdagi egadan keyin kelsa, fe’l ko‘plikdagi egaga moslashadi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ visitor must sign in at reception.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Every of"
+       },
+       {
+        "key": "B",
+        "text": "Each of"
+       },
+       {
+        "key": "C",
+        "text": "Each"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Each dan keyin birlikdagi visitor keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Every ___ has a number.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "seats"
+       },
+       {
+        "key": "B",
+        "text": "seat"
+       },
+       {
+        "key": "C",
+        "text": "of seat"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Every dan keyin birlikdagi ot ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Each of the shops ___ at nine.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "opening"
+       },
+       {
+        "key": "B",
+        "text": "opens"
+       },
+       {
+        "key": "C",
+        "text": "open"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Each of birlikdagi fe’lni talab qiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Every one ___ these folders is labelled.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ko‘plikdagi ot bilan every one of tuzilmasi ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The twins ___ chose a different dessert.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "every one"
+       },
+       {
+        "key": "B",
+        "text": "each"
+       },
+       {
+        "key": "C",
+        "text": "every"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Each ko‘plikdagi egadan keyin kelishi mumkin."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ of us has a separate account.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Every"
+       },
+       {
+        "key": "B",
+        "text": "Each"
+       },
+       {
+        "key": "C",
+        "text": "Every one"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Olmosh oldidan each of ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Does every ___ receive a confirmation email?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "applicant"
+       },
+       {
+        "key": "B",
+        "text": "of applicant"
+       },
+       {
+        "key": "C",
+        "text": "applicants"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Every dan keyin birlikdagi applicant keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Each of the meals ___ fresh fruit.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "include"
+       },
+       {
+        "key": "B",
+        "text": "including"
+       },
+       {
+        "key": "C",
+        "text": "includes"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Each of bilan fe’l birlikda ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Each ___ (child) has a place at the table.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "child"
+     ],
+     "explanation": "Each dan keyin birlikdagi ot keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Every ___ (bus) stops outside the station.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "bus"
+     ],
+     "explanation": "Every dan keyin ot birlikda ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Each of the ___ (room) has a private bathroom.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "rooms"
+     ],
+     "explanation": "Each of dan keyin ko‘plikdagi ot keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Every one of our ___ (teacher) uses this website.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "teachers"
+     ],
+     "explanation": "Every one of dan keyin ko‘plikdagi ot ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (each) guest received a small gift.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Each"
+     ],
+     "explanation": "Each dan keyin birlikdagi guest keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (each) have our own password.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "each"
+     ],
+     "explanation": "Each ko‘plikdagi olmoshdan keyin kelishi mumkin."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Does every ___ (employee) get a lunch break?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "employee"
+     ],
+     "explanation": "Savolda ham every dan keyin birlikdagi ot keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Each of my friends ___ (live) nearby.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "lives"
+     ],
+     "explanation": "Each of bilan hozirgi zamon fe’li birlikda bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Each",
+       "visitor",
+       "gets",
+       "a",
+       "map",
+       "at",
+       "reception"
+      ],
+      "distractors": [
+       "of"
+      ]
+     },
+     "acceptedAnswers": [
+      "Each visitor gets a map at reception."
+     ],
+     "explanation": "Each dan keyin birlikdagi visitor keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Every",
+       "seat",
+       "in",
+       "the",
+       "hall",
+       "has",
+       "a",
+       "number"
+      ],
+      "distractors": [
+       "of"
+      ]
+     },
+     "acceptedAnswers": [
+      "Every seat in the hall has a number."
+     ],
+     "explanation": "Every bilan birlikdagi ot va fe’l ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Each",
+       "of",
+       "the",
+       "boxes",
+       "contains",
+       "fresh",
+       "tea"
+      ],
+      "distractors": [
+       "are"
+      ]
+     },
+     "acceptedAnswers": [
+      "Each of the boxes contains fresh tea."
+     ],
+     "explanation": "Each of dan keyin ot ko‘plikda, fe’l esa birlikda bo‘ladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Every",
+       "one",
+       "of",
+       "these",
+       "photos",
+       "looks",
+       "different"
+      ],
+      "distractors": [
+       "are"
+      ]
+     },
+     "acceptedAnswers": [
+      "Every one of these photos looks different."
+     ],
+     "explanation": "Every one of birlikdagi fe’l bilan ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "players",
+       "each",
+       "received",
+       "a",
+       "small",
+       "medal"
+      ],
+      "distractors": [
+       "every"
+      ]
+     },
+     "acceptedAnswers": [
+      "The players each received a small medal."
+     ],
+     "explanation": "Each ko‘plikdagi egadan keyin kelib, har birini alohida ta’kidlaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Each",
+       "evening,",
+       "Dad",
+       "calls",
+       "his",
+       "sister"
+      ],
+      "distractors": [
+       "Every of"
+      ]
+     },
+     "acceptedAnswers": [
+      "Each evening, Dad calls his sister."
+     ],
+     "explanation": "Vaqt oralig‘ini bildiruvchi birlikdagi ot oldidan each keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Every guests receives a welcome message.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "guest"
+     ],
+     "explanation": "Every dan keyin ot birlikda bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Each of the doors are locked.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Each of bilan fe’l birlikda ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Every of the tickets is valid.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Each"
+     ],
+     "explanation": "Of bilan bu ma’noda each ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Each of us know the answer.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "knows"
+     ],
+     "explanation": "Each of us birlikdagi ega hisoblanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Mina checks every of the forms.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "each"
+     ],
+     "explanation": "Of dan oldin each ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Every one of the files are missing.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Every one of dan keyin birlikdagi fe’l keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir iborani tuzilishiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Each + birlikdagi ot"
+       },
+       {
+        "id": "c2",
+        "label": "Each of + ko‘plikdagi ot/olmosh"
+       },
+       {
+        "id": "c3",
+        "label": "Every + birlikdagi ot"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "each ticket",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "each of the tickets",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "every ticket",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "each of them",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "every window",
+        "category": "c3"
+       },
+       {
+        "id": "i6",
+        "text": "each window",
+        "category": "c1"
+       },
+       {
+        "id": "i7",
+        "text": "each of our neighbours",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "every guest",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "each question",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Har bir mehmon ism yozdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Each guest wrote their name.",
+      "Every guest wrote their name."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ularning har biri xarita oldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Each of them got a map.",
+      "Every one of them got a map."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Har bir avtobus bekatda to‘xtaydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Each bus stops at the stop.",
+      "Every bus stops at the stop."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bolalarning har biri boshqa qo‘shiq tanladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Each of the children chose a different song."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Har birimizda o‘z kalitimiz bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We each have our own key."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

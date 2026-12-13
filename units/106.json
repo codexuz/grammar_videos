@@ -1,0 +1,666 @@
+{
+ "unit": 106,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "Comparative 2 (much better / any better etc.)",
+ "level": "B2",
+ "summary": "Kuchaytirgichlar va takroriy qiyosiy shakllar yordamida o‘zgarish hamda darajani ifodalaysiz.",
+ "explanation": "<p>Qiyosiy shakl oldidan keladigan so‘zlar farq qanchalik katta yoki kichikligini ko‘rsatadi. Shuningdek, qiyosiy shakllar o‘zgarish davom etayotganini yoki bir o‘zgarish boshqasiga qanday ta’sir qilishini ifodalaydi.</p> <h3>Farq katta yoki kichikligini ko‘rsatish</h3> <p>Qiyosiy shakl oldidan <strong>much</strong>, <strong>a lot</strong> yoki <strong>far</strong> kelsa, farq katta ekanini bildiradi; <strong>a bit</strong>, <strong>a little</strong> va <strong>slightly</strong> esa farq kichikligini ko‘rsatadi. Bu so‘zlar sifat yoki ravishning qiyosiy shaklidan oldin keladi.</p>\n<ul><li>The new app is much faster.<br><em>Yangi ilova ancha tezroq.</em></li><li>Today’s meeting was a lot shorter.<br><em>Bugungi yig‘ilish ancha qisqaroq bo‘ldi.</em></li></ul>\n<h3>Savol va inkorda any</h3>\n<p><strong>Any</strong> qiyosiy shakl bilan ko‘pincha savol va inkor gaplarda ishlatiladi; u “sal bo‘lsa ham” degan ma’noni beradi. Bu shakl biror o‘zgarish yoki yaxshilanish bor-yo‘qligini so‘rashda ayniqsa foydali.</p>\n<ul><li>Is your knee any better today?<br><em>Bugun tizzangiz sal bo‘lsa ham yaxshiroqmi?</em></li><li>The second explanation wasn’t any clearer.<br><em>Ikkinchi tushuntirish unchalik ham aniqroq bo‘lmadi.</em></li></ul>\n<h3>O‘zgarish davom etishi</h3>\n<p>Bir xil qiyosiy shaklni ikki marta ishlatib, <strong>and</strong> bilan bog‘lasak, o‘zgarish asta-sekin davom etayotganini bildiramiz. Sifat bilan ham, ravish bilan ham bu qolipni ishlatish mumkin.</p>\n<ul><li>The days are getting longer and longer.<br><em>Kunlar tobora uzayib boryapti.</em></li><li>She is speaking more and more confidently.<br><em>U tobora ishonchliroq gapiryapti.</em></li></ul>\n<h3>Bir o‘zgarish boshqasiga ta’sir qilishi</h3>\n<p><strong>The + qiyosiy shakl</strong> ikki qismda kelib, bir holat o‘zgarganda ikkinchisi ham o‘zgarishini ifodalaydi. O‘zbekchaga ko‘pincha “qancha … shuncha …” deb tarjima qilinadi.</p>\n<ul><li>The earlier we leave, the sooner we arrive.<br><em>Qanchalik erta yo‘lga chiqsak, shunchalik tez yetib boramiz.</em></li><li>The more you practise, the more confident you become.<br><em>Qancha ko‘p mashq qilsangiz, shuncha ishonchliroq bo‘lasiz.</em></li></ul>\n<h3>Qiyosiy shakllar bilan ishlatiladigan qoliplar</h3>\n<table><thead><tr><th>Qolip</th><th>Vazifasi</th></tr></thead><tbody><tr><td>much / a lot / far + qiyosiy shakl</td><td>Katta farqni bildiradi</td></tr><tr><td>a bit / a little / slightly + qiyosiy shakl</td><td>Kichik farqni bildiradi</td></tr><tr><td>any + qiyosiy shakl</td><td>Ko‘pincha savol va inkorda ishlatiladi</td></tr><tr><td>qiyosiy shakl + and + qiyosiy shakl</td><td>O‘zgarish davom etayotganini bildiradi</td></tr><tr><td>the + qiyosiy shakl, the + qiyosiy shakl</td><td>Ikki o‘zaro bog‘liq o‘zgarishni ko‘rsatadi</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Much va a little kabi so‘zlarni qiyosiy shakldan oldin qo‘ying: much faster, a little quieter.</li><li>Any qiyosiy shakl bilan savol va inkorlarda ko‘p ishlatiladi.</li><li>Davom etayotgan o‘zgarishda qiyosiy shakl ikki marta keladi: warmer and warmer.</li><li>The … the … qolipining ikkala qismida ham the ishlatiladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>This route is very shorter at night.</s><br>✓ <strong>This route is much shorter at night.</strong><br>Qiyosiy shaklni kuchaytirish uchun very emas, much ishlatiladi.</li><li>✗ <s>Is your knee some better today?</s><br>✓ <strong>Is your knee any better today?</strong><br>Qiyosiy shakl qatnashgan savolda bu ma’noda any ishlatiladi.</li><li>✗ <s>He answered far most politely today.</s><br>✓ <strong>He answered far more politely today.</strong><br>Far dan keyin ravishning qiyosiy shakli keladi.</li><li>✗ <s>She drives a bit more careful now.</s><br>✓ <strong>She drives a bit more carefully now.</strong><br>Drive fe’lini ravish bilan izohlash kerak, shuning uchun carefully ishlatiladi.</li><li>✗ <s>The more you practise, more confident you become.</s><br>✓ <strong>The more you practise, the more confident you become.</strong><br>Bu qolipning ikkala qismida ham the bo‘lishi kerak.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The new printer works ___ than the old one.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "much faster"
+       },
+       {
+        "key": "B",
+        "text": "very faster"
+       },
+       {
+        "key": "C",
+        "text": "any faster"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Much qiyosiy shakl bilan farq katta ekanini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Do you feel ___ after your walk?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a lot well"
+       },
+       {
+        "key": "B",
+        "text": "any better"
+       },
+       {
+        "key": "C",
+        "text": "very better"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Savolda any better yaxshilanish bor-yo‘qligini so‘raydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This bag is ___ than it looks.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a bit heavier"
+       },
+       {
+        "key": "B",
+        "text": "a lot heavy"
+       },
+       {
+        "key": "C",
+        "text": "any heavier"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "A bit qiyosiy shakldan oldin kelib, farq kichikligini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The more you practise, ___ you become.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the confident"
+       },
+       {
+        "key": "B",
+        "text": "more confident"
+       },
+       {
+        "key": "C",
+        "text": "the more confident"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ikkinchi qismda the + qiyosiy shakl qolipi ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The music is getting ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "any louder"
+       },
+       {
+        "key": "B",
+        "text": "more and more loud"
+       },
+       {
+        "key": "C",
+        "text": "louder and louder"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Takrorlangan qiyosiy shakl o‘zgarish tobora davom etayotganini ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Are you sleeping ___ these days?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "very better"
+       },
+       {
+        "key": "B",
+        "text": "much better"
+       },
+       {
+        "key": "C",
+        "text": "a lot well"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Much better uyqu sifati ancha yaxshilanganini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The sooner we leave, ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the earlier we arrive"
+       },
+       {
+        "key": "B",
+        "text": "the more early we arrive"
+       },
+       {
+        "key": "C",
+        "text": "earlier we arrive"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu o‘zaro bog‘liq o‘zgarishlarni ifodalovchi the … the … qolipidir."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The instructions didn’t become ___ clearer.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "very"
+       },
+       {
+        "key": "B",
+        "text": "any"
+       },
+       {
+        "key": "C",
+        "text": "some"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Inkor gapda any qiyosiy shakldan oldin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This screen is ___ in sunlight. (much / bright)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "much brighter"
+     ],
+     "explanation": "Much qiyosiy brighter shaklidan oldin kelib, katta farqni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This chair feels ___ than the old one. (a little / soft)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "a little softer"
+     ],
+     "explanation": "A little qiyosiy shakl oldidan kelib, kichik farqni ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Does your shoulder feel ___ today? (any / good)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "any better"
+     ],
+     "explanation": "Good so‘zining qiyosiy shakli better, savolda esa oldidan any keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I don’t feel ___ after the nap. (any / well)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "any better"
+     ],
+     "explanation": "Well so‘zining qiyosiy shakli better bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The queue is getting ___. (long)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "longer and longer"
+     ],
+     "explanation": "Takrorlangan qiyosiy shakl navbat tobora uzayayotganini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The more you practise, ___ you become. (confident)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the more confident"
+     ],
+     "explanation": "Ikkinchi qism the + more + sifat qolipi bilan tuziladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The weather is becoming ___ each evening. (cold)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "colder and colder"
+     ],
+     "explanation": "Takrorlangan colder o‘zgarish davom etayotganini ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Is the updated map ___? (any / useful)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "any more useful"
+     ],
+     "explanation": "Any qiyosiy more useful shaklidan oldin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Your",
+       "new",
+       "phone",
+       "is",
+       "much",
+       "easier",
+       "to",
+       "use"
+      ],
+      "distractors": [
+       "very"
+      ]
+     },
+     "acceptedAnswers": [
+      "Your new phone is much easier to use."
+     ],
+     "explanation": "Much qiyosiy easier shaklidan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Could",
+       "you",
+       "speak",
+       "a",
+       "little",
+       "more",
+       "slowly"
+      ],
+      "distractors": [
+       "very"
+      ]
+     },
+     "acceptedAnswers": [
+      "Could you speak a little more slowly?"
+     ],
+     "explanation": "A little ravishning qiyosiy shaklidan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "weather",
+       "is",
+       "getting",
+       "warmer",
+       "and",
+       "warmer"
+      ],
+      "distractors": [
+       "more"
+      ]
+     },
+     "acceptedAnswers": [
+      "The weather is getting warmer and warmer."
+     ],
+     "explanation": "Takrorlangan qiyosiy shakl o‘zgarish tobora davom etayotganini ko‘rsatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "longer",
+       "we",
+       "wait,",
+       "the",
+       "more",
+       "impatient",
+       "everyone",
+       "gets"
+      ],
+      "distractors": [
+       "very"
+      ]
+     },
+     "acceptedAnswers": [
+      "The longer we wait, the more impatient everyone gets."
+     ],
+     "explanation": "The … the … qolipida ikkala qismda ham the ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Do",
+       "you",
+       "feel",
+       "any",
+       "safer",
+       "in",
+       "this",
+       "neighborhood"
+      ],
+      "distractors": [
+       "some"
+      ]
+     },
+     "acceptedAnswers": [
+      "Do you feel any safer in this neighborhood?"
+     ],
+     "explanation": "Savolda any qiyosiy safer shaklidan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Her",
+       "second",
+       "attempt",
+       "was",
+       "a",
+       "lot",
+       "more",
+       "successful"
+      ],
+      "distractors": [
+       "very"
+      ]
+     },
+     "acceptedAnswers": [
+      "Her second attempt was a lot more successful."
+     ],
+     "explanation": "A lot more qiyosiy sifatdagi farq katta ekanini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Your new laptop is very lighter than mine.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "much"
+     ],
+     "explanation": "Qiyosiy shakl oldidan farqni kuchaytiruvchi much ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Is the Wi-Fi some better now?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Qiyosiy shakl qatnashgan savolda any ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He answered far most politely today.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "more"
+     ],
+     "explanation": "Far dan keyin more politely kabi qiyosiy shakl keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She drives a bit more careful now.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "carefully"
+     ],
+     "explanation": "Harakatni izohlash uchun sifat emas, ravish kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Does this café feel any quietly today?",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "quieter"
+     ],
+     "explanation": "Feel dan keyin holatni bildiruvchi sifatning qiyosiy shakli kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni vazifasiga ko‘ra guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Farqni kuchaytirish"
+       },
+       {
+        "id": "c2",
+        "label": "Farqni kichraytirish"
+       },
+       {
+        "id": "c3",
+        "label": "O‘zgarish va bog‘liqlik"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "much faster",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "far more useful",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "a little quieter",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "slightly more carefully",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "warmer and warmer",
+        "category": "c3"
+       },
+       {
+        "id": "i6",
+        "text": "more and more confidently",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "The sooner, the better.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "The more we read, the more we learn.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yangi dastur ancha tezroq ishlaydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The new app works much faster.",
+      "The new application works much faster."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bugun o‘zingizni biroz yaxshiroq his qilyapsizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Do you feel a little better today?",
+      "Are you feeling a little better today?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu yerda kutish tobora qiyinlashyapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Waiting here is getting harder and harder.",
+      "It is getting harder and harder to wait here."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qancha erta kelsak, shuncha yaxshi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The earlier we arrive, the better.",
+      "The earlier we get here, the better."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu yangi usul yanada foydaliroqmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Is this new method any more useful?",
+      "Is this new approach any more useful?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

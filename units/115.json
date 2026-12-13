@@ -1,0 +1,658 @@
+{
+ "unit": 115,
+ "section": "Conjunctions and prepositions",
+ "sectionUz": "Bog‘lovchilar va predloglar",
+ "title": "Unless; as long as; provided",
+ "level": "B2",
+ "summary": "Unless, as long as va provided yordamida shartlarni to‘g‘ri ifodalashni o‘rganasiz.",
+ "explanation": "<p>Bu bog‘lovchilar shart va natijani bog‘laydi. <strong>Unless</strong> “agar … bo‘lmasa” degani; <strong>as long as</strong> va <strong>provided (that)</strong> esa “faqat … sharti bilan” ma’nosini beradi.</p>\n<h3>Unless: agar … bo‘lmasa</h3>\n<p><strong>Unless</strong> odatda <strong>if … not</strong> bilan bir xil ma’noni beradi. Undan keyingi shartni ingliz tilida yana inkor qilish kerak emas: <strong>unless</strong>ning o‘zi “bo‘lmasa” ma’nosini bildiradi.</p>\n<ul><li>Unless you leave now, you’ll miss the bus.<br><em>Hozir yo‘lga chiqmasang, avtobusga kech qolasan.</em></li><li>I won’t sign the form unless I understand it.<br><em>Formani tushunmasam, unga imzo chekmayman.</em></li></ul>\n<h3>As long as: sharti bilan</h3>\n<p><strong>As long as</strong> biror ish faqat ma’lum shart bajarilgandagina mumkin yoki amalga oshishini bildiradi. Bu darsda u vaqt davomiyligini emas, shartni ifodalaydi.</p>\n<ul><li>You can borrow my headphones as long as you bring them back tonight.<br><em>Bugun kechqurun qaytarib bersang, quloqchinlarimni olishing mumkin.</em></li><li>As long as the shop is open, we can get some bread.<br><em>Do‘kon ochiq bo‘lsa, non olib kela olamiz.</em></li></ul>\n<h3>Provided (that): rasmiyroq shart</h3>\n<p><strong>Provided</strong> va <strong>provided that</strong> “sharti bilan” degani; bu shakl <strong>as long as</strong>ga qaraganda rasmiyroq eshitiladi. Shart qismi gap boshida ham, oxirida ham kelishi mumkin.</p>\n<ul><li>Provided that you keep the receipt, you can exchange the jacket.<br><em>Chekni saqlab qo‘ysang, kurtkani almashtira olasan.</em></li><li>We’ll have the picnic outside, provided it doesn’t rain.<br><em>Yomg‘ir yog‘masa, sayrni ochiq havoda o‘tkazamiz.</em></li></ul>\n<h3>Shart qismidagi fe’l zamoni</h3>\n<p>Kelajak haqida gapirganda ham, <strong>unless</strong>, <strong>as long as</strong> yoki <strong>provided</strong>dan keyin shart qismida odatda <strong>Present Simple</strong> ishlatiladi. Natija qismida esa vaziyatga qarab <strong>will</strong>, <strong>can</strong> yoki buyruq shakli kelishi mumkin.</p>\n<ul><li>Unless Diyor calls soon, we’ll start without him.<br><em>Diyor tez orada qo‘ng‘iroq qilmasa, usiz boshlaymiz.</em></li><li>You may use the kitchen as long as you clean it afterwards.<br><em>Keyin tozalab qo‘ysang, oshxonadan foydalanishing mumkin.</em></li></ul>\n<h3>Shart bog‘lovchilarining tuzilishi</h3>\n<table><thead><tr><th>Ma’no</th><th>Shart qismi</th><th>Namuna</th></tr></thead><tbody><tr><td>Agar … bo‘lmasa</td><td>Unless + Present Simple</td><td>Unless she calls, …</td></tr><tr><td>… sharti bilan</td><td>As long as + Present Simple</td><td>As long as you agree, …</td></tr><tr><td>… sharti bilan (rasmiyroq)</td><td>Provided (that) + Present Simple</td><td>Provided that it’s safe, …</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li><strong>Unless</strong>ni eslab qolish uchun uni ko‘pincha <strong>if … not</strong> bilan almashtirib ko‘ring.</li><li><strong>Unless</strong>dan keyin odatda yana <strong>don’t</strong> yoki <strong>doesn’t</strong> qo‘shmang.</li><li>Kelajak haqida bo‘lsa ham, shart qismida odatda <strong>will</strong> emas, Present Simple ishlating.</li><li><strong>Provided (that)</strong> yozma va rasmiy nutqda ayniqsa qulay.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Unless you don’t hurry, you’ll miss the train.</s><br>✓ <strong>Unless you hurry, you’ll miss the train.</strong><br><strong>Unless</strong>ning o‘zi “agar … bo‘lmasa” degani, shuning uchun shartni yana inkor qilmang.</li><li>✗ <s>Unless you will leave now, you’ll be late.</s><br>✓ <strong>Unless you leave now, you’ll be late.</strong><br>Kelajakdagi shartni bildirgan qismda <strong>will</strong> emas, Present Simple ishlatiladi.</li><li>✗ <s>As long as you will be quiet, you can stay.</s><br>✓ <strong>As long as you are quiet, you can stay.</strong><br><strong>As long as</strong>dan keyingi shart qismida Present Simple keladi.</li><li>✗ <s>Provided that you will show your pass, you may enter.</s><br>✓ <strong>Provided that you show your pass, you may enter.</strong><br><strong>Provided that</strong>dan keyin ham kelajak ma’nosida Present Simple ishlatiladi.</li><li>✗ <s>You can use the computer unless you save your work.</s><br>✓ <strong>You can use the computer as long as you save your work.</strong><br>Ishni saqlash talab qilinayotgan shart bo‘lsa, <strong>unless</strong> emas, <strong>as long as</strong> kerak.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you leave now, you’ll miss the train.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Provided"
+       },
+       {
+        "key": "B",
+        "text": "As long as"
+       },
+       {
+        "key": "C",
+        "text": "Unless"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Bu yerda “agar hozir ketmasang” degan ma’no kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You can borrow the tent ___ you bring it back on Monday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "as long as"
+       },
+       {
+        "key": "B",
+        "text": "unless that"
+       },
+       {
+        "key": "C",
+        "text": "unless"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Qaytarish — qarzga olishning sharti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ the road is clear, we’ll drive to Bukhara tonight.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Unless that"
+       },
+       {
+        "key": "B",
+        "text": "Provided that"
+       },
+       {
+        "key": "C",
+        "text": "Unless"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Yo‘l ochiq bo‘lishi safarga chiqish shartidir."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I won’t share the photo ___ you say it’s okay.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "provided"
+       },
+       {
+        "key": "B",
+        "text": "unless"
+       },
+       {
+        "key": "C",
+        "text": "as long as"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ruxsat bo‘lmasa, suratni ulashmaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You may use my desk ___ you keep it tidy.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "as long as"
+       },
+       {
+        "key": "B",
+        "text": "unless"
+       },
+       {
+        "key": "C",
+        "text": "unless that"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Stolni tartibli saqlash foydalanish shartidir."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We’ll go for a walk, ___ it doesn’t rain.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "unless"
+       },
+       {
+        "key": "B",
+        "text": "unless that"
+       },
+       {
+        "key": "C",
+        "text": "provided"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Yomg‘ir yog‘masligi sayr qilish shartidir."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Unless Kamola ___ soon, we’ll order without her.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "arrives"
+       },
+       {
+        "key": "B",
+        "text": "will arrive"
+       },
+       {
+        "key": "C",
+        "text": "arrive"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Uchinchi shaxs birlikda Present Simple fe’liga -s qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Provided that you ___ your ID, you can collect the parcel.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "show"
+       },
+       {
+        "key": "B",
+        "text": "shows"
+       },
+       {
+        "key": "C",
+        "text": "will show"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "You bilan Present Simple shakli show bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Unless she ___ (finish) by six, we’ll eat without her.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "finishes"
+     ],
+     "explanation": "She bilan Present Simple fe’liga -s qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You can use the printer as long as you ___ (need) it.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "need"
+     ],
+     "explanation": "You bilan Present Simple shakli o‘zgarmaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Provided the weather ___ (stay) dry, we’ll play outside.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "stays"
+     ],
+     "explanation": "The weather birlik bo‘lgani uchun fe’lga -s qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I won’t lend him the car unless he ___ (ask) first.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "asks"
+     ],
+     "explanation": "He bilan Present Simple shakli asks bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "As long as you ___ (follow) the map, you won’t get lost.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "follow"
+     ],
+     "explanation": "You bilan asosiy fe’lning oddiy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Provided that Dilshod ___ (bring) the keys, we can open the room.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "brings"
+     ],
+     "explanation": "Birlikdagi uchinchi shaxs bilan fe’lga -s qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Unless they ___ (leave) soon, they’ll miss the last bus.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "leave"
+     ],
+     "explanation": "They bilan Present Simple shakli leave bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You can keep the book as long as you ___ (return) it next week.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "return"
+     ],
+     "explanation": "Shart qismidagi you bilan fe’lning oddiy shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Unless",
+       "you",
+       "hurry,",
+       "we’ll",
+       "miss",
+       "the",
+       "film"
+      ],
+      "distractors": [
+       "will"
+      ]
+     },
+     "acceptedAnswers": [
+      "Unless you hurry, we’ll miss the film."
+     ],
+     "explanation": "Unlessdan keyingi shart qismida Present Simple ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "You",
+       "can",
+       "stay",
+       "as",
+       "long",
+       "as",
+       "you’re",
+       "quiet"
+      ],
+      "distractors": [
+       "unless"
+      ]
+     },
+     "acceptedAnswers": [
+      "You can stay as long as you’re quiet."
+     ],
+     "explanation": "As long as ruxsat uchun kerakli shartni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Provided",
+       "that",
+       "it’s",
+       "sunny,",
+       "we’ll",
+       "eat",
+       "outside"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Provided that it’s sunny, we’ll eat outside."
+     ],
+     "explanation": "Provided that shart qismini natija qismidan oldin keltiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "won’t",
+       "go",
+       "unless",
+       "you",
+       "come",
+       "with",
+       "me"
+      ],
+      "distractors": [
+       "will"
+      ]
+     },
+     "acceptedAnswers": [
+      "I won’t go unless you come with me."
+     ],
+     "explanation": "Unless bilan kelgan shart qismida come ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "As",
+       "long",
+       "as",
+       "we",
+       "leave",
+       "early,",
+       "we",
+       "can",
+       "walk"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "As long as we leave early, we can walk."
+     ],
+     "explanation": "Shart qismi as long asdan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "You",
+       "can",
+       "exchange",
+       "it",
+       "provided",
+       "you",
+       "keep",
+       "the",
+       "receipt"
+      ],
+      "distractors": [
+       "unless"
+      ]
+     },
+     "acceptedAnswers": [
+      "You can exchange it provided you keep the receipt."
+     ],
+     "explanation": "Provideddan keyin shartni bildiruvchi gap keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Unless you don’t hurry, you’ll miss the train.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "If"
+     ],
+     "explanation": "If bilan inkor shakli kerak; unlessdan keyin esa bu inkor ortiqcha."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Unless you submit the form today, your place is confirmed.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Provided"
+     ],
+     "explanation": "Formani topshirish joyni saqlab qolish sharti, shuning uchun provided ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "You may use the studio unless you leave it clean.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "as long as"
+     ],
+     "explanation": "Studioni toza qoldirish foydalanish sharti sifatida berilgan."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Unless we have enough time, we’ll stop for coffee.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "As long as"
+     ],
+     "explanation": "Qahva ichish uchun yetarli vaqt bo‘lishi shart qilib qo‘yilgan."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni bog‘lovchining ma’nosiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Agar … bo‘lmasa (unless)"
+       },
+       {
+        "id": "c2",
+        "label": "Sharti bilan (as long as / provided)"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "Unless you call, I’ll leave at seven.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "You can stay as long as you help us.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Unless the shop is open, we can’t buy milk.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Provided you bring your ticket, you can come in.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "We won’t start unless everyone is ready.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "You may use my bike as long as you lock it.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "Unless it snows, the roads will stay clear.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "Provided that you pay today, we’ll deliver it tomorrow.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "I won’t tell anyone unless you give me permission.",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "As long as the children are safe, we can relax.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Shoshilmasang, avtobus ketib qoladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Unless you hurry, the bus will leave.",
+      "Unless you hurry, you’ll miss the bus."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Chekni saqlasang, kurtkani almashtira olasan.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "You can exchange the jacket as long as you keep the receipt.",
+      "You can exchange the jacket provided you keep the receipt.",
+      "You can exchange the jacket provided that you keep the receipt."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ruxsat bermasang, suratni ulashmayman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I won’t share the photo unless you give me permission.",
+      "I won’t share the photo unless you say it’s okay."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Erta chiqsak, vokzalga piyoda bora olamiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "As long as we leave early, we can walk to the station.",
+      "Provided we leave early, we can walk to the station."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Havo yaxshi bo‘lsa, bog‘da ovqatlanamiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We’ll eat in the garden as long as the weather is nice.",
+      "We’ll eat in the garden provided the weather is nice.",
+      "We’ll eat in the garden provided that the weather is nice."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

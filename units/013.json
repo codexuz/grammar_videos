@@ -1,0 +1,664 @@
+{
+ "unit": 13,
+ "section": "Present perfect and past",
+ "sectionUz": "Present perfect va o‘tgan zamon",
+ "title": "Present perfect and past 1 (I have done and I did)",
+ "level": "B1",
+ "summary": "Hozirgi natijaga aloqador o‘tgan ishni o‘tgan zamondagi aniq vaqtdan farqlaysiz.",
+ "explanation": "<p>Present perfect va Past simple ikkalasi ham o‘tmishdagi ish haqida gapiradi, ammo vaqtga munosabati har xil. Ishning hozirgi natijasi muhim bo‘lsa yoki qachon bo‘lgani aytilmasa, odatda Present perfect ishlatiladi; aniq tugagan vaqt aytilsa, Past simple kerak bo‘ladi.</p> <h3>Hozirgi natija muhim bo‘lsa</h3> <p>O‘tmishdagi ishning natijasi hozir sezilsa, <strong>have/has + past participle</strong> ishlating.</p>\n<ul><li>I’ve broken my glasses.<br><em>Ko‘zoynagimni sindirib qo‘ydim.</em></li><li>She has lost her key.<br><em>U kalitini yo‘qotib qo‘ydi.</em></li></ul>\n<h3>Qachon bo‘lgani aytilmasa</h3>\n<p>Ishning o‘zi muhim bo‘lib, aynan qachon sodir bo‘lgani aytilmasa, Present perfect ishlatilishi mumkin.</p>\n<ul><li>We’ve visited Samarkand.<br><em>Samarqandga borib kelganmiz.</em></li><li>Have you read this book?<br><em>Bu kitobni o‘qiganmisiz?</em></li></ul>\n<h3>O‘tgan vaqt aniq bo‘lsa</h3>\n<p>Ish tugagan aniq vaqt ko‘rsatilsa, <strong>Past simple</strong> ishlating.</p>\n<ul><li>I broke my glasses yesterday.<br><em>Kecha ko‘zoynagimni sindirdim.</em></li><li>She lost her key at work.<br><em>U kalitini ishxonada yo‘qotdi.</em></li></ul>\n<h3>Bir vaziyatda ikkala zamon</h3>\n<p>Hozirgi holatni Present perfect bilan, aniq vaqtda bo‘lgan ishni esa Past simple bilan aytish mumkin. — Azizni ko‘rdingizmi? U o‘n daqiqa oldin ketdi. Birinchi savolda hozirgi vaziyat muhim; javobda ketgan vaqt aniq.</p>\n<ul><li>Have you seen Aziz?<br><em>Azizni ko‘rdingizmi?</em></li><li>He left ten minutes ago.<br><em>U o‘n daqiqa oldin ketdi.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Turi</th><th>Present perfect</th><th>Past simple</th></tr></thead><tbody><tr><td>Darak</td><td>I have finished.</td><td>I finished yesterday.</td></tr><tr><td>Inkor</td><td>I haven’t finished.</td><td>I didn’t finish yesterday.</td></tr><tr><td>So‘roq</td><td>Have you finished?</td><td>Did you finish yesterday?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Aniq tugagan vaqt bo‘lsa, odatda Past simple tanlang.</li><li>Present perfect: have/has + past participle; Past simple: fe’lning o‘tgan zamon shakli.</li><li>Past simple savol va inkorida did ishlatiladi, undan keyin fe’lning asosiy shakli keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I have seen him yesterday.</s><br>✓ <strong>I saw him yesterday.</strong><br>Yesterday kabi aniq tugagan vaqt bilan Past simple ishlatiladi.</li><li>✗ <s>She has went home.</s><br>✓ <strong>She has gone home.</strong><br>Present perfectdan keyin past participle shakli kerak.</li><li>✗ <s>Did you saw the message?</s><br>✓ <strong>Did you see the message?</strong><br>Did dan keyin fe’lning asosiy shakli keladi.</li><li>✗ <s>He didn’t found his wallet.</s><br>✓ <strong>He didn’t find his wallet.</strong><br>Inkor gapda o‘tgan zamon ma’nosini did beradi, fe’l asosiy shaklda qoladi.</li><li>✗ <s>Have you ever went to Bukhara?</s><br>✓ <strong>Have you ever been to Bukhara?</strong><br>Present perfectda went emas, been shakli ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ my lunch, so I’m not hungry now.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have eaten"
+       },
+       {
+        "key": "B",
+        "text": "did eat"
+       },
+       {
+        "key": "C",
+        "text": "ate"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hozirgi natija muhim: qornim to‘q."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Malika ___ her passport at home this morning.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "leaves"
+       },
+       {
+        "key": "B",
+        "text": "has left"
+       },
+       {
+        "key": "C",
+        "text": "left"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "This morning bu gapda aniq o‘tgan vaqt sifatida berilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you ever ___ this film?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Has / see"
+       },
+       {
+        "key": "B",
+        "text": "Did / saw"
+       },
+       {
+        "key": "C",
+        "text": "Have / seen"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Qachonligi aytilmagan tajriba Present perfect bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ our new neighbours last night.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "meet"
+       },
+       {
+        "key": "B",
+        "text": "met"
+       },
+       {
+        "key": "C",
+        "text": "have met"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Last night aniq tugagan vaqtni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The bus ___, so we need another way home.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has stopped"
+       },
+       {
+        "key": "B",
+        "text": "did stop"
+       },
+       {
+        "key": "C",
+        "text": "stopped yesterday"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Avtobus to‘xtagani hozirgi vaziyatga ta’sir qilyapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "When ___ you ___ this jacket?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "did / bought"
+       },
+       {
+        "key": "B",
+        "text": "have / bought"
+       },
+       {
+        "key": "C",
+        "text": "did / buy"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "When aniq vaqtni so‘raydi va undan keyin Past simple keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Aziz ___ his homework, so he can relax now.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "did finish"
+       },
+       {
+        "key": "B",
+        "text": "finished last night"
+       },
+       {
+        "key": "C",
+        "text": "has finished"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ish tugagani hozirgi natija bilan bog‘langan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My parents ___ Tashkent in 2022.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has moved to"
+       },
+       {
+        "key": "B",
+        "text": "moved to"
+       },
+       {
+        "key": "C",
+        "text": "have moved to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "In 2022 aniq o‘tgan vaqtni ko‘rsatadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (drop) my phone, and now the screen is cracked.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have dropped",
+      "’ve dropped"
+     ],
+     "explanation": "Telefonning hozirgi holati o‘tgan ish natijasidir."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Madina ___ (visit) Khiva in 2021.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "visited"
+     ],
+     "explanation": "In 2021 aniq o‘tgan vaqtni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ you ever ___ (try) Korean food?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Have / tried"
+     ],
+     "explanation": "Aniq vaqt ko‘rsatilmagan tajriba Present perfectda aytiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our teacher ___ (send) the schedule yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "sent"
+     ],
+     "explanation": "Yesterday bilan Past simple ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The shop ___ (close), so we can’t buy bread there now.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has closed",
+      "’s closed"
+     ],
+     "explanation": "Do‘kon yopiq ekani hozirgi natijani ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Where ___ you ___ (find) this old photo?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "did / find"
+     ],
+     "explanation": "Where o‘tgan ishning aniq joyini so‘raydi; did dan keyin asosiy fe’l keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (not / finish) my book, so I can’t lend it to you yet.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "haven’t finished",
+      "have not finished"
+     ],
+     "explanation": "Kitob tugamagani hozirgi vaziyatga ta’sir qilyapti."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Akmal ___ (buy) a warm coat last week.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "bought"
+     ],
+     "explanation": "Last week tugagan vaqt bo‘lgani uchun Past simple ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "have",
+       "lost",
+       "my",
+       "house",
+       "key"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I have lost my house key."
+     ],
+     "explanation": "Hozirgi natijani aytishda have + past participle ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "visited",
+       "the",
+       "new",
+       "museum",
+       "last",
+       "Sunday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We visited the new museum last Sunday."
+     ],
+     "explanation": "Last Sunday aniq tugagan vaqt bo‘lgani uchun Past simple kerak."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Has",
+       "Dilnoza",
+       "finished",
+       "her",
+       "tea",
+       "yet"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Has Dilnoza finished her tea yet?"
+     ],
+     "explanation": "So‘roqda has egadan oldin keladi, so‘ng past participle ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "didn’t",
+       "call",
+       "me",
+       "after",
+       "the",
+       "meeting"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They didn’t call me after the meeting."
+     ],
+     "explanation": "Past simple inkorida didn’t dan keyin asosiy fe’l keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Have",
+       "you",
+       "seen",
+       "my",
+       "blue",
+       "notebook"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Have you seen my blue notebook?"
+     ],
+     "explanation": "Qachon ko‘rilgani muhim bo‘lmagani uchun Present perfect tanlanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Jasur",
+       "bought",
+       "a",
+       "bicycle",
+       "in",
+       "April"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Jasur bought a bicycle in April."
+     ],
+     "explanation": "In April aniq vaqtni bildiradi, shuning uchun bought ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I have finished the report last night.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "finished"
+     ],
+     "explanation": "Last night bilan Past simple kerak, shuning uchun have olib tashlanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She has ate all the strawberries.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "eaten"
+     ],
+     "explanation": "Has dan keyin past participle eaten ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Did Kamol called you yesterday?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "call"
+     ],
+     "explanation": "Did dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We have saw that play before.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "seen"
+     ],
+     "explanation": "Have dan keyin see fe’lining past participle shakli seen kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My sister didn’t took the bus this morning.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "take"
+     ],
+     "explanation": "Didn’t dan keyin fe’l asosiy shaklda bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Have you ever ate Uzbek plov?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "eaten"
+     ],
+     "explanation": "Present perfectda ate emas, eaten ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ishlatilgan zamoniga ko‘ra guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Present perfect"
+       },
+       {
+        "id": "c2",
+        "label": "Past simple"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I’ve forgotten her address.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "He called me an hour ago.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Have you seen this painting?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "We ate at that café on Friday.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "They have opened the windows.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "I met Lola in 2020.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "The dog has escaped from the garden.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "Did you watch the match last night?",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "Have they found the missing bag?",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "My uncle moved to Andijan in May.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men kalitimni yo‘qotib qo‘ydim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I have lost my key.",
+      "I’ve lost my key."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular kecha yangi uy sotib olishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They bought a new house yesterday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu qo‘shiqni eshitganmisiz?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Have you heard this song?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Dilshod o‘tgan hafta shifokorga qo‘ng‘iroq qildi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Dilshod called the doctor last week."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Poyezd jo‘nab ketdi, endi kech qoldik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The train has left, so we are late now.",
+      "The train has left, so we're late now."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

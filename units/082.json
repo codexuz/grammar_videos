@@ -1,0 +1,657 @@
+{
+ "unit": 82,
+ "section": "Pronouns and determiners",
+ "sectionUz": "Olmoshlar va aniqlovchilar",
+ "title": "Myself/yourself/themselves etc.",
+ "level": "B1",
+ "summary": "Reflexive pronounlarni to‘g‘ri tanlab, harakatni kim bajarganini va kimga qaratilganini ifodalay olasiz.",
+ "explanation": "<p>Myself, yourself va themselves kabi so‘zlar reflexive pronouns deyiladi. Ular harakatni bajargan odam yoki narsaning o‘ziga qaratilganini bildiradi yoki ishni aynan o‘sha shaxs bajarganini ta’kidlaydi.</p>\n<h3>Reflexive pronoun shakllari</h3>\n<p>Reflexive pronoun shaxsga qarab o‘zgaradi: I bilan myself, he bilan himself, she bilan herself ishlatiladi. It uchun itself, we uchun ourselves, you ko‘plik bo‘lsa yourselves, they uchun themselves qo‘llanadi. You birlik va ko‘plikda bir xil bo‘lmaydi: birlikda yourself, ko‘plikda yourselves.</p>\n<ul><li>I made myself a quick breakfast.<br><em>Men o‘zimga tezda nonushta tayyorladim.</em></li><li>The players introduced themselves to the coach.<br><em>O‘yinchilar murabbiyga o‘zlarini tanishtirishdi.</em></li></ul>\n<h3>Harakat o‘sha shaxsning o‘ziga qaratilganda</h3>\n<p>Gap egasi va harakat ta’sir qilayotgan odam yoki narsa bir xil bo‘lsa, reflexive pronoun ishlatiladi. U odatda fe’ldan keyin keladi; predlogdan keyin ham shu shaxsga qaytishi mumkin. Agar harakat boshqa odamga qaratilgan bo‘lsa, reflexive pronoun emas, oddiy object pronoun kerak bo‘ladi.</p>\n<ul><li>Malika cut herself while cooking.<br><em>Malika ovqat qilayotib, o‘zini kesib oldi.</em></li><li>The dog shook itself after the bath.<br><em>Cho‘milgandan keyin it o‘zini silkitdi.</em></li></ul>\n<h3>Ishni aynan o‘zi bajarganini ta’kidlash</h3>\n<p>Reflexive pronoun ba’zan gap egasining o‘zini ta’kidlaydi, lekin bu holatda u harakatning o‘ziga qaytishini bildirmaydi. Uni ega yonida yoki gap oxirida qo‘yish mumkin. Bu so‘zni olib tashlasak ham, gapning asosiy mazmuni saqlanadi, ammo ta’kid yo‘qoladi.</p>\n<ul><li>The students themselves checked every answer.<br><em>Har bir javobni talabalarning o‘zlari tekshirishdi.</em></li><li>I spoke to the director myself.<br><em>Direktor bilan o‘zim gaplashdim.</em></li></ul>\n<h3>Reflexive pronoun kerak bo‘ladigan va bo‘lmaydigan holatlar</h3>\n<p>Enjoy fe’li bu ma’noda odatda reflexive pronoun bilan ishlatiladi. Help yourself iborasi esa biror narsani bemalol olishga taklif qilganda qo‘llanadi. Har bir o‘zbekcha “o‘z” ma’nosini inglizchada reflexive pronoun bilan berib bo‘lmaydi: inglizcha fe’l odatiy object pronoun talab qilsa, o‘sha shaklni tanlang.</p>\n<ul><li>We enjoyed ourselves at the festival.<br><em>Festivalda juda yaxshi vaqt o‘tkazdik.</em></li><li>Please, help yourself to some fruit.<br><em>Marhamat, mevalardan oling.</em></li></ul>\n<h3>Ega va unga mos reflexive pronoun</h3>\n<table><thead><tr><th>Ega</th><th>Reflexive pronoun</th></tr></thead><tbody><tr><td>I</td><td>myself</td></tr><tr><td>you (birlik)</td><td>yourself</td></tr><tr><td>he</td><td>himself</td></tr><tr><td>she</td><td>herself</td></tr><tr><td>it</td><td>itself</td></tr><tr><td>we</td><td>ourselves</td></tr><tr><td>you (ko‘plik)</td><td>yourselves</td></tr><tr><td>they</td><td>themselves</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Ega kimligini aniqlang, so‘ng unga mos reflexive pronounni tanlang.</li><li>Ega va object bir odam yoki narsa bo‘lsa, reflexive pronoun ishlating.</li><li>Ta’kid uchun reflexive pronounni ega yoniga yoki gap oxiriga qo‘yish mumkin.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I saw me in the mirror this morning.</s><br>✓ <strong>I saw myself in the mirror this morning.</strong><br>Ko‘zguda ko‘rgan odam gap egasining o‘zi, shuning uchun myself kerak.</li><li>✗ <s>She introduced himself to her new team.</s><br>✓ <strong>She introduced herself to her new team.</strong><br>Ega she bo‘lgani uchun unga mos shakl herself bo‘ladi.</li><li>✗ <s>The twins enjoyed themself at the concert.</s><br>✓ <strong>The twins enjoyed themselves at the concert.</strong><br>Ko‘plikdagi ega they ma’nosiga themselves mos keladi.</li><li>✗ <s>The machine cleaned himself after the repair.</s><br>✓ <strong>The machine cleaned itself after the repair.</strong><br>Jonsiz narsa uchun odatda itself ishlatiladi.</li><li>✗ <s>Aziza, you should be proud of you.</s><br>✓ <strong>Aziza, you should be proud of yourself.</strong><br>Azizaga birlikda murojaat qilingani uchun yourself kerak.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Dilnoza cut ___ while chopping onions.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "herselves"
+       },
+       {
+        "key": "B",
+        "text": "herself"
+       },
+       {
+        "key": "C",
+        "text": "her"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Kesilgan odam Dilnozaning o‘zi, shuning uchun herself ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We introduced ___ to the new coach.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "ourselves"
+       },
+       {
+        "key": "B",
+        "text": "ourself"
+       },
+       {
+        "key": "C",
+        "text": "us"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ega we bo‘lganda reflexive shakl ourselves bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The cat cleaned ___ after dinner.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "themselves"
+       },
+       {
+        "key": "B",
+        "text": "itself"
+       },
+       {
+        "key": "C",
+        "text": "himself"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "It bilan ishlatiladigan reflexive shakl itself."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ will call the hotel.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "myself"
+       },
+       {
+        "key": "B",
+        "text": "me"
+       },
+       {
+        "key": "C",
+        "text": "ourselves"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu yerda myself qo‘ng‘iroqni aynan men qilishimni ta’kidlaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Did you make this cake ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "yourself"
+       },
+       {
+        "key": "B",
+        "text": "yourselves"
+       },
+       {
+        "key": "C",
+        "text": "your"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Savoldagi you bir kishiga qaratilgan, shuning uchun yourself kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They blamed ___ for the delay.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "them"
+       },
+       {
+        "key": "B",
+        "text": "themselves"
+       },
+       {
+        "key": "C",
+        "text": "theirselves"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ayblanganlar gapdagi they bilan bir xil odamlar."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He looked at ___ in the mirror.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "him"
+       },
+       {
+        "key": "B",
+        "text": "himself"
+       },
+       {
+        "key": "C",
+        "text": "hisself"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ko‘zguga qaragan va unda ko‘ringan odam bir xil."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children can dress ___ before school.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "theirself"
+       },
+       {
+        "key": "B",
+        "text": "themselves"
+       },
+       {
+        "key": "C",
+        "text": "them"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ko‘plikdagi they egasiga themselves mos keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I accidentally burned ___ (I) while cooking.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "myself"
+     ],
+     "explanation": "Kuygan odam gap egasining o‘zi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The players introduced ___ (they) to the coach.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "themselves"
+     ],
+     "explanation": "Ko‘plikdagi they egasiga themselves mos keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Murod taught ___ (he) to play chess.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "himself"
+     ],
+     "explanation": "Shaxmat o‘rganishni Murodning o‘zi bajargan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our puppy hurt ___ (it) while running.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "itself"
+     ],
+     "explanation": "It olmoshining reflexive shakli itself."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You can ask the manager ___ (you).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "yourself"
+     ],
+     "explanation": "You bu gapda bitta kishiga murojaat qiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (we) painted the classroom last weekend.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "ourselves"
+     ],
+     "explanation": "Ourselves ishni aynan biz bajarganimizni ta’kidlaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My grandmother made this scarf ___ (she).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "herself"
+     ],
+     "explanation": "Herself bu ishni buvimning o‘zi bajarganini ta’kidlaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children found ___ (they) in an old photograph.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "themselves"
+     ],
+     "explanation": "Suratda ko‘ringan bolalar gapdagi children bilan bir xil."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "introduced",
+       "herself",
+       "to",
+       "our",
+       "new",
+       "neighbors"
+      ],
+      "distractors": [
+       "her"
+      ]
+     },
+     "acceptedAnswers": [
+      "She introduced herself to our new neighbors."
+     ],
+     "explanation": "Reflexive pronoun ega she bilan bir odamni anglatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "made",
+       "myself",
+       "a",
+       "cup",
+       "of",
+       "tea"
+      ],
+      "distractors": [
+       "me"
+      ]
+     },
+     "acceptedAnswers": [
+      "I made myself a cup of tea.",
+      "I made a cup of tea myself."
+     ],
+     "explanation": "Myself bu gapda o‘zimga degan ma’noda, yoki gap oxirida ta’kid uchun keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "boys",
+       "organized",
+       "the",
+       "whole",
+       "event",
+       "themselves"
+      ],
+      "distractors": [
+       "their"
+      ]
+     },
+     "acceptedAnswers": [
+      "The boys organized the whole event themselves.",
+      "The boys themselves organized the whole event."
+     ],
+     "explanation": "Themselves ishni aynan bolalarning o‘zlari bajarganini ta’kidlaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "accidentally",
+       "locked",
+       "himself",
+       "out",
+       "of",
+       "the",
+       "office"
+      ],
+      "distractors": [
+       "him"
+      ]
+     },
+     "acceptedAnswers": [
+      "He accidentally locked himself out of the office."
+     ],
+     "explanation": "Ega he va locked fe’lining ta’siri tushgan odam bir xil."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "should",
+       "remind",
+       "ourselves",
+       "to",
+       "bring",
+       "water"
+      ],
+      "distractors": [
+       "us"
+      ]
+     },
+     "acceptedAnswers": [
+      "We should remind ourselves to bring water."
+     ],
+     "explanation": "O‘zimizga eslatish ma’nosida ourselves fe’ldan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Nargiza",
+       "herself",
+       "designed",
+       "the",
+       "poster",
+       "for",
+       "school"
+      ],
+      "distractors": [
+       "herselfs"
+      ]
+     },
+     "acceptedAnswers": [
+      "Nargiza herself designed the poster for school.",
+      "Nargiza designed the poster for school herself."
+     ],
+     "explanation": "Herself ega Nargizaning o‘zini ta’kidlaydi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I saw me in the mirror this morning.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "myself"
+     ],
+     "explanation": "Ko‘zguda o‘zini ko‘rgan odam ega bilan bir xil."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She introduced himself to her new team.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "herself"
+     ],
+     "explanation": "She egasiga mos reflexive pronoun herself bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The twins enjoyed themself at the concert.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "themselves"
+     ],
+     "explanation": "The twins ko‘plikni bildiradi, shuning uchun themselves kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The machine cleaned himself after the repair.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "itself"
+     ],
+     "explanation": "Mashina uchun reflexive shakl itself ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We blamed us for the mistake.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "ourselves"
+     ],
+     "explanation": "Blame fe’lining ta’siri gap egalarining o‘ziga qaytadi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni reflexive pronounning vazifasiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Harakat o‘ziga qaytadi"
+       },
+       {
+        "id": "c2",
+        "label": "Ishni aynan o‘zi bajarganini ta’kidlaydi"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I taught myself to swim.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "The mayor herself opened the library.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "He cut himself while cooking.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "We ourselves checked every number.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "The baby looked at itself in the mirror.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "They built the shelves themselves.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "Mina introduced herself to the class.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "I myself packed the first-aid kit.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men o‘zimni oynada ko‘rdim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I saw myself in the mirror."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular o‘zlarini murabbiyga tanishtirishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They introduced themselves to the coach."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Anvar bu taomni o‘zi tayyorladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Anvar prepared this dish himself.",
+      "Anvar himself prepared this dish."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz xato uchun o‘zimizni aybladik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We blamed ourselves for the mistake."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Mushuk ovqatdan keyin o‘zini yaladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The cat licked itself after eating."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

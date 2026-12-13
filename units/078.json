@@ -1,0 +1,678 @@
+{
+ "unit": 78,
+ "section": "Articles and nouns",
+ "sectionUz": "Artikllar va otlar",
+ "title": "Names with and without the 2",
+ "level": "B2",
+ "summary": "Зал, музей, ташкилот ва бошқа номлар олдида the ишлатишни ёки тушириб қолдиришни ўрганасиз.",
+ "explanation": "<p>Айрим бинолар, ташкилотлар ва нашрлар номида the ишлатилади, бошқаларида эса ишлатилмайди. Номнинг шаклига ва қайси турдаги жой ёки ташкилот эканига эътибор беринг.</p>\n<h3>Меҳмонхона ва ресторанлар</h3>\n<p>Кўпинча меҳмонхона, ресторан ва паб номлари олдидан the келади. Лекин бренд номи расмий равишда the сиз ишлатилса, уни ўзбошимчалик билан қўшманг.</p>\n<ul><li>We stayed at the Grand Hotel.<br><em>Биз Гранд меҳмонхонасида қолдик.</em></li><li>Let’s have dinner at the Ivy.<br><em>Келинг, Айви ресторанида кечки овқат қиламиз.</em></li></ul>\n<h3>Театр, музей ва галереялар</h3>\n<p>Театр, кинотеатр, музей ва галереяларнинг кўп номлари the билан келади. Номнинг ўзи муассаса турини билдирса ҳам, бу қоида одатда сақланади.</p>\n<ul><li>The British Museum is free today.<br><em>Бугун Британия музейига кириш бепул.</em></li><li>We saw a play at the Old Vic.<br><em>Биз Олд Вик театрида спектакль кўрдик.</em></li></ul>\n<h3>Ташкилотлар ва газеталар</h3>\n<p>Кўплаб ташкилотлар ва газеталар номлари олдидан the ишлатилади. Бу номлар махсус ном бўлса ҳам, the унинг таркибий қисми сифатида келиши мумкин.</p>\n<ul><li>The United Nations held a meeting.<br><em>Бирлашган Миллатлар Ташкилоти йиғилиш ўтказди.</em></li><li>I read the Guardian on my phone.<br><em>Мен телефонда «Гардиан» газетасини ўқидим.</em></li></ul>\n<h3>Аэропорт, вокзал ва университет номлари</h3>\n<p>Аэропорт ва вокзал номлари олдидан, шунингдек, Oxford University каби номларда одатда the бўлмайди. Аммо ном University of ... ёки ... of England шаклида тузилса, кўпинча the ишлатилади: the University of Oxford.</p>\n<ul><li>Our flight leaves from Heathrow Airport.<br><em>Самолётимиз Хитроу аэропортидан учади.</em></li><li>She studies at Oxford University.<br><em>У Оксфорд университетида ўқийди.</em></li></ul>\n<h3>Esda tuting</h3>\n<ul><li>the Grand Hotel каби номларда the номнинг бир қисмидай эсда қолсин.</li><li>Oxford University ва the University of Oxford шаклларини фарқланг.</li><li>— белгиси олдидан артикль керак эмаслигини билдиради.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>We visited British Museum yesterday.</s><br>✓ <strong>We visited the British Museum yesterday.</strong><br>Музей номи олдидан одатда the ишлатилади.</li><li>✗ <s>Their flight leaves from the Heathrow Airport.</s><br>✓ <strong>Their flight leaves from Heathrow Airport.</strong><br>Аэропорт номлари олдидан одатда the қўйилмайди.</li><li>✗ <s>He works for United Nations.</s><br>✓ <strong>He works for the United Nations.</strong><br>United Nations ташкилотининг номи the билан ишлатилади.</li><li>✗ <s>She studies at the Oxford University.</s><br>✓ <strong>She studies at Oxford University.</strong><br>Oxford University номида университет номи олдин келгани учун the қўйилмайди.</li><li>✗ <s>We ate at Ivy last night.</s><br>✓ <strong>We ate at the Ivy last night.</strong><br>Бу ресторан номи одатда the Ivy шаклида ишлатилади.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We checked in at ___ Grand Hotel.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the"
+       },
+       {
+        "key": "B",
+        "text": "—"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Меҳмонхона номи олдидан the ишлатилади."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Their plane landed at ___ Heathrow Airport.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "—"
+       },
+       {
+        "key": "B",
+        "text": "the"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Аэропорт номининг олдидан артикль керак эмас."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ National Gallery is closed on Mondays.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "—"
+       },
+       {
+        "key": "B",
+        "text": "The"
+       },
+       {
+        "key": "C",
+        "text": "A"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Галерея номи олдидан the келади."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He reads ___ Times every morning.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the"
+       },
+       {
+        "key": "B",
+        "text": "—"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Газета номи олдидан the ишлатилади."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She studies at ___ Cambridge University.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "—"
+       },
+       {
+        "key": "B",
+        "text": "a"
+       },
+       {
+        "key": "C",
+        "text": "the"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Cambridge University шаклидаги ном олдидан the қўйилмайди."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The decision was made by ___ European Union.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "—"
+       },
+       {
+        "key": "B",
+        "text": "the"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "European Union ташкилоти the билан ишлатилади."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We saw a show at ___ Old Vic.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "—"
+       },
+       {
+        "key": "B",
+        "text": "the"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Театр номи олдидан the келади."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The train stops at ___ King's Cross Station.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the"
+       },
+       {
+        "key": "B",
+        "text": "—"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Вокзал номлари одатда артиклсиз ишлатилади."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We stayed at ___ (Grand Hotel) for two nights.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Меҳмонхона номлари кўпинча the билан ишлатилади."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our flight leaves from ___ (Heathrow Airport) at noon.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "—"
+     ],
+     "explanation": "Аэропорт номи олдидан артикль қўйилмайди."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (National Gallery) has a new exhibition.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The"
+     ],
+     "explanation": "Галерея номи олдидан the келади."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He studies engineering at ___ (Cambridge University).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "—"
+     ],
+     "explanation": "Cambridge University номи артиклсиз ишлатилади."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I read ___ (Guardian) on my way to work.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Газета номи олдидан the қўйилади."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (United Nations) released a statement today.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The"
+     ],
+     "explanation": "United Nations номи the билан ишлатилади."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The train arrives at ___ (King's Cross Station) soon.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "—"
+     ],
+     "explanation": "Вокзал номлари олдидан одатда артикль бўлмайди."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They had lunch at ___ (Ivy) after the meeting.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Ivy ресторани номи the билан ишлатилади."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "booked",
+       "a",
+       "room",
+       "at",
+       "the",
+       "Grand",
+       "Hotel"
+      ],
+      "distractors": [
+       "a"
+      ]
+     },
+     "acceptedAnswers": [
+      "We booked a room at the Grand Hotel."
+     ],
+     "explanation": "Меҳмонхона номи олдидан the қўйилади."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "British",
+       "Museum",
+       "opens",
+       "at",
+       "ten",
+       "every",
+       "day"
+      ],
+      "distractors": [
+       "a"
+      ]
+     },
+     "acceptedAnswers": [
+      "The British Museum opens at ten every day."
+     ],
+     "explanation": "Музей номи the билан ишлатилади."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Their",
+       "flight",
+       "leaves",
+       "from",
+       "Heathrow",
+       "Airport",
+       "tomorrow"
+      ],
+      "distractors": [
+       "the"
+      ]
+     },
+     "acceptedAnswers": [
+      "Their flight leaves from Heathrow Airport tomorrow."
+     ],
+     "explanation": "Аэропорт номи олдидан артикль ишлатилмайди."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "reads",
+       "the",
+       "Guardian",
+       "on",
+       "the",
+       "train"
+      ],
+      "distractors": [
+       "a"
+      ]
+     },
+     "acceptedAnswers": [
+      "She reads the Guardian on the train."
+     ],
+     "explanation": "Газета номи олдидан the келади."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Oxford",
+       "University",
+       "offers",
+       "several",
+       "language",
+       "courses"
+      ],
+      "distractors": [
+       "the"
+      ]
+     },
+     "acceptedAnswers": [
+      "Oxford University offers several language courses."
+     ],
+     "explanation": "Oxford University номида артикль ишлатилмайди."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "United",
+       "Nations",
+       "supports",
+       "many",
+       "health",
+       "projects"
+      ],
+      "distractors": [
+       "a"
+      ]
+     },
+     "acceptedAnswers": [
+      "The United Nations supports many health projects."
+     ],
+     "explanation": "Ташкилот номи олдидан the ишлатилади."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We visited a British Museum last week.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Бу музей номи олдидан the қўйилади."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The Heathrow Airport is very busy today.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "—"
+     ],
+     "explanation": "Аэропорт номлари одатда артиклсиз келади."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The report was published by Guardian.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the Guardian"
+     ],
+     "explanation": "Газета номи олдидан the керак."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She studies at the Cambridge University.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "—"
+     ],
+     "explanation": "Cambridge University шаклидаги ном артиклсиз ишлатилади."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The decision came from European Union.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the European"
+     ],
+     "explanation": "Ташкилот номи the European Union шаклида келади."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We watched a show at Old Vic.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the Old"
+     ],
+     "explanation": "Театр номи олдидан the ишлатилади."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Номларни тўғри гуруҳга ажратинг.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "the ишлатилади"
+       },
+       {
+        "id": "c2",
+        "label": "артикль ишлатилмайди"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "the British Museum",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Heathrow Airport",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "the United Nations",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Oxford University",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "the Grand Hotel",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "King's Cross Station",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "the Guardian",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "Cambridge University",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "the Old Vic",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "the University of Leeds",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Биз Британия музейига эрта бордик.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We went to the British Museum early."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Самолёт Хитроу аэропортига қўнди.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The plane landed at Heathrow Airport."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "У «Гардиан» газетасини ҳар куни ўқийди.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She reads the Guardian every day.",
+      "He reads the Guardian every day."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "У Кембриж университетида таҳсил олади.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She studies at Cambridge University.",
+      "He studies at Cambridge University."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Бирлашган Миллатлар Ташкилоти баёнот берди.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The United Nations issued a statement."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

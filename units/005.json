@@ -1,0 +1,714 @@
+{
+ "unit": 5,
+ "section": "Present and past",
+ "sectionUz": "Hozirgi va o‘tgan zamon",
+ "title": "Past simple (I did)",
+ "level": "B1",
+ "summary": "O‘tmishda tugagan ishlar haqida Past simple bilan gap tuzishni o‘rganasiz.",
+ "explanation": "<p>Past simple o‘tmishda sodir bo‘lib, tugagan ish yoki holatni ifodalaydi. Bu zamon o‘tgan vaqt haqida hikoya qilish va savol berishda kerak bo‘ladi.</p> <h3>Qachon ishlatiladi?</h3> <p>Past simple o‘tmishda boshlangan va tugagan ish-harakat yoki holat uchun ishlatiladi; ko‘pincha vaqt ham aniq bo‘ladi. O‘tmishdagi voqealarni ketma-ket aytishda ham shu zamondan foydalanamiz.</p>\n<ul><li>We visited Samarkand last spring.<br><em>O‘tgan bahorda Samarqandga bordik.</em></li><li>Madina opened the window and sat down.<br><em>Madina derazani ochib, o‘tirdi.</em></li></ul>\n<h3>Darak gap</h3>\n<p>Darak gapda regular fe’lga odatda <strong>-ed</strong> qo‘shiladi; ba’zi fe’llarning shakli esa o‘zgaradi va ularni yodlash kerak. <strong>Be</strong> fe’lining o‘tgan zamon shakllari <strong>was</strong> va <strong>were</strong>.</p>\n<ul><li>Aziz cleaned his bike yesterday.<br><em>Aziz kecha velosipedini tozaladi.</em></li><li>They were at home on Sunday.<br><em>Ular yakshanba kuni uyda edi.</em></li></ul>\n<h3>Inkor va savol</h3>\n<p>Oddiy fe’llar bilan inkor gapda <strong>didn’t</strong> dan keyin fe’lning asosiy shakli keladi. Savolda <strong>Did</strong> egadan oldin ishlatiladi, fe’l esa asosiy shaklda qoladi.</p>\n<ul><li>We didn’t watch the match.<br><em>Biz o‘yinni tomosha qilmadik.</em></li><li>Did you call your sister?<br><em>Singlingizga qo‘ng‘iroq qildingizmi?</em></li></ul>\n<h3>Was va were bilan</h3>\n<p><strong>Be</strong> fe’li bilan inkor va savol tuzishda <strong>did</strong> ishlatilmaydi: <strong>was/were</strong> shakllari o‘zi o‘zgaradi. <strong>I/he/she/it</strong> bilan <strong>was</strong>, <strong>you/we/they</strong> bilan <strong>were</strong> ishlatiladi.</p>\n<ul><li>He wasn’t tired after work.<br><em>U ishdan keyin charchamagan edi.</em></li><li>Were the shops open?<br><em>Do‘konlar ochiq edimi?</em></li></ul>\n<h3>Past simple shakllari</h3>\n<table><thead><tr><th>Gap turi</th><th>Oddiy fe’l</th><th>Be fe’li</th></tr></thead><tbody><tr><td>Darak</td><td>I worked. / I went.</td><td>I was. / They were.</td></tr><tr><td>Inkor</td><td>I didn’t work. / I didn’t go.</td><td>I wasn’t. / They weren’t.</td></tr><tr><td>Savol</td><td>Did you work? / Did you go?</td><td>Was I? / Were they?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Did yoki didn’t dan keyin fe’lning asosiy shaklini ishlating.</li><li>Ko‘p uchraydigan noto‘g‘ri fe’llarni shakllari bilan yodlang: go–went, see–saw, buy–bought.</li><li>Vaqtni bildiruvchi yesterday, last week va two days ago kabi iboralar o‘tgan vaqtni ko‘rsatadi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She didn’t visited her aunt.</s><br>✓ <strong>She didn’t visit her aunt.</strong><br>Didn’t dan keyin fe’lning asosiy shakli ishlatiladi.</li><li>✗ <s>Did he saw the message?</s><br>✓ <strong>Did he see the message?</strong><br>Savolda Did o‘tgan zamonni bildiradi, shuning uchun asosiy fe’l o‘zgarmaydi.</li><li>✗ <s>They was late for class.</s><br>✓ <strong>They were late for class.</strong><br>They olmoshi bilan be fe’lining o‘tgan shakli were bo‘ladi.</li><li>✗ <s>I buyed a new jacket yesterday.</s><br>✓ <strong>I bought a new jacket yesterday.</strong><br>Buy noto‘g‘ri fe’l bo‘lib, uning o‘tgan shakli bought.</li><li>✗ <s>Was you at the station?</s><br>✓ <strong>Were you at the station?</strong><br>You bilan be fe’lining o‘tgan shakli were ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Kamola ___ her keys at home yesterday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "leaved"
+       },
+       {
+        "key": "B",
+        "text": "left"
+       },
+       {
+        "key": "C",
+        "text": "did leave"
+       },
+       {
+        "key": "D",
+        "text": "leaves"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Yesterday o‘tgan vaqtni bildiradi va leave fe’lining o‘tgan shakli left."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ the museum last Saturday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "don’t visit"
+       },
+       {
+        "key": "B",
+        "text": "weren’t visit"
+       },
+       {
+        "key": "C",
+        "text": "didn’t visit"
+       },
+       {
+        "key": "D",
+        "text": "didn’t visited"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Inkor gapda didn’t dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ your brother ___ you last night?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Did / called"
+       },
+       {
+        "key": "B",
+        "text": "Did / call"
+       },
+       {
+        "key": "C",
+        "text": "Does / called"
+       },
+       {
+        "key": "D",
+        "text": "Was / call"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Past simple savolida Did dan keyin fe’lning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children ___ very quiet during the film.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "did"
+       },
+       {
+        "key": "B",
+        "text": "was"
+       },
+       {
+        "key": "C",
+        "text": "were"
+       },
+       {
+        "key": "D",
+        "text": "be"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "The children ko‘plik bo‘lgani uchun were ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ my phone on the bus, but a driver found it.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "lose"
+       },
+       {
+        "key": "B",
+        "text": "lost"
+       },
+       {
+        "key": "C",
+        "text": "was lose"
+       },
+       {
+        "key": "D",
+        "text": "did lost"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Lose fe’lining Past simple shakli lost."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ the café open when you arrived?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Did"
+       },
+       {
+        "key": "B",
+        "text": "Does"
+       },
+       {
+        "key": "C",
+        "text": "Was"
+       },
+       {
+        "key": "D",
+        "text": "Were"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Café birlikdagi ot va gapda be fe’li kerak, shuning uchun was ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Malik ___ dinner for everyone on Friday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "did cooked"
+       },
+       {
+        "key": "B",
+        "text": "was cook"
+       },
+       {
+        "key": "C",
+        "text": "cooked"
+       },
+       {
+        "key": "D",
+        "text": "cook"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Darak gapda regular fe’lga -ed qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They ___ the train, so they took a taxi.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "didn’t catch"
+       },
+       {
+        "key": "B",
+        "text": "weren’t catch"
+       },
+       {
+        "key": "C",
+        "text": "didn’t caught"
+       },
+       {
+        "key": "D",
+        "text": "not caught"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Didn’t dan keyin catch fe’lining asosiy shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Zarina ___ (finish) the book last night.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "finished"
+     ],
+     "explanation": "Regular fe’l finish ga o‘tgan zamonda -ed qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (not / bring) my lunch to work yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "didn't bring",
+      "did not bring"
+     ],
+     "explanation": "Inkor gapda didn’t dan keyin bring asosiy shaklda turadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ you ___ (meet) your new neighbours last weekend?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Did / meet"
+     ],
+     "explanation": "Past simple savolida Did va fe’lning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The weather ___ (be) sunny during our trip.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was"
+     ],
+     "explanation": "Weather birlikdagi ot bo‘lgani uchun was kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My friends ___ (choose) a small table by the window.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "chose"
+     ],
+     "explanation": "Choose fe’lining Past simple shakli chose."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He ___ (not / be) at the office on Monday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "wasn't",
+      "was not"
+     ],
+     "explanation": "He bilan be fe’lining inkor shakli wasn’t bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "When ___ the bus ___ (arrive) at the station?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "did / arrive"
+     ],
+     "explanation": "Savolda did dan keyin arrive asosiy shaklda keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (take) some photos near the lake.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "took"
+     ],
+     "explanation": "Take fe’lining o‘tgan zamon shakli took."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Dilshod",
+       "bought",
+       "fresh",
+       "bread",
+       "after",
+       "work"
+      ],
+      "distractors": [
+       "did"
+      ]
+     },
+     "acceptedAnswers": [
+      "Dilshod bought fresh bread after work."
+     ],
+     "explanation": "Darak gapda bought fe’li buy ning o‘tgan shakli."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "didn’t",
+       "hear",
+       "the",
+       "announcement",
+       "at",
+       "school"
+      ],
+      "distractors": [
+       "heard"
+      ]
+     },
+     "acceptedAnswers": [
+      "We didn’t hear the announcement at school."
+     ],
+     "explanation": "Didn’t dan keyin hear asosiy shaklda qoladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Did",
+       "your",
+       "parents",
+       "enjoy",
+       "the",
+       "concert",
+       "last",
+       "night"
+      ],
+      "distractors": [
+       "enjoyed"
+      ]
+     },
+     "acceptedAnswers": [
+      "Did your parents enjoy the concert last night?"
+     ],
+     "explanation": "Savolda Did dan keyin enjoy ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "cousin",
+       "was",
+       "in",
+       "Bukhara",
+       "two",
+       "weeks",
+       "ago"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "My cousin was in Bukhara two weeks ago."
+     ],
+     "explanation": "Birlikdagi my cousin bilan was ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "students",
+       "weren’t",
+       "ready",
+       "for",
+       "the",
+       "history",
+       "test"
+      ],
+      "distractors": [
+       "didn’t"
+      ]
+     },
+     "acceptedAnswers": [
+      "The students weren’t ready for the history test."
+     ],
+     "explanation": "Be fe’lining inkor shakli weren’t bo‘ladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Where",
+       "did",
+       "you",
+       "put",
+       "my",
+       "blue",
+       "notebook",
+       "yesterday"
+      ],
+      "distractors": [
+       "putted"
+      ]
+     },
+     "acceptedAnswers": [
+      "Where did you put my blue notebook yesterday?"
+     ],
+     "explanation": "Savolda did borligi uchun put asosiy shaklda ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We goed to the new market on Sunday.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "went"
+     ],
+     "explanation": "Go noto‘g‘ri fe’l, uning o‘tgan shakli went."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Did Lola sent you the address?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "send"
+     ],
+     "explanation": "Did dan keyin fe’l asosiy shaklda keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My parents was in Tashkent last week.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "were"
+     ],
+     "explanation": "Ko‘plikdagi my parents bilan were ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I didn’t understood the question.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "understand"
+     ],
+     "explanation": "Didn’t dan keyin fe’lning asosiy shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Was your friends at the football game?",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Were"
+     ],
+     "explanation": "Ko‘plikdagi your friends bilan were ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He taked the wrong bus this morning.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "took"
+     ],
+     "explanation": "Take fe’lining noto‘g‘ri o‘tgan shakli took."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni Past simple darak, inkor yoki savol shakliga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Darak"
+       },
+       {
+        "id": "c2",
+        "label": "Inkor"
+       },
+       {
+        "id": "c3",
+        "label": "Savol"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "Otabek found his wallet.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "We didn’t order dessert.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Did they leave early?",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "My aunt was a nurse.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "The shops weren’t open.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "Where did you park the car?",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "I bought a warm coat.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "He didn’t answer my message.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "Were your cousins at the wedding?",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kecha yangi sumka sotib oldim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I bought a new bag yesterday.",
+      "Yesterday I bought a new bag."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular o‘tgan yozda Xivaga borishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They went to Khiva last summer.",
+      "Last summer they went to Khiva."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Malika darsdan keyin menga qo‘ng‘iroq qilmadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Malika didn’t call me after class.",
+      "Malika did not call me after class."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Siz kecha bu xatni oldingizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Did you get this letter yesterday?",
+      "Did you receive this letter yesterday?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "O‘tgan hafta do‘konlar yopiq edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The shops were closed last week.",
+      "Last week the shops were closed."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

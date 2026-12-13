@@ -1,0 +1,681 @@
+{
+ "unit": 24,
+ "section": "Future",
+ "sectionUz": "Kelasi zamon",
+ "title": "Will be doing and will have done",
+ "level": "B2",
+ "summary": "Kelajakdagi muayyan paytda davom etayotgan ish va undan oldin tugaydigan ishni ifodalaysiz.",
+ "explanation": "<p>Future continuous va Future perfect kelajakdagi ish-harakatlarga ikki xil nuqtayi nazardan qarashga yordam beradi. Biri kelajakdagi bir paytda davom etayotgan ishni, ikkinchisi esa belgilangan kelajak paytigacha tugaydigan ishni ko‘rsatadi.</p>\n<h3>Kelajakdagi paytda davom etayotgan ish</h3>\n<p>Future continuous kelajakdagi muayyan paytda davom etayotgan ishni tasvirlaydi. Tuzilishi: <strong>will be + fe’l-ing</strong>. Ish o‘sha paytda ayni jarayonda bo‘ladi, lekin uning boshlanishi yoki tugash vaqtini aytish shart emas.</p>\n<ul><li>At nine tonight, I will be studying.<br><em>Bugun kechqurun soat to‘qqizda men dars qilayotgan bo‘laman.</em></li><li>This time tomorrow, Kamola will be flying to Bukhara.<br><em>Ertaga shu paytda Kamola Buxoroga uchayotgan bo‘ladi.</em></li></ul>\n<h3>Kelajakdagi muddatgacha tugaydigan ish</h3>\n<p>Future perfect ishning kelajakdagi belgilangan vaqtgacha tugagan bo‘lishini ko‘rsatadi. Tuzilishi: <strong>will have + past participle</strong>. Ko‘pincha <strong>by</strong> bilan kelgan vaqt chegarasini ko‘rasiz; bu yerda ish o‘sha muddatga qadar bajarilgan bo‘ladi.</p>\n<ul><li>By Friday, we will have finished the report.<br><em>Jumagacha hisobotni tugatgan bo‘lamiz.</em></li><li>By 2030, he will have lived here for ten years.<br><em>2030-yilga borib, u bu yerda o‘n yil yashagan bo‘ladi.</em></li></ul>\n<h3>Ikki shaklning farqi</h3>\n<p>Future continuous kelajakdagi paytning ichida ish davom etishini, Future perfect esa shu paytgacha ish yakunlanishini bildiradi. <strong>At six</strong> odatda o‘sha paytda nima bo‘layotganini, <strong>by six</strong> esa soat oltigacha nima bitishini ko‘rsatadi. Savollarda <strong>will</strong> egadan oldin keladi, inkorda esa undan keyin <strong>not</strong> ishlatiladi.</p>\n<ul><li>At six, I will be cooking dinner.<br><em>Soat oltida kechki ovqat tayyorlayotgan bo‘laman.</em></li><li>By six, I will have cooked dinner.<br><em>Soat oltigacha kechki ovqatni tayyorlab bo‘lgan bo‘laman.</em></li></ul>\n<h3>Inkor va savol shakli</h3>\n<p>Inkor shaklida <strong>will not</strong> yoki <strong>won’t</strong> ishlatiladi. Future continuous savolida <strong>Will + ega + be + fe’l-ing</strong>, Future perfect savolida esa <strong>Will + ega + have + past participle</strong> tartibiga rioya qiling.</p>\n<ul><li>I will not be using the car at noon.<br><em>Tush payti mashinadan foydalanmayotgan bo‘laman.</em></li><li>Will they have arrived by midnight?<br><em>Ular yarim tungacha yetib kelgan bo‘lishadimi?</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Shakl</th><th>Future continuous</th><th>Future perfect</th></tr></thead><tbody><tr><td>Darak</td><td>They will be working.</td><td>They will have finished.</td></tr><tr><td>Inkor</td><td>They will not be working.</td><td>They will not have finished.</td></tr><tr><td>Savol</td><td>Will they be working?</td><td>Will they have finished?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>At this time yoki at 8 kabi iboralar ko‘pincha Future continuous bilan keladi.</li><li>By Friday yoki by 2030 kabi muddat chegaralari ko‘pincha Future perfectni talab qiladi.</li><li>Future perfectdan keyin fe’lning past participle shaklini ishlating: masalan, done, written, finished.</li><li>Future continuousda be dan keyin fe’l-ing shakli keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>At 8 tomorrow, I will work with my team.</s><br>✓ <strong>At 8 tomorrow, I will be working with my team.</strong><br>Kelajakdagi muayyan paytda davom etadigan ish uchun will be + fe’l-ing ishlatiladi.</li><li>✗ <s>By Friday, she will finish the report.</s><br>✓ <strong>By Friday, she will have finished the report.</strong><br>By Friday ishning shu muddatgacha tugashini anglatadi.</li><li>✗ <s>They will be have dinner at seven.</s><br>✓ <strong>They will be having dinner at seven.</strong><br>Future continuous shaklida be dan keyin fe’l-ing keladi.</li><li>✗ <s>By noon, we will have leave the office.</s><br>✓ <strong>By noon, we will have left the office.</strong><br>Have dan keyin leave emas, uning past participle shakli left keladi.</li><li>✗ <s>At this time next week, he will have driving to Samarkand.</s><br>✓ <strong>At this time next week, he will be driving to Samarkand.</strong><br>Kelajakdagi paytda davom etayotgan ish uchun will be driving shakli kerak.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "At nine tonight, I ___ with my team.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will be meet"
+       },
+       {
+        "key": "B",
+        "text": "will be meeting"
+       },
+       {
+        "key": "C",
+        "text": "will have met"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Soat to‘qqizda uchrashuv davom etayotgan bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "By next June, Laylo ___ her degree.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will have completed"
+       },
+       {
+        "key": "B",
+        "text": "will be completing"
+       },
+       {
+        "key": "C",
+        "text": "will has completed"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Next June muddatigacha diplomni tugatib bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "At this time tomorrow, they ___ over the Caspian Sea.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will be flying"
+       },
+       {
+        "key": "B",
+        "text": "will have flown"
+       },
+       {
+        "key": "C",
+        "text": "will flying"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "This time tomorrow kelajakdagi davom etayotgan paytni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "By five o’clock, I ___ the report.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will be sending"
+       },
+       {
+        "key": "B",
+        "text": "will have sent"
+       },
+       {
+        "key": "C",
+        "text": "will have send"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "By five o’clock hisobot shu vaqtgacha jo‘natilgan bo‘lishini anglatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Don’t call at seven; we ___ dinner.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will have eaten"
+       },
+       {
+        "key": "B",
+        "text": "will be have"
+       },
+       {
+        "key": "C",
+        "text": "will be having"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Soat yettida ovqatlanish jarayoni davom etadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "By 2028, Aziz ___ at this school for ten years.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will have teach"
+       },
+       {
+        "key": "B",
+        "text": "will be teaching"
+       },
+       {
+        "key": "C",
+        "text": "will have taught"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "By 2028 o‘n yillik davr shu muddatga borib to‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ on the train at ten tomorrow?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Will you have sat"
+       },
+       {
+        "key": "B",
+        "text": "Will you sitting"
+       },
+       {
+        "key": "C",
+        "text": "Will you be sitting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Savol ertaga soat o‘ndagi davom etayotgan holat haqida."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Before nine, we ___ everything for the guests.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will have prepared"
+       },
+       {
+        "key": "B",
+        "text": "will be preparing"
+       },
+       {
+        "key": "C",
+        "text": "will have prepare"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Before nine tayyorgarlik o‘sha vaqtdan oldin tugashini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "At eight tonight, I ___ (drive) home.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will be driving"
+     ],
+     "explanation": "Soat sakkizda haydash jarayoni davom etayotgan bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "By the end of the day, we ___ (complete) the survey.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will have completed"
+     ],
+     "explanation": "Kun oxirigacha so‘rovnomani tugatib bo‘lamiz."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This time next Monday, Nargiza ___ (take) her English exam.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will be taking"
+     ],
+     "explanation": "This time next Monday kelajakdagi muayyan paytni ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "By 2028, Aziz ___ (teach) at this school for ten years.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will have taught"
+     ],
+     "explanation": "O‘n yillik ish tajribasi 2028-yilgacha to‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "At midnight, the children ___ (sleep).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will be sleeping"
+     ],
+     "explanation": "Yarim tunda bolalar uxlayotgan bo‘lishadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Before nine, she ___ (send) all the invitations.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will have sent"
+     ],
+     "explanation": "Taklifnomalar soat to‘qqizdan oldin jo‘natib bo‘lingan bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "What ___ you ___ (do) at three tomorrow?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will you be doing"
+     ],
+     "explanation": "Savol ertaga soat uchda davom etadigan ishni so‘raydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "By next winter, we ___ (save) enough for a car.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will have saved"
+     ],
+     "explanation": "Kelasi qishgacha pulni yig‘ib bo‘lgan bo‘lamiz."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "will",
+       "be",
+       "waiting",
+       "outside",
+       "the",
+       "station"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "She will be waiting outside the station."
+     ],
+     "explanation": "Future continuousda will be dan keyin waiting shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "will",
+       "have",
+       "finished",
+       "lunch",
+       "by",
+       "one"
+      ],
+      "distractors": [
+       "been"
+      ]
+     },
+     "acceptedAnswers": [
+      "We will have finished lunch by one."
+     ],
+     "explanation": "Future perfect will have va past participle bilan tuziladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "will",
+       "be",
+       "studying",
+       "at",
+       "the",
+       "library",
+       "tonight"
+      ],
+      "distractors": [
+       "have"
+      ]
+     },
+     "acceptedAnswers": [
+      "I will be studying at the library tonight."
+     ],
+     "explanation": "Kelajakdagi paytda davom etadigan ishni will be studying ifodalaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "will",
+       "have",
+       "moved",
+       "into",
+       "their",
+       "new",
+       "flat",
+       "by",
+       "May"
+      ],
+      "distractors": [
+       "being"
+      ]
+     },
+     "acceptedAnswers": [
+      "They will have moved into their new flat by May."
+     ],
+     "explanation": "By May ishning shu muddatgacha bitishini ko‘rsatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Will",
+       "you",
+       "be",
+       "using",
+       "the",
+       "car",
+       "this",
+       "evening"
+      ],
+      "distractors": [
+       "have"
+      ]
+     },
+     "acceptedAnswers": [
+      "Will you be using the car this evening?"
+     ],
+     "explanation": "Savolda Will egadan oldinga chiqadi, keyin be va using keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "will",
+       "have",
+       "saved",
+       "enough",
+       "money",
+       "by",
+       "December"
+      ],
+      "distractors": [
+       "been"
+      ]
+     },
+     "acceptedAnswers": [
+      "He will have saved enough money by December."
+     ],
+     "explanation": "Will have saved pulning dekabrgacha yig‘ilgan bo‘lishini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The team will be travel at noon.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "traveling"
+     ],
+     "explanation": "Be dan keyin fe’l-ing shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "By Tuesday, I will have wrote the email.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "written"
+     ],
+     "explanation": "Future perfectda have dan keyin past participle keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "At six, she will be cook dinner.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "cooking"
+     ],
+     "explanation": "Kelajakdagi davom etayotgan ish uchun fe’l-ing kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "By next month, they will have finish the project.",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "finished"
+     ],
+     "explanation": "Have dan keyin finish fe’lining past participle shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Will he be work late tonight?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "working"
+     ],
+     "explanation": "Future continuous savolida be dan keyin fe’l-ing keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "By 2030, Mina will has earned a certificate.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Will dan keyin ega qanday bo‘lishidan qat’i nazar have ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ishlatilgan kelasi zamon shakliga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Future continuous"
+       },
+       {
+        "id": "c2",
+        "label": "Future perfect"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I will be waiting outside.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "They will have booked the tickets.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Will she be working at noon?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "We will have left by sunset.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "He will be staying with his cousin.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "Murod will have passed the exam by June.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "Will you be using your laptop tonight?",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "I will have read the whole book by then.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "At ten, the café staff will be serving breakfast.",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Soat sakkizda men ovqat pishirayotgan bo‘laman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "At eight, I will be cooking.",
+      "I will be cooking at eight."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Jumagacha ular yangi ofisga ko‘chib bo‘lishadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They will have moved to the new office by Friday.",
+      "By Friday, they will have moved to the new office."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ertaga shu paytda biz dars qilayotgan bo‘lamiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This time tomorrow, we will be studying.",
+      "We will be studying this time tomorrow."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yil oxirigacha men bu kitobni o‘qib bo‘laman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I will have read this book by the end of the year.",
+      "By the end of the year, I will have read this book."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Soat o‘nda ular uyga ketayotgan bo‘lishadimi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Will they be going home at ten?",
+      "At ten, will they be going home?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

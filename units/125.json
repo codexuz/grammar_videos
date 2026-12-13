@@ -1,0 +1,665 @@
+{
+ "unit": 125,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "In/at/on (position) 3",
+ "level": "B2",
+ "summary": "Joyni xona, nuqta, sirt yoki xaritadagi o‘rniga qarab in, at va on bilan ifodalashni o‘rganasiz.",
+ "explanation": "<p>Joyni ingliz tilida ifodalashda in, at va on ko‘pincha turli nuqtayi nazarni ko‘rsatadi: ichki hudud, aniq nuqta yoki sirt. Ayrim birikmalar esa odatiy qo‘llanish sifatida yodda saqlanadi.</p>\n<h3>Hudud va aniq joy</h3>\n<p>Biror hudud yoki yopiq joyning ichida bo‘lishni aytganda ko‘pincha <strong>in</strong> ishlatiladi. <strong>At</strong> esa joyni aniq nuqta yoki mo‘ljal sifatida ko‘rsatadi.</p>\n<ul><li>The children are in the garden.<br><em>Bolalar bog‘da.</em></li><li>We are waiting at the entrance.<br><em>Biz kirish joyida kutyapmiz.</em></li></ul>\n<h3>Sirt, sahifa va ko‘cha</h3>\n<p>Biror narsa sirtga tegib turganda <strong>on</strong> ishlatiladi; bu qoida sahifa va devor kabi sirtlarga ham tegishli. Ko‘cha nomi bilan manzilni aytganda ham odatda <strong>on</strong> qo‘llanadi.</p>\n<ul><li>There is a note on the fridge.<br><em>Muzlatkich ustida bir yozuv bor.</em></li><li>Their flat is on King Street.<br><em>Ularning xonadoni King ko‘chasida.</em></li></ul>\n<h3>Xona yoki sahifadagi o‘rin</h3>\n<p>Joyning yuqori yoki quyi qismini ko‘rsatishda ko‘pincha <strong>at the top/bottom</strong> ishlatiladi. Chap yoki o‘ng tomonni aytganda <strong>on the left/right</strong>, markazni aytganda esa <strong>in the middle</strong> deyiladi.</p>\n<ul><li>The title is at the top of the page.<br><em>Sarlavha sahifaning yuqori qismida.</em></li><li>The café is on the left of the square.<br><em>Kafe maydonning chap tomonida.</em></li></ul>\n<h3>Joy va vaziyatga xos birikmalar</h3>\n<p>Ba’zi joy nomlari va vaziyatlar bilan muayyan predlog odatiy tarzda ishlatiladi: masalan, surat yoki xarita bilan <strong>in</strong>, tadbir bilan <strong>at</strong>. Bu birikmalarni ma’nosi bilan birga yodlab borish foydali.</p>\n<ul><li>I saw that actor in a photograph.<br><em>Men o‘sha aktyorni suratda ko‘rdim.</em></li><li>Malika is at a concert.<br><em>Malika konsertda.</em></li></ul>\n<h3>Joyni ko‘rsatadigan asosiy birikmalar</h3>\n<table><thead><tr><th>Predlog</th><th>Ko‘p uchraydigan qo‘llanish</th><th>Misollar</th></tr></thead><tbody><tr><td>in</td><td>Hudud yoki ichki qism</td><td>in the garden; in the middle; in a photograph</td></tr><tr><td>at</td><td>Aniq nuqta yoki tadbir</td><td>at the entrance; at the top; at a concert</td></tr><tr><td>on</td><td>Sirt, ko‘cha yoki tomon</td><td>on the fridge; on King Street; on the left</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Ichki hududni tasavvur qilsangiz, ko‘pincha in mos keladi.</li><li>Aniq uchrashuv nuqtasi yoki tadbirni aytganda at ni tekshiring.</li><li>Sirt, ko‘cha yoki chap-o‘ng tomon bilan on ko‘p ishlatiladi.</li><li>The top, the left kabi birikmalarni to‘liq holda yodlang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>The photo is at the wall.</s><br>✓ <strong>The photo is on the wall.</strong><br>Devorga osilgan narsa sirt bilan bog‘liq bo‘lgani uchun on ishlatiladi.</li><li>✗ <s>We are on the garden.</s><br>✓ <strong>We are in the garden.</strong><br>Bog‘ning ichidagi hudud nazarda tutilganda in kerak.</li><li>✗ <s>Meet me in the entrance.</s><br>✓ <strong>Meet me at the entrance.</strong><br>Kirish joyi bu gapda uchrashuv nuqtasi sifatida berilgan.</li><li>✗ <s>The answer is at the bottom of the page.</s><br>✓ <strong>The answer is at the bottom of the page.</strong><br>Bu gap to‘g‘ri: sahifaning quyi qismi uchun at the bottom ishlatiladi.</li><li>✗ <s>There is a café at the left of the bank.</s><br>✓ <strong>There is a café on the left of the bank.</strong><br>Chap tomonni ko‘rsatadigan odatiy birikma on the left.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children are playing ___ the park.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Park hududining ichida bo‘lish in bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I left my glasses ___ the desk.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ko‘zoynak stol sirtida turgani uchun on ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Let’s meet ___ the main entrance.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "at"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Kirish joyi uchrashuv nuqtasi sifatida berilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There’s a small village ___ the middle of the valley.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "at"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Markaziy qism uchun in the middle ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The new pharmacy is ___ Oxford Street.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ko‘cha nomi bilan joylashuvni ko‘rsatishda on ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Your name is ___ the top of the list.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ro‘yxatning yuqori qismi at the top bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I saw your brother ___ a photo online.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "at"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Suratda ko‘rinish in a photo deyiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The bus stop is ___ the right of the library.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "O‘ng tomon uchun on the right ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The dog is ___ (sleep) in the garden.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "sleeping"
+     ],
+     "explanation": "Bu mashqda joyni bildiruvchi in birikmasi ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The documents are ___ (lie) on the table.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "lying"
+     ],
+     "explanation": "Hujjatlar stol sirtida, shuning uchun on keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Meet us ___ (wait) at the front door.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "waiting"
+     ],
+     "explanation": "Front door bu yerda aniq uchrashuv nuqtasidir."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The café is ___ (stand) on the left of the bridge.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "standing"
+     ],
+     "explanation": "Chap tomonni ko‘rsatishda on the left ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The title is ___ (print) at the top of the page.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "printed"
+     ],
+     "explanation": "Sahifaning yuqori qismi at the top bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "A small island lies ___ (sit) in the middle of the lake.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "sitting"
+     ],
+     "explanation": "Ko‘lning o‘rtasi in the middle bilan aytiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I saw the actor ___ (appear) in a photograph.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "appearing"
+     ],
+     "explanation": "Suratda ko‘rinishni ifodalovchi birikma in a photograph."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The pharmacy is ___ (locate) on Green Street.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "located"
+     ],
+     "explanation": "Ko‘cha nomi bilan joylashuvda on ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "keys",
+       "are",
+       "on",
+       "the",
+       "kitchen",
+       "table"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "My keys are on the kitchen table."
+     ],
+     "explanation": "Buyum stol sirtida turgani uchun on ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There",
+       "is",
+       "a",
+       "map",
+       "in",
+       "the",
+       "hallway"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "There is a map in the hallway."
+     ],
+     "explanation": "Hallway ichki hudud sifatida in bilan keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "waited",
+       "at",
+       "the",
+       "station",
+       "entrance"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We waited at the station entrance."
+     ],
+     "explanation": "Kirish joyi aniq nuqtani bildirgani uchun at ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "bakery",
+       "is",
+       "on",
+       "the",
+       "corner"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The bakery is on the corner."
+     ],
+     "explanation": "Burchakdagi joylashuv bu yerda on bilan ifodalangan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Her",
+       "office",
+       "is",
+       "at",
+       "the",
+       "end",
+       "of",
+       "the",
+       "corridor"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Her office is at the end of the corridor."
+     ],
+     "explanation": "Yo‘lakning oxiridagi nuqta at the end bilan beriladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "information",
+       "is",
+       "in",
+       "the",
+       "middle",
+       "of",
+       "the",
+       "page"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The information is in the middle of the page."
+     ],
+     "explanation": "Sahifaning markaziy qismi in the middle bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The children are on the classroom.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Sinf xonasining ichida bo‘lish in bilan aytiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We met in the bus stop.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Avtobus bekati uchrashuv nuqtasi sifatida at bilan keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Your coat is in the chair.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Kiyim stul sirtida bo‘lsa, on ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The café is in the left of the hotel.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Chap tomonni ko‘rsatadigan birikma on the left."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There is a stain at the middle of the carpet.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Markaziy qism uchun in the middle ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I found the address at the newspaper.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Gazeta ichidagi ma’lumot in the newspaper bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir birikmani mos predlog guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "in"
+       },
+       {
+        "id": "c2",
+        "label": "at"
+       },
+       {
+        "id": "c3",
+        "label": "on"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "in the garden",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "in the middle of the room",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "in a photograph",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "at the entrance",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "at the top of the page",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "at a concert",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "on the wall",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "on Green Street",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "on the right",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kitob stol ustida turibdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The book is on the table."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bog‘ ichida kutishyapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They are waiting in the garden."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kirish joyida uchrashamiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We’ll meet at the entrance.",
+      "We will meet at the entrance."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Dorixona ko‘chaning chap tomonida.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The pharmacy is on the left of the street."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Javob sahifaning yuqori qismida.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The answer is at the top of the page."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

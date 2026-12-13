@@ -1,0 +1,690 @@
+{
+ "unit": 96,
+ "section": "Relative clauses",
+ "sectionUz": "Nisbiy ergash gaplar",
+ "title": "Relative clauses 5: extra information clauses (2)",
+ "level": "B2",
+ "summary": "Odamlar va narsalar haqida qo‘shimcha ma’lumotni whom/which bilan ifodalashni o‘rganasiz.",
+ "explanation": "<p>Extra information relative clause gapdagi odam yoki narsa haqida qo‘shimcha ma’lumot beradi; odatda u vergul bilan ajratiladi. Bu mavzuda bunday gaplarda miqdor bildiruvchi so‘zlardan keyin of whom yoki of which ishlatilishini o‘rganasiz.</p>\n<h3>Miqdor va of whom/of which</h3>\n<p>Qo‘shimcha ma’lumot beruvchi relative clause oldidan vergul qo‘yiladi. Odamlarning bir qismi yoki hammasi haqida gapirganda <strong>number/quantifier + of whom</strong>, narsalar haqida gapirganda esa <strong>number/quantifier + of which</strong> ishlatiladi.</p>\n<ul><li>We invited five neighbours, three of whom came.<br><em>Beshta qo‘shnimizni taklif qildik, ulardan uchtasi keldi.</em></li><li>I bought four notebooks, all of which have blue covers.<br><em>To‘rtta daftar sotib oldim, ularning hammasining muqovasi ko‘k.</em></li></ul>\n<h3>Odamlar uchun whom</h3>\n<p>Gap odamlar haqida bo‘lsa, <strong>of</strong> dan keyin <strong>whom</strong> keladi. Uning oldidan <strong>both, some, most, many, none</strong> yoki aniq son kelishi mumkin.</p>\n<ul><li>The two guides, both of whom speak Uzbek, were very helpful.<br><em>Ikkala gid ham o‘zbekcha gapiradi va ular juda yordam berishdi.</em></li><li>We met several students, most of whom were from Bukhara.<br><em>Bir nechta talaba bilan tanishdik, ularning ko‘pchiligi Buxorodan ekan.</em></li></ul>\n<h3>Narsalar uchun which</h3>\n<p>Gap narsalar, joylar yoki hayvonlar haqida bo‘lsa, <strong>of</strong> dan keyin <strong>which</strong> ishlatiladi. <strong>One of which</strong> “ulardan biri”, <strong>none of which</strong> esa “ulardan hech biri” degan ma’noni beradi.</p>\n<ul><li>She showed us three photos, one of which was taken in Khiva.<br><em>U bizga uchta surat ko‘rsatdi, ulardan biri Xivada olingan ekan.</em></li><li>They tested several phones, none of which worked properly.<br><em>Ular bir nechta telefonni sinab ko‘rishdi, lekin birortasi ham yaxshi ishlamadi.</em></li></ul>\n<h3>Tartib va olmoshni tushirib qoldirmaslik</h3>\n<p>Tartib odatda <strong>miqdor bildiruvchi so‘z + of + whom/which + fe’l</strong> bo‘ladi. Bu turdagi qo‘shimcha ma’lumotda <strong>whom</strong> yoki <strong>which</strong>ni tushirib qoldirib bo‘lmaydi.</p>\n<ul><li>I spoke to six players, two of whom were injured.<br><em>Olti nafar o‘yinchi bilan gaplashdim, ulardan ikkitasi jarohatlangan edi.</em></li><li>He owns two cameras, both of which are quite old.<br><em>Uning ikkita kamerasi bor, ikkalasi ham ancha eski.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Ma’no</th><th>Odamlar</th><th>Narsalar</th></tr></thead><tbody><tr><td>ikkalasi ham</td><td>both of whom</td><td>both of which</td></tr><tr><td>ulardan ba’zilari</td><td>some of whom</td><td>some of which</td></tr><tr><td>ulardan hech biri</td><td>none of whom</td><td>none of which</td></tr><tr><td>ulardan ko‘pchiligi</td><td>most of whom</td><td>most of which</td></tr><tr><td>ulardan bittasi</td><td>one of whom</td><td>one of which</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Of dan keyin odamlar uchun whom, narsalar uchun which tanlang.</li><li>Qo‘shimcha ma’lumot beruvchi gapni vergul bilan ajrating.</li><li>Avvalgi ot birlik bo‘lsa ham, miqdor ifodasi ko‘plikni bildirishi mumkin: both of whom were.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>The twins, both of which work at the clinic, are nurses.</s><br>✓ <strong>The twins, both of whom work at the clinic, are nurses.</strong><br>Twins odamlarni bildiradi, shuning uchun of whom ishlatiladi.</li><li>✗ <s>The parcels, three of whom arrived late, were damaged.</s><br>✓ <strong>The parcels, three of which arrived late, were damaged.</strong><br>Parcels narsalarni bildirgani uchun of which kerak.</li><li>✗ <s>She showed us five sketches, one of whom was unfinished.</s><br>✓ <strong>She showed us five sketches, one of which was unfinished.</strong><br>Sketches — narsalar, demak whom emas, which ishlatiladi.</li><li>✗ <s>The charity has 20 employees, most of which work remotely.</s><br>✓ <strong>The charity has 20 employees, most of whom work remotely.</strong><br>Employees odamlarni bildiradi, shuning uchun of whom tanlanadi.</li><li>✗ <s>The village has two schools, both of whom are new.</s><br>✓ <strong>The village has two schools, both of which are new.</strong><br>Schools narsalar bo‘lgani uchun of which ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The two translators, ___ are from Samarkand, joined us.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "both whom of"
+       },
+       {
+        "key": "B",
+        "text": "both of which"
+       },
+       {
+        "key": "C",
+        "text": "both of whom"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Tarjimonlar odamlar, shuning uchun both of whom kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The two shops, ___ stay open late, are nearby.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "both of which"
+       },
+       {
+        "key": "B",
+        "text": "both which of"
+       },
+       {
+        "key": "C",
+        "text": "both of whom"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Shops narsalarni bildiradi, shu bois both of which ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Ravshan invited six classmates, three ___ live nearby.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "whom of"
+       },
+       {
+        "key": "B",
+        "text": "of which"
+       },
+       {
+        "key": "C",
+        "text": "of whom"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Classmates odamlar bo‘lgani uchun of whom tanlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She sent four files, none ___ opened correctly.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of whom"
+       },
+       {
+        "key": "B",
+        "text": "of which"
+       },
+       {
+        "key": "C",
+        "text": "which of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Files narsalar bo‘lgani uchun none of which kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Several volunteers, most ___ had first-aid training, helped us.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of which"
+       },
+       {
+        "key": "B",
+        "text": "of whom"
+       },
+       {
+        "key": "C",
+        "text": "whom of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Volunteers odamlarni bildiradi, shuning uchun of whom ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "These are the five proposals, one ___ was rejected.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of whom"
+       },
+       {
+        "key": "B",
+        "text": "of which"
+       },
+       {
+        "key": "C",
+        "text": "which of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Proposals narsalar bo‘lgani uchun one of which to‘g‘ri."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The museum has 30 rooms, many ___ contain old maps.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of whom"
+       },
+       {
+        "key": "B",
+        "text": "which of"
+       },
+       {
+        "key": "C",
+        "text": "of which"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Rooms narsalarni bildiradi, demak many of which kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Ali has three sisters, all ___ work in Tashkent.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of which"
+       },
+       {
+        "key": "B",
+        "text": "whom of"
+       },
+       {
+        "key": "C",
+        "text": "of whom"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Sisters odamlar, shuning uchun all of whom ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She owns three cats, ___ are very playful. (all)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "all of which"
+     ],
+     "explanation": "Cats hayvonlar bo‘lgani uchun all of which ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Two colleagues, ___ I knew well, came along. (neither)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "neither of whom"
+     ],
+     "explanation": "Colleagues odamlar, shuning uchun neither of whom kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Here are five photos, ___ show the old bridge. (three)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "three of which"
+     ],
+     "explanation": "Photos narsalarni bildirgani uchun three of which tanlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The conference had 200 guests, ___ came from abroad. (many)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "many of whom"
+     ],
+     "explanation": "Guests odamlar bo‘lgani uchun many of whom ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Tom brought two maps, ___ were out of date. (both)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "both of which"
+     ],
+     "explanation": "Maps narsalar bo‘lgani uchun both of which kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The library has 12 staff members, ___ live nearby. (most)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "most of whom"
+     ],
+     "explanation": "Staff members odamlarni bildiradi, shuning uchun most of whom ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We visited three towns, ___ is near the coast. (one)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "one of which"
+     ],
+     "explanation": "Towns joylarni bildiradi, shu bois one of which keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Several questions were asked, ___ were about fees. (some)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "some of which"
+     ],
+     "explanation": "Questions narsalarni bildirgani uchun some of which ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "invited",
+       "six",
+       "cousins,",
+       "three",
+       "of",
+       "whom",
+       "live",
+       "nearby"
+      ],
+      "distractors": [
+       "which"
+      ]
+     },
+     "acceptedAnswers": [
+      "I invited six cousins, three of whom live nearby."
+     ],
+     "explanation": "Odamlar haqidagi qo‘shimcha gapda three of whom tartibi ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "visited",
+       "four",
+       "islands,",
+       "one",
+       "of",
+       "which",
+       "is",
+       "uninhabited"
+      ],
+      "distractors": [
+       "whom"
+      ]
+     },
+     "acceptedAnswers": [
+      "They visited four islands, one of which is uninhabited."
+     ],
+     "explanation": "Islands narsalar yoki joylar bo‘lgani uchun one of which keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "bought",
+       "several",
+       "chairs,",
+       "all",
+       "of",
+       "which",
+       "were",
+       "handmade"
+      ],
+      "distractors": [
+       "whom"
+      ]
+     },
+     "acceptedAnswers": [
+      "We bought several chairs, all of which were handmade."
+     ],
+     "explanation": "All of which narsalarning hammasini nazarda tutadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "team",
+       "hired",
+       "eight",
+       "interns,",
+       "most",
+       "of",
+       "whom",
+       "study",
+       "engineering"
+      ],
+      "distractors": [
+       "which"
+      ]
+     },
+     "acceptedAnswers": [
+      "The team hired eight interns, most of whom study engineering."
+     ],
+     "explanation": "Interns odamlar, shuning uchun most of whom ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Nodira",
+       "has",
+       "two",
+       "brothers,",
+       "both",
+       "of",
+       "whom",
+       "work",
+       "abroad"
+      ],
+      "distractors": [
+       "which"
+      ]
+     },
+     "acceptedAnswers": [
+      "Nodira has two brothers, both of whom work abroad."
+     ],
+     "explanation": "Both of whom ikki odamning ikkalasini ham bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "read",
+       "five",
+       "reports,",
+       "none",
+       "of",
+       "which",
+       "mentioned",
+       "costs"
+      ],
+      "distractors": [
+       "whom"
+      ]
+     },
+     "acceptedAnswers": [
+      "I read five reports, none of which mentioned costs."
+     ],
+     "explanation": "Reports narsalar bo‘lgani uchun none of which to‘g‘ri."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The twins, both of which work at the clinic, are nurses.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "whom"
+     ],
+     "explanation": "Twins odamlarni bildirgani uchun of whom ishlatamiz."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The parcels, three of whom arrived late, were damaged.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Parcels narsalar bo‘lgani uchun of which kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She showed us five sketches, one of whom was unfinished.",
+     "config": {
+      "errorIndex": 7,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Sketches haqida gapirganda of which ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The charity has 20 employees, most of which work remotely.",
+     "config": {
+      "errorIndex": 7,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "whom"
+     ],
+     "explanation": "Employees odamlarni bildirgani uchun of whom tanlanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The village has two schools, both of whom are new.",
+     "config": {
+      "errorIndex": 7,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Schools narsalarni bildiradi, shuning uchun of which kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I met three doctors, none of which spoke Russian.",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "whom"
+     ],
+     "explanation": "Doctors odamlar bo‘lgani uchun none of whom ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni odamlar yoki narsalarga tegishli guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Odamlar (whom)"
+       },
+       {
+        "id": "c2",
+        "label": "Narsalar (which)"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "both of whom",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "one of which",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "most of whom",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "none of which",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "three of whom",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "all of which",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "some of whom",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "both of which",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "many of whom",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "one of which",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Mehmonlardan uchtasi ertaroq kelishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Three of the guests arrived early.",
+      "The guests, three of whom arrived early, ..."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Uning uchta singlisi bor, hammasi hamshira.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She has three sisters, all of whom are nurses."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu beshta suratdan biri kecha olingan.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "One of these five photos was taken yesterday.",
+      "These five photos, one of which was taken yesterday, ..."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bir nechta uy ko‘rishdi, hech biri mos kelmadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They saw several houses, none of which were suitable."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz olti sportchini uchratdik, ko‘pchiligi yosh edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We met six athletes, most of whom were young."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

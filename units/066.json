@@ -1,0 +1,676 @@
+{
+ "unit": 66,
+ "section": "-ing and to …",
+ "sectionUz": "-ing va to …",
+ "title": "To … (afraid to do) and preposition + -ing (afraid of -ing)",
+ "level": "B2",
+ "summary": "Afraid to + fe’l va predlogdan keyin -ing shaklini to‘g‘ri ishlatasiz.",
+ "explanation": "<p>Afraid so‘zidan keyin ko‘pincha to + fe’l yoki of + -ing keladi; ularning urg‘usi biroz farq qiladi. Shuningdek, predlogdan keyin odatda fe’lning -ing shakli ishlatiladi.</p> <h3>Afraid to + fe’l</h3> <p>Biror ishni qilishga jur’at etmaslik yoki undan cho‘chish haqida gapirganda <strong>afraid to + fe’l</strong> ishlatiladi. Bu shaklda to dan keyin fe’lning oddiy shakli keladi.</p>\n<ul><li>I was afraid to tell my parents the truth.<br><em>Ota-onamga haqiqatni aytishga qo‘rqdim.</em></li><li>Nodira is afraid to drive on icy roads.<br><em>Nodira muzlagan yo‘llarda mashina haydashga qo‘rqadi.</em></li></ul>\n<h3>Afraid of + -ing</h3>\n<p><strong>Afraid of</strong> dan keyin ot yoki fe’lning -ing shakli keladi. Bu shakl ko‘pincha qo‘rqinchli deb hisoblangan holat yoki ehtimolni bildiradi.</p>\n<ul><li>He is afraid of flying.<br><em>U samolyotda uchishdan qo‘rqadi.</em></li><li>They were afraid of getting lost in the market.<br><em>Ular bozorda adashib qolishdan qo‘rqishdi.</em></li></ul>\n<h3>Boshqa predloglardan keyin -ing</h3>\n<p>Fe’ldan oldin predlog kelsa, fe’l odatda -ing shaklida bo‘ladi. Bu qoida <strong>in</strong>, <strong>for</strong>, <strong>about</strong>, <strong>at</strong> kabi predloglardan keyin ham amal qiladi.</p>\n<ul><li>Dilshod is interested in learning Korean.<br><em>Dilshod koreys tilini o‘rganishga qiziqadi.</em></li><li>We apologized for arriving late.<br><em>Kech kelganimiz uchun uzr so‘radik.</em></li></ul>\n<h3>Ikki shaklning farqi</h3>\n<p><strong>Afraid to do</strong> ko‘proq biror ishni qilishga jur’at etmaslikni, <strong>afraid of doing</strong> esa shu ish yoki uning ehtimoliy oqibatidan qo‘rqishni ta’kidlaydi.</p>\n<ul><li>She was afraid to speak to the manager.<br><em>U menejer bilan gaplashishga qo‘rqdi.</em></li><li>She was afraid of upsetting the manager.<br><em>U menejerni xafa qilib qo‘yishdan qo‘rqdi.</em></li></ul>\n<h3>Asosiy qoliplar</h3>\n<table><thead><tr><th>Qolip</th><th>Misol</th><th>Ma’nosi</th></tr></thead><tbody><tr><td>afraid + to + fe’l</td><td>afraid to ask</td><td>So‘rashga qo‘rqmoq</td></tr><tr><td>afraid + of + fe’l-ing</td><td>afraid of asking</td><td>So‘rashdan qo‘rqmoq</td></tr><tr><td>predlog + fe’l-ing</td><td>interested in asking</td><td>So‘rashga qiziqmoq</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>To dan keyin fe’lning oddiy shaklini ishlating: to ask.</li><li>Predlogdan keyin fe’lga -ing qo‘shing: of asking, in learning.</li><li>Afraid to ishni qilishga jur’at yetmasligini; afraid of -ing esa qo‘rqinchli holat yoki oqibatni ta’kidlaydi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She is afraid to speaking in meetings.</s><br>✓ <strong>She is afraid to speak in meetings.</strong><br>To dan keyin fe’lning oddiy shakli keladi.</li><li>✗ <s>He's afraid of lose his passport abroad.</s><br>✓ <strong>He's afraid of losing his passport abroad.</strong><br>Of predlogidan keyin fe’l -ing shaklida bo‘ladi.</li><li>✗ <s>They are interested on learning pottery.</s><br>✓ <strong>They are interested in learning pottery.</strong><br>Interested sifatidan keyin bu ma’noda in predlogi ishlatiladi.</li><li>✗ <s>Zebo apologized for arrive late.</s><br>✓ <strong>Zebo apologized for arriving late.</strong><br>For predlogidan keyin fe’l -ing shaklida keladi.</li><li>✗ <s>She is good at cook Uzbek dishes.</s><br>✓ <strong>She is good at cooking Uzbek dishes.</strong><br>At predlogidan keyin fe’lga -ing qo‘shiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He's afraid of ___ down the steep hill.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "ride"
+       },
+       {
+        "key": "B",
+        "text": "riding"
+       },
+       {
+        "key": "C",
+        "text": "to ride"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Of predlogidan keyin riding shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She's interested in ___ the local library.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to join"
+       },
+       {
+        "key": "B",
+        "text": "join"
+       },
+       {
+        "key": "C",
+        "text": "joining"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "In predlogidan keyin joining keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Kamol apologized for ___ my call.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "miss"
+       },
+       {
+        "key": "B",
+        "text": "missing"
+       },
+       {
+        "key": "C",
+        "text": "to miss"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "For predlogidan keyin missing shakli kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Are you good at ___ old laptops?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to repair"
+       },
+       {
+        "key": "B",
+        "text": "repair"
+       },
+       {
+        "key": "C",
+        "text": "repairing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "At predlogidan keyin repairing ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They're worried about ___ the last train.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to miss"
+       },
+       {
+        "key": "B",
+        "text": "miss"
+       },
+       {
+        "key": "C",
+        "text": "missing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "About predlogidan keyin missing keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Without ___ the instructions, I assembled it incorrectly.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "read"
+       },
+       {
+        "key": "B",
+        "text": "reading"
+       },
+       {
+        "key": "C",
+        "text": "to read"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Without predlogidan keyin reading shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She's tired of ___ for the bus.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "wait"
+       },
+       {
+        "key": "B",
+        "text": "waiting"
+       },
+       {
+        "key": "C",
+        "text": "to wait"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Of predlogidan keyin waiting keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The hikers succeeded in ___ the village before dark.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to reach"
+       },
+       {
+        "key": "B",
+        "text": "reaching"
+       },
+       {
+        "key": "C",
+        "text": "reach"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "In predlogidan keyin reaching shakli kerak."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He's afraid of ___ (fall) while climbing.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "falling"
+     ],
+     "explanation": "Of predlogidan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She's interested in ___ (join) the chess club.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "joining"
+     ],
+     "explanation": "In predlogidan keyin joining shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Rashid apologized for ___ (forget) the appointment.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "forgetting"
+     ],
+     "explanation": "For predlogidan keyin forgetting ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They're worried about ___ (miss) the train.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "missing"
+     ],
+     "explanation": "About predlogidan keyin missing shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She is good at ___ (explain) difficult ideas.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "explaining"
+     ],
+     "explanation": "At predlogidan keyin explaining shaklini qo‘llang."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We left without ___ (lock) the back door.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "locking"
+     ],
+     "explanation": "Without predlogidan keyin locking ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He's tired of ___ (hear) the same excuse.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "hearing"
+     ],
+     "explanation": "Of predlogidan keyin hearing shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The team succeeded in ___ (find) a cheaper route.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "finding"
+     ],
+     "explanation": "In predlogidan keyin finding shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziz",
+       "is",
+       "afraid",
+       "to",
+       "ask",
+       "the",
+       "teacher",
+       "for",
+       "help"
+      ],
+      "distractors": [
+       "of"
+      ]
+     },
+     "acceptedAnswers": [
+      "Aziz is afraid to ask the teacher for help."
+     ],
+     "explanation": "Afraid to dan keyin ask fe’lining oddiy shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "is",
+       "afraid",
+       "of",
+       "making",
+       "another",
+       "mistake"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "She is afraid of making another mistake."
+     ],
+     "explanation": "Of predlogidan keyin making shaklini ishlating."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "apologized",
+       "for",
+       "arriving",
+       "after",
+       "the",
+       "meeting",
+       "started"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "We apologized for arriving after the meeting started."
+     ],
+     "explanation": "For predlogidan keyin arriving fe’li -ing shaklida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Malika",
+       "is",
+       "interested",
+       "in",
+       "learning",
+       "computer",
+       "design"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Malika is interested in learning computer design."
+     ],
+     "explanation": "Interested in birikmasidan keyin learning shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Are",
+       "you",
+       "afraid",
+       "to",
+       "walk",
+       "home",
+       "alone"
+      ],
+      "distractors": [
+       "of"
+      ]
+     },
+     "acceptedAnswers": [
+      "Are you afraid to walk home alone?"
+     ],
+     "explanation": "Afraid to dan keyin walk fe’lining oddiy shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "is",
+       "good",
+       "at",
+       "repairing",
+       "old",
+       "clocks"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "She is good at repairing old clocks."
+     ],
+     "explanation": "At predlogidan keyin repairing shaklini qo‘llang."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She is afraid to speaking in meetings.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "speak"
+     ],
+     "explanation": "To dan keyin fe’lning oddiy shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He's afraid of lose his passport abroad.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "losing"
+     ],
+     "explanation": "Of predlogidan keyin fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They are interested on learning pottery.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Interested bilan bu ma’noda in predlogi ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Zebo apologized for arrive late.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "arriving"
+     ],
+     "explanation": "For predlogidan keyin arriving shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She is good at cook Uzbek dishes.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "cooking"
+     ],
+     "explanation": "At predlogidan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He's worried for missing the last bus.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "about"
+     ],
+     "explanation": "Worried so‘zidan keyin bu ma’noda about ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni mos qolipga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "afraid + to + fe’l"
+       },
+       {
+        "id": "c2",
+        "label": "predlog + fe’l-ing"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "afraid to speak",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "afraid of speaking",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "good at drawing",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "interested in acting",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "apologize for arriving",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "without asking",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "afraid to ask",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "worried about losing",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "tired of waiting",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men yangi odamlar bilan gaplashishga qo‘rqaman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I'm afraid to talk to new people.",
+      "I'm afraid of talking to new people."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U samolyotda uchishdan qo‘rqadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She is afraid of flying.",
+      "She is afraid to fly."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz kechikkanimiz uchun uzr so‘radik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We apologized for being late."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular yangi dastur o‘rganishga qiziqishadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They are interested in learning the new software."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men javob berishga qo‘rqib, sukut saqladim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I was afraid to answer, so I stayed silent.",
+      "I was afraid of answering, so I stayed silent."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

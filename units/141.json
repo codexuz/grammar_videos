@@ -1,0 +1,668 @@
+{
+ "unit": 141,
+ "section": "Phrasal verbs",
+ "sectionUz": "Frazali fe’llar",
+ "title": "Phrasal verbs 5: on/off (2)",
+ "level": "B2",
+ "summary": "On/off bilan keladigan phrasal verblarning asosiy ma’nolari va gapdagi qo‘llanishini o‘rganasiz.",
+ "explanation": "<p>Ba’zi phrasal verblar fe’l va on yoki off so‘zidan tuzilib, birgalikda yangi ma’no beradi. Ularni tanish kundalik suhbatlarda davom etish, reja o‘zgarishi va safar haqida gapirishga yordam beradi.</p>\n<h3>Davom ettirish</h3>\n<p><strong>Carry on</strong> va <strong>go on</strong> davom etish yoki sodir bo‘lish ma’nosini beradi. Ulardan keyin fe’l kelsa, odatda <strong>-ing</strong> shakli ishlatiladi.</p>\n<ul><li>We carried on talking after dinner.<br><em>Kechki ovqatdan keyin gaplashishda davom etdik.</em></li><li>What’s going on in the kitchen?<br><em>Oshxonada nima bo‘lyapti?</em></li></ul>\n<h3>Bir ishni tinmay davom ettirish</h3>\n<p><strong>Keep on</strong> bir ishni qayta-qayta yoki tinmay davom ettirishni ta’kidlaydi va undan keyin fe’lning <strong>-ing</strong> shakli keladi. <strong>Carry on</strong> dan keyin esa fe’lning <strong>-ing</strong> shakli yoki ot bilan kelgan <strong>with</strong> ishlatilishi mumkin.</p>\n<ul><li>He kept on asking the same question.<br><em>U bir xil savolni qayta-qayta beraverdi.</em></li><li>Please carry on with your report.<br><em>Iltimos, hisobotingizni davom ettiring.</em></li></ul>\n<h3>Rejani kechiktirish yoki bekor qilish</h3>\n<p><strong>Put off</strong> biror ishni keyinroqqa surishni, <strong>call off</strong> esa rejalashtirilgan tadbirni bekor qilishni anglatadi. Bu fe’llarda otni <strong>off</strong> dan oldin ham, keyin ham qo‘yish mumkin; olmosh esa o‘rtada keladi.</p>\n<ul><li>They put off the meeting until Friday.<br><em>Ular yig‘ilishni jumagacha kechiktirishdi.</em></li><li>The organisers called off the match.<br><em>Tashkilotchilar o‘yinni bekor qilishdi.</em></li></ul>\n<h3>Safarga chiqish va kuzatish</h3>\n<p><strong>Set off</strong> safarga yoki yo‘lga chiqishni bildiradi. <strong>See someone off</strong> esa ketayotgan odamni vokzal yoki aeroportda kuzatib qo‘yish ma’nosida ishlatiladi.</p>\n<ul><li>Our train set off before sunrise.<br><em>Poyezdimiz quyosh chiqishidan oldin yo‘lga tushdi.</em></li><li>We saw Grandma off at the station.<br><em>Buvimizni vokzalda kuzatib qo‘ydik.</em></li></ul>\n<h3>Asosiy shakllar va so‘z tartibi</h3>\n<table><thead><tr><th>Ma’no</th><th>Shakl</th><th>Misol</th></tr></thead><tbody><tr><td>Davom ettirish</td><td>carry on / keep on + fe’l-ing</td><td>She kept on smiling.</td></tr><tr><td>Kechiktirish</td><td>put off + ot / fe’l-ing</td><td>We put off leaving.</td></tr><tr><td>Bekor qilish</td><td>call off + ot</td><td>They called off the game.</td></tr><tr><td>Olmosh bilan</td><td>fe’l + olmosh + off</td><td>They called it off.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>“Davom etmoq” uchun carry on yoki go on, “tinmay qilaverish” uchun keep on ni eslang.</li><li>Put off — keyinga surish; call off — butunlay bekor qilish.</li><li>Olmosh put off yoki call off bilan kelsa, off dan oldin qo‘yiladi: put it off, call it off.</li><li>Set off — yo‘lga chiqmoq; see someone off — ketayotgan odamni kuzatib qo‘ymoq.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She kept on to asking questions.</s><br>✓ <strong>She kept on asking questions.</strong><br>Keep on dan keyin fe’l to siz, -ing shaklida keladi.</li><li>✗ <s>They called off it at the last minute.</s><br>✓ <strong>They called it off at the last minute.</strong><br>Olmosh call va off orasida turishi kerak.</li><li>✗ <s>We put off to leave until Monday.</s><br>✓ <strong>We put off leaving until Monday.</strong><br>Put off dan keyingi fe’l -ing shaklida bo‘ladi.</li><li>✗ <s>The show went off for another hour.</s><br>✓ <strong>The show went on for another hour.</strong><br>Davom etishni aytishda bu ma’noda go on ishlatiladi.</li><li>✗ <s>I saw my cousin on at the airport.</s><br>✓ <strong>I saw my cousin off at the airport.</strong><br>Ketayotgan odamni kuzatib qo‘yish see someone off bilan ifodalanadi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The match was ___ because of heavy rain.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "put off"
+       },
+       {
+        "key": "B",
+        "text": "called off"
+       },
+       {
+        "key": "C",
+        "text": "carried on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Match bekor qilingan, shuning uchun called off kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ chatting until midnight.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "put off"
+       },
+       {
+        "key": "B",
+        "text": "called off"
+       },
+       {
+        "key": "C",
+        "text": "carried on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Suhbat davom etganini carried on bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He keeps ___ his dentist appointment.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "setting off"
+       },
+       {
+        "key": "B",
+        "text": "putting off"
+       },
+       {
+        "key": "C",
+        "text": "calling on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Kechiktirish ma’nosidagi put off dan keyin -ing shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Our bus ___ for Samarkand at six.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "set off"
+       },
+       {
+        "key": "B",
+        "text": "called off"
+       },
+       {
+        "key": "C",
+        "text": "saw off"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Set off safarga chiqishni anglatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We went to the station to ___ our aunt.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "put off"
+       },
+       {
+        "key": "B",
+        "text": "go on"
+       },
+       {
+        "key": "C",
+        "text": "see off"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ketayotgan odamni kuzatish see someone off bilan aytiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please ___ with your story; I’m listening.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "call off"
+       },
+       {
+        "key": "B",
+        "text": "carry on"
+       },
+       {
+        "key": "C",
+        "text": "set off"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Carry on bu yerda hikoyani davom ettirishni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "What’s ___ outside? I can hear shouting.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "going on"
+       },
+       {
+        "key": "B",
+        "text": "setting off"
+       },
+       {
+        "key": "C",
+        "text": "putting off"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "What’s going on? tashqarida nima bo‘layotganini so‘raydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They ___ the picnic until the weather improved.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "put off"
+       },
+       {
+        "key": "B",
+        "text": "kept on"
+       },
+       {
+        "key": "C",
+        "text": "called off"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Piknik keyinga surilgan, shuning uchun put off mos."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The manager ___ the meeting until Thursday. (put off)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "put off",
+      "puts off"
+     ],
+     "explanation": "Gapdagi ega birlikda bo‘lgani uchun hozirgi zamonda puts off ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They ___ the match because of the snow. (call off)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "called off"
+     ],
+     "explanation": "O‘tgan zamonda call off shakli called off bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please ___ explaining the rules. (carry on)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "carry on"
+     ],
+     "explanation": "Carry on dan keyin fe’lning -ing shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The train ___ just after sunrise. (set off)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "set off"
+     ],
+     "explanation": "Set off ning o‘tgan zamoni ham set off shaklida yoziladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We went to ___ our friends at the station. (see off)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "see off"
+     ],
+     "explanation": "Go to dan keyin fe’lning boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She keeps ___ the same song. (sing)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "singing"
+     ],
+     "explanation": "Keep on dan keyin fe’lga -ing qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children ___ playing despite the noise. (go on)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "went on"
+     ],
+     "explanation": "O‘tgan zamonda davom etishni went on bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The team called ___ the event at the last minute. (it)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "it off"
+     ],
+     "explanation": "Olmosh call va off orasiga qo‘yiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "carried",
+       "on",
+       "talking",
+       "after",
+       "the",
+       "lights",
+       "went",
+       "off"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We carried on talking after the lights went off."
+     ],
+     "explanation": "Carry on dan keyin talking kabi -ing shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "keeps",
+       "putting",
+       "off",
+       "her",
+       "driving",
+       "test"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She keeps putting off her driving test."
+     ],
+     "explanation": "Put off biror ishni kechiktirishni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "coach",
+       "called",
+       "the",
+       "game",
+       "off",
+       "before",
+       "noon"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The coach called the game off before noon.",
+      "The coach called off the game before noon."
+     ],
+     "explanation": "Ot game off dan oldin yoki call va off orasida kelishi mumkin."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "set",
+       "off",
+       "early",
+       "to",
+       "avoid",
+       "the",
+       "traffic"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They set off early to avoid the traffic."
+     ],
+     "explanation": "Set off safarni boshlashni anglatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "saw",
+       "my",
+       "neighbours",
+       "off",
+       "at",
+       "the",
+       "airport"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I saw my neighbours off at the airport."
+     ],
+     "explanation": "See someone off ketayotgan odamni kuzatib qo‘yishdir."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "children",
+       "kept",
+       "on",
+       "laughing",
+       "during",
+       "the",
+       "film"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The children kept on laughing during the film."
+     ],
+     "explanation": "Keep on dan so‘ng laughing shakli ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We carried out talking after lunch.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Carry on davom ettirish ma’nosini beradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They called on the concert because of the storm.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "off"
+     ],
+     "explanation": "Tadbirni bekor qilish uchun call off ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Please put it away until tomorrow.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "off"
+     ],
+     "explanation": "Biror ishni keyinga surish put off bilan aytiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Our flight set on at dawn.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "off"
+     ],
+     "explanation": "Safarni boshlash ma’nosidagi birikma set off."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We saw our teacher on at the station.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "off"
+     ],
+     "explanation": "Ketayotgan odamni kuzatib qo‘yish see someone off deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "What’s going off in the next room?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Nima bo‘layotganini so‘rashda What’s going on? deyiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Phrasal verblarni ma’nosiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Davom ettirish yoki nima bo‘layotganini aytish"
+       },
+       {
+        "id": "c2",
+        "label": "Kechiktirish yoki bekor qilish"
+       },
+       {
+        "id": "c3",
+        "label": "Safarga chiqish yoki kuzatish"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "carry on",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "keep on",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "What’s going on?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "go on talking",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "put off the appointment",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "call off the match",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "set off at dawn",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "see our guests off",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular yig‘ilishni jumagacha kechiktirishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They put off the meeting until Friday.",
+      "They put the meeting off until Friday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yomg‘ir sababli o‘yinni bekor qilishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They called off the game because of the rain.",
+      "They called the game off because of the rain."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz tushlikdan keyin suhbatni davom ettirdik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We carried on talking after lunch.",
+      "We went on talking after lunch."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Poyezdimiz tongda yo‘lga tushdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Our train set off at dawn."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men akamni vokzalda kuzatib qo‘ydim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I saw my brother off at the station."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,675 @@
+{
+ "unit": 9,
+ "section": "Present perfect and past",
+ "sectionUz": "Present perfect va o‘tgan zamon",
+ "title": "Present perfect continuous (I have been doing)",
+ "level": "B2",
+ "summary": "Present perfect continuous yordamida davom etayotgan yoki yaqinda bo‘lgan ish-harakatlarni tasvirlaysiz.",
+ "explanation": "<p>Present perfect continuous o‘tmishda boshlangan va hozirgacha davom etayotgan yoki yaqinda tugab, hozir sezilayotgan ish-harakatni ifodalaydi. Bu zamon ayniqsa faoliyatning davomiyligi yoki jarayoniga urg‘u berishda foydali.</p>\n<h3>Tuzilishi</h3>\n<p>Darak gapda <strong>have/has been</strong> dan keyin fe’lning <strong>-ing</strong> shakli keladi. <strong>I/you/we/they</strong> bilan <strong>have</strong>, <strong>he/she/it</strong> bilan <strong>has</strong> ishlatiladi. Inkor gapda <strong>not</strong> qo‘shiladi, so‘roq gapda esa <strong>have/has</strong> egadan oldinga chiqadi.</p>\n<ul><li>I have been waiting for the bus since noon.<br><em>Tushdan beri avtobus kutyapman.</em></li><li>Has Dilnoza been studying all evening?<br><em>Dilnoza butun oqshom dars qilyaptimi?</em></li></ul>\n<h3>Hozirgacha davom etayotgan ish</h3>\n<p>Ish-harakat o‘tmishda boshlangan va gap aytilayotgan paytda ham davom etayotgan bo‘lsa, bu zamondan foydalaning. Davomiylikni ko‘rsatish uchun ko‘pincha <strong>for</strong> yoki <strong>since</strong> ishlatiladi. <strong>For</strong> vaqt oralig‘ini, <strong>since</strong> esa boshlanish nuqtasini bildiradi.</p>\n<ul><li>We have been living in Samarkand for three years.<br><em>Samarqandda uch yildan beri yashayapmiz.</em></li><li>Aziz has been working here since March.<br><em>Aziz mart oyidan beri shu yerda ishlayapti.</em></li></ul>\n<h3>Yaqinda tugagan faoliyat</h3>\n<p>Ish-harakat hozirgina yoki yaqinda tugagan bo‘lsa ham, uning ta’siri hozir ko‘rinib turganda Present perfect continuous ishlatiladi. Gapda jarayon yoki faoliyat muhim bo‘ladi; hozirgi natija esa vaziyatdan anglashiladi. Bunday gaplarda odamning charchagani yoki biror joyning ho‘l bo‘lgani kabi hozirgi belgilar uchrashi mumkin.</p>\n<ul><li>Your hands are wet. Have you been washing the dishes?<br><em>Qo‘llaringiz ho‘l. Idish yuvayotganmidingiz?</em></li><li>Malika is tired because she has been running.<br><em>Malika charchagan, chunki u yugurib kelgan.</em></li></ul>\n<h3>So‘roq va inkor shakllari</h3>\n<p>So‘roq gapda <strong>Have/Has</strong> egadan oldin keladi, undan keyin <strong>been</strong> va <strong>-ing</strong> shaklidagi fe’l ishlatiladi. Inkor shaklida <strong>haven’t</strong> yoki <strong>hasn’t</strong> qo‘llanadi. Davomiylik haqida so‘rashda <strong>How long</strong> iborasidan foydalanish mumkin.</p>\n<ul><li>How long have you been learning English?<br><em>Qancha vaqtdan beri ingliz tilini o‘rganyapsiz?</em></li><li>He hasn’t been sleeping well this week.<br><em>U bu hafta yaxshi uxlamayapti.</em></li></ul>\n<h3>Present perfect continuous shakllari</h3>\n<table><thead><tr><th>Gap turi</th><th>Qolip</th></tr></thead><tbody><tr><td>Darak</td><td>Ega + have/has been + fe’l-ing</td></tr><tr><td>Inkor</td><td>Ega + haven’t/hasn’t been + fe’l-ing</td></tr><tr><td>So‘roq</td><td>Have/Has + ega + been + fe’l-ing?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li><strong>For</strong> dan keyin davomiylik, <strong>since</strong> dan keyin boshlanish vaqti keladi.</li><li>Fe’lning <strong>-ing</strong> shaklidan oldin doim <strong>been</strong> ishlating.</li><li><strong>How long</strong> bilan davom etayotgan ish-harakatning qancha vaqtdan beri bajarilayotganini so‘rang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She has been work here since April.</s><br>✓ <strong>She has been working here since April.</strong><br><strong>Been</strong> dan keyin fe’lning <strong>-ing</strong> shakli keladi.</li><li>✗ <s>I am waiting for you since ten o’clock.</s><br>✓ <strong>I have been waiting for you since ten o’clock.</strong><br>O‘tmishda boshlanib hozirgacha davom etayotgan ish uchun Present perfect continuous kerak.</li><li>✗ <s>Have been they playing outside?</s><br>✓ <strong>Have they been playing outside?</strong><br>So‘roq gapda <strong>have</strong> egadan oldin, <strong>been</strong> esa egadan keyin keladi.</li><li>✗ <s>He hasn’t be feeling well today.</s><br>✓ <strong>He hasn’t been feeling well today.</strong><br>Inkor shaklida <strong>hasn’t</strong> dan keyin <strong>been</strong> keladi.</li><li>✗ <s>We have been waiting since two hours.</s><br>✓ <strong>We have been waiting for two hours.</strong><br>Davomiylik bildiruvchi vaqt oralig‘i bilan <strong>for</strong> ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ (wait) for the dentist since 9 a.m.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have been waiting"
+       },
+       {
+        "key": "B",
+        "text": "have waiting"
+       },
+       {
+        "key": "C",
+        "text": "has been waiting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "I bilan have been ishlatiladi va fe’lga -ing qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ your brother been using the computer all morning?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Have"
+       },
+       {
+        "key": "B",
+        "text": "Has"
+       },
+       {
+        "key": "C",
+        "text": "Is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Your brother birlikdagi uchinchi shaxs, shuning uchun has kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ for the test for three weeks.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has been preparing"
+       },
+       {
+        "key": "B",
+        "text": "have been preparing"
+       },
+       {
+        "key": "C",
+        "text": "have preparing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "We bilan have been ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "How long ___ you been learning to drive?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "are"
+       },
+       {
+        "key": "B",
+        "text": "have"
+       },
+       {
+        "key": "C",
+        "text": "has"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "You bilan so‘roq gapda have keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My parents ___ TV; they’re reading.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "haven’t watching"
+       },
+       {
+        "key": "B",
+        "text": "hasn’t been watching"
+       },
+       {
+        "key": "C",
+        "text": "haven’t been watching"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "My parents ko‘plik, inkor shakli esa haven’t been + -ing bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It ___ since lunchtime, so the roads are wet.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has raining"
+       },
+       {
+        "key": "B",
+        "text": "has been raining"
+       },
+       {
+        "key": "C",
+        "text": "have been raining"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "It bilan has been ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ Farida been working at the clinic for long?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Has"
+       },
+       {
+        "key": "B",
+        "text": "Have"
+       },
+       {
+        "key": "C",
+        "text": "Does"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Farida birlikdagi uchinchi shaxs bo‘lgani uchun has kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children ___ in the garden all afternoon.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have been play"
+       },
+       {
+        "key": "B",
+        "text": "has been playing"
+       },
+       {
+        "key": "C",
+        "text": "have been playing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "The children ko‘plik, undan keyin have been va playing keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Kamol ___ (repair) his bike since breakfast.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has been repairing"
+     ],
+     "explanation": "Kamol bilan has been ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (look) for a bigger flat for months.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have been looking"
+     ],
+     "explanation": "We bilan have been ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ you ___ (practice) the piano all afternoon?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Have you been practicing"
+     ],
+     "explanation": "So‘roq gapda have egadan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My sister ___ (not / feel) well this week.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has not been feeling",
+      "hasn't been feeling"
+     ],
+     "explanation": "My sister bilan inkor shakli has not been bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "How long ___ the students ___ (work) on this project?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have the students been working"
+     ],
+     "explanation": "Ko‘plikdagi ega bilan so‘roq shaklida have ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It ___ (snow) since early morning.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has been snowing"
+     ],
+     "explanation": "It bilan has been keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The neighbours ___ (not / make) noise lately.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have not been making",
+      "haven't been making"
+     ],
+     "explanation": "The neighbours ko‘plik bo‘lgani uchun haven’t ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Why ___ Aziz ___ (wear) his coat indoors?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has Aziz been wearing"
+     ],
+     "explanation": "Aziz birlikdagi ega, shuning uchun so‘roqda has kerak."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "have",
+       "been",
+       "waiting",
+       "for",
+       "the",
+       "bus",
+       "since",
+       "noon"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I have been waiting for the bus since noon."
+     ],
+     "explanation": "I dan keyin have been, so‘ng waiting keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Maya",
+       "has",
+       "been",
+       "learning",
+       "Uzbek",
+       "for",
+       "six",
+       "months"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Maya has been learning Uzbek for six months."
+     ],
+     "explanation": "Maya bilan has been ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "have",
+       "been",
+       "painting",
+       "the",
+       "kitchen",
+       "all",
+       "morning"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They have been painting the kitchen all morning."
+     ],
+     "explanation": "Ko‘plikdagi ega bilan have been shakli qo‘llanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Have",
+       "you",
+       "been",
+       "using",
+       "my",
+       "laptop",
+       "today"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Have you been using my laptop today?"
+     ],
+     "explanation": "So‘roq gapda Have egadan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "hasn’t",
+       "been",
+       "sleeping",
+       "well",
+       "this",
+       "week"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "He hasn’t been sleeping well this week."
+     ],
+     "explanation": "Inkor shakli hasn’t been bilan tuziladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Why",
+       "have",
+       "the",
+       "children",
+       "been",
+       "shouting",
+       "outside"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Why have the children been shouting outside?"
+     ],
+     "explanation": "Savol so‘zidan keyin have va ega keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Nodira has been cook dinner for an hour.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "cooking"
+     ],
+     "explanation": "Been dan keyin fe’lga -ing qo‘shiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I have been studying since three hours.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Uch soat — vaqt oralig‘i, shu sababli for ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Has your friends been waiting long?",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Have"
+     ],
+     "explanation": "Your friends ko‘plik bo‘lgani uchun have kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We hasn’t been getting enough sleep lately.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "haven’t"
+     ],
+     "explanation": "We bilan inkor shaklida haven’t ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Where you have been working recently?",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have you"
+     ],
+     "explanation": "So‘roq gapda yordamchi fe’l egadan oldin keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The dog has been bark all night.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "barking"
+     ],
+     "explanation": "Present perfect continuous shaklida asosiy fe’l -ing bilan tugaydi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ko‘rsatilgan guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Hozirgacha davom etmoqda"
+       },
+       {
+        "id": "c2",
+        "label": "Yaqinda tugagan, ta’siri hozir seziladi"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I have been reading this novel for two weeks.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Her eyes are red because she has been crying.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "They have been building the house since May.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Your clothes are muddy. Have you been gardening?",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "We have been staying with our aunt for a week.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "I’m out of breath because I have been running.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "How long has he been teaching at this school?",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "The floor is wet; someone has been washing it.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "She has been learning to drive since January.",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "You smell of paint. Have you been decorating?",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U ikki soatdan beri ovqat pishiryapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She has been cooking for two hours.",
+      "He has been cooking for two hours."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz tongdan beri yo‘l izlayapmiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We have been looking for the way since dawn.",
+      "We have been looking for a route since dawn."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qancha vaqtdan beri bu yerda ishlayapsiz?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "How long have you been working here?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bolalar hovlida o‘ynab kelishyapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The children have been playing in the yard.",
+      "The children have been playing in the garden."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U oxirgi paytlarda yaxshi uxlamayapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He hasn't been sleeping well lately.",
+      "He has not been sleeping well lately.",
+      "She hasn't been sleeping well lately.",
+      "She has not been sleeping well lately."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

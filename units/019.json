@@ -1,0 +1,647 @@
+{
+ "unit": 19,
+ "section": "Future",
+ "sectionUz": "Kelasi zamon",
+ "title": "Present tenses (I am doing / I do) for the future",
+ "level": "B1",
+ "summary": "Kelajakdagi kelishilgan rejalar va jadvaldagi voqealar uchun Present continuous hamda Present simple’dan foydalanishni o‘rganasiz.",
+ "explanation": "<p>Ingliz tilida kelajak haqida gapirganda, ba’zan hozirgi zamon shakllari ishlatiladi. Tanlov voqea shaxsiy kelishuvmi yoki jadval bo‘yicha qat’iy belgilanganmi — shunga bog‘liq.</p> <h3>Kelishilgan rejalar: Present continuous</h3> <p>Oldindan kelishilgan, vaqti yoki joyi belgilangan shaxsiy reja uchun <strong>Present continuous</strong> ishlatiladi. Odatda gapda kelajak vaqtini bildiruvchi ibora ham bo‘ladi.</p>\n<ul><li>We’re meeting Dilshod at the café tomorrow.<br><em>Ertaga kafeda Dilshod bilan uchrashyapmiz.</em></li><li>I’m having lunch with my manager on Friday.<br><em>Juma kuni menejerim bilan tushlik qilaman.</em></li></ul>\n<h3>Jadval va qat’iy vaqt: Present simple</h3>\n<p>Transport, tadbir yoki muassasaning jadvalida belgilangan kelajakdagi vaqt uchun <strong>Present simple</strong> ishlatiladi. Jadval o‘zgarmas bo‘lgani uchun bu yerda shaxsiy reja emas, rasmiy vaqt nazarda tutiladi.</p>\n<ul><li>The train leaves Samarkand at 8:20 tomorrow.<br><em>Poyezd ertaga soat 8:20 da Samarqanddan jo‘naydi.</em></li><li>The film starts at seven tonight.<br><em>Film bugun kechqurun soat yettida boshlanadi.</em></li></ul>\n<h3>Savol va inkor shakllari</h3>\n<p>Kelishilgan reja haqida savol berishda <strong>am/is/are</strong> egadan oldinga chiqadi; inkorda esa undan keyin <strong>not</strong> keladi. Jadvalga oid Present simple savol va inkorlarida <strong>do/does</strong> ishlatiladi.</p>\n<ul><li>Are you seeing the dentist tomorrow?<br><em>Ertaga tish shifokoriga borasizmi?</em></li><li>The library doesn’t open on Sundays.<br><em>Kutubxona yakshanba kunlari ochilmaydi.</em></li></ul>\n<h3>Qaysi shaklni tanlash kerak?</h3>\n<p>Bir voqeaning shaxsiy kelishilgan rejasi uchun Present continuous, uning jadvaldagi vaqti uchun esa Present simple tanlanadi. Masalan, safarga borish kelishilgan reja, reysning jo‘nash vaqti esa jadval ma’lumotidir.</p>\n<ul><li>We’re flying to Bukhara next Monday.<br><em>Keyingi dushanba kuni Buxoroga uchyapmiz.</em></li><li>Our flight leaves at 9:30.<br><em>Reysimiz soat 9:30 da uchadi.</em></li></ul>\n<h3>Kelajak ma’nosidagi shakllar</h3>\n<table><thead><tr><th>Vaziyat</th><th>Darak</th><th>Inkor</th><th>Savol</th></tr></thead><tbody><tr><td>Kelishilgan shaxsiy reja</td><td>I am meeting her tomorrow.</td><td>I’m not meeting her tomorrow.</td><td>Am I meeting her tomorrow?</td></tr><tr><td>Jadvaldagi voqea</td><td>The bus leaves at six.</td><td>The bus doesn’t leave at six.</td><td>Does the bus leave at six?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Shaxsiy kelishuv bo‘lsa, odatda Present continuous’ni tanlang.</li><li>Poyezd, dars yoki tomosha jadvali haqida gapirsangiz, Present simple ishlating.</li><li>He, she, it bilan jadvaldagi fe’lga darak gapda -s yoki -es qo‘shiladi.</li><li>Present simple savol va inkorida does ishlatilsa, asosiy fe’lga -s qo‘shilmaydi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I meet my tutor at five tomorrow.</s><br>✓ <strong>I’m meeting my tutor at five tomorrow.</strong><br>Bu shaxsiy kelishilgan reja, shuning uchun Present continuous kerak.</li><li>✗ <s>The train is leaving at 6:15 tomorrow.</s><br>✓ <strong>The train leaves at 6:15 tomorrow.</strong><br>Jadvaldagi jo‘nash vaqti Present simple bilan aytiladi.</li><li>✗ <s>Are you meet us after class?</s><br>✓ <strong>Are you meeting us after class?</strong><br>Present continuous savolida asosiy fe’l -ing shaklida bo‘ladi.</li><li>✗ <s>Does the museum opens at ten tomorrow?</s><br>✓ <strong>Does the museum open at ten tomorrow?</strong><br>Does’dan keyin asosiy fe’lning oddiy shakli ishlatiladi.</li><li>✗ <s>We don’t having dinner with them tonight.</s><br>✓ <strong>We aren’t having dinner with them tonight.</strong><br>Present continuous inkorida don’t emas, am/is/are not ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ my cousin for coffee tomorrow.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "meet"
+       },
+       {
+        "key": "B",
+        "text": "am meeting"
+       },
+       {
+        "key": "C",
+        "text": "meets"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu ertangi shaxsiy kelishilgan reja."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The last bus ___ at 11:40 tonight.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "leaves"
+       },
+       {
+        "key": "B",
+        "text": "leave"
+       },
+       {
+        "key": "C",
+        "text": "is leaving"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Avtobusning jo‘nashi jadval bo‘yicha belgilangan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you having dinner with Lola on Saturday?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Does"
+       },
+       {
+        "key": "B",
+        "text": "Are"
+       },
+       {
+        "key": "C",
+        "text": "Do"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Kelishilgan reja savolida are egadan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The concert ___ at half past eight.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "starts"
+       },
+       {
+        "key": "B",
+        "text": "is starting"
+       },
+       {
+        "key": "C",
+        "text": "start"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Konsertning boshlanish vaqti jadvalda ko‘rsatilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ at home tonight; we have a table booked.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "aren’t eating"
+       },
+       {
+        "key": "B",
+        "text": "don’t eat"
+       },
+       {
+        "key": "C",
+        "text": "doesn’t eat"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu aniq kelishilgan reja, inkor shakli aren’t eating."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "What time ___ your English class finish tomorrow?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "does"
+       },
+       {
+        "key": "B",
+        "text": "do"
+       },
+       {
+        "key": "C",
+        "text": "is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Dars jadvali haqida so‘ralganda does ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nodira ___ the dentist at 3 p.m. on Thursday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is seeing"
+       },
+       {
+        "key": "B",
+        "text": "are seeing"
+       },
+       {
+        "key": "C",
+        "text": "see"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Tish shifokori bilan uchrashuv kelishilgan reja."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ the shop close early tomorrow?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Is"
+       },
+       {
+        "key": "B",
+        "text": "Are"
+       },
+       {
+        "key": "C",
+        "text": "Does"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Do‘konning ish vaqti jadvalga oid bo‘lgani uchun does kerak."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (meet) the new clients at noon tomorrow.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are meeting"
+     ],
+     "explanation": "Mijozlar bilan uchrashuv oldindan kelishilgan reja."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The plane ___ (land) at 6:20 this evening.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "lands"
+     ],
+     "explanation": "Samolyotning qo‘nish vaqti jadvalga tegishli."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ you ___ (come) to the dentist with me tomorrow?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Are you coming"
+     ],
+     "explanation": "Oldindan kelishilgan reja haqidagi savol Present continuous’da tuziladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The restaurant ___ (not / serve) breakfast on Mondays.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "does not serve",
+      "doesn't serve"
+     ],
+     "explanation": "Restoranning ish tartibi uchun Present simple inkori kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My parents ___ (stay) with us this weekend.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are staying"
+     ],
+     "explanation": "Bu hafta oxiriga kelishilgan tashrif rejasi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "What time ___ the match ___ (start) tomorrow?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "does the match start"
+     ],
+     "explanation": "O‘yin jadvali haqida Present simple savoli berilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (not / work) late on Friday; I’ve made other plans.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "am not working"
+     ],
+     "explanation": "Jumaga tuzilgan shaxsiy reja Present continuous inkorida aytiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The first lesson ___ (finish) at 10:30 tomorrow.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "finishes"
+     ],
+     "explanation": "Darsning belgilangan tugash vaqti jadvalga oid."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "are",
+       "visiting",
+       "our",
+       "aunt",
+       "in",
+       "Tashkent",
+       "tomorrow"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We are visiting our aunt in Tashkent tomorrow."
+     ],
+     "explanation": "Kelishilgan tashrif Present continuous bilan ifodalangan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "am",
+       "having",
+       "breakfast",
+       "with",
+       "Kamola",
+       "on",
+       "Sunday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I am having breakfast with Kamola on Sunday."
+     ],
+     "explanation": "Shaxsiy reja uchun am va fe’lning -ing shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "are",
+       "seeing",
+       "the",
+       "new",
+       "doctor",
+       "next",
+       "week"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They are seeing the new doctor next week."
+     ],
+     "explanation": "Kelishilgan uchrashuv are seeing shaklida berilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "flight",
+       "leaves",
+       "Bukhara",
+       "at",
+       "six",
+       "tomorrow"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The flight leaves Bukhara at six tomorrow."
+     ],
+     "explanation": "Reys jadvalidagi vaqt Present simple bilan aytilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Our",
+       "meeting",
+       "starts",
+       "at",
+       "nine",
+       "on",
+       "Monday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Our meeting starts at nine on Monday."
+     ],
+     "explanation": "Uchrashuv jadvali haqidagi darak gapda starts ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Does",
+       "the",
+       "museum",
+       "open",
+       "at",
+       "ten",
+       "on",
+       "Fridays"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Does the museum open at ten on Fridays?"
+     ],
+     "explanation": "Jadval haqidagi savolda does’dan keyin open keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We meet our neighbours for dinner tonight.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "are meeting"
+     ],
+     "explanation": "Bugungi kelishilgan uchrashuv uchun Present continuous kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Does the gallery opens at nine tomorrow?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "open"
+     ],
+     "explanation": "Does’dan keyin fe’lning oddiy shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Are Akmal and Zebo have lunch with us tomorrow?",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "having"
+     ],
+     "explanation": "Are bilan kelgan Present continuous’da fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The library don’t open on public holidays.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "doesn’t"
+     ],
+     "explanation": "Yakka birlikdagi library bilan doesn’t ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Is your flight leave at 5:45?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "leaving"
+     ],
+     "explanation": "Present continuous savolida asosiy fe’lga -ing qo‘shiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni qaysi holatga mos kelishiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Kelishilgan reja"
+       },
+       {
+        "id": "c2",
+        "label": "Jadval"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "We’re having dinner with Madina tonight.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "The bus leaves at 7:15.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Are you visiting your grandparents on Sunday?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "The match starts at six tomorrow.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Aziz is seeing his dentist next week.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "Does the museum open at nine?",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "They aren’t staying at the hotel tonight.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "Our flight arrives in Tashkent at noon.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ertaga Mohira bilan uchrashyapman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’m meeting Mohira tomorrow.",
+      "I am meeting Mohira tomorrow."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Avtobus soat sakkizda jo‘naydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The bus leaves at eight."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Juma kuni birga ovqatlanyapsizlarmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Are you eating together on Friday?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kutubxona yakshanba kuni ochilmaydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The library doesn’t open on Sunday.",
+      "The library does not open on Sunday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Poyezd ertaga soat oltida keladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The train arrives at six tomorrow."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

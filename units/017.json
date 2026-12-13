@@ -1,0 +1,672 @@
+{
+ "unit": 17,
+ "section": "Present perfect and past",
+ "sectionUz": "Present perfect va o‘tgan zamon",
+ "title": "Have and have got",
+ "level": "B1",
+ "summary": "Have va have got bilan egalikni aytish, savol va inkor tuzishni o‘rganasiz.",
+ "explanation": "<p>Have va have got hozirgi zamonda egalik, qarindoshlik yoki biror narsaga ega bo‘lishni ifodalaydi. Ularning ma’nosi ko‘pincha bir xil, ammo savol va inkor shakllari boshqacha tuziladi.</p>\n<h3>Egalik uchun have got</h3>\n<p>Egalikni aytishda <strong>have got</strong> shaklidan foydalanamiz. <strong>He, she, it</strong> bilan <strong>has got</strong> bo‘ladi; boshqa egalar bilan <strong>have got</strong> ishlatiladi. Bu shakl ayniqsa so‘zlashuvda keng tarqalgan.</p>\n<ul><li>Dilnoza has got a new laptop.<br><em>Dilnozaning yangi noutbuki bor.</em></li><li>We have got two tickets.<br><em>Bizda ikkita chipta bor.</em></li></ul>\n<h3>Inkor va savol shakli</h3>\n<p><strong>Have got</strong> bilan inkorda <strong>haven’t got</strong> yoki <strong>hasn’t got</strong> ishlatiladi. Savolda <strong>have</strong> yoki <strong>has</strong> egadan oldin keladi. Qisqa javobda <strong>Yes, I have</strong> yoki <strong>No, she hasn’t</strong> kabi shakllar ishlatiladi.</p>\n<ul><li>Has your brother got a car?<br><em>Akangizning mashinasi bormi?</em></li><li>They haven’t got enough time.<br><em>Ularda yetarli vaqt yo‘q.</em></li></ul>\n<h3>Egalik uchun have</h3>\n<p>Egalikni <strong>have</strong> bilan ham ifodalash mumkin: <strong>I have</strong>, <strong>she has</strong>. Bu shakl bilan savol va inkorda <strong>do</strong> yoki <strong>does</strong> ishlatiladi. <strong>Have got</strong> bilan <strong>do/does</strong> ni birga ishlatmang.</p>\n<ul><li>Does Aziz have a driving licence?<br><em>Azizning haydovchilik guvohnomasi bormi?</em></li><li>I don’t have a printer at home.<br><em>Uyimda printer yo‘q.</em></li></ul>\n<h3>Have got hamma ma’noda ishlamaydi</h3>\n<p><strong>Have</strong> nonushta qilish, dush qabul qilish yoki dam olish kabi ish-harakatlarni ham bildiradi. Bunday ma’nolarda odatda <strong>have got</strong> ishlatilmaydi; savol va inkor uchun <strong>do/does</strong> kerak bo‘ladi. O‘tgan zamonda egalikni <strong>had</strong> bilan aytamiz.</p>\n<ul><li>We have breakfast at seven.<br><em>Biz soat yettida nonushta qilamiz.</em></li><li>Madina had a small garden as a child.<br><em>Madina bolaligida kichik bog‘i bo‘lgan.</em></li></ul>\n<h3>Egalik shakllari</h3>\n<table><thead><tr><th>Shakl</th><th>Have got</th><th>Have</th></tr></thead><tbody><tr><td>Darak</td><td>I have got / She has got</td><td>I have / She has</td></tr><tr><td>Inkor</td><td>I haven’t got / She hasn’t got</td><td>I don’t have / She doesn’t have</td></tr><tr><td>Savol</td><td>Have you got? / Has she got?</td><td>Do you have? / Does she have?</td></tr><tr><td>O‘tgan zamon</td><td>I had</td><td>I had</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Egalikni ifodalovchi <strong>have got</strong> odatda hozirgi zamon haqida bo‘ladi; o‘tgan zamonda <strong>had</strong> ishlating.</li><li><strong>Have got</strong> bilan savol tuzganda <strong>have/has</strong> ni egadan oldinga o‘tkazing.</li><li>Nonushta yoki dush kabi ish-harakatlarda <strong>have</strong> ishlating, <strong>have got</strong> emas.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Does she has a bike?</s><br>✓ <strong>Does she have a bike?</strong><br><strong>Does</strong> ishlatilganda asosiy fe’lning shakli <strong>have</strong> bo‘ladi.</li><li>✗ <s>Have you a sister?</s><br>✓ <strong>Have you got a sister? / Do you have a sister?</strong><br>Egalik haqida so‘rashda bu ikki to‘liq shakldan birini tanlang.</li><li>✗ <s>I don't got a key.</s><br>✓ <strong>I haven’t got a key. / I don’t have a key.</strong><br><strong>Got</strong> bilan inkor tuzishda <strong>haven’t</strong> ishlatiladi.</li><li>✗ <s>He have got a new phone.</s><br>✓ <strong>He has got a new phone.</strong><br><strong>He</strong> bilan <strong>has got</strong> ishlatiladi.</li><li>✗ <s>We have got lunch at noon.</s><br>✓ <strong>We have lunch at noon.</strong><br>Ovqatlanish ma’nosidagi <strong>have</strong> bilan odatda <strong>got</strong> kelmaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My parents ___ a flat in Samarkand.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has got"
+       },
+       {
+        "key": "B",
+        "text": "is got"
+       },
+       {
+        "key": "C",
+        "text": "have got"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "My parents ko‘plik bo‘lgani uchun have got kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ your teacher got a car?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Has"
+       },
+       {
+        "key": "B",
+        "text": "Have"
+       },
+       {
+        "key": "C",
+        "text": "Do"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Your teacher birlik, shuning uchun savolda has ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ any cash with me.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "hasn’t got"
+       },
+       {
+        "key": "B",
+        "text": "haven’t got"
+       },
+       {
+        "key": "C",
+        "text": "don’t got"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "I bilan to‘g‘ri inkor shakli haven’t got."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ your cousins have a garden?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Has"
+       },
+       {
+        "key": "B",
+        "text": "Does"
+       },
+       {
+        "key": "C",
+        "text": "Do"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Your cousins ko‘plik bo‘lgani uchun do ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She ___ a shower before work.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have"
+       },
+       {
+        "key": "B",
+        "text": "has got"
+       },
+       {
+        "key": "C",
+        "text": "has"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Dush qabul qilish ish-harakat, shu sababli has a shower deyiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ a small dog when I was little.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had"
+       },
+       {
+        "key": "B",
+        "text": "have got"
+       },
+       {
+        "key": "C",
+        "text": "has"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "O‘tgan zamondagi egalik uchun had ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My phone ___ a good camera.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have"
+       },
+       {
+        "key": "B",
+        "text": "has got"
+       },
+       {
+        "key": "C",
+        "text": "have got"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "My phone birlik, shuning uchun has got kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you got a minute to talk?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Have"
+       },
+       {
+        "key": "B",
+        "text": "Are"
+       },
+       {
+        "key": "C",
+        "text": "Do"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Have got savolida have egadan oldin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Aziz ___ (have) a new backpack.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has",
+      "has got"
+     ],
+     "explanation": "Aziz birlik bo‘lgani uchun has shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (not have) a printer at home.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "don’t have",
+      "do not have",
+      "haven’t got",
+      "have not got"
+     ],
+     "explanation": "Egalik inkori uchun don’t have yoki haven’t got ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ your sister ___ (have) a passport?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Does, have",
+      "Has, got"
+     ],
+     "explanation": "Savolni Does … have yoki Has … got shaklida tuzish mumkin."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our neighbours ___ (have) a garden last year.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "O‘tgan zamondagi egalik uchun had ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They ___ (have) coffee after lunch every day.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Ichimlik ichish ish-harakati uchun have ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ you ___ (have) any questions?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Do, have",
+      "Have, got"
+     ],
+     "explanation": "Egalik yoki mavjudlikni so‘rashda ikkala savol shakli ham to‘g‘ri."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My laptop ___ (not have) a DVD drive.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "doesn’t have",
+      "does not have",
+      "hasn’t got",
+      "has not got"
+     ],
+     "explanation": "Birlikdagi ega bilan doesn’t have yoki hasn’t got deyiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (have) a blue bicycle when I was ten.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "Bolalikdagi egalik o‘tgan zamon bo‘lgani uchun had kerak."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "have",
+       "got",
+       "a",
+       "seat",
+       "near",
+       "the",
+       "window"
+      ],
+      "distractors": [
+       "has"
+      ]
+     },
+     "acceptedAnswers": [
+      "I have got a seat near the window."
+     ],
+     "explanation": "I egasidan keyin have got keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Has",
+       "Malika",
+       "got",
+       "a",
+       "younger",
+       "brother"
+      ],
+      "distractors": [
+       "Do"
+      ]
+     },
+     "acceptedAnswers": [
+      "Has Malika got a younger brother?"
+     ],
+     "explanation": "Birlikdagi ega bilan savol boshida has ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "don’t",
+       "have",
+       "enough",
+       "chairs",
+       "for",
+       "everyone"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We don’t have enough chairs for everyone."
+     ],
+     "explanation": "Don’t dan keyin fe’lning asosiy shakli have keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Does",
+       "your",
+       "flat",
+       "have",
+       "a",
+       "balcony"
+      ],
+      "distractors": [
+       "has"
+      ]
+     },
+     "acceptedAnswers": [
+      "Does your flat have a balcony?"
+     ],
+     "explanation": "Does dan keyin have ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "uncle",
+       "had",
+       "a",
+       "red",
+       "bicycle",
+       "at",
+       "school"
+      ],
+      "distractors": [
+       "has"
+      ]
+     },
+     "acceptedAnswers": [
+      "My uncle had a red bicycle at school."
+     ],
+     "explanation": "O‘tgan zamondagi egalik uchun had qo‘llanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "have",
+       "lunch",
+       "together",
+       "every",
+       "Friday"
+      ],
+      "distractors": [
+       "got"
+      ]
+     },
+     "acceptedAnswers": [
+      "They have lunch together every Friday."
+     ],
+     "explanation": "Ovqatlanish ma’nosidagi have bilan got qo‘shilmaydi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She have got two older sisters.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "has"
+     ],
+     "explanation": "She bilan has got ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Do your neighbour have a dog?",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Does"
+     ],
+     "explanation": "Your neighbour birlik bo‘lgani uchun does kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We hasn’t got a map of Bukhara.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "haven’t"
+     ],
+     "explanation": "We bilan haven’t ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Have he got your new number?",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Has"
+     ],
+     "explanation": "He bilan savol boshida has keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My grandparents didn’t had a car then.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Didn’t dan keyin fe’lning asosiy shakli have bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Iboralarni to‘g‘ri guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Have got"
+       },
+       {
+        "id": "c2",
+        "label": "Have bilan egalik"
+       },
+       {
+        "id": "c3",
+        "label": "Harakat yoki o‘tgan zamon"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "Has she got a key?",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "We haven’t got a map.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "Have they got a spare room?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Do you have a bank card?",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "He doesn’t have a car.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "Does Aziza have a laptop?",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "They had a small shop.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "I have lunch at one.",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "She has a shower every morning.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Menda eski velosiped bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I have an old bicycle.",
+      "I have got an old bicycle."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Uning akasida mashina yo‘q.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Her brother doesn’t have a car.",
+      "Her brother hasn't got a car.",
+      "Her brother has not got a car."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Sizda bo‘sh xona bormi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Do you have a spare room?",
+      "Have you got a spare room?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bolaligimda mushugim bor edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I had a cat when I was a child.",
+      "When I was a child, I had a cat."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz har kuni uyda nonushta qilamiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We have breakfast at home every day."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

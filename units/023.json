@@ -1,0 +1,679 @@
+{
+ "unit": 23,
+ "section": "Future",
+ "sectionUz": "Kelasi zamon",
+ "title": "I will and I'm going to",
+ "level": "B1",
+ "summary": "Kelajak haqidagi reja, hozirgi qaror va taxminlarda will hamda going to ni tanlaysiz.",
+ "explanation": "<p>Kelajak haqida gapirganda will va be going to ikkalasi ham ishlatiladi, lekin ular ko‘pincha turli vaziyatlarni bildiradi. Qaysi shaklni tanlash fikr qachon paydo bo‘lganiga va taxmin uchun qanday asos borligiga bog‘liq.</p>\n<h3>Oldindan tuzilgan reja: going to</h3>\n<p>Biror ishni oldindan rejalashtirgan yoki unga niyat qilgan bo‘lsangiz, be going to ishlating. Yuqoridagi gaplarda safar va o‘qish haqidagi qarorlar gapirishdan oldin qabul qilingan.</p>\n<ul><li>We’re going to visit Bukhara in June.<br><em>Biz iyun oyida Buxoroga bormoqchimiz.</em></li><li>Malika is going to study medicine.<br><em>Malika tibbiyot yo‘nalishida o‘qimoqchi.</em></li></ul>\n<h3>Hozir qabul qilingan qaror: will</h3>\n<p>Gapirayotgan paytda qabul qilingan qaror, yordam taklifi yoki va’da uchun will ishlatiladi. Bu vaziyatlarda ish oldindan rejalashtirilmagan, qaror ayni damda paydo bo‘ladi.</p>\n<ul><li>The phone is ringing. I’ll answer it.<br><em>Telefon jiringlayapti. Men javob beraman.</em></li><li>I’ll carry that box for you.<br><em>Qutini siz uchun ko‘tarib beraman.</em></li></ul>\n<h3>Dalilga asoslangan taxmin: going to</h3>\n<p>Hozir ko‘rinib turgan belgi yoki vaziyat kelajakdagi natijani ko‘rsatsa, be going to ishlatiladi. Bu shaklda taxmin shunchaki fikr emas, ayni paytdagi dalilga tayanadi.</p>\n<ul><li>Look at the sky. It’s going to snow.<br><em>Osmonga qarang. Qor yog‘adiganga o‘xshaydi.</em></li><li>That glass is near the edge. It’s going to fall.<br><em>Stakan chetga yaqin turibdi. U tushib ketadi.</em></li></ul>\n<h3>Fikrga asoslangan taxmin: will</h3>\n<p>Shaxsiy fikr, ishonch yoki umumiy taxminni bildirsangiz, odatda will ishlatiladi. Hozirgi vaziyatda taxminni ko‘rsatadigan aniq belgi bo‘lmasa, bu shakl ko‘p qo‘llanadi.</p>\n<ul><li>I think our team will win tonight.<br><em>Menimcha, jamoamiz bugun kechqurun g‘alaba qiladi.</em></li><li>People will use more electric cars in the future.<br><em>Kelajakda odamlar elektr mashinalardan ko‘proq foydalanadi.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Shakl</th><th>Darak</th><th>Inkor</th><th>So‘roq</th></tr></thead><tbody><tr><td>be going to</td><td>I am going to leave.</td><td>I am not going to leave.</td><td>Are you going to leave?</td></tr><tr><td>will</td><td>I will leave.</td><td>I will not leave. / I won’t leave.</td><td>Will you leave?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Qaror oldindan qabul qilingan bo‘lsa, going to ni tanlang.</li><li>Qaror ayni damda tug‘ilsa, will ko‘proq mos keladi.</li><li>Ko‘zga ko‘rinib turgan dalilga tayangan taxmin uchun going to ishlating.</li><li>Fikr yoki umumiy taxmin uchun will ishlatish odatiy.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She will to call you tonight.</s><br>✓ <strong>She will call you tonight.</strong><br>Will dan keyin fe’lning to siz asosiy shakli keladi.</li><li>✗ <s>They are going to visits their aunt.</s><br>✓ <strong>They are going to visit their aunt.</strong><br>Going to dan keyingi fe’l asosiy shaklda bo‘ladi.</li><li>✗ <s>He going to buy a new laptop.</s><br>✓ <strong>He is going to buy a new laptop.</strong><br>Going to oldidan ega bilan mos am, is yoki are kerak.</li><li>✗ <s>Are she going to join us?</s><br>✓ <strong>Is she going to join us?</strong><br>She bilan so‘roqda is ishlatiladi.</li><li>✗ <s>I think it is going to be a good film.</s><br>✓ <strong>I think it will be a good film.</strong><br>Hozirgi dalil ko‘rsatilmagan oddiy fikr uchun will mosroq.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Look at those clouds! It ___ soon.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is going to rain"
+       },
+       {
+        "key": "B",
+        "text": "are going to rain"
+       },
+       {
+        "key": "C",
+        "text": "will rain"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bulutlar hozirgi dalil bo‘lib, going to bilan taxmin qilinadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The doorbell is ringing. I ___ it.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will to answer"
+       },
+       {
+        "key": "B",
+        "text": "am going to answer"
+       },
+       {
+        "key": "C",
+        "text": "will answer"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Javob berish qarori ayni paytda qabul qilinyapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We booked the hotel last week. We ___ in Samarkand.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "are going to stay"
+       },
+       {
+        "key": "B",
+        "text": "is going to stay"
+       },
+       {
+        "key": "C",
+        "text": "will stay"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Oldindan tuzilgan reja uchun going to ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I think more people ___ from home in the future.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will work"
+       },
+       {
+        "key": "B",
+        "text": "are going to work"
+       },
+       {
+        "key": "C",
+        "text": "is going to work"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu fikrga asoslangan umumiy taxmin, shuning uchun will mos."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We’ve decided already: we ___ Grandma on Sunday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is going to visit"
+       },
+       {
+        "key": "B",
+        "text": "will visit"
+       },
+       {
+        "key": "C",
+        "text": "are going to visit"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Oldindan qabul qilingan qaror going to bilan beriladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You look tired. I ___ the dishes for you.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will washing"
+       },
+       {
+        "key": "B",
+        "text": "will wash"
+       },
+       {
+        "key": "C",
+        "text": "am going to wash"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Yordam taklifi gapirayotgan paytda aytilyapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Careful! You ___ your coffee!",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is going to spill"
+       },
+       {
+        "key": "B",
+        "text": "are going to spill"
+       },
+       {
+        "key": "C",
+        "text": "will spill"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Hozirgi vaziyat to‘kilish xavfini ko‘rsatmoqda."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She has an appointment, so she ___ with us tonight.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "won’t to come"
+       },
+       {
+        "key": "B",
+        "text": "aren’t going to come"
+       },
+       {
+        "key": "C",
+        "text": "isn’t going to come"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ma’lum vaziyat uning kelmaslik rejasini ko‘rsatadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (visit) our cousins on Saturday; we planned it yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are going to visit"
+     ],
+     "explanation": "Kecha tuzilgan reja uchun going to kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The phone is ringing. I ___ (answer) it.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will answer",
+      "’ll answer",
+      "'ll answer"
+     ],
+     "explanation": "Qaror telefon jiringlagan paytda qabul qilindi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Look at that cyclist! He ___ (fall) off his bike.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is going to fall",
+      "’s going to fall",
+      "'s going to fall"
+     ],
+     "explanation": "Hozirgi vaziyat taxmin uchun dalil bo‘lyapti."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I think Amina ___ (enjoy) the concert.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will enjoy",
+      "’ll enjoy",
+      "'ll enjoy"
+     ],
+     "explanation": "Bu gap shaxsiy fikrga asoslangan taxminni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He has bought the ingredients, so he ___ (make) plov tonight.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is going to make",
+      "’s going to make",
+      "'s going to make"
+     ],
+     "explanation": "Tayyorlangan masalliqlar oldindan reja borligini ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I promise I ___ (help) you with the boxes.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will help",
+      "’ll help",
+      "'ll help"
+     ],
+     "explanation": "Va’da berishda will ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They ___ (not / travel) this summer; they’ve decided to stay home.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "aren’t going to travel",
+      "are not going to travel",
+      "aren't going to travel"
+     ],
+     "explanation": "Oldindan qabul qilingan qarorning inkori going to bilan tuziladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ you ___ (join) us for lunch tomorrow? We made a plan.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Are; going to join"
+     ],
+     "explanation": "Oldindan kelishilgan reja haqida going to bilan so‘raladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "are",
+       "going",
+       "to",
+       "paint",
+       "the",
+       "kitchen",
+       "tomorrow"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We are going to paint the kitchen tomorrow."
+     ],
+     "explanation": "Oldindan tuzilgan reja be going to bilan ifodalangan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Are",
+       "you",
+       "going",
+       "to",
+       "cook",
+       "dinner",
+       "tonight"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Are you going to cook dinner tonight?"
+     ],
+     "explanation": "So‘roqda are egadan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "isn’t",
+       "going",
+       "to",
+       "drive",
+       "in",
+       "this",
+       "weather"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She isn’t going to drive in this weather."
+     ],
+     "explanation": "Inkor shaklida isn’t going to dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I’ll",
+       "carry",
+       "those",
+       "bags",
+       "for",
+       "you"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I’ll carry those bags for you."
+     ],
+     "explanation": "Yordam taklifidagi will dan so‘ng fe’lning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "will",
+       "probably",
+       "finish",
+       "the",
+       "project",
+       "by",
+       "Friday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They will probably finish the project by Friday."
+     ],
+     "explanation": "Will dan keyin finish asosiy shaklda kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "think",
+       "our",
+       "team",
+       "will",
+       "win",
+       "tonight"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I think our team will win tonight."
+     ],
+     "explanation": "Fikrga asoslangan taxminda will ishlatilgan."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She is going to buys a new phone.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "buy"
+     ],
+     "explanation": "Going to dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They is going to meet us at six.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "are"
+     ],
+     "explanation": "They bilan are ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Are you going to takes the train?",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "take"
+     ],
+     "explanation": "Going to dan keyin fe’lga -s qo‘shilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He will calls you after lunch.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "call"
+     ],
+     "explanation": "Will dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We will sending the address tonight.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "send"
+     ],
+     "explanation": "Will dan keyin -ing shakli emas, asosiy shakl ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I will went home after work.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "go"
+     ],
+     "explanation": "Will dan keyin fe’lning asosiy shakli ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir gapni mos keladigan kelajak shakli guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Going to"
+       },
+       {
+        "id": "c2",
+        "label": "Will"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "We’ve decided to move to Tashkent.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "I’ll open the window; it’s warm in here.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Look at the dog! It’s going to jump.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "I think the lesson will be useful.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Dilnoza has booked a table for Friday.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "Don’t worry, I’ll call the doctor.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "Those bags are too heavy; you’re going to drop them.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "Perhaps our neighbours will move next year.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "They’ve chosen a date for their wedding.",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz yakshanba kuni tog‘amnikiga bormoqchimiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We are going to visit my uncle on Sunday.",
+      "We’re going to visit my uncle on Sunday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Telefonni men ko‘taraman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I will answer the phone.",
+      "I’ll answer the phone."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Osmonga qarang, yomg‘ir yog‘adiganga o‘xshaydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Look at the sky; it is going to rain.",
+      "Look at the sky; it’s going to rain."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Menimcha, u imtihondan o‘tadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I think she will pass the exam.",
+      "I think she’ll pass the exam.",
+      "I think he will pass the exam.",
+      "I think he’ll pass the exam."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bu yozda yangi uyga ko‘chmoqchi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They are going to move to a new house this summer.",
+      "They’re going to move to a new house this summer."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

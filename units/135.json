@@ -1,0 +1,704 @@
+{
+ "unit": 135,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "Verb + preposition 4: of/for/from/on",
+ "level": "B2",
+ "summary": "Of, for, from va on bilan keladigan fe’l birikmalarini to‘g‘ri qo‘llaysiz.",
+ "explanation": "<p>Ayrim inglizcha fe’llar ma’lum predlog bilan birga ishlatiladi. Fe’lning ma’nosini to‘g‘ri yetkazish uchun uning ortidan qaysi predlog kelishini yodda tuting.</p>\n<h3>Fe’l + of</h3>\n<p>Ba’zi fe’llardan keyin <strong>of</strong> keladi; undan keyin ko‘pincha ayblov yoki tarkib aytiladi. Bu birikmalarda predlog fe’l bilan birga yodlanadi.</p>\n<ul><li>They accused Karim of cheating.<br><em>Ular Karimni aldashda ayblashdi.</em></li><li>The course consists of six short lessons.<br><em>Kurs oltita qisqa darsdan iborat.</em></li></ul>\n<h3>Fe’l + for</h3>\n<p><strong>Apologize for</strong> sabab yoki qilingan ish uchun uzr so‘rashda, <strong>thank someone for</strong> esa biror narsa uchun minnatdorlik bildirishda ishlatiladi. <strong>Apply for</strong> ham shu guruhga kiradi va ish yoki ruxsat so‘rab murojaat qilish ma’nosini beradi.</p>\n<ul><li>I apologized for missing the meeting.<br><em>Yig‘ilishga kelmaganim uchun uzr so‘radim.</em></li><li>She thanked us for the useful advice.<br><em>U foydali maslahat uchun bizga rahmat aytdi.</em></li></ul>\n<h3>Fe’l + from</h3>\n<p><strong>Suffer from</strong> kasallik yoki muammodan aziyat chekishni, <strong>protect someone or something from</strong> esa zararli narsadan himoya qilishni bildiradi. Bu birikmalarda <strong>from</strong> fe’ldan keyin keladi.</p>\n<ul><li>He suffers from seasonal allergies.<br><em>U mavsumiy allergiyadan aziyat chekadi.</em></li><li>This cover protects the books from rain.<br><em>Bu g‘ilof kitoblarni yomg‘irdan himoya qiladi.</em></li></ul>\n<h3>Fe’l + on</h3>\n<p><strong>Depend on</strong> va <strong>rely on</strong> biror narsaga bog‘liq bo‘lish yoki unga tayanishni anglatadi. <strong>Congratulate someone on</strong> biror yutug‘i bilan tabriklash uchun ishlatiladi.</p>\n<ul><li>Our plans depend on the weather.<br><em>Rejalarimiz ob-havoga bog‘liq.</em></li><li>We congratulated Lola on her new job.<br><em>Lolaning yangi ishga kirgani bilan tabrikladik.</em></li></ul>\n<h3>Ko‘p ishlatiladigan fe’l + predlog birikmalari</h3>\n<table><thead><tr><th>Birikma</th><th>Ma’nosi</th><th>Misol</th></tr></thead><tbody><tr><td>accuse someone of</td><td>ayblamoq</td><td>accuse him of cheating</td></tr><tr><td>consist of</td><td>…dan iborat bo‘lmoq</td><td>consist of five parts</td></tr><tr><td>apologize for</td><td>…uchun uzr so‘ramoq</td><td>apologize for being late</td></tr><tr><td>thank someone for</td><td>…uchun rahmat aytmoq</td><td>thank her for her help</td></tr><tr><td>suffer from</td><td>…dan aziyat chekmoq</td><td>suffer from back pain</td></tr><tr><td>protect someone from</td><td>…dan himoya qilmoq</td><td>protect them from danger</td></tr><tr><td>depend on</td><td>…ga bog‘liq bo‘lmoq</td><td>depend on the results</td></tr><tr><td>congratulate someone on</td><td>…bilan tabriklamoq</td><td>congratulate him on his success</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Predlogni alohida emas, fe’l bilan birga yodlang: <strong>suffer from</strong>, <strong>depend on</strong>.</li><li><strong>Thank</strong> va <strong>apologize</strong> dan keyin sababni aytganda <strong>for</strong> ishlatiladi.</li><li><strong>Congratulate</strong> bilan yutuqni ko‘rsatishda <strong>on</strong> ishlatiladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>They accused him for stealing the phone.</s><br>✓ <strong>They accused him of stealing the phone.</strong><br><strong>Accuse</strong> fe’lidan keyin ayblov uchun <strong>of</strong> keladi.</li><li>✗ <s>The meal consists from rice and vegetables.</s><br>✓ <strong>The meal consists of rice and vegetables.</strong><br><strong>Consist</strong> fe’li bu ma’noda <strong>of</strong> bilan ishlatiladi.</li><li>✗ <s>I apologized of arriving late.</s><br>✓ <strong>I apologized for arriving late.</strong><br>Qilgan ish uchun uzr so‘rashda <strong>apologize for</strong> deyiladi.</li><li>✗ <s>She suffers of severe headaches.</s><br>✓ <strong>She suffers from severe headaches.</strong><br>Kasallik yoki muammo haqida <strong>suffer from</strong> ishlatiladi.</li><li>✗ <s>Their success depends of teamwork.</s><br>✓ <strong>Their success depends on teamwork.</strong><br><strong>Depend</strong> fe’lidan keyin <strong>on</strong> keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The officer accused the man ___ fraud.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "from"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       },
+       {
+        "key": "D",
+        "text": "of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Accuse someone of — kimnidir biror ishda ayblamoq."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This salad consists ___ tomatoes and herbs.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "from"
+       },
+       {
+        "key": "D",
+        "text": "of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Tarkibni aytishda consist of ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nargiza apologized ___ forgetting the keys.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "from"
+       },
+       {
+        "key": "D",
+        "text": "of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Biror ish uchun uzr so‘rashda apologize for deyiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We thanked the driver ___ his patience.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "from"
+       },
+       {
+        "key": "D",
+        "text": "of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Minnatdor bo‘lingan narsa thank someone for bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My aunt suffers ___ arthritis.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "from"
+       },
+       {
+        "key": "D",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Kasallikdan aziyat chekish suffer from bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The result depends ___ the final interview.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "from"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       },
+       {
+        "key": "D",
+        "text": "of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Depend fe’li bilan on ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They congratulated Amir ___ his promotion.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of"
+       },
+       {
+        "key": "B",
+        "text": "from"
+       },
+       {
+        "key": "C",
+        "text": "on"
+       },
+       {
+        "key": "D",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Biror yutuq bilan tabriklashda congratulate someone on deyiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This jacket protects you ___ the wind.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "from"
+       },
+       {
+        "key": "C",
+        "text": "of"
+       },
+       {
+        "key": "D",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Zararli narsadan himoya qilish protect from bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The witness accused him ___ lying. (accuse)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Ayblov mazmuni accuse someone of bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This dish consists ___ rice and beans. (consist)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Taomning tarkibini aytishda consist of ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I apologized ___ forgetting your call. (apologize)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Biror ish uchun uzr so‘rashda for ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They thanked us ___ our help. (thank)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Minnatdor bo‘lingan narsa thank someone for dan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My uncle suffers ___ back pain. (suffer)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "from"
+     ],
+     "explanation": "Og‘riq yoki kasallik uchun suffer from deyiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Keep the documents safe ___ water. (protect)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "from"
+     ],
+     "explanation": "Biror narsani zarardan asrashda protect from ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Success depends ___ steady practice. (depend)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Depend fe’lidan keyin on keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The coach congratulated her ___ the victory. (congratulate)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "G‘alaba bilan tabriklashda congratulate someone on deyiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Murod",
+       "apologized",
+       "for",
+       "missing",
+       "the",
+       "team",
+       "meeting"
+      ],
+      "distractors": [
+       "about"
+      ]
+     },
+     "acceptedAnswers": [
+      "Murod apologized for missing the team meeting."
+     ],
+     "explanation": "Sabab yoki qilingan ish uchun uzr so‘rashda apologize for ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "soup",
+       "consists",
+       "of",
+       "fresh",
+       "local",
+       "vegetables"
+      ],
+      "distractors": [
+       "from"
+      ]
+     },
+     "acceptedAnswers": [
+      "The soup consists of fresh local vegetables."
+     ],
+     "explanation": "Tarkibni ifodalovchi consist of birikmasida predlog fe’ldan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "scarf",
+       "reminds",
+       "me",
+       "of",
+       "my",
+       "grandmother"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "This scarf reminds me of my grandmother."
+     ],
+     "explanation": "Remind someone of biror kishini yoki narsani eslatmoq degani."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Their",
+       "safety",
+       "depends",
+       "on",
+       "clear",
+       "instructions"
+      ],
+      "distractors": [
+       "from"
+      ]
+     },
+     "acceptedAnswers": [
+      "Their safety depends on clear instructions."
+     ],
+     "explanation": "Bu gapda nimaga bog‘liqligi depend on orqali ko‘rsatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Nodira",
+       "suffers",
+       "from",
+       "seasonal",
+       "allergies",
+       "every",
+       "spring"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Nodira suffers from seasonal allergies every spring."
+     ],
+     "explanation": "Muammo yoki kasallikdan aziyat chekish uchun suffer from ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "congratulated",
+       "Aziz",
+       "on",
+       "his",
+       "new",
+       "job"
+      ],
+      "distractors": [
+       "for"
+      ]
+     },
+     "acceptedAnswers": [
+      "We congratulated Aziz on his new job."
+     ],
+     "explanation": "Tabriklanayotgan yutuq congratulate someone on dan keyin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The report consists from three short sections.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Consist fe’lidan keyin tarkibni aytishda of keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They accused the driver for causing the crash.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Accuse someone of birikmasi ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I apologized of arriving late.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Qilingan ish uchun uzr so‘rashda for kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We congratulated Malika for her scholarship.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Biror yutuq bilan tabriklashda on ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This cream protects the skin of the sun.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "from"
+     ],
+     "explanation": "Quyoshdan himoya qilish protect from bilan ifodalanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "His plans depend of the weather.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Depend fe’li bilan on keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birikmalarni mos predlog guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "of bilan"
+       },
+       {
+        "id": "c2",
+        "label": "for bilan"
+       },
+       {
+        "id": "c3",
+        "label": "from yoki on bilan"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "accuse someone of cheating",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "consist of several parts",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "remind someone of home",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "apply for a visa",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "apologize for the delay",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "thank someone for advice",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "suffer from migraines",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "rely on a map",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "insist on paying",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular Azizni aldashda ayblashdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They accused Aziz of cheating."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu taom sabzavotlardan iborat.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This dish consists of vegetables."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kechikkanim uchun uzr so‘rayman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I apologize for being late.",
+      "I apologise for being late."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Uning muvaffaqiyati muntazam mashqqa bog‘liq.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "His success depends on regular practice.",
+      "Her success depends on regular practice."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U mavsumiy allergiyadan aziyat chekadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She suffers from seasonal allergies.",
+      "He suffers from seasonal allergies."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

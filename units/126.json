@@ -1,0 +1,646 @@
+{
+ "unit": 126,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "To, at, in and into",
+ "level": "B1",
+ "summary": "To, at, in va into bilan manzil, joy va ichkariga harakatni aniq ifodalaysiz.",
+ "explanation": "<p>Bu predloglar joy va yo‘nalish haqida gapirganda ishlatiladi, lekin ularning vazifasi bir xil emas. Qaysi biri kerakligini harakat manzilga qarabmi, ichkariga qarabmi yoki muayyan joy yoki nishonga qaratilganiga qarab tanlang.</p> <h3>Manzilga yo‘nalish: to</h3> <p><strong>To</strong> biror manzil tomon yo‘nalishni bildiradi; u ko‘pincha go, come, walk va travel fe’llaridan keyin keladi.</p>\n<ul><li>We’re driving to Bukhara on Friday.<br><em>Juma kuni Buxoroga mashinada ketyapmiz.</em></li><li>Malika went to the pharmacy after work.<br><em>Malika ishdan keyin dorixonaga bordi.</em></li></ul>\n<h3>Ichkarida bo‘lish va ichkariga kirish: in va into</h3>\n<p><strong>In</strong> biror joyning ichida bo‘lishni, <strong>into</strong> esa tashqaridan ichkariga harakatni bildiradi.</p>\n<ul><li>The children are playing in the garden.<br><em>Bolalar bog‘da o‘ynashyapti.</em></li><li>The puppy ran into the kitchen.<br><em>Kuchukcha oshxonaga yugurib kirdi.</em></li></ul>\n<h3>Aniq joy yoki nishon: at</h3>\n<p><strong>At</strong> aniq bir nuqta yoki joyni ko‘rsatishi mumkin; u kutish yoki uchrashish joyini aytishda ishlatiladi. Nishonga qaratilgan harakatlarda ham <strong>at</strong> keladi.</p>\n<ul><li>Please wait at the main entrance.<br><em>Iltimos, asosiy kirish joyida kuting.</em></li><li>He pointed at the map.<br><em>U xaritani ko‘rsatdi.</em></li></ul>\n<h3>Arrive bilan va home so‘zi oldidan</h3>\n<p>Shahar yoki mamlakat nomidan oldin odatda <strong>arrive in</strong>, aniq bino yoki manzil oldidan esa <strong>arrive at</strong> ishlatiladi. <strong>Go home</strong> birikmasida <strong>to</strong> ishlatilmaydi.</p>\n<ul><li>We arrived in Tashkent before noon.<br><em>Biz tushgacha Toshkentga yetib keldik.</em></li><li>They arrived at the station early.<br><em>Ular vokzalga erta yetib kelishdi.</em></li></ul>\n<h3>Joy va yo‘nalish uchun asosiy shakllar</h3>\n<table><thead><tr><th>Shakl</th><th>Vazifasi</th><th>Misol</th></tr></thead><tbody><tr><td>to</td><td>Manzil tomon yo‘nalish</td><td>go to the park</td></tr><tr><td>at</td><td>Aniq joy yoki nishon</td><td>wait at the gate; look at the sign</td></tr><tr><td>in</td><td>Ichkarida bo‘lish</td><td>stay in the room</td></tr><tr><td>into</td><td>Tashqaridan ichkariga harakat</td><td>run into the room</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Harakat manzilini aytsangiz, ko‘pincha <strong>to</strong> ishlating.</li><li>Biror joy ichida bo‘lsangiz <strong>in</strong>, ichkariga kirayotgan bo‘lsangiz <strong>into</strong> tanlang.</li><li><strong>Arrive</strong> bilan odatda <strong>to</strong> emas, <strong>in</strong> yoki <strong>at</strong> ishlatiladi.</li><li><strong>Go home</strong> deng; bu birikmada <strong>to</strong> kerak emas.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>We went at the library after class.</s><br>✓ <strong>We went to the library after class.</strong><br>Kutubxona boriladigan manzil, shuning uchun <strong>to</strong> ishlatiladi.</li><li>✗ <s>My keys are into the drawer.</s><br>✓ <strong>My keys are in the drawer.</strong><br>Kalitlarning joylashuvi aytilyapti, ichkariga harakati emas.</li><li>✗ <s>Please look in the timetable.</s><br>✓ <strong>Please look at the timetable.</strong><br>Jadvalga qarashda <strong>look at</strong> ishlatiladi.</li><li>✗ <s>We arrived to the hotel at midnight.</s><br>✓ <strong>We arrived at the hotel at midnight.</strong><br>Aniq manzil bilan <strong>arrive at</strong> ishlatiladi.</li><li>✗ <s>He went to home by bus.</s><br>✓ <strong>He went home by bus.</strong><br><strong>Home</strong> oldidan yo‘nalish ma’nosidagi <strong>to</strong> qo‘yilmaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We took a taxi ___ the airport.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to"
+       },
+       {
+        "key": "B",
+        "text": "at"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Aeroport boriladigan manzil, shu sababli to kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The kitten climbed ___ the basket.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "into"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Mushukcha tashqaridan savat ichiga chiqdi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I left my jacket ___ the car.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to"
+       },
+       {
+        "key": "B",
+        "text": "at"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Kurtkaning mashina ichida qolgan joyi aytilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Look ___ that sign before you cross.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "into"
+       },
+       {
+        "key": "B",
+        "text": "at"
+       },
+       {
+        "key": "C",
+        "text": "to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Biror narsaga qarash uchun look at ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They arrived ___ Italy in the evening.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Mamlakat nomi bilan arrive in ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Our guests arrived ___ the hotel at six.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "into"
+       },
+       {
+        "key": "B",
+        "text": "at"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Mehmonxona aniq manzil bo‘lgani uchun at kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We usually walk ___ home together.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to"
+       },
+       {
+        "key": "B",
+        "text": "at"
+       },
+       {
+        "key": "C",
+        "text": "—"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Home oldidan bu birikmada predlog qo‘yilmaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The ball rolled ___ the room from the hallway.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "into"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "To‘p yo‘lakdan xona ichiga harakatlanyapti."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They are walking ___ (to) the bus stop.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Avtobus bekati boriladigan manzil."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The puppy ran ___ (into) the kitchen.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "into"
+     ],
+     "explanation": "Kuchukcha oshxonaga tashqaridan kirib bordi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My parents are ___ (in) the living room.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Ota-onamning qayerdaligi, xonaning ichida ekani aytilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please look ___ (at) the map.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Xaritaga qarash uchun look at ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We arrived ___ (in) Tashkent before noon.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Shahar nomi bilan arrive in ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Your taxi is waiting ___ (at) the gate.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Darvoza aniq kutish joyi sifatida ko‘rsatilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Smoke came ___ (into) the room through the open door.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "into"
+     ],
+     "explanation": "Tutun eshikdan xona ichiga harakatlanyapti."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He went ___ (to) work by bus.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Ishga borish manzilga yo‘nalishni bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "walked",
+       "to",
+       "the",
+       "old",
+       "bridge",
+       "together"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We walked to the old bridge together."
+     ],
+     "explanation": "Manzilga yo‘nalishni to bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziza",
+       "ran",
+       "into",
+       "the",
+       "small",
+       "shop"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Aziza ran into the small shop."
+     ],
+     "explanation": "Tashqaridan do‘kon ichiga kirish into bilan ifodalanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "children",
+       "are",
+       "playing",
+       "in",
+       "the",
+       "garden"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The children are playing in the garden."
+     ],
+     "explanation": "Bolalarning bog‘ ichida ekanini in ko‘rsatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "wait",
+       "at",
+       "the",
+       "main",
+       "entrance"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Please wait at the main entrance."
+     ],
+     "explanation": "Kirish joyi kutish uchun aniq nuqta."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "threw",
+       "the",
+       "keys",
+       "into",
+       "her",
+       "bag"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She threw the keys into her bag."
+     ],
+     "explanation": "Kalitlar sumka ichiga tushgan, ya’ni ichkariga harakat bo‘lgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "arrived",
+       "at",
+       "the",
+       "hotel",
+       "before",
+       "dark"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We arrived at the hotel before dark."
+     ],
+     "explanation": "Aniq manzil bilan arrive at ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We drove at Khiva last summer.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Xiva borilgan manzil bo‘lgani uchun to kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I left my phone into the kitchen.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Telefonning turgan joyi aytilgan, unga bo‘lgan harakat emas."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Aim the camera in the sign.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Kamera nishonga qaratilganda at ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She walked in the classroom from the hallway.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "into"
+     ],
+     "explanation": "Yo‘lakdan sinf ichiga harakat bo‘layotgani aniq ko‘rsatilgan."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We arrived to the airport at six.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Aniq joy nomi bilan arrive at ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The children are sitting into the classroom.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Ular hozir sinf ichida o‘tirishibdi, ichkariga harakatlanishmayapti."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir birikmani unda ishlatilgan predlog guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "to"
+       },
+       {
+        "id": "c2",
+        "label": "at"
+       },
+       {
+        "id": "c3",
+        "label": "in"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "walk to the station",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "send it to my address",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "wait at the entrance",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "look at the menu",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "stay in the hotel",
+        "category": "c3"
+       },
+       {
+        "id": "i6",
+        "text": "the keys are in my bag",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz bozorga ketyapmiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We are going to the market.",
+      "We're going to the market."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Mushuk yotoqxonaga yugurib kirdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The cat ran into the bedroom."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ularning sumkalari mashinada.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Their bags are in the car."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Iltimos, burchakda kuting.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Please wait at the corner."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz quyosh botishidan oldin Samarqandga yetib keldik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We arrived in Samarkand before sunset."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,674 @@
+{
+ "unit": 128,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "By",
+ "level": "B2",
+ "summary": "By yordamida ish bajaruvchini, vosita yoki usulni, muddatni va o‘zgarish miqdorini ifodalashni o‘rganasiz.",
+ "explanation": "<p>By turli ma’nolarda ishlatiladigan predlog: u ishni kim bajarganini, biror ish qanday bajarilganini yoki qachongacha bitishi kerakligini ko‘rsatishi mumkin. Ma’nosi undan keyin kelgan so‘z va gapdagi vazifasiga qarab aniqlanadi.</p> <h3>Ishni bajargan shaxs yoki narsa</h3> <p>Passive gapda by ish-harakatni kim yoki nima bajarganini bildiradi.</p>\n<ul><li>The mural was painted by Dilnoza.<br><em>Devordagi rasmni Dilnoza chizgan.</em></li><li>The song was written by a local musician.<br><em>Qo‘shiqni mahalliy musiqachi yozgan.</em></li></ul>\n<h3>Vosita va usul</h3>\n<p>By transport vositasini yoki ish qanday bajarilganini ko‘rsatadi.</p>\n<ul><li>We usually travel by train.<br><em>Biz odatda poyezdda sayohat qilamiz.</em></li><li>He learned the recipe by watching his aunt.<br><em>U xolasini kuzatib, taom tayyorlashni o‘rgandi.</em></li></ul>\n<h3>Belgilangan muddat</h3>\n<p>Vaqt bilan kelgan by ish belgilangan paytdan kechiktirmay bajarilishi kerakligini anglatadi.</p>\n<ul><li>Please send the form by Friday.<br><em>Iltimos, shaklni jumagacha yuboring.</em></li><li>The guests should arrive by noon.<br><em>Mehmonlar tushgacha yetib kelishi kerak.</em></li></ul>\n<h3>Yaqin joy</h3>\n<p>By joy nomidan oldin kelganda “yonida” yoki “yaqinida” ma’nosini beradi.</p>\n<ul><li>There is a small café by the station.<br><em>Vokzal yonida kichik kafe bor.</em></li><li>Nodira sat by the window.<br><em>Nodira deraza yonida o‘tirdi.</em></li></ul>\n<h3>Miqdor va ketma-ketlik</h3>\n<p>By o‘zgarishning qancha bo‘lganini ko‘rsatishi mumkin; “one by one” esa “bittadan” degan tayyor birikmadir.</p>\n<ul><li>The cost went up by ten percent.<br><em>Narx o‘n foizga oshdi.</em></li><li>The children entered the room one by one.<br><em>Bolalar xonaga bittadan kirishdi.</em></li></ul>\n<h3>By ishlatilishining asosiy qoliplari</h3>\n<table><thead><tr><th>Ma’nosi</th><th>Qolip</th><th>Namuna</th></tr></thead><tbody><tr><td>Bajaruvchi</td><td>by + shaxs yoki narsa</td><td>made by my father</td></tr><tr><td>Vosita yoki usul</td><td>by + transport / ot; by + fe’l-ing</td><td>by bus; by checking</td></tr><tr><td>Muddat</td><td>by + vaqt</td><td>by tomorrow</td></tr><tr><td>Miqdor</td><td>by + o‘zgarish miqdori</td><td>rise by 5%</td></tr><tr><td>Ketma-ketlik</td><td>one by one</td><td>They came one by one.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Transport vositasini aytganda odatda by + transport nomi ishlatiladi: by bus, by train.</li><li>By dan keyin fe’l kelsa, u -ing shaklida bo‘ladi: by asking, by practising.</li><li>By Friday “jumagacha, kechiktirmay” degani; aynan juma kuni bo‘lishi shart emas.</li><li>Passive gapda ishni bajargan shaxsni ko‘rsatish shart bo‘lmasa, by bilan qo‘shimcha qilmaslik mumkin.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>We went there with bus.</s><br>✓ <strong>We went there by bus.</strong><br>Transport vositasini bildirish uchun odatda by bus ishlatiladi.</li><li>✗ <s>The painting was made from Ali.</s><br>✓ <strong>The painting was made by Ali.</strong><br>Ishni bajargan odamni ko‘rsatishda by ishlatiladi.</li><li>✗ <s>Please finish the work until Tuesday.</s><br>✓ <strong>Please finish the work by Tuesday.</strong><br>Ish uchun oxirgi muddatni bildirishda by kerak.</li><li>✗ <s>She improved her English by practise every day.</s><br>✓ <strong>She improved her English by practising every day.</strong><br>By dan keyin fe’l -ing shaklida keladi.</li><li>✗ <s>The price increased for five percent.</s><br>✓ <strong>The price increased by five percent.</strong><br>O‘zgarish miqdorini ko‘rsatishda by ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The report was prepared ___ Aziza.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "with"
+       },
+       {
+        "key": "B",
+        "text": "by"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "By passive gapdagi ish bajaruvchini ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We got there ___ train.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "from"
+       },
+       {
+        "key": "B",
+        "text": "by"
+       },
+       {
+        "key": "C",
+        "text": "at"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Poyezdda borish by train bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please return the book ___ Monday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "by"
+       },
+       {
+        "key": "B",
+        "text": "during"
+       },
+       {
+        "key": "C",
+        "text": "since"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "By Monday kitobni dushanbadan kechiktirmay qaytarish kerakligini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Sit ___ me during the show.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "across"
+       },
+       {
+        "key": "B",
+        "text": "through"
+       },
+       {
+        "key": "C",
+        "text": "by"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "By bu gapda “yonimda” degan ma’noni beradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The temperature dropped ___ three degrees.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "from"
+       },
+       {
+        "key": "B",
+        "text": "at"
+       },
+       {
+        "key": "C",
+        "text": "by"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "By harorat qancha o‘zgarganini ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He learned the recipe ___ watching his aunt.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "with"
+       },
+       {
+        "key": "B",
+        "text": "by"
+       },
+       {
+        "key": "C",
+        "text": "until"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "By watching ish qanday usulda o‘rganilganini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The job must be done ___ noon.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "from"
+       },
+       {
+        "key": "B",
+        "text": "by"
+       },
+       {
+        "key": "C",
+        "text": "during"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "By noon ish tushgacha tugashi kerakligini anglatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The guests entered the room ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "one with one"
+       },
+       {
+        "key": "B",
+        "text": "one by one"
+       },
+       {
+        "key": "C",
+        "text": "by one"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "One by one “bittadan” ma’nosidagi to‘g‘ri birikma."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The mural was painted ___ (Dilnoza).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "by Dilnoza"
+     ],
+     "explanation": "By rasmni chizgan shaxsni ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We usually travel ___ (train).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "by train"
+     ],
+     "explanation": "Transport vositasi oldidan by ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please send your answer ___ (Friday).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "by Friday"
+     ],
+     "explanation": "By Friday javobni jumagacha yuborish kerakligini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She improved her English ___ (practise) every day.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "by practising"
+     ],
+     "explanation": "By dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The price went up ___ (five percent).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "by five percent"
+     ],
+     "explanation": "By o‘zgarish miqdorini ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There is a pharmacy ___ (the station).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "by the station"
+     ],
+     "explanation": "By joy nomi bilan kelib “yonida” ma’nosini beradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children came into the room ___ (one).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "one by one"
+     ],
+     "explanation": "One by one “bittadan” degan tayyor birikma."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You can pay ___ (bank transfer).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "by bank transfer"
+     ],
+     "explanation": "By bank transfer to‘lov usulini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "old",
+       "bridge",
+       "was",
+       "designed",
+       "by",
+       "Karim"
+      ],
+      "distractors": [
+       "with"
+      ]
+     },
+     "acceptedAnswers": [
+      "The old bridge was designed by Karim."
+     ],
+     "explanation": "Passive gapda ishni bajargan shaxs by dan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Malika",
+       "usually",
+       "travels",
+       "by",
+       "bus",
+       "to",
+       "work"
+      ],
+      "distractors": [
+       "with"
+      ]
+     },
+     "acceptedAnswers": [
+      "Malika usually travels by bus to work."
+     ],
+     "explanation": "Transport vositasi by dan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "return",
+       "the",
+       "library",
+       "books",
+       "by",
+       "Monday"
+      ],
+      "distractors": [
+       "until"
+      ]
+     },
+     "acceptedAnswers": [
+      "Please return the library books by Monday."
+     ],
+     "explanation": "By Monday oxirgi muddatni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "made",
+       "these",
+       "paper",
+       "decorations",
+       "by",
+       "hand"
+      ],
+      "distractors": [
+       "with"
+      ]
+     },
+     "acceptedAnswers": [
+      "We made these paper decorations by hand."
+     ],
+     "explanation": "By hand ishning qo‘lda bajarilganini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "House",
+       "prices",
+       "rose",
+       "by",
+       "nearly",
+       "five",
+       "percent"
+      ],
+      "distractors": [
+       "for"
+      ]
+     },
+     "acceptedAnswers": [
+      "House prices rose by nearly five percent."
+     ],
+     "explanation": "By narx qancha oshganini ko‘rsatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "children",
+       "walked",
+       "by",
+       "the",
+       "river",
+       "after",
+       "lunch"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The children walked by the river after lunch."
+     ],
+     "explanation": "Joy ma’nosidagi by “daryo bo‘yida” degan ma’noni beradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This novel was translated from Nodira.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "by"
+     ],
+     "explanation": "Tarjimonni ko‘rsatish uchun passive gapda by ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Let's finish the project until Wednesday.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "by"
+     ],
+     "explanation": "Chorshanba oxirgi muddat ekanini by bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She came with taxi from the airport.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "by"
+     ],
+     "explanation": "Taksi vositasida kelish by taxi bilan aytiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Sales grew for eight percent last month.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "by"
+     ],
+     "explanation": "O‘sish miqdoridan oldin by ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "You can pay at bank transfer.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "by"
+     ],
+     "explanation": "To‘lov usulini ko‘rsatish uchun by bank transfer deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He learned the song by hear it.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "hearing"
+     ],
+     "explanation": "By dan keyingi fe’l -ing shaklida bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni by bildirgan ma’nosiga ko‘ra guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Ishni bajargan shaxs"
+       },
+       {
+        "id": "c2",
+        "label": "Vosita yoki usul"
+       },
+       {
+        "id": "c3",
+        "label": "Muddat"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "was built by local workers",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "by checking the figures",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "by email",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "by six o’clock",
+        "category": "c3"
+       },
+       {
+        "id": "i5",
+        "text": "by Friday",
+        "category": "c3"
+       },
+       {
+        "id": "i6",
+        "text": "was composed by a young pianist",
+        "category": "c1"
+       },
+       {
+        "id": "i7",
+        "text": "by hand",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "by noon",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "was repaired by a mechanic",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu suratni opam olgan.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This photo was taken by my sister."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz ishga avtobusda boramiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We go to work by bus."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Hisobotni seshanbagacha yuboring.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Send the report by Tuesday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Harorat ikki darajaga oshdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The temperature rose by two degrees."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U buni qo‘lda yasadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She made it by hand.",
+      "He made it by hand."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

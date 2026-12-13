@@ -1,0 +1,665 @@
+{
+ "unit": 139,
+ "section": "Phrasal verbs",
+ "sectionUz": "Frazali fe’llar",
+ "title": "Phrasal verbs 3: out",
+ "level": "B2",
+ "summary": "Out bilan keladigan phrasal verb’larni ma’nosiga qarab tanlab, gaplarda to‘g‘ri ishlata olasiz.",
+ "explanation": "<p>Phrasal verb fe’l va undan keyin keladigan qisqa so‘zdan tuziladi; out qo‘shilganda fe’lning ma’nosi o‘zgarishi mumkin. Bu birliklarni alohida so‘zma-so‘z emas, butun holda o‘rganing.</p> <h3>Ma’lumotni aniqlash</h3> <p><strong>Find out</strong> — yangi ma’lumotni bilib olmoq, <strong>point out</strong> esa biror narsaga e’tibor qaratmoq degani.</p>\n<ul><li>I found out why the shop was closed.<br><em>Do‘kon nima uchun yopiq bo‘lganini bilib oldim.</em></li><li>Nodira pointed out a mistake in my email.<br><em>Nodira xatimdagi xatoni ko‘rsatib berdi.</em></li></ul>\n<h3>Tugash va muammoni hal qilish</h3>\n<p><strong>Run out of</strong> biror narsa tugab qolishini, <strong>sort out</strong> esa muammoni hal qilish yoki ishni tartibga solishni bildiradi.</p>\n<ul><li>We ran out of milk this morning.<br><em>Bugun ertalab sutimiz tugab qoldi.</em></li><li>Can you help me sort out this problem?<br><em>Bu muammoni hal qilishga yordam bera olasizmi?</em></li></ul>\n<h3>Natija va bajarilgan ish</h3>\n<p><strong>Turn out</strong> keyin ma’lum bo‘lgan natijani, <strong>carry out</strong> esa reja, tekshiruv yoki vazifani bajarishni anglatadi.</p>\n<ul><li>The trip turned out better than we expected.<br><em>Safar biz kutganimizdan yaxshiroq bo‘lib chiqdi.</em></li><li>The team carried out the safety checks.<br><em>Jamoa xavfsizlik tekshiruvlarini o‘tkazdi.</em></li></ul>\n<h3>Ogohlantirish va biror narsani olib tashlash</h3>\n<p><strong>Look out!</strong> — xavfdan ogohlantiruvchi ibora; <strong>take something out</strong> esa biror narsani ichidan olib chiqmoq yoki olib tashlamoq degani.</p>\n<ul><li>Look out! There’s a car behind you.<br><em>Ehtiyot bo‘ling! Orqangizda mashina bor.</em></li><li>He took the batteries out of the remote.<br><em>U pultdagi batareyalarni olib tashladi.</em></li></ul>\n<h3>Esda tuting</h3>\n<ul><li>Run out of dan keyin tugab qolgan narsa keladi: run out of water.</li><li>Find out va carry out odatda to‘ldiruvchidan oldin keladi: find out the answer.</li><li>Ajraladigan birikmalarda olmosh fe’l bilan out orasiga qo‘yiladi: take it out.</li><li>Look out! ko‘pincha mustaqil ogohlantirish sifatida ishlatiladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>We ran out from coffee.</s><br>✓ <strong>We ran out of coffee.</strong><br>Biror narsa tugab qolganini aytishda run out of ishlatiladi.</li><li>✗ <s>She pointed at that I was wrong.</s><br>✓ <strong>She pointed out that I was wrong.</strong><br>Fikr yoki xatoga e’tibor qaratish uchun point out deyiladi.</li><li>✗ <s>The trip turned on better than expected.</s><br>✓ <strong>The trip turned out better than expected.</strong><br>Natijaning qanday bo‘lib chiqqanini turn out ifodalaydi.</li><li>✗ <s>They carried on the safety checks.</s><br>✓ <strong>They carried out the safety checks.</strong><br>Tekshiruv yoki vazifani bajarish ma’nosida carry out ishlatiladi.</li><li>✗ <s>Please look for! A dog is coming.</s><br>✓ <strong>Please look out! A dog is coming.</strong><br>Xavfdan ogohlantirishda look out deyiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I need to ___ what time the museum closes.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "run out of"
+       },
+       {
+        "key": "B",
+        "text": "find out"
+       },
+       {
+        "key": "C",
+        "text": "carry out"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Find out kerakli ma’lumotni bilib olishni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ bread, so I’ll stop at the bakery.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "turned out"
+       },
+       {
+        "key": "B",
+        "text": "pointed out"
+       },
+       {
+        "key": "C",
+        "text": "ran out of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Run out of biror narsa tugab qolganini anglatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The nurses ___ a quick health check.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "looked out"
+       },
+       {
+        "key": "B",
+        "text": "carried out"
+       },
+       {
+        "key": "C",
+        "text": "found out"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Carry out tekshiruvni o‘tkazish yoki bajarish ma’nosida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Murod ___ that the meeting room had changed.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "pointed out"
+       },
+       {
+        "key": "B",
+        "text": "took out"
+       },
+       {
+        "key": "C",
+        "text": "ran out"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Point out muhim ma’lumotga e’tibor qaratishni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The new café ___ to be much quieter than the old one.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "turned out"
+       },
+       {
+        "key": "B",
+        "text": "carried out"
+       },
+       {
+        "key": "C",
+        "text": "looked out"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Turn out keyin ma’lum bo‘lgan natijani ifodalaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Let’s ___ the booking before we call the hotel.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "point out"
+       },
+       {
+        "key": "B",
+        "text": "run out of"
+       },
+       {
+        "key": "C",
+        "text": "sort out"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Sort out ishni tartibga solish yoki muammoni hal qilish degani."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___! That cyclist is coming very fast.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Turn out"
+       },
+       {
+        "key": "B",
+        "text": "Look out"
+       },
+       {
+        "key": "C",
+        "text": "Find out"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Look out xavfdan ogohlantirish uchun ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He took the old batteries ___ the remote.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "out for"
+       },
+       {
+        "key": "B",
+        "text": "out to"
+       },
+       {
+        "key": "C",
+        "text": "out of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Biror narsaning ichidan olish uchun take something out of ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Have you ___ (find out) why the lights went off?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "found out"
+     ],
+     "explanation": "Present perfect shaklida find fe’li found bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "By the time we reached the village, we had ___ (run out) of fuel.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "run out"
+     ],
+     "explanation": "Had dan keyin run out ning past participle shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Sam ___ (point out) a spelling error in the report.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "pointed out"
+     ],
+     "explanation": "O‘tgan zamonda point fe’liga -ed qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Could you ___ (sort out) the travel dates today?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "sort out"
+     ],
+     "explanation": "Could dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The concert ___ (turn out) to be fantastic.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "turned out"
+     ],
+     "explanation": "O‘tgan zamondagi natija turned out bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The engineers ___ (carry out) several tests yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "carried out"
+     ],
+     "explanation": "Carry fe’lining o‘tgan zamon shakli carried bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (look out) for the low branch above the path.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Look out"
+     ],
+     "explanation": "Look out for biror xavfni ko‘zdan qochirmaslik haqida ogohlantiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (take out) the rubbish before dinner.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "took out"
+     ],
+     "explanation": "Take fe’lining o‘tgan zamon shakli took bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "carried",
+       "out",
+       "the",
+       "survey",
+       "last",
+       "month"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They carried out the survey last month."
+     ],
+     "explanation": "Carry out fe’li bajarilayotgan ishning oldidan keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Can",
+       "you",
+       "find",
+       "out",
+       "her",
+       "email",
+       "address"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Can you find out her email address?"
+     ],
+     "explanation": "Find out dan keyin aniqlanadigan ma’lumot keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Our",
+       "printer",
+       "ran",
+       "out",
+       "of",
+       "paper",
+       "again"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Our printer ran out of paper again."
+     ],
+     "explanation": "Run out of birikmasidan keyin tugagan narsa keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "meeting",
+       "turned",
+       "out",
+       "surprisingly",
+       "well"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The meeting turned out surprisingly well."
+     ],
+     "explanation": "Turn out natija qanday bo‘lganini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Rita",
+       "pointed",
+       "out",
+       "a",
+       "small",
+       "mistake"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Rita pointed out a small mistake."
+     ],
+     "explanation": "Point out dan keyin e’tibor qaratilgan narsa keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "need",
+       "to",
+       "sort",
+       "out",
+       "these",
+       "tickets"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We need to sort out these tickets."
+     ],
+     "explanation": "Sort out dan keyin tartibga solinadigan yoki hal qilinadigan narsa keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We ran out from sugar.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Run out of biror narsaning tugab qolganini bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She pointed at that the door was open.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "out"
+     ],
+     "explanation": "Butun gapga e’tibor qaratishda point out ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The experiment turned on better than expected.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "out"
+     ],
+     "explanation": "Natija kutilgandek bo‘lishi yoki bo‘lib chiqishi turn out bilan aytiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They carried on the instructions carefully.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "out"
+     ],
+     "explanation": "Ko‘rsatmalarni bajarish uchun carry out ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Please look for! The floor is wet.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "out"
+     ],
+     "explanation": "Look out xavf yoki ehtiyot bo‘lish kerakligini bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Let’s sort off the seating plan today.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "out"
+     ],
+     "explanation": "Biror rejani tartibga solish uchun sort out deyiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni asosiy ma’nosiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Ma’lumotni aniqlash"
+       },
+       {
+        "id": "c2",
+        "label": "Tugash yoki hal qilish"
+       },
+       {
+        "id": "c3",
+        "label": "Boshqa ma’nolar"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "find out the price",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "point out a detail",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "run out of time",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "sort out a problem",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "carry out a plan",
+        "category": "c3"
+       },
+       {
+        "id": "i6",
+        "text": "turn out well",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "look out!",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "take a key out of a bag",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "run out of milk",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Do‘kon qachon ochilishini bilib oldingmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Did you find out when the shop opens?",
+      "Have you found out when the shop opens?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bizda benzin tugab qoldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We ran out of petrol.",
+      "We ran out of gas."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U xatimdagi xatoni ko‘rsatib berdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He pointed out the mistake in my letter.",
+      "He pointed the mistake in my letter out."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Safar kutilganidan yaxshiroq bo‘lib chiqdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The trip turned out better than expected.",
+      "The trip turned out better than we expected."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Iltimos, bu muammoni hal qiling.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Please sort out this problem.",
+      "Please sort this problem out."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

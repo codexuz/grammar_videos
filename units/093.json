@@ -1,0 +1,679 @@
+{
+ "unit": 93,
+ "section": "Relative clauses",
+ "sectionUz": "Nisbiy ergash gaplar",
+ "title": "Relative clauses 2: clauses with and without who/that/which",
+ "level": "B2",
+ "summary": "Nisbiy gapda who, which va that olmoshlarini qachon ishlatish yoki tushirishni o‘rganasiz.",
+ "explanation": "<p>Relative clause ot haqida qo‘shimcha ma’lumot beradi. Nisbiy olmosh gapda ega bo‘lib keladimi yoki to‘ldiruvchi bo‘lib keladimi — uni tushirish mumkinligini shu belgilaydi.</p>\n<h3>Olmosh ega bo‘lsa, uni tushirmang</h3>\n<p>Nisbiy olmosh relative clause ichida ish-harakatni bajaruvchi, ya’ni ega bo‘lsa, uni qoldirish shart. Bu holatda <strong>who</strong> odamlar, <strong>which</strong> narsalar uchun ishlatilishi mumkin; <strong>that</strong> esa ikkalasining o‘rnida kela oladi.</p>\n<ul><li>The woman who teaches us lives in Tashkent.<br><em>Bizga dars beradigan ayol Toshkentda yashaydi.</em></li><li>I found a phone that belongs to Ali.<br><em>Aliga tegishli telefonni topdim.</em></li></ul>\n<h3>Olmosh to‘ldiruvchi bo‘lsa, uni tushirish mumkin</h3>\n<p>Relative clause ichida boshqa ega ish-harakatni bajarsa, nisbiy olmosh to‘ldiruvchi bo‘ladi. Bunday olmoshni qoldirish ham, tushirish ham mumkin. <strong>That</strong> yoki <strong>which</strong> bilan kelgan narsa haqidagi gaplarda bu qoida ko‘p uchraydi.</p>\n<ul><li>The book that I borrowed is on the table.<br><em>Men olgan kitob stol ustida.</em></li><li>The book I borrowed is on the table.<br><em>Men olgan kitob stol ustida.</em></li></ul>\n<h3>Olmoshning vazifasini aniqlang</h3>\n<p>Olmoshdan keyin darhol fe’l kelsa, odatda olmosh ega bo‘ladi va uni tushirib bo‘lmaydi. Olmoshdan keyin ega va fe’l kelsa, olmosh to‘ldiruvchi bo‘lib, ko‘pincha tushirilishi mumkin. Birinchi gapda haydovchi qo‘ng‘iroq qilgan, ikkinchisida esa men qo‘ng‘iroq qilganman.</p>\n<ul><li>The driver who called me is waiting outside.<br><em>Menga qo‘ng‘iroq qilgan haydovchi tashqarida kutyapti.</em></li><li>The driver who I called is waiting outside.<br><em>Men qo‘ng‘iroq qilgan haydovchi tashqarida kutyapti.</em></li></ul>\n<h3>Olmosh tushirilishi mumkin bo‘lgan o‘rinni taning</h3>\n<p>Olmoshni tushirish mumkin bo‘lgan gapda undan keyin boshqa ega borligini tekshiring. Bu qoida nisbiy gap ichidagi to‘ldiruvchi olmoshga tegishli; ega bo‘lib kelgan olmoshni tushirish esa gap tuzilishini buzadi. Olmosh bilan ham, olmoshsiz ham mazmun o‘zgarmaydi.</p>\n<ul><li>The café that we visited was quiet.<br><em>Biz borgan kafe tinch ekan.</em></li><li>The café we visited was quiet.<br><em>Biz borgan kafe tinch ekan.</em></li></ul>\n<h3>Nisbiy olmoshning vazifasi</h3>\n<table><thead><tr><th>Vazifasi</th><th>Shakl</th><th>Eslatma</th></tr></thead><tbody><tr><td>Ega</td><td>who / which / that</td><td>Olmoshni tushirib bo‘lmaydi</td></tr><tr><td>To‘ldiruvchi</td><td>who / which / that</td><td>Olmoshni ishlatish mumkin</td></tr><tr><td>To‘ldiruvchi</td><td>—</td><td>Olmoshni tushirish mumkin</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Olmoshdan keyin fe’l kelsa, olmosh ko‘pincha ega bo‘ladi: uni qoldiring.</li><li>Olmoshdan keyin ega va fe’l kelsa, olmosh to‘ldiruvchi bo‘lishi mumkin: uni tushirib ko‘ring.</li><li>Gapning egasini topish uchun “Kim ish-harakatni bajaryapti?” deb so‘rang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>The man lives next door is a doctor.</s><br>✓ <strong>The man who lives next door is a doctor.</strong><br>Bu gapda who lives nisbiy gapning egasi, shuning uchun who tushirilmaydi.</li><li>✗ <s>The cake which we made it was delicious.</s><br>✓ <strong>The cake which we made was delicious.</strong><br>Which to‘ldiruvchi bo‘lib kelgan, shuning uchun gapda uni takrorlaydigan it kerak emas.</li><li>✗ <s>The laptop who I bought is very light.</s><br>✓ <strong>The laptop which I bought is very light.</strong><br>Narsa haqida gapirganda who emas, which yoki that ishlatiladi.</li><li>✗ <s>The nurse which helped me was kind.</s><br>✓ <strong>The nurse who helped me was kind.</strong><br>Odamni ifodalovchi ot uchun who mos keladi.</li><li>✗ <s>The film I watched it was exciting.</s><br>✓ <strong>The film I watched was exciting.</strong><br>I watched ichidagi tushirilgan olmoshning o‘rnini it bilan qayta to‘ldirmang.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The chef ___ works here is from Bukhara.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "no pronoun"
+       },
+       {
+        "key": "B",
+        "text": "who or that"
+       },
+       {
+        "key": "C",
+        "text": "which"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Olmosh works fe’lining egasi, shuning uchun uni tushirib bo‘lmaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The bag ___ I bought yesterday is blue.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "who"
+       },
+       {
+        "key": "B",
+        "text": "where"
+       },
+       {
+        "key": "C",
+        "text": "which or that"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Bag narsani bildiradi va olmosh bought fe’lining to‘ldiruvchisi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The student ___ won the prize is my cousin.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "who or that"
+       },
+       {
+        "key": "B",
+        "text": "which"
+       },
+       {
+        "key": "C",
+        "text": "no pronoun"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Olmosh won fe’lining egasi bo‘lib kelgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The soup ___ we ate was delicious.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "which or that"
+       },
+       {
+        "key": "B",
+        "text": "who"
+       },
+       {
+        "key": "C",
+        "text": "where"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Soup narsa, olmosh esa ate fe’lining to‘ldiruvchisi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The woman ___ called you is outside.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "who or that"
+       },
+       {
+        "key": "B",
+        "text": "which"
+       },
+       {
+        "key": "C",
+        "text": "no pronoun"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Olmosh called fe’lining egasi, demak uni qoldirish kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The shoes ___ I ordered arrived today.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "which or that"
+       },
+       {
+        "key": "B",
+        "text": "where"
+       },
+       {
+        "key": "C",
+        "text": "who"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Shoes narsa va olmosh ordered fe’lining to‘ldiruvchisi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The dog ___ lives near our house is friendly.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "no pronoun"
+       },
+       {
+        "key": "B",
+        "text": "who"
+       },
+       {
+        "key": "C",
+        "text": "which or that"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Olmosh lives fe’lining egasi bo‘lib kelgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The email ___ I sent was too long.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "who"
+       },
+       {
+        "key": "B",
+        "text": "which or that"
+       },
+       {
+        "key": "C",
+        "text": "where"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Email narsa, olmosh esa sent fe’lining to‘ldiruvchisi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The boy ___ (relative pronoun) lives upstairs is friendly.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "who",
+      "that"
+     ],
+     "explanation": "Olmosh lives fe’lining egasi bo‘lib, uni tushirib bo‘lmaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The chair ___ (relative pronoun) I repaired is in the kitchen.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "that",
+      "which"
+     ],
+     "explanation": "I ega bo‘lgani uchun chair o‘rnidagi to‘ldiruvchi olmosh tushishi mumkin."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The app ___ (relative pronoun) saves my notes is useful.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "that",
+      "which"
+     ],
+     "explanation": "Olmosh saves fe’lining egasi, shuning uchun gapda bo‘lishi kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The cookies ___ (relative pronoun) we baked are ready.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "that",
+      "which"
+     ],
+     "explanation": "We baked ichida ega bor, demak to‘ldiruvchi olmoshni tushirish mumkin."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The woman ___ (relative pronoun) works at the bank speaks Russian.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "who",
+      "that"
+     ],
+     "explanation": "Olmosh works fe’lining egasi bo‘lib kelgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The desk ___ (relative pronoun) I use is very old.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "that",
+      "which"
+     ],
+     "explanation": "I use ichida I ega, shuning uchun to‘ldiruvchi olmoshni qoldirish yoki tushirish mumkin."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The cat ___ (relative pronoun) chased the bird belongs to Malika.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "that",
+      "which"
+     ],
+     "explanation": "Olmosh chased fe’lining egasi, shu sababli uni tushirib bo‘lmaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The painting ___ (relative pronoun) my uncle made is beautiful.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "that",
+      "which"
+     ],
+     "explanation": "My uncle ega bo‘lgani uchun to‘ldiruvchi olmosh tushirilishi mumkin."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "woman",
+       "who",
+       "runs",
+       "this",
+       "shop",
+       "is",
+       "friendly"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The woman who runs this shop is friendly."
+     ],
+     "explanation": "Who runs birikmasida who ega bo‘lgani uchun u fe’ldan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "liked",
+       "the",
+       "song",
+       "you",
+       "played",
+       "at",
+       "lunch"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I liked the song you played at lunch."
+     ],
+     "explanation": "You played gapida you ega, shu sababli to‘ldiruvchi olmosh tushirilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "jacket",
+       "that",
+       "Amir",
+       "bought",
+       "looks",
+       "expensive"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The jacket that Amir bought looks expensive."
+     ],
+     "explanation": "That bought fe’lining egasi emas, balki nisbiy gapning egasi bo‘lib keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "visited",
+       "the",
+       "museum",
+       "my",
+       "sister",
+       "recommended",
+       "yesterday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We visited the museum my sister recommended yesterday."
+     ],
+     "explanation": "My sister recommended ichida ega mavjud, shuning uchun to‘ldiruvchi olmosh tushirilishi mumkin."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "teacher",
+       "who",
+       "teaches",
+       "English",
+       "lives",
+       "nearby"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The teacher who teaches English lives nearby."
+     ],
+     "explanation": "Who teaches nisbiy gapning egasi bo‘lgani uchun olmosh saqlanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "fixed",
+       "the",
+       "chair",
+       "that",
+       "I",
+       "broke",
+       "this",
+       "morning"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She fixed the chair that I broke this morning."
+     ],
+     "explanation": "I broke gapida I ega, that esa to‘ldiruvchi bo‘lib kelgan."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The boy sits by the window is my brother.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "who sits"
+     ],
+     "explanation": "Nisbiy gapning egasini ko‘rsatish uchun sits oldidan who kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The phone who I found was damaged.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "which or that"
+     ],
+     "explanation": "Phone narsa, shuning uchun unga who ishlatilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The driver which helped us was polite.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "who or that"
+     ],
+     "explanation": "Driver odamni bildiradi va bu yerda nisbiy olmosh ega."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The salad that we ordered it was fresh.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "delete it"
+     ],
+     "explanation": "That we ordered ichida that to‘ldiruvchi bo‘lgani uchun it ortiqcha."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The movie we watched it was funny.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "delete it"
+     ],
+     "explanation": "To‘ldiruvchi olmosh tushirilgan bo‘lsa, uning o‘rniga it qo‘yilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The mechanic who repaired my bike was helpful.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "no correction needed"
+     ],
+     "explanation": "Bu gapda who repaired nisbiy gapning egasi va gap to‘g‘ri tuzilgan."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni olmoshning vazifasiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Olmosh shart"
+       },
+       {
+        "id": "c2",
+        "label": "Olmoshni tushirish mumkin"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "The girl who sings in the choir is my friend.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "The soup that we made tastes great.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "The bus which stops here goes to the centre.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "The photo that I sent is blurry.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "The man who repaired our gate is outside.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "The song which they played was familiar.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "The machine that makes coffee is broken.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "The table that we bought is too small.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "The bird which lives in that tree is noisy.",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men olgan sumka juda yengil.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The bag I bought is very light.",
+      "The bag that I bought is very light.",
+      "The bag which I bought is very light."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu bizga yordam bergan ayol.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This is the woman who helped us.",
+      "This is the woman that helped us."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U men tavsiya qilgan kafega bordi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She went to the café I recommended.",
+      "She went to the café that I recommended.",
+      "She went to the café which I recommended."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Deraza yonida turgan bola ukam.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The boy who is standing by the window is my younger brother.",
+      "The boy that is standing by the window is my younger brother."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz tomosha qilgan film kulgili edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The film we watched was funny.",
+      "The film that we watched was funny.",
+      "The film which we watched was funny."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

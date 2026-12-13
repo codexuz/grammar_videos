@@ -1,0 +1,677 @@
+{
+ "unit": 58,
+ "section": "-ing and to …",
+ "sectionUz": "-ing va to …",
+ "title": "Verb + -ing or to … 3 (like / would like etc.)",
+ "level": "B2",
+ "summary": "like, would like, enjoy va feel like bilan -ing yoki to + fe’lni to‘g‘ri ishlatasiz.",
+ "explanation": "<p>Ba’zi fe’llardan keyin -ing shakli, ba’zilaridan keyin esa to + fe’l ishlatiladi. like ikkala shakl bilan ham kelishi mumkin, ammo would like va feel like’dan keyingi shakllar farq qiladi.</p>\n<h3>Enjoy’dan keyin -ing</h3>\n<p>Enjoy fe’lidan keyin boshqa fe’l kelsa, u -ing shaklida bo‘ladi. Bu qoida enjoy’ning turli zamonlardagi shakllarida ham o‘zgarmaydi.</p>\n<ul><li>I enjoy cooking for my family.<br><em>Men oilam uchun ovqat pishirishni yoqtiraman.</em></li><li>Dilnoza enjoys walking by the river.<br><em>Dilnoza daryo bo‘yida sayr qilishni yoqtiradi.</em></li></ul>\n<h3>Like, love va hate’dan keyin</h3>\n<p>Like, love va hate’dan keyin fe’lni -ing yoki to + fe’l shaklida ishlatish mumkin. Like doing ko‘pincha mashg‘ulotning o‘zidan zavqlanishni, like to do esa odat yoki ongli tanlovni ta’kidlaydi; ko‘p vaziyatlarda ikkala shakl ham tabiiy bo‘ladi.</p>\n<ul><li>I like reading on the train.<br><em>Men poyezdda kitob o‘qishni yoqtiraman.</em></li><li>She likes to check the route before leaving.<br><em>U jo‘nashdan oldin yo‘nalishni tekshirib olishni ma’qul ko‘radi.</em></li></ul>\n<h3>Would like, would love va would hate</h3>\n<p>Hozirgi yoki kelajakdagi istakni muloyim ifodalash uchun would like, would love va would hate’dan keyin to + fe’l keladi. Bu shakldagi would odatda ’d deb qisqartiriladi.</p>\n<ul><li>I’d like to book a table for two.<br><em>Ikki kishilik stol band qilmoqchiman.</em></li><li>We’d love to see your new studio.<br><em>Yangi studiyangizni ko‘rishni juda xohlardik.</em></li></ul>\n<h3>Feel like’dan keyin -ing</h3>\n<p>Feel like biror ishni qilish istagi bor-yo‘qligini so‘rash yoki aytish uchun ishlatiladi. Undan keyingi fe’l -ing shaklida bo‘ladi; undan keyin ot ham kelishi mumkin.</p>\n<ul><li>Do you feel like having some tea?<br><em>Bir oz choy ichgingiz kelyaptimi?</em></li><li>I don’t feel like going out tonight.<br><em>Bugun kechqurun tashqariga chiqgim kelmayapti.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Tuzilma</th><th>Misol</th></tr></thead><tbody><tr><td>enjoy + fe’l-ing</td><td>They enjoy dancing.</td></tr><tr><td>like/love/hate + fe’l-ing yoki to + fe’l</td><td>I like swimming. / I like to swim.</td></tr><tr><td>would like/love/hate + to + fe’l</td><td>She would like to leave.</td></tr><tr><td>feel like + fe’l-ing</td><td>We feel like relaxing.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Enjoy’dan keyin to + fe’l emas, fe’l-ing ishlating.</li><li>Would like’dan keyin doim to + fe’l qo‘ying.</li><li>Feel like’dan keyin kelgan fe’lga -ing qo‘shing.</li><li>Like bilan ikkala shakl ham to‘g‘ri bo‘lishi mumkin; ma’no farqi ko‘pincha nozik.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She enjoys dance salsa.</s><br>✓ <strong>She enjoys dancing salsa.</strong><br>Enjoy’dan keyin fe’l -ing shaklida keladi.</li><li>✗ <s>Would you like joining us for lunch?</s><br>✓ <strong>Would you like to join us for lunch?</strong><br>Would like’dan keyin to + fe’l ishlatiladi.</li><li>✗ <s>He feels like take a break.</s><br>✓ <strong>He feels like taking a break.</strong><br>Feel like’dan keyin fe’lga -ing qo‘shiladi.</li><li>✗ <s>I’d love seeing the new cafe.</s><br>✓ <strong>I’d love to see the new cafe.</strong><br>Would love’dan keyin to + fe’l keladi.</li><li>✗ <s>Do they enjoy to dance?</s><br>✓ <strong>Do they enjoy dancing?</strong><br>Enjoy fe’lidan keyin -ing shakli ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I enjoy ___ at home on Sundays.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "relaxing"
+       },
+       {
+        "key": "B",
+        "text": "relax"
+       },
+       {
+        "key": "C",
+        "text": "to relax"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Enjoy’dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Sara would like ___ her aunt this weekend.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "visit"
+       },
+       {
+        "key": "B",
+        "text": "to visit"
+       },
+       {
+        "key": "C",
+        "text": "visiting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Would like’dan keyin to + fe’l ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Do you feel like ___ some tea?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to have"
+       },
+       {
+        "key": "B",
+        "text": "having"
+       },
+       {
+        "key": "C",
+        "text": "have"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Feel like’dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nodira would love ___ the concert.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "attend"
+       },
+       {
+        "key": "B",
+        "text": "attending"
+       },
+       {
+        "key": "C",
+        "text": "to attend"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Would love’dan keyin to + fe’l keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They enjoy ___ board games after dinner.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to play"
+       },
+       {
+        "key": "B",
+        "text": "play"
+       },
+       {
+        "key": "C",
+        "text": "playing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Enjoy’dan keyin fe’l-ing ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Would you like ___ me with these bags?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "helping"
+       },
+       {
+        "key": "B",
+        "text": "to help"
+       },
+       {
+        "key": "C",
+        "text": "help"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Would like’dan keyin to + fe’l kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I feel like ___ something warm.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "eat"
+       },
+       {
+        "key": "B",
+        "text": "to eat"
+       },
+       {
+        "key": "C",
+        "text": "eating"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Feel like’dan keyin -ing shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "On hot days, I like ___ in the lake.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "swimming or to swim"
+       },
+       {
+        "key": "B",
+        "text": "swimming"
+       },
+       {
+        "key": "C",
+        "text": "to swim"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Like’dan keyin bu gapda ikkala shakl ham mumkin."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We enjoy ___ (walk) around the old town.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "walking"
+     ],
+     "explanation": "Enjoy’dan keyin fe’l-ing shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I’d like ___ (order) a vegetable soup.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to order"
+     ],
+     "explanation": "Would like’dan keyin to + fe’l ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Do you feel like ___ (watch) a film?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "watching"
+     ],
+     "explanation": "Feel like’dan keyin fe’l-ing shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They love ___ (visit) their grandparents.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "visiting",
+      "to visit"
+     ],
+     "explanation": "Love’dan keyin -ing ham, to + fe’l ham mumkin."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Madina would love ___ (study) in London.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to study"
+     ],
+     "explanation": "Would love’dan keyin to + fe’l qo‘yiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I like ___ (read) before bed.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "reading",
+      "to read"
+     ],
+     "explanation": "Like’dan keyin ikkala shakl ham ishlatilishi mumkin."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He doesn’t enjoy ___ (drive) in heavy traffic.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "driving"
+     ],
+     "explanation": "Enjoy’dan keyingi fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Would you like ___ (come) with us?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to come"
+     ],
+     "explanation": "Would like’dan keyin to + fe’l keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "enjoy",
+       "reading",
+       "on",
+       "the",
+       "train"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "I enjoy reading on the train."
+     ],
+     "explanation": "Enjoy’dan keyin reading shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "would",
+       "like",
+       "to",
+       "join",
+       "our",
+       "class"
+      ],
+      "distractors": [
+       "joining"
+      ]
+     },
+     "acceptedAnswers": [
+      "She would like to join our class."
+     ],
+     "explanation": "Would like’dan keyin to join ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Do",
+       "you",
+       "feel",
+       "like",
+       "taking",
+       "a",
+       "short",
+       "walk"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Do you feel like taking a short walk?"
+     ],
+     "explanation": "Feel like’dan keyin taking shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "brother",
+       "likes",
+       "to",
+       "plan",
+       "every",
+       "detail"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "My brother likes to plan every detail."
+     ],
+     "explanation": "Like’dan keyin to plan shakli ishlatilishi mumkin."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "love",
+       "eating",
+       "plov",
+       "together",
+       "on",
+       "Fridays"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "We love eating plov together on Fridays."
+     ],
+     "explanation": "Love’dan keyin eating shakli ham to‘g‘ri."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Would",
+       "they",
+       "like",
+       "to",
+       "watch",
+       "the",
+       "match"
+      ],
+      "distractors": [
+       "watching"
+      ]
+     },
+     "acceptedAnswers": [
+      "Would they like to watch the match?"
+     ],
+     "explanation": "Would like’dan keyin to watch keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Murod enjoys paint landscapes.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "painting"
+     ],
+     "explanation": "Enjoy’dan keyingi fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Would you like joining us for lunch?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to join"
+     ],
+     "explanation": "Would like’dan keyin to + fe’l ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She feels like take a break.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "taking"
+     ],
+     "explanation": "Feel like’dan keyin fe’l-ing keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I’d love seeing the new cafe.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to see"
+     ],
+     "explanation": "Would love’dan keyin to + fe’l kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Do they enjoy dance?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "dancing"
+     ],
+     "explanation": "Enjoy fe’lidan keyin fe’l-ing shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He would like visiting Samarkand.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to visit"
+     ],
+     "explanation": "Would like’dan keyin to + fe’l ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni kelgan fe’l shakliga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "-ing shakli"
+       },
+       {
+        "id": "c2",
+        "label": "to + fe’l"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "enjoy reading",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "feel like resting",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "would like to leave",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "enjoy cooking",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "would love to visit",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "feel like dancing",
+        "category": "c1"
+       },
+       {
+        "id": "i7",
+        "text": "would hate to miss",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "would like to stay",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "feel like having tea",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu yerda ovqatlanishni yoqtiraman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I enjoy eating here.",
+      "I like eating here.",
+      "I like to eat here."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bugun kechqurun sayr qilgingiz keladimi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Would you like to go for a walk this evening?",
+      "Would you like to take a walk this evening?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men hozir qahva ichishni xohlayman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’d like to have coffee now.",
+      "I would like to have coffee now."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular yangi taomlarni tatib ko‘rishni yoqtirishadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They like trying new dishes.",
+      "They like to try new dishes.",
+      "They enjoy trying new dishes."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bugun kechqurun ovqat pishirgim kelmayapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I don’t feel like cooking tonight.",
+      "I do not feel like cooking tonight."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

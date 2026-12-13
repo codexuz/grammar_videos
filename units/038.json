@@ -1,0 +1,701 @@
+{
+ "unit": 38,
+ "section": "if and wish",
+ "sectionUz": "if va wish",
+ "title": "If I do … and if I did …",
+ "level": "B1",
+ "summary": "Mumkin bo‘lgan vaziyat va tasavvuriy vaziyatni if bilan ifodalashni o‘rganasiz.",
+ "explanation": "<p>Ingliz tilida if bilan kelgan shart gapning fe’l shakli vaziyatning qanchalik mumkinligini ko‘rsatadi. Hozirgi yoki kelajakdagi real ehtimolni tasavvuriy vaziyatdan farqlash uchun bu shakllarni aralashtirmaslik kerak.</p>\n<h3>Mumkin bo‘lgan vaziyat: if + Present simple</h3>\n<p>Vaziyat hozir yoki kelajakda yuz berishi mumkin bo‘lsa, <strong>if</strong> qismida Present simple ishlatiladi. Natija qismida ko‘pincha <strong>will + fe’l</strong> keladi; umumiy haqiqatlarda esa Present simple ishlatilishi mumkin.</p>\n<ul><li>If it rains tomorrow, we’ll stay at home.<br><em>Ertaga yomg‘ir yog‘sa, uyda qolamiz.</em></li><li>If Aziza finishes early, she’ll meet us.<br><em>Aziza ishini erta tugatsa, biz bilan uchrashadi.</em></li></ul>\n<h3>Tasavvuriy vaziyat: if + Past simple</h3>\n<p>Hozir yoki kelajak uchun tasavvur qilinayotgan, real deb qaralmaydigan vaziyatda <strong>if</strong> qismida Past simple ishlatiladi. Natija qismida <strong>would + fe’lning asosiy shakli</strong> keladi; bu yerda Past simple o‘tgan zamonni emas, tasavvurni bildiradi.</p>\n<ul><li>If I lived closer, I’d walk to work.<br><em>Yaqinroq yashaganimda, ishga piyoda borardim.</em></li><li>If Kamol had more free time, he’d learn to cook.<br><em>Kamolning bo‘sh vaqti ko‘proq bo‘lganida, ovqat pishirishni o‘rganardi.</em></li></ul>\n<h3>Ikki shaklning ma’nosini farqlash</h3>\n<p>Birinchi gapda vaqt topish mumkin bo‘lgan ehtimol, ikkinchisida esa hozir mavjud bo‘lmagan yoki kam ehtimolli holat nazarda tutiladi. Shart qismini gap boshiga yoki oxiriga qo‘yish mumkin; boshida kelsa, undan keyin vergul qo‘yiladi.</p>\n<ul><li>If I have time tonight, I’ll call you.<br><em>Bugun kechqurun vaqtim bo‘lsa, senga qo‘ng‘iroq qilaman.</em></li><li>If I had more time, I’d call you every day.<br><em>Vaqtim ko‘proq bo‘lganida, senga har kuni qo‘ng‘iroq qilardim.</em></li></ul>\n<h3>If qismidagi shakllar</h3>\n<p>Inkor gaplarda real shart uchun <strong>don’t/doesn’t + fe’l</strong>, tasavvuriy shart uchun esa <strong>didn’t + fe’l</strong> ishlatiladi. If qismida bu ma’nolarda <strong>will</strong> yoki <strong>would</strong> ishlatmang.</p>\n<ul><li>If she doesn’t hurry, she’ll miss the bus.<br><em>U shoshilmasa, avtobusga kechikadi.</em></li><li>If we didn’t live so far away, we’d visit more often.<br><em>Bunchalik uzoqda yashamaganimizda, tez-tez kelib turardik.</em></li></ul>\n<h3>If bilan shart gaplarning asosiy shakllari</h3>\n<table><thead><tr><th>Holat</th><th>If qismi</th><th>Natija qismi</th></tr></thead><tbody><tr><td>Mumkin, ijobiy</td><td>if + Present simple</td><td>will + fe’l</td></tr><tr><td>Mumkin, inkor</td><td>if + don’t/doesn’t + fe’l</td><td>won’t + fe’l</td></tr><tr><td>Tasavvuriy, ijobiy</td><td>if + Past simple</td><td>would + fe’l</td></tr><tr><td>Tasavvuriy, inkor</td><td>if + didn’t + fe’l</td><td>wouldn’t + fe’l</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>If qismida kelajak haqida gapirsangiz ham, odatda will emas, Present simple ishlating.</li><li>Tasavvuriy shartda if qismiga would qo‘ymang: Past simple shaklidan foydalaning.</li><li>Gap boshidagi if qismidan keyin vergul qo‘ying; gap oxirida kelsa, vergul shart emas.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>If it will rain, we’ll stay inside.</s><br>✓ <strong>If it rains, we’ll stay inside.</strong><br>Kelajakdagi mumkin bo‘lgan shart if qismida Present simple bilan beriladi.</li><li>✗ <s>If I have a car, I’d drive to work.</s><br>✓ <strong>If I had a car, I’d drive to work.</strong><br>Would bilan kelgan tasavvuriy natijaga if qismida Past simple mos keladi.</li><li>✗ <s>If she lived nearby, she will walk here.</s><br>✓ <strong>If she lived nearby, she would walk here.</strong><br>Tasavvuriy shartning natija qismida would ishlatiladi.</li><li>✗ <s>If they would own a bigger house, they’d invite us.</s><br>✓ <strong>If they owned a bigger house, they’d invite us.</strong><br>If qismida would emas, Past simple ishlatiladi.</li><li>✗ <s>If he doesn’t hurry, he would miss the bus.</s><br>✓ <strong>If he doesn’t hurry, he will miss the bus.</strong><br>Bu real ehtimol, shuning uchun natija qismida will kerak.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If the weather ___ sunny tomorrow, we’ll eat outside.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is"
+       },
+       {
+        "key": "B",
+        "text": "was"
+       },
+       {
+        "key": "C",
+        "text": "would be"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ertangi mumkin bo‘lgan holat if qismida Present simple bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If I ___ your number, I’d call you now.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will have"
+       },
+       {
+        "key": "B",
+        "text": "have"
+       },
+       {
+        "key": "C",
+        "text": "had"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Would bilan berilgan tasavvuriy natijaga Past simple mos."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If Mina finishes early, she ___ us at the café.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would meet"
+       },
+       {
+        "key": "B",
+        "text": "will meet"
+       },
+       {
+        "key": "C",
+        "text": "met"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Mina erta tugatishi mumkin, shu sabab natijada will meet ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If we ___ nearer to the station, we would walk.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "lived"
+       },
+       {
+        "key": "B",
+        "text": "live"
+       },
+       {
+        "key": "C",
+        "text": "will live"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Would bilan kelgan tasavvuriy gapda if qismi Past simple bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If you ___ this button, the screen turns on.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would press"
+       },
+       {
+        "key": "B",
+        "text": "pressed"
+       },
+       {
+        "key": "C",
+        "text": "press"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Bu tugmaning odatiy natijasi, shuning uchun ikkala qismda Present simple ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If Daler ___ more confident, he’d speak up.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "were"
+       },
+       {
+        "key": "B",
+        "text": "will be"
+       },
+       {
+        "key": "C",
+        "text": "is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Tasavvuriy shartda be fe’lining Past simple shakli kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If they don’t leave soon, they ___ the train.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "missed"
+       },
+       {
+        "key": "B",
+        "text": "will miss"
+       },
+       {
+        "key": "C",
+        "text": "would miss"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu mumkin bo‘lgan vaziyat, natija qismida will miss ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If I ___ a bigger kitchen, I’d cook more often.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will have"
+       },
+       {
+        "key": "B",
+        "text": "have"
+       },
+       {
+        "key": "C",
+        "text": "had"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Tasavvuriy shart if qismida Past simple bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If it ___ (snow) tonight, we’ll use the bus.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "snows"
+     ],
+     "explanation": "Mumkin bo‘lgan kelajakdagi shart if qismida Present simple bilan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If I ___ (know) the answer, I’d tell you.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "knew"
+     ],
+     "explanation": "Tasavvuriy shartda know fe’lining Past simple shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If Sara ___ (not / hurry), she’ll miss the bus.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "doesn’t hurry",
+      "does not hurry"
+     ],
+     "explanation": "Uchinchi shaxs birlikdagi real shart inkorida doesn’t + fe’l ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If we ___ (have) a garden, we’d grow herbs.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "Tasavvuriy shart if qismida Past simple bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If the shop ___ (close) early today, we’ll come tomorrow.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "closes"
+     ],
+     "explanation": "Mumkin bo‘lgan shartda uchinchi shaxs birlik fe’liga -s qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If I ___ (be) taller, I’d join the basketball team.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "were",
+      "was"
+     ],
+     "explanation": "Tasavvuriy shartda be fe’lining Past simple shakli ishlatiladi; I were rasmiyroq."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If you ___ (mix) these colours, you get green.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "mix"
+     ],
+     "explanation": "Umumiy natijani ifodalovchi shart gapda Present simple ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If my parents ___ (live) nearby, we’d visit them often.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "lived"
+     ],
+     "explanation": "Would bilan kelgan tasavvuriy natijaga if qismida Past simple mos keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "If",
+       "you",
+       "hurry,",
+       "you",
+       "will",
+       "catch",
+       "the",
+       "bus"
+      ],
+      "distractors": [
+       "would"
+      ]
+     },
+     "acceptedAnswers": [
+      "If you hurry, you will catch the bus.",
+      "You will catch the bus if you hurry."
+     ],
+     "explanation": "Mumkin bo‘lgan shartda if qismi Present simple, natija qismi will bilan keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "If",
+       "I",
+       "lived",
+       "by",
+       "the",
+       "sea,",
+       "I’d",
+       "swim",
+       "daily"
+      ],
+      "distractors": [
+       "live"
+      ]
+     },
+     "acceptedAnswers": [
+      "If I lived by the sea, I’d swim daily."
+     ],
+     "explanation": "Tasavvuriy vaziyatda if qismidagi fe’l Past simple shaklida bo‘ladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "If",
+       "he",
+       "studies",
+       "tonight,",
+       "he’ll",
+       "feel",
+       "prepared",
+       "tomorrow"
+      ],
+      "distractors": [
+       "would"
+      ]
+     },
+     "acceptedAnswers": [
+      "If he studies tonight, he’ll feel prepared tomorrow.",
+      "He’ll feel prepared tomorrow if he studies tonight."
+     ],
+     "explanation": "Kelajakdagi ehtimoliy shartdan keyin natijada will keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "If",
+       "we",
+       "had",
+       "tickets,",
+       "we’d",
+       "watch",
+       "the",
+       "match"
+      ],
+      "distractors": [
+       "have"
+      ]
+     },
+     "acceptedAnswers": [
+      "If we had tickets, we’d watch the match."
+     ],
+     "explanation": "Tasavvuriy shart uchun had, natija uchun would ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "If",
+       "the",
+       "café",
+       "is",
+       "open,",
+       "we’ll",
+       "get",
+       "coffee"
+      ],
+      "distractors": [
+       "was"
+      ]
+     },
+     "acceptedAnswers": [
+      "If the café is open, we’ll get coffee.",
+      "We’ll get coffee if the café is open."
+     ],
+     "explanation": "Kafening ochiq bo‘lishi mumkin bo‘lgan holat, shuning uchun Present simple kerak."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "If",
+       "Leyla",
+       "spoke",
+       "Spanish,",
+       "she’d",
+       "work",
+       "abroad"
+      ],
+      "distractors": [
+       "speaks"
+      ]
+     },
+     "acceptedAnswers": [
+      "If Leyla spoke Spanish, she’d work abroad."
+     ],
+     "explanation": "Tasavvuriy shartda spoke, natijada esa would + fe’l ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "If it rains, we would stay home tonight.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "will"
+     ],
+     "explanation": "Bu kelajakdagi real ehtimol, shuning uchun natija qismida will kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "If I have a car, I’d drive to work.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "Would bilan kelgan tasavvuriy natijada if qismiga Past simple qo‘yiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "If she lived nearby, she will walk here.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "would"
+     ],
+     "explanation": "Tasavvuriy shartning natijasi would bilan ifodalanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "If they would own a bigger house, they’d invite us.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "owned"
+     ],
+     "explanation": "If qismida would o‘rniga Past simple ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "If you pressed this switch, the lights turn on.",
+     "config": {
+      "errorIndex": 7,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "would turn"
+     ],
+     "explanation": "Tasavvuriy shartning natija qismida would + fe’l shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "If I were you, I will accept the offer.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "would"
+     ],
+     "explanation": "I were you tasavvuriy shart bo‘lgani uchun natijada would ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni mumkin bo‘lgan yoki tasavvuriy holatga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Mumkin holat"
+       },
+       {
+        "id": "c2",
+        "label": "Tasavvuriy holat"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "If it gets cold, I’ll wear a jacket.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "If I had a bicycle, I’d ride to work.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "If Nargiza calls, tell her I’m busy.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "If we lived in Bukhara, we’d visit the old town often.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "If the bus is late, we’ll take a taxi.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "If I knew his address, I’d send him a letter.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "If you press this key, the computer starts.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "If Madina spoke Korean, she’d apply for that job.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "If we don’t leave now, we’ll miss the film.",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "If the flat had a balcony, I’d grow flowers.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ertaga yomg‘ir yog‘sa, uyda qolamiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "If it rains tomorrow, we’ll stay at home.",
+      "If it rains tomorrow, we will stay at home.",
+      "We’ll stay at home if it rains tomorrow.",
+      "We will stay at home if it rains tomorrow."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yaqinroq yashasam, tez-tez kelardim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "If I lived closer, I’d come more often.",
+      "If I lived closer, I would come more often.",
+      "I’d come more often if I lived closer.",
+      "I would come more often if I lived closer."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U hozir yo‘lga chiqsa, poyezdga ulguradi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "If she leaves now, she’ll catch the train.",
+      "If she leaves now, she will catch the train.",
+      "She’ll catch the train if she leaves now.",
+      "She will catch the train if she leaves now."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Suv quymasang, bu o‘simlik quriydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "If you don’t water it, this plant will die.",
+      "If you do not water it, this plant will die.",
+      "This plant will die if you don’t water it.",
+      "This plant will die if you do not water it."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Velosipedim bo‘lsa, ishga minib borardim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "If I had a bicycle, I’d ride to work.",
+      "If I had a bicycle, I would ride to work.",
+      "I’d ride to work if I had a bicycle.",
+      "I would ride to work if I had a bicycle."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

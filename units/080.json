@@ -1,0 +1,669 @@
+{
+ "unit": 80,
+ "section": "Articles and nouns",
+ "sectionUz": "Artikllar va otlar",
+ "title": "Noun + noun (a bus driver / a headache)",
+ "level": "B2",
+ "summary": "Noun + noun birikmalarini tuzish va ularda artiklni to‘g‘ri ishlatishni o‘rganasiz.",
+ "explanation": "<p>Ingliz tilida bir ot boshqa otning turini, vazifasini yoki nimaga tegishli ekanini ko‘rsatishi mumkin. Bunday birikmalarda odatda birinchi ot aniqlovchi, ikkinchisi esa asosiy ot bo‘ladi.</p>\n<h3>Birinchi ot ikkinchi otni aniqlaydi</h3>\n<p>Birinchi ot ikkinchi otning qaysi turga kirishini yoki nima uchun ishlatilishini bildiradi. Asosiy ma’no odatda ikkinchi otda bo‘ladi: bus driver — haydovchi, coffee table — stol.</p>\n<ul><li>My uncle is a bus driver.<br><em>Amakim avtobus haydovchisi.</em></li><li>We need a coffee table.<br><em>Bizga kofe stoli kerak.</em></li></ul>\n<h3>Birinchi ot odatda birlikda keladi</h3>\n<p>Birikmaning birinchi oti ko‘pincha birlik shaklida bo‘ladi, hatto umumiy ma’no ko‘plikni anglatsa ham: shoe shop. Ayrim odatiy birikmalarda esa birinchi ot ko‘plik shaklida qoladi, masalan sports centre yoki clothes shop; bularni tayyor birikma sifatida yodlang.</p>\n<ul><li>There’s a shoe shop near the station.<br><em>Bekat yaqinida poyabzal do‘koni bor.</em></li><li>She works at a sports centre.<br><em>U sport markazida ishlaydi.</em></li></ul>\n<h3>Artikl butun birikmaga tegishli</h3>\n<p>Birlikdagi sanaladigan birikmada a yoki an ikkinchi otning oldidan keladi, lekin butun birikmani belgilaydi. Artiklni tanlashda birinchi otning emas, artikldan keyin aytiladigan tovushning talaffuziga qarang.</p>\n<ul><li>I bought a train ticket.<br><em>Men poyezd chiptasini sotib oldim.</em></li><li>He has a headache.<br><em>Uning boshi og‘riyapti.</em></li></ul>\n<h3>Ko‘plikda asosiy ot o‘zgaradi</h3>\n<p>Birikmada bir nechta narsa yoki kishi nazarda tutilsa, odatda ko‘plik qo‘shimchasi asosiy otga qo‘shiladi. Birinchi ot esa ko‘pincha o‘zgarmaydi: bus drivers, train tickets.</p>\n<ul><li>Two bus drivers are waiting outside.<br><em>Tashqarida ikkita avtobus haydovchisi kutyapti.</em></li><li>We bought three train tickets.<br><em>Biz uchta poyezd chiptasi sotib oldik.</em></li></ul>\n<h3>Noun + noun shakllari</h3>\n<table><thead><tr><th>Vaziyat</th><th>Shakl</th><th>Misol</th></tr></thead><tbody><tr><td>Birlik</td><td>a/an + birinchi ot + asosiy ot</td><td>a bus driver</td></tr><tr><td>Ko‘plik</td><td>son + birinchi ot + asosiy otning ko‘plik shakli</td><td>two bus drivers</td></tr><tr><td>Ba’zi turg‘un birikmalar</td><td>ko‘plik shaklidagi birinchi ot + asosiy ot</td><td>a sports centre</td></tr><tr><td>Yozilishi</td><td>Ayrim birikmalar qo‘shib yoziladi</td><td>a headache</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Birikmaning asosiy so‘zini toping: bus driver — bu haydovchi.</li><li>Ko‘plik kerak bo‘lsa, odatda faqat asosiy otni ko‘plikka o‘tkazing.</li><li>sports centre va clothes shop kabi turg‘un shakllarni alohida yodlang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>My cousin is a buses driver.</s><br>✓ <strong>My cousin is a bus driver.</strong><br>Birikmaning birinchi oti odatda birlikda keladi.</li><li>✗ <s>We need a coffee tables.</s><br>✓ <strong>We need a coffee table.</strong><br>a bilan kelgan birlikdagi birikmada asosiy ot ham birlikda bo‘ladi.</li><li>✗ <s>She bought an train ticket.</s><br>✓ <strong>She bought a train ticket.</strong><br>train undoshi bilan boshlangani uchun bu yerda a ishlatiladi.</li><li>✗ <s>They work at a sport centre.</s><br>✓ <strong>They work at a sports centre.</strong><br>Bu turg‘un birikmada birinchi ot sports shaklida qo‘llanadi.</li><li>✗ <s>He has a head ache.</s><br>✓ <strong>He has a headache.</strong><br>headache odatda bitta so‘z qilib yoziladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My neighbor is ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a bus driver"
+       },
+       {
+        "key": "B",
+        "text": "a buses driver"
+       },
+       {
+        "key": "C",
+        "text": "an bus driver"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Birinchi ot bus birlikda, birikma oldidan esa a keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I need ___ to get downtown.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "an bus ticket"
+       },
+       {
+        "key": "B",
+        "text": "a bus ticket"
+       },
+       {
+        "key": "C",
+        "text": "a buses ticket"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "bus ticket birikmasida birinchi ot birlikda ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Malika has ___ today.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "an headache"
+       },
+       {
+        "key": "B",
+        "text": "a head aches"
+       },
+       {
+        "key": "C",
+        "text": "a headache"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "headache birikmasi a bilan keladi va qo‘shib yoziladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This is ___ for the living room.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a coffees table"
+       },
+       {
+        "key": "B",
+        "text": "an coffee table"
+       },
+       {
+        "key": "C",
+        "text": "a coffee table"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "coffee table birikmasida coffee birlikda keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Two ___ stopped at the station.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "bus drivers"
+       },
+       {
+        "key": "B",
+        "text": "bus driver"
+       },
+       {
+        "key": "C",
+        "text": "buses driver"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ko‘plik qo‘shimchasi asosiy ot drivers ga qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My father works in ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a shoes shop"
+       },
+       {
+        "key": "B",
+        "text": "a shoe shop"
+       },
+       {
+        "key": "C",
+        "text": "an shoe shop"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "shoe shop birikmasining birinchi oti odatda birlikda bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We visited ___ near the stadium.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a sports centre"
+       },
+       {
+        "key": "B",
+        "text": "an sports centre"
+       },
+       {
+        "key": "C",
+        "text": "a sport centre"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Odatdagi shakl sports centre bo‘lib, undan oldin a keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She bought ___ at the station.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "three train ticket"
+       },
+       {
+        "key": "B",
+        "text": "three train tickets"
+       },
+       {
+        "key": "C",
+        "text": "three trains ticket"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "train o‘zgarmaydi, ko‘plik esa asosiy ot tickets da ko‘rsatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Nodira is a ___. (bus driver)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "bus driver"
+     ],
+     "explanation": "bus birinchi ot sifatida birlikda qoladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We sat around the ___. (coffee table)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "coffee table"
+     ],
+     "explanation": "Birikmada asosiy ot table oxirida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I bought two ___. (train ticket)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "train tickets"
+     ],
+     "explanation": "Ko‘plik shakli asosiy otga qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There’s a ___ beside the hospital. (shoe shop)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "shoe shop"
+     ],
+     "explanation": "shoe shop birikmasida birinchi ot odatda birlikda bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Aziz works at a ___. (sports centre)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "sports centre"
+     ],
+     "explanation": "Bu turg‘un birikmada birinchi ot sports shaklida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I have ___ after work. (headache)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "a headache"
+     ],
+     "explanation": "Birlikdagi sanaladigan headache oldidan a ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The ___ is late again. (school bus)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "school bus"
+     ],
+     "explanation": "school birinchi ot, bus esa asosiy otdir."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They visited a ___ on Saturday. (flower market)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "flower market"
+     ],
+     "explanation": "flower market birikmasida flower ot aniqlovchi vazifasida keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Rano",
+       "is",
+       "a",
+       "bus",
+       "driver",
+       "in",
+       "Tashkent"
+      ],
+      "distractors": [
+       "buses"
+      ]
+     },
+     "acceptedAnswers": [
+      "Rano is a bus driver in Tashkent."
+     ],
+     "explanation": "bus birinchi ot bo‘lib, driver so‘zini aniqlaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "left",
+       "my",
+       "phone",
+       "on",
+       "the",
+       "kitchen",
+       "table"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I left my phone on the kitchen table."
+     ],
+     "explanation": "kitchen table birikmasida asosiy ot table oxirida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "bought",
+       "a",
+       "new",
+       "coffee",
+       "table",
+       "yesterday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We bought a new coffee table yesterday."
+     ],
+     "explanation": "coffee birinchi ot, table esa birikmaning asosiy otidir."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "His",
+       "uncle",
+       "works",
+       "at",
+       "a",
+       "sports",
+       "centre"
+      ],
+      "distractors": [
+       "sport"
+      ]
+     },
+     "acceptedAnswers": [
+      "His uncle works at a sports centre."
+     ],
+     "explanation": "Bu turg‘un birikmada sports shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "show",
+       "me",
+       "your",
+       "train",
+       "ticket"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Please show me your train ticket."
+     ],
+     "explanation": "train ticket birikmasida birinchi ot train o‘zgarmaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "have",
+       "a",
+       "terrible",
+       "headache",
+       "this",
+       "morning"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I have a terrible headache this morning."
+     ],
+     "explanation": "headache bitta so‘z bo‘lib yoziladi va a bilan keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My father is a buses driver.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "bus"
+     ],
+     "explanation": "Birinchi ot odatda birlikda qoladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She bought an train ticket.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "train undoshi bilan boshlanadi, shuning uchun a ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We need a coffee tables.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "table"
+     ],
+     "explanation": "a bilan kelgan birikmaning asosiy oti birlikda bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They work in a sport centre.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "sports"
+     ],
+     "explanation": "Bu turg‘un birikmada sports ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There are three school bus outside.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "buses"
+     ],
+     "explanation": "Ko‘plik qo‘shimchasi birikmaning asosiy otiga qo‘shiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He has a head ache.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "headache"
+     ],
+     "explanation": "headache odatda qo‘shib yoziladigan bitta so‘z."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birikmalarni mos guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "To‘g‘ri noun + noun"
+       },
+       {
+        "id": "c2",
+        "label": "Sifat + ot"
+       },
+       {
+        "id": "c3",
+        "label": "Noto‘g‘ri tartib"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "bus driver",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "headache",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "coffee table",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "sports centre",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "a yellow taxi",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "an old book",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "driver bus",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "ticket train",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "shop shoe",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Akam avtobus haydovchisi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "My brother is a bus driver.",
+      "My older brother is a bus driver."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men yangi kofe stolini sotib oldim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I bought a new coffee table."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bizga poyezd chiptasi kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We need a train ticket."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Uning boshi og‘riyapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She has a headache.",
+      "He has a headache."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu yerda sport markazi bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There is a sports centre here.",
+      "There’s a sports centre here."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

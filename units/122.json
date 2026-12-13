@@ -1,0 +1,682 @@
+{
+ "unit": 122,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "On time and in time; at the end and in the end",
+ "level": "B2",
+ "summary": "On time, in time, at the end va in the end iboralarini to‘g‘ri tanlay olasiz.",
+ "explanation": "<p>Bu iboralar vaqtga oid bo‘lsa-da, turli ma’nolarni bildiradi. Ularni farqlash jadvalga rioya qilish, kechikmaslik va voqealar yakunini tasvirlashda muhim.</p>\n<h3>On time: belgilangan vaqtda</h3>\n<p><strong>On time</strong> biror narsa rejalashtirilgan yoki belgilangan vaqtda sodir bo‘lishini bildiradi. U odatda kechikmaslik haqida aytiladi.</p>\n<ul><li>The train arrived on time.<br><em>Poyezd belgilangan vaqtda yetib keldi.</em></li><li>Please be on time for the interview.<br><em>Iltimos, suhbatga o‘z vaqtida keling.</em></li></ul>\n<h3>In time: ulguradigan paytda</h3>\n<p><strong>In time</strong> biror ishni kech bo‘lmasidan bajarishga yoki voqea boshlanishidan oldin yetib borishga ulgurganingizni anglatadi. Ko‘pincha undan keyin <strong>for</strong> yoki <strong>to</strong> keladi.</p>\n<ul><li>We got to the station in time for the last train.<br><em>Oxirgi poyezdga ulgurib bekatga yetib bordik.</em></li><li>I arrived just in time to hear the announcement.<br><em>E’lonni eshitishga zo‘rg‘a ulgurib keldim.</em></li></ul>\n<h3>At the end: biror narsaning oxirida</h3>\n<p><strong>At the end</strong> aniq bir voqea, vaqt oralig‘i yoki narsaning oxirgi qismini ko‘rsatadi. Odatda undan keyin <strong>of</strong> va nimaning oxiri ekani keladi.</p>\n<ul><li>At the end of the film, the family reunites.<br><em>Filmning oxirida oila yana birlashadi.</em></li><li>There’s a short quiz at the end of the lesson.<br><em>Darsning oxirida qisqa test bor.</em></li></ul>\n<h3>In the end: oxir-oqibat</h3>\n<p><strong>In the end</strong> muhokama, urinish yoki kutishlardan keyingi yakuniy natijani bildiradi. Bu ibora aniq bir narsaning oxirgi qismini emas, “oxir-oqibat” degan ma’noni anglatadi.</p>\n<ul><li>In the end, we chose the smaller apartment.<br><em>Oxir-oqibat, kichikroq xonadonni tanladik.</em></li><li>They argued for hours, but in the end they agreed.<br><em>Ular soatlab bahslashishdi, ammo oxiri kelishib olishdi.</em></li></ul>\n<h3>Iboralarning ma’nosi</h3>\n<table><thead><tr><th>Ibora</th><th>Ma’nosi</th><th>Odatdagi qo‘llanish</th></tr></thead><tbody><tr><td>on time</td><td>belgilangan vaqtda</td><td>jadval, uchrashuv, kelish yoki jo‘nash</td></tr><tr><td>in time</td><td>kech bo‘lmasidan, ulgurib</td><td>in time for + ot; in time to + fe’l</td></tr><tr><td>at the end (of ...)</td><td>biror narsaning oxirida</td><td>at the end of the film / day</td></tr><tr><td>in the end</td><td>oxir-oqibat</td><td>yakuniy qaror yoki natija</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Jadvaldagi vaqtda bo‘lsa, <strong>on time</strong>ni tanlang.</li><li>Kech bo‘lmasidan ulgurishni anglatsa, <strong>in time</strong>ni ishlating.</li><li><strong>At the end of</strong>dan keyin nimaning oxiri ekani keladi.</li><li><strong>In the end</strong> ko‘pincha gap boshida kelib, vergul bilan ajratiladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>The bus arrived in time at 8:00, as scheduled.</s><br>✓ <strong>The bus arrived on time at 8:00, as scheduled.</strong><br>Jadvalda belgilangan vaqtda kelishni <strong>on time</strong> bildiradi.</li><li>✗ <s>We reached the gate on time to catch the flight.</s><br>✓ <strong>We reached the gate in time to catch the flight.</strong><br>Parvozga kech bo‘lmasidan ulgurish ma’nosida <strong>in time</strong> ishlatiladi.</li><li>✗ <s>In the end of the book, the two friends meet again.</s><br>✓ <strong>At the end of the book, the two friends meet again.</strong><br>Kitobning aniq oxirgi qismini aytganda <strong>at the end of</strong> kerak.</li><li>✗ <s>At the end, after several talks, they accepted the offer.</s><br>✓ <strong>In the end, after several talks, they accepted the offer.</strong><br>Suhbatlardan keyingi yakuniy natija uchun <strong>in the end</strong> ishlatiladi.</li><li>✗ <s>We hope to arrive on time for the show before it starts.</s><br>✓ <strong>We hope to arrive in time for the show before it starts.</strong><br>Tomosha boshlanishidan oldin ulgurish nazarda tutilgan.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The flight left ___, exactly at 6:15.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at the end"
+       },
+       {
+        "key": "B",
+        "text": "on time"
+       },
+       {
+        "key": "C",
+        "text": "in time"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Parvoz belgilangan vaqtda jo‘nagan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We reached the platform ___ to catch the 7:10 train.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on time"
+       },
+       {
+        "key": "B",
+        "text": "in the end"
+       },
+       {
+        "key": "C",
+        "text": "in time"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Poyezdga ulgurish nazarda tutilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ of the meeting, everyone asked one final question.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "On time"
+       },
+       {
+        "key": "B",
+        "text": "In the end"
+       },
+       {
+        "key": "C",
+        "text": "At the end"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Uchrashuvning oxirgi qismi haqida gap ketyapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "After weeks of discussion, ___ they chose to stay.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at the end"
+       },
+       {
+        "key": "B",
+        "text": "in time"
+       },
+       {
+        "key": "C",
+        "text": "in the end"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Uzoq muhokamadan keyingi yakuniy qaror aytilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I arrived just ___ to hand in my test.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in time"
+       },
+       {
+        "key": "B",
+        "text": "on time"
+       },
+       {
+        "key": "C",
+        "text": "at the end"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Testni topshirishga zo‘rg‘a ulgurish ma’nosi bor."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The concert began ___, so the audience didn’t wait.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in time"
+       },
+       {
+        "key": "B",
+        "text": "on time"
+       },
+       {
+        "key": "C",
+        "text": "in the end"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Konsert belgilangan vaqtda boshlangan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ of the month, we’ll review our expenses.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "At the end"
+       },
+       {
+        "key": "B",
+        "text": "In time"
+       },
+       {
+        "key": "C",
+        "text": "In the end"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Oy degan aniq vaqt oralig‘ining oxiri nazarda tutilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children got there ___ for the opening scene.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in time"
+       },
+       {
+        "key": "B",
+        "text": "on time"
+       },
+       {
+        "key": "C",
+        "text": "at the end"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ular sahna boshlanishidan oldin yetib kelishga ulgurgan."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The school bus usually arrives ___ (punctually).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on time"
+     ],
+     "explanation": "Belgilangan vaqtda kelishni on time bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We left early and got there ___ (before it was too late) for the show.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "in time"
+     ],
+     "explanation": "Tomoshaga kech bo‘lmasidan yetib borish nazarda tutilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (eventually), Malik accepted the offer.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "In the end"
+     ],
+     "explanation": "Taklifni qabul qilish yakuniy natija bo‘lgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (the final part) of the lesson, the teacher gave us a quiz.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "At the end"
+     ],
+     "explanation": "Darsning aniq oxirgi qismi nazarda tutilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The guests came ___ (punctually) despite the snow.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on time"
+     ],
+     "explanation": "Mehmonlar belgilangan vaqtda kelishgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I hope we get there ___ (before it is too late) to see the opening.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "in time"
+     ],
+     "explanation": "Boshlanishini ko‘rishga ulgurish ma’nosi bor."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They considered several plans; ___ (eventually), they chose the cheapest.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "in the end"
+     ],
+     "explanation": "Bir nechta rejadan keyin tanlangan yakuniy qaror aytilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The report must be submitted ___ (by the scheduled deadline).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on time"
+     ],
+     "explanation": "Belgilangan muddatga rioya qilish on time bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "train",
+       "arrived",
+       "on",
+       "time",
+       "this",
+       "morning"
+      ],
+      "distractors": [
+       "in"
+      ]
+     },
+     "acceptedAnswers": [
+      "The train arrived on time this morning."
+     ],
+     "explanation": "Jadvalga muvofiq kelish uchun on time ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "got",
+       "there",
+       "in",
+       "time",
+       "for",
+       "lunch"
+      ],
+      "distractors": [
+       "on"
+      ]
+     },
+     "acceptedAnswers": [
+      "We got there in time for lunch."
+     ],
+     "explanation": "In time for tushlikka ulgurishni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "At",
+       "the",
+       "end",
+       "of",
+       "the",
+       "film,",
+       "everyone",
+       "laughed"
+      ],
+      "distractors": [
+       "In"
+      ]
+     },
+     "acceptedAnswers": [
+      "At the end of the film, everyone laughed."
+     ],
+     "explanation": "Filmning oxirgi qismini aytishda at the end of keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "In",
+       "the",
+       "end,",
+       "Farida",
+       "chose",
+       "the",
+       "blue",
+       "dress"
+      ],
+      "distractors": [
+       "At"
+      ]
+     },
+     "acceptedAnswers": [
+      "In the end, Farida chose the blue dress."
+     ],
+     "explanation": "Yakuniy tanlov ma’nosida in the end ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "arrive",
+       "on",
+       "time",
+       "for",
+       "your",
+       "appointment"
+      ],
+      "distractors": [
+       "in"
+      ]
+     },
+     "acceptedAnswers": [
+      "Please arrive on time for your appointment."
+     ],
+     "explanation": "Uchrashuvga belgilangan vaqtda kelish kerak."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "arrived",
+       "in",
+       "time",
+       "to",
+       "hear",
+       "the",
+       "news"
+      ],
+      "distractors": [
+       "on"
+      ]
+     },
+     "acceptedAnswers": [
+      "He arrived in time to hear the news."
+     ],
+     "explanation": "Xabarni eshitishga ulgurish ma’nosida in time to ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Our taxi arrived in time at exactly 9:00.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Aniq belgilangan vaqtda kelish uchun on time kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We reached the cinema on time to see the opening scene.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Boshlanish sahnasini ko‘rishga ulgurish in time bilan ifodalanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "In the end of the concert, the singer thanked the crowd.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "At"
+     ],
+     "explanation": "Konsertning aniq oxirgi qismi uchun at the end of ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "At the end, after a long debate, they chose the second plan.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "In"
+     ],
+     "explanation": "Bahsdan keyingi natijani in the end ifodalaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The package arrived in time, exactly on its promised date.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Va’da qilingan sanada yetib kelish on time bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "At the end of the week, we’ll check the figures.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "In"
+     ],
+     "explanation": "Bu gapda hafta yakunida sodir bo‘ladigan ish nazarda tutilgan."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ma’nosiga ko‘ra guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Belgilangan vaqtda"
+       },
+       {
+        "id": "c2",
+        "label": "Ulgurib"
+       },
+       {
+        "id": "c3",
+        "label": "Oxirida / oxir-oqibat"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "The 8:30 bus came on time.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Please submit your application on time.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "Her appointment began on time.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "We arrived in time for the film.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "He caught the train just in time.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "Can you get here in time to help?",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "At the end of the story, the friends reunite.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "In the end, they picked the cheaper option.",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "At the end of the month, we’ll pay the bill.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Poyezd belgilangan vaqtda jo‘nab ketdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The train left on time.",
+      "The train departed on time."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz tomoshaga ulgurib yetib bordik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We arrived in time for the show.",
+      "We got there in time for the show."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ko‘p o‘ylab, oxiri taklifni qabul qildi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "After thinking it over, she accepted the offer in the end.",
+      "In the end, she accepted the offer after thinking it over."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Filmning oxirida hamma kulib yubordi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "At the end of the film, everyone laughed.",
+      "Everyone laughed at the end of the film."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Uchrashuvga o‘z vaqtida yetib boring.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Please arrive on time for the meeting.",
+      "Please be on time for the meeting."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

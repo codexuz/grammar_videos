@@ -1,0 +1,707 @@
+{
+ "unit": 113,
+ "section": "Conjunctions and prepositions",
+ "sectionUz": "Bog‘lovchilar va predloglar",
+ "title": "Although, though, even though; in spite of, despite",
+ "level": "B2",
+ "summary": "Qarama-qarshilikni Although, though, even though, despite va in spite of bilan ifodalashni o‘rganasiz.",
+ "explanation": "<p>Bu birliklar kutilgan holatga zid bo‘lgan natija yoki fikrni ifodalaydi. Although, though va even though dan keyin ega va fe’l keladi; despite va in spite of dan keyin esa ot yoki fe’lning -ing shakli ishlatiladi.</p>\n<h3>Although va though + ega va fe’l</h3>\n<p>Although va though dan keyin to‘liq gap, ya’ni ega va fe’l keladi. Ular gap boshida yoki asosiy gapdan keyin ishlatilishi mumkin; though odatda kundalik nutqda biroz norasmiyroq.</p>\n<ul><li>Although the café was full, we found a table.<br><em>Kafe to‘la bo‘lsa-da, biz stol topdik.</em></li><li>Though I had little time, I called my sister.<br><em>Vaqtim kam bo‘lsa ham, opamga qo‘ng‘iroq qildim.</em></li></ul>\n<h3>Even though bilan kuchliroq qarama-qarshilik</h3>\n<p>Even though ham undan keyin ega va fe’l keladigan bog‘lovchidir. U qarama-qarshilik kutilganidan kuchliroq ekanini ta’kidlaydi. Uni although yoki though o‘rnida ishlatish mumkin, lekin ma’nosi ta’kidliroq bo‘ladi.</p>\n<ul><li>Even though it was late, the children were still awake.<br><em>Kech bo‘lishiga qaramay, bolalar hali uyg‘oq edi.</em></li><li>We enjoyed the walk even though the path was muddy.<br><em>Yo‘l loy bo‘lsa ham, sayrimiz maroqli o‘tdi.</em></li></ul>\n<h3>Despite va in spite of + ot yoki -ing</h3>\n<p>Despite va in spite of dan keyin ot, olmosh yoki fe’lning -ing shakli keladi. Bu birliklardan keyin bevosita ega va tuslangan fe’l qo‘yilmaydi. Despite of shakli noto‘g‘ri: of faqat in spite of birikmasida ishlatiladi.</p>\n<ul><li>Despite the noise, I managed to concentrate.<br><em>Shovqinga qaramay, diqqatimni jamlay oldim.</em></li><li>In spite of feeling nervous, Aziz spoke clearly.<br><em>Aziz hayajonlangan bo‘lsa ham, aniq gapirdi.</em></li></ul>\n<h3>Bir fikrni ikki xil tuzishda aytish</h3>\n<p>Although bilan boshlangan qismda ega va fe’l bo‘ladi, whereas despite dan keyin shu fikr ot bilan ifodalanadi. Despite the fact that va in spite of the fact that birikmalaridan keyin ham to‘liq gap kelishi mumkin. Gap boshidagi qarama-qarshi qismdan so‘ng odatda vergul qo‘yiladi.</p>\n<ul><li>Although the train was delayed, we arrived before noon.<br><em>Poyezd kechikkan bo‘lsa-da, tushgacha yetib keldik.</em></li><li>Despite the delay, we arrived before noon.<br><em>Kechikishga qaramay, tushgacha yetib keldik.</em></li></ul>\n<h3>Asosiy qoliplar</h3>\n<table><thead><tr><th>Birlik</th><th>Keyingi tuzilma</th><th>Namuna qolip</th></tr></thead><tbody><tr><td>Although / though / even though</td><td>ega + fe’l</td><td>Although + ega + fe’l, asosiy gap</td></tr><tr><td>Despite</td><td>ot / olmosh / fe’l + -ing</td><td>Despite + ot yoki -ing, asosiy gap</td></tr><tr><td>In spite of</td><td>ot / olmosh / fe’l + -ing</td><td>In spite of + ot yoki -ing, asosiy gap</td></tr><tr><td>Despite the fact that</td><td>ega + fe’l</td><td>Despite the fact that + ega + fe’l</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Although dan keyin to‘liq gap, despite dan keyin esa odatda ot yoki -ing shakli kelishini eslab qoling.</li><li>In spite of birikmasidagi of ni tushirib qoldirmang.</li><li>Despite of demang: to‘g‘ri shakllar despite va in spite of.</li><li>Gap boshidagi qarama-qarshi qismdan keyin vergul qo‘yishni unutmang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Despite it was raining, we stayed outside.</s><br>✓ <strong>Although it was raining, we stayed outside.</strong><br>Despite dan keyin to‘liq ega-fe’lli gap emas, ot yoki -ing shakli keladi.</li><li>✗ <s>Despite of the traffic, we arrived on time.</s><br>✓ <strong>Despite the traffic, we arrived on time.</strong><br>Despite so‘zidan keyin of ishlatilmaydi.</li><li>✗ <s>Although the heavy rain, the match continued.</s><br>✓ <strong>Despite the heavy rain, the match continued.</strong><br>Although dan keyin ega va fe’l bo‘lishi kerak; bu yerda ot birikmasi bor.</li><li>✗ <s>In spite of she was busy, Laylo called.</s><br>✓ <strong>Although she was busy, Laylo called.</strong><br>In spite of dan keyin to‘liq gapni bevosita qo‘llab bo‘lmaydi.</li><li>✗ <s>Despite feeling tired, but he finished the task.</s><br>✓ <strong>Despite feeling tired, he finished the task.</strong><br>Despite bilan boshlangan qismning o‘zi qarama-qarshilikni bildiradi, shuning uchun bu gapda but kerak emas.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ it was late, they continued talking.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Even"
+       },
+       {
+        "key": "B",
+        "text": "In spite"
+       },
+       {
+        "key": "C",
+        "text": "Despite"
+       },
+       {
+        "key": "D",
+        "text": "Although"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "It was late to‘liq ega-fe’lli gap, shuning uchun Although mos."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ the heavy rain, the match continued.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Although"
+       },
+       {
+        "key": "B",
+        "text": "Even though"
+       },
+       {
+        "key": "C",
+        "text": "In spite of"
+       },
+       {
+        "key": "D",
+        "text": "Despite of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "The heavy rain ot birikmasi bo‘lgani uchun In spite of ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We went hiking ___ the weather was cold.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "although"
+       },
+       {
+        "key": "B",
+        "text": "despite of"
+       },
+       {
+        "key": "C",
+        "text": "in spite of"
+       },
+       {
+        "key": "D",
+        "text": "despite"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "The weather was cold ega va fe’l qatnashgan gap."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ being nervous, Farida answered clearly.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Even though"
+       },
+       {
+        "key": "B",
+        "text": "Despite of"
+       },
+       {
+        "key": "C",
+        "text": "Despite"
+       },
+       {
+        "key": "D",
+        "text": "Although"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Being nervous -ing shaklidagi birikma, undan oldin Despite keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ he had little time, he helped us.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Despite"
+       },
+       {
+        "key": "B",
+        "text": "In spite"
+       },
+       {
+        "key": "C",
+        "text": "Even though"
+       },
+       {
+        "key": "D",
+        "text": "In spite of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "He had little time to‘liq gap bo‘lgani uchun Even though mos."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The café was crowded. We found a table, ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in spite"
+       },
+       {
+        "key": "B",
+        "text": "though"
+       },
+       {
+        "key": "C",
+        "text": "although"
+       },
+       {
+        "key": "D",
+        "text": "despite"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Though asosiy gapdan keyin ham ishlatilishi mumkin."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ the fact that the train was late, we arrived before noon.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Although"
+       },
+       {
+        "key": "B",
+        "text": "Even though"
+       },
+       {
+        "key": "C",
+        "text": "Though"
+       },
+       {
+        "key": "D",
+        "text": "Despite"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "To‘liq shakl Despite the fact that bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ living far away, he visits often.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Although"
+       },
+       {
+        "key": "B",
+        "text": "Despite of"
+       },
+       {
+        "key": "C",
+        "text": "Even though"
+       },
+       {
+        "key": "D",
+        "text": "In spite of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Living far away -ing shaklidagi birikma, shuning uchun In spite of ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (although) it was raining, we continued the match.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Although"
+     ],
+     "explanation": "It was raining ega va fe’l qatnashgan gap bo‘lgani uchun although mos."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We went ahead ___ (despite) the delay.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "despite"
+     ],
+     "explanation": "The delay ot birikmasi bo‘lgani uchun despite ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (in spite of) feeling unwell, Malika joined the meeting.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "In spite of"
+     ],
+     "explanation": "Feeling unwell -ing shaklidagi birikma bo‘lgani uchun in spite of mos."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He smiled, ___ (though) he was disappointed.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "though"
+     ],
+     "explanation": "He was disappointed to‘liq gap bo‘lgani uchun though ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (even though) the bus was crowded, we got on.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Even though"
+     ],
+     "explanation": "The bus was crowded to‘liq gap, even though esa qarama-qarshilikni ta’kidlaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They enjoyed the trip ___ (although) it was short.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "although"
+     ],
+     "explanation": "It was short to‘liq ega-fe’lli gap bo‘lgani uchun although mos."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (despite) the noise, the baby slept.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Despite"
+     ],
+     "explanation": "The noise ot birikmasi, shuning uchun despite keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I went to class ___ (in spite of) having a headache.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "in spite of"
+     ],
+     "explanation": "Having a headache -ing shaklidagi birikma bo‘lgani uchun in spite of mos."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Although",
+       "it",
+       "was",
+       "cold,",
+       "we",
+       "ate",
+       "outside"
+      ],
+      "distractors": [
+       "because"
+      ]
+     },
+     "acceptedAnswers": [
+      "Although it was cold, we ate outside."
+     ],
+     "explanation": "Although dan keyin it was cold kabi to‘liq gap keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Despite",
+       "the",
+       "delay,",
+       "the",
+       "train",
+       "arrived",
+       "on",
+       "time"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Despite the delay, the train arrived on time."
+     ],
+     "explanation": "Despite dan keyin the delay ot birikmasi kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Even",
+       "though",
+       "Sara",
+       "was",
+       "tired,",
+       "she",
+       "finished",
+       "the",
+       "report"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Even though Sara was tired, she finished the report."
+     ],
+     "explanation": "Even though dan keyingi qismda ega va fe’l bor."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "In",
+       "spite",
+       "of",
+       "living",
+       "nearby,",
+       "they",
+       "rarely",
+       "meet"
+      ],
+      "distractors": [
+       "although"
+      ]
+     },
+     "acceptedAnswers": [
+      "In spite of living nearby, they rarely meet."
+     ],
+     "explanation": "In spite of dan keyin living fe’lining -ing shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "kept",
+       "walking",
+       "although",
+       "the",
+       "path",
+       "was",
+       "muddy"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We kept walking although the path was muddy."
+     ],
+     "explanation": "Although asosiy gapdan keyin kelib, undan keyin to‘liq gapni bog‘laydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Though",
+       "the",
+       "room",
+       "was",
+       "small,",
+       "it",
+       "felt",
+       "comfortable"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Though the room was small, it felt comfortable."
+     ],
+     "explanation": "Though dan keyin the room was small kabi to‘liq gap ishlatilgan."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Despite the weather was cold, we ate outside.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Although"
+     ],
+     "explanation": "The weather was cold to‘liq gap bo‘lgani uchun undan oldin Although keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Although feeling nervous, Aziz spoke clearly.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Despite"
+     ],
+     "explanation": "Feeling nervous -ing shaklidagi birikma, undan oldin Despite ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "In spite of her was busy, Laylo called.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "being"
+     ],
+     "explanation": "In spite of dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Despite to feel tired, she finished the task.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "feeling"
+     ],
+     "explanation": "Despite dan keyin fe’lning to bilan kelgan shakli emas, -ing shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Although the traffic, we got there early.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Despite"
+     ],
+     "explanation": "The traffic ot birikmasi bo‘lgani uchun Despite ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni ulardan keyin keladigan tuzilishga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Bog‘lovchi + ega va fe’l"
+       },
+       {
+        "id": "c2",
+        "label": "Predlog birikmasi + ot yoki -ing"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "Although the shop was closed",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "despite the rain",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "even though I felt tired",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "in spite of the long journey",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "though she missed the bus",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "despite working late",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "Although the road was busy",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "in spite of feeling nervous",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "even though they arrived early",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "despite the cold weather",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yomg‘ir yog‘ayotgan bo‘lsa-da, ular o‘yinni davom ettirishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Although it was raining, they continued the game.",
+      "Even though it was raining, they continued the game.",
+      "They continued the game although it was raining.",
+      "They continued the game even though it was raining."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Shovqinga qaramay, men uxlab qoldim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Despite the noise, I fell asleep.",
+      "In spite of the noise, I fell asleep.",
+      "I fell asleep despite the noise.",
+      "I fell asleep in spite of the noise."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U charchagan bo‘lsa ham, ovqat tayyorladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Although she was tired, she cooked dinner.",
+      "Even though she was tired, she cooked dinner.",
+      "Despite being tired, she cooked dinner.",
+      "In spite of being tired, she cooked dinner."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Narxi qimmat bo‘lishiga qaramay, men uni oldim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Despite its high price, I bought it.",
+      "In spite of its high price, I bought it.",
+      "Although it was expensive, I bought it.",
+      "Even though it was expensive, I bought it."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yo‘l uzoq bo‘lsa-da, safar maroqli edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Although the journey was long, the trip was enjoyable.",
+      "Though the journey was long, the trip was enjoyable.",
+      "Despite the long journey, the trip was enjoyable.",
+      "In spite of the long journey, the trip was enjoyable."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,684 @@
+{
+ "unit": 29,
+ "section": "Modals",
+ "sectionUz": "Modal fe’llar",
+ "title": "May and might 1",
+ "level": "B1",
+ "summary": "May va might yordamida hozirgi yoki kelajakdagi ehtimolni ifodalashni o‘rganasiz.",
+ "explanation": "<p>May va might biror narsa hozir yoki kelajakda sodir bo‘lishi ehtimolini bildiradi. Ular gapiruvchi bunga to‘liq ishonmasligini ko‘rsatadi.</p> <h3>Ehtimolni bildirish</h3> <p>May va might biror holat rost bo‘lishi yoki voqea sodir bo‘lishi mumkinligini bildiradi. Ulardan keyin fe’lning asosiy shakli keladi, masalan, <strong>be</strong> yoki <strong>see</strong>.</p>\n<ul><li>The café may be open now.<br><em>Kafe hozir ochiq bo‘lishi mumkin.</em></li><li>We might see Aziz at the market.<br><em>Bozorda Azizni ko‘rib qolishimiz mumkin.</em></li></ul>\n<h3>Hozirgi holat va kelajakdagi voqea</h3>\n<p>Bu modallar hozirgi vaziyat haqidagi taxmin uchun ham, kelajakdagi ehtimol uchun ham ishlatiladi. Vaqtni gapdagi boshqa so‘zlar, masalan, <strong>now</strong> yoki <strong>tonight</strong>, anglatishi mumkin.</p>\n<ul><li>Madina may know the answer.<br><em>Madina javobni bilishi mumkin.</em></li><li>It might snow in the mountains tonight.<br><em>Bugun kechasi tog‘larda qor yog‘ishi mumkin.</em></li></ul>\n<h3>May va might farqi</h3>\n<p>May va might ko‘pincha bir xil ma’noda ishlatiladi va ko‘p vaziyatlarda ikkalasi ham to‘g‘ri bo‘ladi. Might ba’zan ehtimolni biroz ikkilanish bilan aytilgandek eshitiladi, ammo bu farq qat’iy emas.</p>\n<ul><li>The bus may arrive soon.<br><em>Avtobus tez orada kelishi mumkin.</em></li><li>The bus might arrive soon.<br><em>Avtobus tez orada kelishi mumkin.</em></li></ul>\n<h3>Inkor shakli</h3>\n<p>Inkor yasash uchun may yoki might dan keyin <strong>not</strong> qo‘ying. Undan keyin fe’lning asosiy shakli keladi; bu shaklda <strong>not</strong> ehtimoliy holat yoki voqeani inkor qiladi.</p>\n<ul><li>Kamola may not come to class today.<br><em>Kamola bugun darsga kelmasligi mumkin.</em></li><li>We might not have enough time.<br><em>Vaqtimiz yetmasligi mumkin.</em></li></ul>\n<h3>May va might shakllari</h3>\n<table><thead><tr><th>Shakl</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Darak</td><td>may / might + fe’lning asosiy shakli</td><td>She might call.</td></tr><tr><td>Inkor</td><td>may / might + not + fe’lning asosiy shakli</td><td>She may not call.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>May yoki might dan keyin fe’lga -s qo‘shmang: <strong>He may know</strong>.</li><li>Modal fe’ldan keyin <strong>to</strong> ishlatmang: <strong>might come</strong>, <strong>might to come</strong> emas.</li><li>May va might ning ikkalasi ham ehtimolni bildirishi mumkin; tanlov ko‘pincha gapiruvchining uslubiga bog‘liq.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She may goes to work by bus.</s><br>✓ <strong>She may go to work by bus.</strong><br>May dan keyin fe’lning asosiy shakli ishlatiladi, unga -s qo‘shilmaydi.</li><li>✗ <s>They might to arrive before noon.</s><br>✓ <strong>They might arrive before noon.</strong><br>Might dan keyin fe’l oldidan to kelmaydi.</li><li>✗ <s>It may rains this evening.</s><br>✓ <strong>It may rain this evening.</strong><br>May dan keyingi fe’l asosiy shaklda bo‘ladi.</li><li>✗ <s>We might are at home later.</s><br>✓ <strong>We might be at home later.</strong><br>Be fe’li might dan keyin o‘zgarmagan shaklda keladi.</li><li>✗ <s>He may not comes to the meeting.</s><br>✓ <strong>He may not come to the meeting.</strong><br>Inkor shaklida ham may not dan keyin fe’lning asosiy shakli ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ take a taxi if the buses stop running.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "may to"
+       },
+       {
+        "key": "B",
+        "text": "may"
+       },
+       {
+        "key": "C",
+        "text": "may takes"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "May dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Dilnoza ___ be at home; her car is outside.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "might"
+       },
+       {
+        "key": "B",
+        "text": "might to"
+       },
+       {
+        "key": "C",
+        "text": "might is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Might dan keyin be asosiy shaklda keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ not join you for lunch today.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "might"
+       },
+       {
+        "key": "B",
+        "text": "don't might"
+       },
+       {
+        "key": "C",
+        "text": "might to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Inkor uchun might dan keyin not ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This shop ___ close early on Sundays.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "may closes"
+       },
+       {
+        "key": "B",
+        "text": "may"
+       },
+       {
+        "key": "C",
+        "text": "may to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "May dan keyin close fe’lining asosiy shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Our guests ___ be late because of the traffic.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "might to"
+       },
+       {
+        "key": "B",
+        "text": "might are"
+       },
+       {
+        "key": "C",
+        "text": "might"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Might dan keyin be fe’lining asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The library ___ not be open on the holiday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "may"
+       },
+       {
+        "key": "B",
+        "text": "may to"
+       },
+       {
+        "key": "C",
+        "text": "does may"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "May not dan keyin be asosiy shaklda keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ need extra chairs for the guests.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "might needing"
+       },
+       {
+        "key": "B",
+        "text": "might"
+       },
+       {
+        "key": "C",
+        "text": "are might"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Might dan keyin need fe’lining asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The train ___ arrive after six this evening.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "may"
+       },
+       {
+        "key": "B",
+        "text": "may arrives"
+       },
+       {
+        "key": "C",
+        "text": "may to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "May dan keyingi fe’lga -s qo‘shilmaydi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It ___ (rain) later this afternoon.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may rain",
+      "might rain"
+     ],
+     "explanation": "May va might ikkalasi ham kelajakdagi ehtimolni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Sardor ___ (be) at the sports centre now.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may be",
+      "might be"
+     ],
+     "explanation": "Be modal fe’ldan keyin asosiy shaklda keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (not / have) enough food for everyone.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may not have",
+      "might not have"
+     ],
+     "explanation": "Inkor shaklida not modal fe’ldan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The new café ___ (open) this weekend.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may open",
+      "might open"
+     ],
+     "explanation": "Modal fe’ldan keyin open asosiy shaklda ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (not / finish) the report before five.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may not finish",
+      "might not finish"
+     ],
+     "explanation": "May not va might not dan keyin finish asosiy shaklda keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Malika ___ (know) a good doctor nearby.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may know",
+      "might know"
+     ],
+     "explanation": "May va might dan keyin know fe’li o‘zgarmaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our team ___ (visit) Qarshi next month.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may visit",
+      "might visit"
+     ],
+     "explanation": "Modal fe’ldan keyin visit fe’lining asosiy shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The shops ___ (not / be) busy early tomorrow.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may not be",
+      "might not be"
+     ],
+     "explanation": "Be inkor shaklida ham modal fe’ldan keyin asosiy shaklda keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziza",
+       "might",
+       "call",
+       "us",
+       "after",
+       "her",
+       "meeting"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Aziza might call us after her meeting."
+     ],
+     "explanation": "Might egadan keyin, asosiy fe’l esa undan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "children",
+       "may",
+       "play",
+       "outside",
+       "after",
+       "lunch"
+      ],
+      "distractors": [
+       "are"
+      ]
+     },
+     "acceptedAnswers": [
+      "The children may play outside after lunch."
+     ],
+     "explanation": "May dan keyin play fe’li asosiy shaklda ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "might",
+       "not",
+       "find",
+       "a",
+       "taxi",
+       "near",
+       "the",
+       "station"
+      ],
+      "distractors": [
+       "don't"
+      ]
+     },
+     "acceptedAnswers": [
+      "We might not find a taxi near the station."
+     ],
+     "explanation": "Inkor not modal fe’ldan keyin, asosiy fe’ldan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "brother",
+       "may",
+       "be",
+       "busy",
+       "this",
+       "afternoon"
+      ],
+      "distractors": [
+       "is"
+      ]
+     },
+     "acceptedAnswers": [
+      "My brother may be busy this afternoon."
+     ],
+     "explanation": "May dan keyin be o‘zgarmagan shaklda keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "might",
+       "visit",
+       "Bukhara",
+       "during",
+       "the",
+       "school",
+       "holidays"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "They might visit Bukhara during the school holidays."
+     ],
+     "explanation": "Might dan keyin visit fe’li to siz ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "weather",
+       "may",
+       "not",
+       "improve",
+       "before",
+       "the",
+       "weekend"
+      ],
+      "distractors": [
+       "does"
+      ]
+     },
+     "acceptedAnswers": [
+      "The weather may not improve before the weekend."
+     ],
+     "explanation": "May not dan keyin fe’lning asosiy shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She may goes to work by bus.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "go"
+     ],
+     "explanation": "May dan keyingi fe’lga -s qo‘shilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It might rains later this evening.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "rain"
+     ],
+     "explanation": "Might dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We may are at the cafe now.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "be"
+     ],
+     "explanation": "May dan keyin be asosiy shaklda ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He might visits his uncle tomorrow.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "visit"
+     ],
+     "explanation": "Might dan keyin fe’lga -s qo‘shilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They may not comes before dinner.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "come"
+     ],
+     "explanation": "May not dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I might am wrong about the time.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "be"
+     ],
+     "explanation": "Might dan keyin be fe’li o‘zgarmagan shaklda keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni ijobiy yoki inkor ehtimol guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Ijobiy ehtimol"
+       },
+       {
+        "id": "c2",
+        "label": "Inkor ehtimol"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "may be open",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "might arrive soon",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "may know the answer",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "might visit us",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "may not come today",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "might not be ready",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "may not have time",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "might not rain tonight",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U bugun uyda bo‘lishi mumkin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He may be at home today.",
+      "He might be at home today.",
+      "She may be at home today.",
+      "She might be at home today."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Avtobus kechikishi mumkin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The bus may be late.",
+      "The bus might be late."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz ertaga muzeyga borishimiz mumkin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We may go to the museum tomorrow.",
+      "We might go to the museum tomorrow."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bugun kechqurun kelmasligi mumkin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They may not come this evening.",
+      "They might not come this evening."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Do‘kon tushlikda yopiq bo‘lishi mumkin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The shop may be closed at lunchtime.",
+      "The shop might be closed at lunchtime."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

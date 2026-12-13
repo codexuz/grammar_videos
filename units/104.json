@@ -1,0 +1,695 @@
+{
+ "unit": 104,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "Quite, pretty, rather and fairly",
+ "level": "B2",
+ "summary": "Quite, pretty, rather va fairly bilan sifat va ravishlarning ma’nosini nozik ifodalaysiz.",
+ "explanation": "<p>Quite, pretty, rather va fairly sifat yoki ravishning darajasini bildiradi. Ularning ma’nosi va ohangi bir xil emas: tanlov so‘zning o‘ziga va gapdagi vaziyatga bog‘liq.</p> <h3>Asosiy ma’nolari</h3> <p><strong>Quite</strong> va <strong>pretty</strong> ko‘pincha “ancha” yoki “yetarlicha” ma’nosini beradi; <strong>pretty</strong> ko‘proq norasmiy nutqda ishlatiladi. Misollarga qarang.</p>\n<ul><li>The new library is quite quiet in the mornings.<br><em>Yangi kutubxona ertalablari ancha sokin bo‘ladi.</em></li><li>The café is pretty popular with students.<br><em>Bu kafe talabalar orasida ancha mashhur.</em></li></ul>\n<h3>Rather va fairly</h3>\n<p><strong>Rather</strong> ko‘pincha biror narsa kutilganidan boshqacha yoki biroz kuchli ekanini bildiradi; u rasmiyroq ohangda ham kelishi mumkin. <strong>Fairly</strong> odatda xolis, o‘rtacha darajani anglatadi va “juda” degan kuchli ma’noni bermaydi. Misollarga qarang.</p>\n<ul><li>The ending was rather surprising.<br><em>Yakun qismi kutilmaganda ancha hayratlanarli bo‘ldi.</em></li><li>The instructions are fairly simple.<br><em>Ko‘rsatmalar ancha sodda.</em></li></ul>\n<h3>Sifat va ravish bilan ishlatilishi</h3>\n<p>Bu so‘zlar sifatdan ham, ravishdan ham oldin keladi. Ravish fe’lning qanday bajarilganini bildiradi, shuning uchun uning shaklini to‘g‘ri tanlash kerak. Misollarga qarang.</p>\n<ul><li>The answer was fairly accurate.<br><em>Javob ancha aniq edi.</em></li><li>She explained the route quite clearly.<br><em>U yo‘lni juda aniq tushuntirdi.</em></li></ul>\n<h3>Quite: ba’zan “butunlay”</h3>\n<p>Ba’zi sifatlar bilan <strong>quite</strong> “ancha” emas, “butunlay” yoki “to‘liq” ma’nosini beradi. Bu ma’no <strong>sure</strong> va <strong>empty</strong> kabi sifatlar bilan tez-tez uchraydi; aniq ma’no gapning vaziyatidan bilinadi. Misollarga qarang.</p>\n<ul><li>I’m quite sure we locked the door.<br><em>Eshikni qulflaganimizga to‘liq aminman.</em></li><li>The room was quite empty after the event.<br><em>Tadbirdan keyin xona butunlay bo‘sh edi.</em></li></ul>\n<h3>Qolip va odatiy ma’no</h3>\n<table><thead><tr><th>Qolip</th><th>Misol va tarjima</th><th>Odatdagi ma’no</th></tr></thead><tbody><tr><td>quite + sifat/ravish</td><td>quite useful — ancha foydali; quite slowly — ancha sekin</td><td>Ancha; ayrim sifatlar bilan to‘liq</td></tr><tr><td>pretty + sifat/ravish</td><td>pretty tired — ancha charchagan; pretty well — ancha yaxshi</td><td>Norasmiy: ancha</td></tr><tr><td>rather + sifat/ravish</td><td>rather unusual — ancha noodatiy; rather slowly — ancha sekin</td><td>Ko‘pincha kutilmagan yoki sezilarli daraja</td></tr><tr><td>fairly + sifat/ravish</td><td>fairly easy — ancha oson; fairly quickly — ancha tez</td><td>O‘rtacha daraja, xolis ohang</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Pretty norasmiy suhbatlarda tabiiyroq eshitiladi.</li><li>Fairly odatda quite yoki pretty kabi kuchli ta’kid bermaydi.</li><li>Quite sure kabi birikmalarda quite “to‘liq” ma’nosiga yaqinlashishi mumkin.</li><li>Sifat bilan ravishni adashtirmang: She is quiet, lekin She speaks quietly.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>He drives pretty careful.</s><br>✓ <strong>He drives pretty carefully.</strong><br>Drive fe’lini izohlayotgani uchun sifat emas, carefully ravishi kerak.</li><li>✗ <s>The room is fairlyly warm.</s><br>✓ <strong>The room is fairly warm.</strong><br>Fairly so‘ziga yana -ly qo‘shilmaydi.</li><li>✗ <s>She seemed quite angrily.</s><br>✓ <strong>She seemed quite angry.</strong><br>Seem fe’lidan keyin odamning holatini bildiruvchi sifat keladi.</li><li>✗ <s>It was a ratherly unusual day.</s><br>✓ <strong>It was a rather unusual day.</strong><br>Rather ravishi -ly qo‘shimchasini olmaydi.</li><li>✗ <s>They spoke fairly clear.</s><br>✓ <strong>They spoke fairly clearly.</strong><br>Speak fe’lining bajarilish tarzini clearly ravishi ifodalaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The dog waited ___ patiently by the door.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "fairer"
+       },
+       {
+        "key": "B",
+        "text": "fairlyly"
+       },
+       {
+        "key": "C",
+        "text": "fairly"
+       },
+       {
+        "key": "D",
+        "text": "fair"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Patiently ravishini fairly kuchaytira oladi; qolgan variantlar bu o‘rinda mos emas."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Her reply was ___ (polite).",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "rather politeful"
+       },
+       {
+        "key": "B",
+        "text": "rather polite"
+       },
+       {
+        "key": "C",
+        "text": "rather politeness"
+       },
+       {
+        "key": "D",
+        "text": "rather politely"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Was fe’lidan keyin javobni tasvirlaydigan polite sifati ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Samir speaks ___ (clear).",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "quite clearly"
+       },
+       {
+        "key": "B",
+        "text": "quite clear"
+       },
+       {
+        "key": "C",
+        "text": "quite clarity"
+       },
+       {
+        "key": "D",
+        "text": "quietly clear"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Speaks fe’lini clearly ravishi izohlaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The furniture looks ___ old.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "fair"
+       },
+       {
+        "key": "B",
+        "text": "fairly"
+       },
+       {
+        "key": "C",
+        "text": "fairer"
+       },
+       {
+        "key": "D",
+        "text": "fairness"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Old sifatini fairly ravishi izohlab turibdi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The guests behaved ___ (polite).",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "rather politeful"
+       },
+       {
+        "key": "B",
+        "text": "rather politely"
+       },
+       {
+        "key": "C",
+        "text": "rather polite"
+       },
+       {
+        "key": "D",
+        "text": "rather politeness"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Behaved fe’lining bajarilish tarzini politely ravishi bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I found the station ___ (easy).",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "fairly easiness"
+       },
+       {
+        "key": "B",
+        "text": "fair easy"
+       },
+       {
+        "key": "C",
+        "text": "fairly easy"
+       },
+       {
+        "key": "D",
+        "text": "fairly easily"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Found fe’li harakatni bildiradi, shu sababli easily ravishi kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The instructions were ___ (clear).",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "pretty clearly"
+       },
+       {
+        "key": "B",
+        "text": "prettily clear"
+       },
+       {
+        "key": "C",
+        "text": "pretty clear"
+       },
+       {
+        "key": "D",
+        "text": "pretty clearness"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Were fe’lidan keyin instructions haqida ma’lumot beruvchi clear sifati keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Aydin finished ___ (quick).",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "quiet quickly"
+       },
+       {
+        "key": "B",
+        "text": "quite quickly"
+       },
+       {
+        "key": "C",
+        "text": "quite quickness"
+       },
+       {
+        "key": "D",
+        "text": "quite quick"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Finished fe’lini quickly ravishi izohlaydi, quite esa ravishdan oldin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The hallway was ___ empty by midnight. (quite)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "quite"
+     ],
+     "explanation": "Quite empty birikmasida quite sifatdan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Mina answered ___ politely. (pretty)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "pretty"
+     ],
+     "explanation": "Pretty ravish politelydan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "That was ___ unusual for this café. (rather)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "rather"
+     ],
+     "explanation": "Rather unusual birikmasida rather sifatdan oldin ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The instructions are ___ clear. (fairly)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "fairly"
+     ],
+     "explanation": "Fairly clear o‘rtacha darajani bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The guests waited ___ patiently. (quite)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "quite"
+     ],
+     "explanation": "Quite patiently birikmasida quite ravishdan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This jacket feels ___ soft. (pretty)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "pretty"
+     ],
+     "explanation": "Pretty sifat softdan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We finished the walk ___ easily. (fairly)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "fairly"
+     ],
+     "explanation": "Fairly ravish easilydan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "His reaction seemed ___ strange. (rather)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "rather"
+     ],
+     "explanation": "Rather strange birikmasida rather sifatdan oldin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "new",
+       "library",
+       "is",
+       "quite",
+       "quiet",
+       "in",
+       "the",
+       "mornings"
+      ],
+      "distractors": [
+       "very"
+      ]
+     },
+     "acceptedAnswers": [
+      "The new library is quite quiet in the mornings."
+     ],
+     "explanation": "Quite sifatdan oldin keladi: quite quiet."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Ravshan",
+       "solved",
+       "the",
+       "puzzle",
+       "pretty",
+       "quickly"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Ravshan solved the puzzle pretty quickly."
+     ],
+     "explanation": "Pretty ravishdan oldin keladi: pretty quickly."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "instructions",
+       "seemed",
+       "rather",
+       "confusing",
+       "at",
+       "first"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The instructions seemed rather confusing at first."
+     ],
+     "explanation": "Rather sifatdan oldin kelib, uning darajasini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "found",
+       "the",
+       "café",
+       "fairly",
+       "easily",
+       "near",
+       "campus"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We found the café fairly easily near campus."
+     ],
+     "explanation": "Fairly ravishdan oldin keladi: fairly easily."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Her",
+       "explanation",
+       "was",
+       "quite",
+       "clear",
+       "to",
+       "everyone"
+      ],
+      "distractors": [
+       "clearly"
+      ]
+     },
+     "acceptedAnswers": [
+      "Her explanation was quite clear to everyone."
+     ],
+     "explanation": "Was fe’lidan keyin explanationni tasvirlash uchun clear sifati kerak."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "baby",
+       "slept",
+       "pretty",
+       "peacefully",
+       "all",
+       "afternoon"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The baby slept pretty peacefully all afternoon."
+     ],
+     "explanation": "Slept fe’lini peacefully ravishi izohlaydi; pretty uning oldidan keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This room is fairlyly comfortable.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "fairly"
+     ],
+     "explanation": "Fairly so‘ziga qo‘shimcha -ly qo‘shilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She seemed quite angrily.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "angry"
+     ],
+     "explanation": "Seemed fe’lidan keyin holatni bildiruvchi angry sifati ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He spoke rather clear in the interview.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "clearly"
+     ],
+     "explanation": "Spoke fe’lining bajarilish tarzini ravish ifodalaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The soup tastes pretty deliciously.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "delicious"
+     ],
+     "explanation": "Tastes fe’lidan keyin sho‘rvaning ta’mini bildiruvchi sifat keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "These shoes are fairly comfortably.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "comfortable"
+     ],
+     "explanation": "Are fe’lidan keyin shoesni tasvirlovchi sifat kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She finished the task quite easy.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "easily"
+     ],
+     "explanation": "Finished fe’lining bajarilish tarzini easily ravishi bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birlikmalarni undan keyin kelgan so‘z turiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Sifat bilan"
+       },
+       {
+        "id": "c2",
+        "label": "Ravish bilan"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "quite useful",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "pretty confident",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "rather noisy",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "fairly simple",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "quite slowly",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "pretty well",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "rather awkwardly",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "fairly easily",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu xona ancha yorug‘.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This room is fairly bright.",
+      "This room is quite bright."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U yo‘lni juda aniq tushuntirdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She explained the route quite clearly.",
+      "He explained the route quite clearly."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yakun qismi kutilmaganda ancha hayratlanarli bo‘ldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The ending was rather surprising."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz bekatni ancha oson topdik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We found the station fairly easily.",
+      "We found the station quite easily."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U bu qaroriga to‘liq amin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She is quite sure about this decision.",
+      "He is quite sure about this decision."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

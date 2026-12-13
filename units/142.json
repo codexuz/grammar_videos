@@ -1,0 +1,677 @@
+{
+ "unit": 142,
+ "section": "Phrasal verbs",
+ "sectionUz": "Frazali fe’llar",
+ "title": "Phrasal verbs 6: up/down",
+ "level": "B2",
+ "summary": "Up va down qatnashgan phrasal verblarning asosiy ma’nolarini va gapda ishlatilishini o‘rganasiz.",
+ "explanation": "<p>Phrasal verb fe’l va undan keyin keladigan qisqa so‘zdan tuziladi; birikmaning ma’nosi ba’zan alohida so‘zlar ma’nosidan farq qiladi. Up va down ko‘pincha o‘zgarish yo‘nalishini bildiradi, lekin ayrim birikmalarni alohida yodlash kerak.</p>\n<h3>Up: ko‘payish yoki tugatish</h3>\n<p>Up narx yoki miqdor oshishini bildirishi mumkin. Shuningdek, <strong>use up</strong> biror narsani oxirigacha ishlatib tugatmoq degani.</p>\n<ul><li>The rent went up again this year.<br><em>Bu yil ijara haqi yana oshdi.</em></li><li>We used up all the flour.<br><em>Unning hammasini ishlatib bo‘ldik.</em></li></ul>\n<h3>Down: kamayish yoki sekinlashish</h3>\n<p>Down ko‘pincha ovoz, tezlik yoki miqdorni kamaytirishni bildiradi. <strong>Cut down on</strong> biror narsani, masalan, shirinlikni kamroq iste’mol qilish haqida gapirganda ishlatiladi.</p>\n<ul><li>Please turn the music down.<br><em>Iltimos, musiqaning ovozini pasaytiring.</em></li><li>The car slowed down near the school.<br><em>Mashina maktab yaqinida sekinlashdi.</em></li></ul>\n<h3>Alohida yodlanadigan ma’nolar</h3>\n<p>Ba’zi phrasal verblarning ma’nosini faqat up yoki down orqali taxmin qilib bo‘lmaydi. <strong>Write down</strong> yozib olmoq, <strong>break down</strong> esa mashina yoki qurilma buzilib qolmoq degani.</p>\n<ul><li>I wrote down her phone number.<br><em>Men uning telefon raqamini yozib oldim.</em></li><li>Our old computer broke down yesterday.<br><em>Eski kompyuterimiz kecha buzilib qoldi.</em></li></ul>\n<h3>To‘ldiruvchi bilan so‘z tartibi</h3>\n<p>Ayrim phrasal verblarda ot to‘ldiruvchi fe’l bilan particle orasida ham, undan keyin ham kelishi mumkin. Olmosh to‘ldiruvchi esa odatda fe’l va particle orasiga qo‘yiladi: <strong>turn it down</strong>. <strong>Grow up</strong> va <strong>break down</strong> kabi birikmalar esa bu ma’nolarda to‘ldiruvchisiz ishlatiladi.</p>\n<ul><li>Turn the radio down, please.<br><em>Iltimos, radioning ovozini pasaytiring.</em></li><li>Turn it down, please.<br><em>Iltimos, uni pasaytiring.</em></li></ul>\n<h3>Esda tuting</h3>\n<ul><li>Narx oshsa, ko‘pincha <strong>go up</strong>; ovoz pasaysa, <strong>turn down</strong> ishlating.</li><li>Biror narsani yozib olish uchun <strong>write down</strong> birikmasini eslab qoling.</li><li>Olmosh to‘ldiruvchini phrasal verb o‘rtasiga qo‘ying: <strong>use it up</strong>, <strong>turn it down</strong>.</li><li><strong>Cut down on</strong> dan keyin nimani kamaytirayotganingizni ayting.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Turn down it, please.</s><br>✓ <strong>Turn it down, please.</strong><br>Olmosh to‘ldiruvchi fe’l bilan down orasida keladi.</li><li>✗ <s>The prices went down last month; now they are higher.</s><br>✓ <strong>The prices went up last month; now they are higher.</strong><br>Narxlar oshganini aytish uchun go up ishlatiladi.</li><li>✗ <s>I wrote up the address before I forgot it.</s><br>✓ <strong>I wrote down the address before I forgot it.</strong><br>Manzilni yozib olish ma’nosida write down ishlatiladi.</li><li>✗ <s>We need to cut down sugar.</s><br>✓ <strong>We need to cut down on sugar.</strong><br>Biror narsani kamroq iste’mol qilish ma’nosida cut down dan keyin on keladi.</li><li>✗ <s>The bus slowed up near the crossing.</s><br>✓ <strong>The bus slowed down near the crossing.</strong><br>Tezlikni kamaytirish uchun slow down deyiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The cost of heating ___ again this winter.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "went down"
+       },
+       {
+        "key": "B",
+        "text": "wrote down"
+       },
+       {
+        "key": "C",
+        "text": "went up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Bu gapda isitish xarajati oshgani aytilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Could you ___ the television? It’s too loud.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "break down"
+       },
+       {
+        "key": "B",
+        "text": "turn down"
+       },
+       {
+        "key": "C",
+        "text": "turn up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ovoz baland bo‘lsa, uni turn down qilib pasaytiramiz."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ all the clean water on the hike.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "used up"
+       },
+       {
+        "key": "B",
+        "text": "slowed down"
+       },
+       {
+        "key": "C",
+        "text": "grew up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Use up zaxirani oxirigacha ishlatib tugatishni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please ___ the new address before you leave.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "cut down"
+       },
+       {
+        "key": "B",
+        "text": "go up"
+       },
+       {
+        "key": "C",
+        "text": "write down"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Manzilni yozib olish uchun write down kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Drivers should ___ near the playground.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "use up"
+       },
+       {
+        "key": "B",
+        "text": "speed up"
+       },
+       {
+        "key": "C",
+        "text": "slow down"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Bu yerda haydovchilardan tezlikni kamaytirish so‘ralgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My laptop ___ during the online lesson.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "turned down"
+       },
+       {
+        "key": "B",
+        "text": "broke down"
+       },
+       {
+        "key": "C",
+        "text": "went up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Broke down qurilmaning buzilib qolganini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I’m trying to ___ on sugary drinks.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "cut down"
+       },
+       {
+        "key": "B",
+        "text": "grow up"
+       },
+       {
+        "key": "C",
+        "text": "write down"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Cut down on biror narsani kamroq iste’mol qilishni anglatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Malika ___ in a small town near Bukhara.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "turned down"
+       },
+       {
+        "key": "B",
+        "text": "used up"
+       },
+       {
+        "key": "C",
+        "text": "grew up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Grow up bolalikdan ulg‘aymoq ma’nosida ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "House prices ___ (go) up again in May.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "went"
+     ],
+     "explanation": "O‘tgan zamonda go up birikmasining fe’li went bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please ___ (turn) the music down; the baby is sleeping.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "turn"
+     ],
+     "explanation": "Iltimos yoki ko‘rsatmada fe’lning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (use) all the batteries during the trip.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "used up"
+     ],
+     "explanation": "Safar o‘tgan zamonda bo‘lgani uchun used up kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Diyor ___ (write) the address on a piece of paper.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "wrote down"
+     ],
+     "explanation": "Write down yozib olishni bildiradi va o‘tgan zamoni wrote."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The bus ___ (slow) as it reached the village.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "slowed down"
+     ],
+     "explanation": "O‘tgan zamonda slow down shakli slowed down bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My computer ___ (break) during the presentation.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "broke down"
+     ],
+     "explanation": "Break down ning o‘tgan zamon shakli broke down."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I have ___ (cut) on coffee this year.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "cut down"
+     ],
+     "explanation": "Present perfect da have dan keyin cut down ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My cousins ___ (grow) in Tashkent.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "grew up"
+     ],
+     "explanation": "Grow up ning o‘tgan zamon shakli grew up."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "used",
+       "up",
+       "all",
+       "the",
+       "cooking",
+       "oil"
+      ],
+      "distractors": [
+       "down"
+      ]
+     },
+     "acceptedAnswers": [
+      "They used up all the cooking oil."
+     ],
+     "explanation": "Use up dan keyin tugatilgan narsa keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "turn",
+       "the",
+       "volume",
+       "down",
+       "a",
+       "little"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Please turn the volume down a little."
+     ],
+     "explanation": "Ot to‘ldiruvchi turn va down orasida yoki undan keyin kelishi mumkin."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "train",
+       "slowed",
+       "down",
+       "before",
+       "the",
+       "station"
+      ],
+      "distractors": [
+       "up"
+      ]
+     },
+     "acceptedAnswers": [
+      "The train slowed down before the station."
+     ],
+     "explanation": "Slow down tezlikning pasayishini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "wrote",
+       "down",
+       "the",
+       "meeting",
+       "time",
+       "carefully"
+      ],
+      "distractors": [
+       "up"
+      ]
+     },
+     "acceptedAnswers": [
+      "I wrote down the meeting time carefully."
+     ],
+     "explanation": "Write down biror ma’lumotni yozib olishni anglatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Food",
+       "prices",
+       "went",
+       "up",
+       "after",
+       "the",
+       "holiday"
+      ],
+      "distractors": [
+       "down"
+      ]
+     },
+     "acceptedAnswers": [
+      "Food prices went up after the holiday."
+     ],
+     "explanation": "Go up narx yoki miqdor oshishini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "His",
+       "car",
+       "broke",
+       "down",
+       "on",
+       "the",
+       "way",
+       "home"
+      ],
+      "distractors": [
+       "up"
+      ]
+     },
+     "acceptedAnswers": [
+      "His car broke down on the way home."
+     ],
+     "explanation": "Break down transport vositasi buzilib qolganini anglatadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Can you turn down it a little?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "it down"
+     ],
+     "explanation": "Olmosh to‘ldiruvchi particle dan oldin keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The price of bread went down this week, so it is more expensive now.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "up"
+     ],
+     "explanation": "Narx qimmatroq bo‘lgan bo‘lsa, u oshgan: go up."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I wrote up the address in my notebook.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "down"
+     ],
+     "explanation": "Manzilni yozib olish uchun write down ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The driver slowed up near the hospital.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "down"
+     ],
+     "explanation": "Tezlikni kamaytirish uchun slow down deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We have cut down sugar this month.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "down on"
+     ],
+     "explanation": "Mahsulotni kamroq iste’mol qilish uchun cut down on birikmasi kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Our printer broke up during the meeting.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "down"
+     ],
+     "explanation": "Qurilma ishlamay qolsa, break down ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birikmalarni ma’nosiga ko‘ra guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Oshirish yoki tugatish"
+       },
+       {
+        "id": "c2",
+        "label": "Kamaytirish yoki sekinlatish"
+       },
+       {
+        "id": "c3",
+        "label": "Boshqa ma’no"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "go up (prices)",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "use up (supplies)",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "turn down (the volume)",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "slow down (the car)",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "cut down on (sugar)",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "write down (a number)",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "break down (a machine)",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "grow up (in a village)",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "show up (at a meeting)",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Narxlar bahorda yana oshdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Prices went up again in spring.",
+      "The prices went up again in spring."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Iltimos, ovozni biroz pasaytiring.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Please turn the volume down a little.",
+      "Please turn down the volume a little."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men uning raqamini yozib oldim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I wrote down her number.",
+      "I wrote her number down."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Safarda suvimizning hammasi tugadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We used up all our water on the trip.",
+      "We used all our water up on the trip."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Avtobus bekat yaqinida sekinlashdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The bus slowed down near the stop."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

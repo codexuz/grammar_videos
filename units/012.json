@@ -1,0 +1,674 @@
+{
+ "unit": 12,
+ "section": "Present perfect and past",
+ "sectionUz": "Present perfect va o‘tgan zamon",
+ "title": "For and since; when … ? and how long … ?",
+ "level": "B1",
+ "summary": "For va since bilan davomiylikni, when va how long bilan vaqtni to‘g‘ri so‘rashni o‘rganasiz.",
+ "explanation": "<p>Present perfect hozirgacha davom etayotgan holat yoki faoliyatni aytishda ishlatiladi. For va since bu davomiylikni ko‘rsatadi; when va how long esa vaqt haqida turli savollar beradi.</p> <h3>For: qancha vaqt davomida</h3> <p><strong>For</strong> davomiylikni, ya’ni qancha vaqt o‘tganini bildiradi. Uni vaqt miqdori bilan ishlating.</p>\n<ul><li>I’ve lived in Samarkand for six years.<br><em>Men Samarqandda olti yildan beri yashayman.</em></li><li>We have waited for an hour.<br><em>Biz bir soatdan beri kutyapmiz.</em></li></ul>\n<h3>Since: boshlanish vaqti</h3>\n<p><strong>Since</strong> ish yoki holat boshlangan vaqtni ko‘rsatadi. Undan keyin yil, kun yoki boshqa aniq boshlanish nuqtasi keladi.</p>\n<ul><li>Dilnoza has worked here since 2021.<br><em>Dilnoza bu yerda 2021-yildan beri ishlaydi.</em></li><li>We have known each other since school.<br><em>Biz bir-birimizni maktab davridan beri taniymiz.</em></li></ul>\n<h3>How long … ?: davomiylikni so‘rash</h3>\n<p><strong>How long</strong> davom etayotgan ish yoki holat qancha vaqtdan beri borligini so‘raydi. Savolda <strong>have/has</strong> egadan oldin, past participle esa egadan keyin keladi.</p>\n<ul><li>How long have you known your neighbour?<br><em>Qo‘shningizni qancha vaqtdan beri taniysiz?</em></li><li>How long has Kamol lived in Bukhara?<br><em>Kamol Buxoroda qancha vaqtdan beri yashaydi?</em></li></ul>\n<h3>When … ?: o‘tgan vaqtdagi voqea</h3>\n<p><strong>When</strong> aniq o‘tgan vaqtni so‘raganda odatda Past Simple ishlatiladi. Savolda <strong>did</strong> dan keyin fe’lning asosiy shakli keladi.</p>\n<ul><li>When did you move to Tashkent?<br><em>Toshkentga qachon ko‘chib keldingiz?</em></li><li>When did they open the new library?<br><em>Ular yangi kutubxonani qachon ochishdi?</em></li></ul>\n<h3>Shakllar va vazifalar</h3>\n<table><thead><tr><th>Vazifa</th><th>Shakl</th><th>Misol</th></tr></thead><tbody><tr><td>Davomiylik</td><td>have/has + past participle + for + muddat</td><td>for six years</td></tr><tr><td>Boshlanish vaqti</td><td>have/has + past participle + since + vaqt nuqtasi</td><td>since 2021</td></tr><tr><td>Davomiylikni so‘rash</td><td>How long + have/has + ega + past participle?</td><td>How long have you lived here?</td></tr><tr><td>O‘tgan voqea vaqtini so‘rash</td><td>When + did + ega + fe’lning asosiy shakli?</td><td>When did they arrive?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>For bilan vaqt miqdorini ayting: for two weeks, for a long time.</li><li>Since dan keyin boshlanish nuqtasini qo‘ying: since Monday, since 2020.</li><li>How long davomiylikni, when esa aniq vaqtni so‘raydi.</li><li>Did ishlatilganda fe’lni asosiy shaklda qo‘llang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I have lived here since five years.</s><br>✓ <strong>I have lived here for five years.</strong><br>Five years — davomiylik, shuning uchun since emas, for ishlatiladi.</li><li>✗ <s>Shahnoza has worked here for 2021.</s><br>✓ <strong>Shahnoza has worked here since 2021.</strong><br>2021 — boshlanish nuqtasi, shuning uchun since kerak.</li><li>✗ <s>When have you met the new manager?</s><br>✓ <strong>When did you meet the new manager?</strong><br>Aniq o‘tgan vaqtni so‘rayotganda when bilan Past Simple ishlatiladi.</li><li>✗ <s>How long have you know your neighbour?</s><br>✓ <strong>How long have you known your neighbour?</strong><br>Have dan keyin fe’lning past participle shakli keladi.</li><li>✗ <s>They have been friends since ten years.</s><br>✓ <strong>They have been friends for ten years.</strong><br>Ten years vaqt davomiyligini bildiradi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I’ve studied English ___ three years.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "when"
+       },
+       {
+        "key": "C",
+        "text": "since"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Three years — davomiylik, shuning uchun for ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We have lived here ___ 2020.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "since"
+       },
+       {
+        "key": "B",
+        "text": "how long"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "2020 — ish boshlangan vaqt nuqtasi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ did you first visit Khiva?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Since"
+       },
+       {
+        "key": "B",
+        "text": "How long"
+       },
+       {
+        "key": "C",
+        "text": "When"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Birinchi bor qachon bo‘lganini so‘rash uchun when kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ have you had this bicycle?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "How long"
+       },
+       {
+        "key": "B",
+        "text": "For"
+       },
+       {
+        "key": "C",
+        "text": "When"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu savol velosipedga qancha vaqtdan beri egalik qilishingizni so‘raydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "When ___ Murod call you last night?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "does"
+       },
+       {
+        "key": "B",
+        "text": "has"
+       },
+       {
+        "key": "C",
+        "text": "did"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Last night bilan o‘tgan vaqtdagi voqea haqida so‘ralyapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They ___ known each other since school.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have"
+       },
+       {
+        "key": "B",
+        "text": "did"
+       },
+       {
+        "key": "C",
+        "text": "are"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hozirgacha davom etayotgan tanishlik uchun have known ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She has worked at the clinic ___ March.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "since"
+       },
+       {
+        "key": "C",
+        "text": "when"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "March boshlanish vaqtini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "How long ___ your parents lived in Tashkent?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have"
+       },
+       {
+        "key": "B",
+        "text": "are"
+       },
+       {
+        "key": "C",
+        "text": "did"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hozirgacha davom etayotgan muddat how long bilan present perfectda so‘raladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (work) at this school for six months.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have worked",
+      "’ve worked"
+     ],
+     "explanation": "Hozirgacha davom etayotgan faoliyat uchun have worked ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Nasiba has lived here ___ (for/since) 2019.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "since"
+     ],
+     "explanation": "2019 — yashash boshlangan vaqt."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "How long ___ (you / know) your neighbour?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have you known"
+     ],
+     "explanation": "How long bilan hozirgacha davom etayotgan tanishlik so‘raladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "When ___ (the train / arrive) at the station?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "did the train arrive"
+     ],
+     "explanation": "When bilan o‘tgan vaqtdagi voqeani Past Simple orqali so‘raymiz."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Mina ___ (study) English since September.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has studied",
+      "’s studied"
+     ],
+     "explanation": "Since September hozirgacha davom etayotgan vaqtni ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (they / be) in this town for five years?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Have they been"
+     ],
+     "explanation": "Savolda have egadan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We have had this car ___ (for/since) April.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "since"
+     ],
+     "explanation": "April — mashinaga ega bo‘lish boshlangan vaqt."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "When ___ (you / buy) this phone?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "did you buy"
+     ],
+     "explanation": "Did dan keyin buy asosiy shaklda ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "have",
+       "studied",
+       "English",
+       "for",
+       "four",
+       "years"
+      ],
+      "distractors": [
+       "since"
+      ]
+     },
+     "acceptedAnswers": [
+      "I have studied English for four years."
+     ],
+     "explanation": "For dan keyin davomiylik miqdori keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziza",
+       "has",
+       "lived",
+       "in",
+       "Andijan",
+       "since",
+       "2022"
+      ],
+      "distractors": [
+       "for"
+      ]
+     },
+     "acceptedAnswers": [
+      "Aziza has lived in Andijan since 2022."
+     ],
+     "explanation": "Since dan keyin ish boshlangan yil keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "How",
+       "long",
+       "have",
+       "you",
+       "known",
+       "your",
+       "neighbour"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "How long have you known your neighbour?"
+     ],
+     "explanation": "How long savolida have egadan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "When",
+       "did",
+       "they",
+       "open",
+       "the",
+       "new",
+       "library"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "When did they open the new library?"
+     ],
+     "explanation": "When dan keyin did va fe’lning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "brother",
+       "has",
+       "worked",
+       "here",
+       "for",
+       "a",
+       "year"
+      ],
+      "distractors": [
+       "since"
+      ]
+     },
+     "acceptedAnswers": [
+      "My brother has worked here for a year."
+     ],
+     "explanation": "A year davomiylikni bildirgani uchun for ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "When",
+       "did",
+       "your",
+       "family",
+       "move",
+       "to",
+       "Tashkent"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "When did your family move to Tashkent?"
+     ],
+     "explanation": "Did dan keyin move asosiy shaklda turadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I have worked here since three months.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Three months muddatni bildiradi, shuning uchun for ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She has known him for 2018.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "since"
+     ],
+     "explanation": "2018 boshlanish nuqtasi bo‘lgani uchun since kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "When have you see the doctor?",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "did"
+     ],
+     "explanation": "When bilan o‘tgan voqeani so‘rashda did ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "How long do they lived in this flat?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Hozirgacha davom etayotgan holat haqida how long bilan have ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "When did Farida went home?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "go"
+     ],
+     "explanation": "Did dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We have waited since two hours.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Two hours davomiylikni bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni vazifasiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "For + muddat"
+       },
+       {
+        "id": "c2",
+        "label": "Since + boshlanish nuqtasi"
+       },
+       {
+        "id": "c3",
+        "label": "When + Past Simple"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "for two weeks",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "since Friday",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "When did you move?",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "for a long time",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "since 2019",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "When did the shop open?",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "for three months",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "since the beginning of May",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "When did you last see him?",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu maktabda ikki yildan beri ishlayman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I have worked at this school for two years.",
+      "I’ve worked at this school for two years."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bu uyda 2022-yildan beri yashaydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They have lived in this house since 2022.",
+      "They’ve lived in this house since 2022."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu kitobni qachon sotib olding?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "When did you buy this book?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu yerda qancha vaqtdan beri ishlaysan?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "How long have you worked here?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz Nodirani universitetdan beri taniymiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We have known Nodira since university.",
+      "We’ve known Nodira since university."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

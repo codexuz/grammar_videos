@@ -1,0 +1,652 @@
+{
+ "unit": 10,
+ "section": "Present perfect and past",
+ "sectionUz": "Present perfect va o‘tgan zamon",
+ "title": "Present perfect continuous and simple (I have been doing and I have done)",
+ "level": "B2",
+ "summary": "Present perfect continuous va simple shakllarini farqlab, jarayon yoki natijaga urg‘u berishni o‘rganasiz.",
+ "explanation": "<p>Present perfect continuous va Present perfect simple o‘tmishda boshlangan ishni hozirgi vaziyat bilan bog‘laydi. Tanlov ishning davom etayotgan jarayoniga yoki uning natijasi, miqdori yoxud tugaganiga urg‘u berishingizga bog‘liq.</p>\n<h3>Shakllari</h3>\n<p>Present perfect continuous shakli <strong>have/has been + fe’l-ing</strong> bo‘ladi; u faoliyat jarayoniga urg‘u beradi. Present perfect simple shakli <strong>have/has + past participle</strong> bo‘ladi; u natija yoki bajarilgan ishni ko‘rsatadi. Bu ikki shakl bir xil vaziyatni turlicha ta’kidlashi mumkin.</p>\n<ul><li>Malika has been preparing dinner.<br><em>Malika kechki ovqatni tayyorlayapti.</em></li><li>Malika has prepared dinner.<br><em>Malika kechki ovqatni tayyorlab bo‘ldi.</em></li></ul>\n<h3>Jarayon va yaqindagi faoliyat</h3>\n<p>Faoliyat yaqinda davom etgan yoki hozir ham davom etayotgan bo‘lsa, Present perfect continuous ko‘pincha jarayonni ta’kidlaydi. Natijasi hozir sezilib turgan yaqindagi ish uchun ham shu shakl ishlatiladi. Ishning aynan tugagan-tugamaganidan ko‘ra, bajarish jarayoni muhim bo‘ladi.</p>\n<ul><li>He has been running, so he is out of breath.<br><em>U yugurib keldi, shuning uchun hansirayapti.</em></li><li>We have been painting the kitchen all morning.<br><em>Biz ertalabdan beri oshxonani bo‘yab kelyapmiz.</em></li></ul>\n<h3>Natija va bajarilgan miqdor</h3>\n<p>Ish tugagani, natijasi tayyorligi yoki hozir muhimligi ta’kidlanganda Present perfect simple ishlatiladi. Bajarilgan ishlar soni yoki miqdori aytilsa ham odatda simple shakl tanlanadi. Bu holatlarda e’tibor faoliyatning o‘ziga emas, uning hosilasiga qaratiladi.</p>\n<ul><li>I have fixed the printer.<br><em>Men printerni tuzatdim.</em></li><li>They have sent six invitations.<br><em>Ular oltita taklifnoma yuborishdi.</em></li></ul>\n<h3>Ikkala shakl ham mumkin bo‘lgan holatlar</h3>\n<p>Ba’zi vaziyatlarda ikkala shakl ham to‘g‘ri, ammo urg‘u farq qiladi: simple bajarilgan ishga, continuous esa faoliyat jarayoniga e’tibor qaratadi. Know, own va believe kabi holat fe’llari odatda continuous shaklida kelmaydi. Masalan, Aziz bu yerda yashashni biladi: <strong>Aziz has known this neighbourhood for years.</strong> — Aziz bu mahallani ko‘p yillardan beri biladi.</p>\n<ul><li>She has written emails all afternoon.<br><em>U tushdan keyin bo‘yi xatlar yozdi.</em></li><li>She has been writing emails all afternoon.<br><em>U tushdan keyin bo‘yi xat yozib o‘tiribdi.</em></li></ul>\n<h3>Present perfect shakllari</h3>\n<table><thead><tr><th>Gap turi</th><th>Present perfect continuous</th><th>Present perfect simple</th></tr></thead><tbody><tr><td>Darak</td><td>I have been working.</td><td>I have worked.</td></tr><tr><td>Inkor</td><td>I have not been working.</td><td>I have not worked.</td></tr><tr><td>So‘roq</td><td>Have you been working?</td><td>Have you worked?</td></tr><tr><td>He / she bilan</td><td>She has been working.</td><td>She has worked.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Faoliyat qanday davom etayotganiga urg‘u bersangiz, continuous shaklni tanlang.</li><li>Tayyor natija yoki bajarilgan ishlar soni muhim bo‘lsa, simple shaklni tanlang.</li><li>Know, own va believe kabi holat fe’llarini odatda continuous shaklida ishlatmang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I have been finished my report.</s><br>✓ <strong>I have finished my report.</strong><br>Tugallangan natijani aytganda have dan keyin past participle ishlatiladi, been kerak emas.</li><li>✗ <s>She has been knowing Farida for years.</s><br>✓ <strong>She has known Farida for years.</strong><br>Know holat fe’li bo‘lgani uchun odatda continuous shaklida kelmaydi.</li><li>✗ <s>We have been cleaned three rooms.</s><br>✓ <strong>We have cleaned three rooms.</strong><br>Xonalar soni bajarilgan miqdorni bildiradi, shuning uchun simple shakl kerak.</li><li>✗ <s>Have you been ever tried sushi?</s><br>✓ <strong>Have you ever tried sushi?</strong><br>Bu yerda ever tajribani so‘raydi, shuning uchun Present perfect simple ishlatiladi.</li><li>✗ <s>It has rained, so the road is wet.</s><br>✓ <strong>It has been raining, so the road is wet.</strong><br>Yaqinda davom etgan yog‘ingarchilik jarayoni ta’kidlanmoqda.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The floor is wet because I ___ it.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have been mopping"
+       },
+       {
+        "key": "B",
+        "text": "have mopped"
+       },
+       {
+        "key": "C",
+        "text": "has been mopping"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hozirgi holat yaqinda davom etgan tozalash jarayonidan kelib chiqqan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ all twelve boxes.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have been packing"
+       },
+       {
+        "key": "B",
+        "text": "have packed"
+       },
+       {
+        "key": "C",
+        "text": "has packed"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Twelve boxes bajarilgan ishlar miqdorini ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Kamola ___ the same song all morning.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have practised"
+       },
+       {
+        "key": "B",
+        "text": "has been practising"
+       },
+       {
+        "key": "C",
+        "text": "has practised"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Gap ertalab davom etgan mashq jarayoniga urg‘u beradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ my keys; they are on the table.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has found"
+       },
+       {
+        "key": "B",
+        "text": "have found"
+       },
+       {
+        "key": "C",
+        "text": "have been finding"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Kalitlarni topish natijasi hozir ko‘rinib turibdi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children ___ in the garden, so their shoes are muddy.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have played"
+       },
+       {
+        "key": "B",
+        "text": "have been playing"
+       },
+       {
+        "key": "C",
+        "text": "has played"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Loy poyabzal yaqinda davom etgan o‘yin jarayonining belgisidir."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My uncle ___ this house since 2018.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has been owning"
+       },
+       {
+        "key": "B",
+        "text": "has owned"
+       },
+       {
+        "key": "C",
+        "text": "have owned"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Own holat fe’li bo‘lib, simple shaklida ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ two chapters of the book today.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has read"
+       },
+       {
+        "key": "B",
+        "text": "have read"
+       },
+       {
+        "key": "C",
+        "text": "have been reading"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ikki bob tugallangan o‘qish miqdorini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Why ___ you ___ the same question?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have / been asking"
+       },
+       {
+        "key": "B",
+        "text": "have / asked"
+       },
+       {
+        "key": "C",
+        "text": "has / asked"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Savol takrorlanayotgan harakat jarayoniga urg‘u beradi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Murod ___ (repair) the sink, so it works now.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has repaired"
+     ],
+     "explanation": "Ish bitgan va uning natijasi hozir ko‘rinib turibdi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The neighbours ___ (play) loud music all evening.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have been playing"
+     ],
+     "explanation": "Gap davom etgan faoliyat jarayoniga urg‘u beradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (read) four articles for my project.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have read"
+     ],
+     "explanation": "Four articles bajarilgan ishlar sonini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Your hands are covered in flour. ___ you ___ (bake)?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Have / been baking"
+     ],
+     "explanation": "Unli qo‘llar yaqinda davom etgan pishirish jarayonidan darak beradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Lola ___ (know) our new teacher since September.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has known"
+     ],
+     "explanation": "Know holat fe’li bo‘lgani uchun simple shakl ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My parents ___ (plant) twenty trees in the park.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have planted"
+     ],
+     "explanation": "Twenty trees bajarilgan ishning aniq miqdorini ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It ___ (snow), and the steps are white.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has been snowing"
+     ],
+     "explanation": "Oqargan zinapoyalar yaqinda davom etgan qor yog‘ishini ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The team ___ (win) three matches this week.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has won"
+     ],
+     "explanation": "Uchta g‘alaba natijalar sonini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "has",
+       "been",
+       "learning",
+       "to",
+       "drive",
+       "this",
+       "month"
+      ],
+      "distractors": [
+       "has"
+      ]
+     },
+     "acceptedAnswers": [
+      "She has been learning to drive this month."
+     ],
+     "explanation": "Continuous shaklida has dan keyin been va fe’l-ing keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "have",
+       "painted",
+       "the",
+       "fence",
+       "bright",
+       "blue"
+      ],
+      "distractors": [
+       "been"
+      ]
+     },
+     "acceptedAnswers": [
+      "They have painted the fence bright blue."
+     ],
+     "explanation": "Tayyor natijani aytganda have dan so‘ng past participle ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Has",
+       "your",
+       "brother",
+       "been",
+       "using",
+       "my",
+       "laptop"
+      ],
+      "distractors": [
+       "have"
+      ]
+     },
+     "acceptedAnswers": [
+      "Has your brother been using my laptop?"
+     ],
+     "explanation": "So‘roqda has ega oldiga chiqadi, continuous shaklida been va fe’l-ing keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "have",
+       "sent",
+       "the",
+       "documents",
+       "to",
+       "the",
+       "office"
+      ],
+      "distractors": [
+       "been"
+      ]
+     },
+     "acceptedAnswers": [
+      "I have sent the documents to the office."
+     ],
+     "explanation": "Yuborilgan hujjatlar natijani bildiradi, shu sabab simple shakl ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Nodira",
+       "has",
+       "been",
+       "cooking",
+       "since",
+       "early",
+       "morning"
+      ],
+      "distractors": [
+       "have"
+      ]
+     },
+     "acceptedAnswers": [
+      "Nodira has been cooking since early morning."
+     ],
+     "explanation": "Jarayonni ifodalovchi shakl has been va fe’l-ing dan tuziladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "have",
+       "visited",
+       "that",
+       "museum",
+       "twice",
+       "this",
+       "year"
+      ],
+      "distractors": [
+       "been"
+      ]
+     },
+     "acceptedAnswers": [
+      "We have visited that museum twice this year."
+     ],
+     "explanation": "Tashriflar soni aytilgani uchun Present perfect simple kerak."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He have been washing the car.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "has"
+     ],
+     "explanation": "He bilan have emas, has ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I have been wrote three messages.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "writing"
+     ],
+     "explanation": "Continuous shaklida fe’l-ing keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They has cleaned the kitchen.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "They ko‘plik egasi bilan have ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Have she finished her homework?",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Has"
+     ],
+     "explanation": "She bilan so‘roq shaklida has ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni urg‘u berilgan shaklga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Present perfect continuous"
+       },
+       {
+        "id": "c2",
+        "label": "Present perfect simple"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I have been waiting near the station.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "She has bought a new backpack.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "They have been discussing the plan.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "We have booked two tickets.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "He has been cleaning his bicycle.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "Mina has answered every question.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "The baby has been crying.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "I have found my glasses.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "You have been working very quietly.",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "Rashid has written four postcards.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular yo‘lakni bo‘yab kelishyapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They have been painting the hallway."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men barcha idishlarni yuvib bo‘ldim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I have washed all the dishes."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Dilnoza bugun uchta qo‘ng‘iroqqa javob berdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Dilnoza has answered three calls today."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bola uxlab qoldi, shuning uchun uy tinch.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The child has fallen asleep, so the house is quiet."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men ertalabdan beri sumkamni qidiryapman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I have been looking for my bag since morning."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

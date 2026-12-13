@@ -1,0 +1,669 @@
+{
+ "unit": 4,
+ "section": "Present and past",
+ "sectionUz": "Hozirgi va o‘tgan zamon",
+ "title": "Present continuous and present simple 2 (I am doing and I do)",
+ "level": "B1",
+ "summary": "Holat va harakat fe’llarini farqlab, Present simple yoki Present continuousni to‘g‘ri tanlaysiz.",
+ "explanation": "<p>Ba’zi fe’llar holat, fikr yoki hisni bildiradi va odatda Present simple bilan ishlatiladi. Shu fe’l boshqa ma’noda faol harakatni anglatsa, Present continuous ishlatilishi mumkin.</p> <h3>Fikr va bilimni bildiruvchi fe’llar</h3> <p>Fikr, bilim va tushunchani bildirgan <strong>know</strong>, <strong>believe</strong>, <strong>understand</strong> va fikr ma’nosidagi <strong>think</strong> odatda Present simple bilan keladi. <strong>Think</strong> “o‘ylab ko‘rmoq” ma’nosida esa davom etayotgan jarayonni bildirishi mumkin.</p>\n<ul><li>I think this café is quiet.<br><em>Menimcha, bu kafe tinch.</em></li><li>I’m thinking about changing my course.<br><em>Kursimni almashtirish haqida o‘ylayapman.</em></li></ul>\n<h3>Egalik va kundalik faoliyat</h3>\n<p>Egalik ma’nosidagi <strong>have</strong> odatda Present simple bilan ishlatiladi. Ammo ovqatlanish, suhbatlashish yoki dam olish kabi faoliyatni anglatsa, <strong>be having</strong> shakli mumkin.</p>\n<ul><li>Diyor has a small apartment.<br><em>Diyorning kichik kvartirasi bor.</em></li><li>We’re having lunch near the station.<br><em>Bekat yaqinida tushlik qilyapmiz.</em></li></ul>\n<h3>Ko‘rish, qarash va sezish</h3>\n<p>Ko‘rish yoki tushunish ma’nosidagi <strong>see</strong>, biror narsaning ko‘rinishi ma’nosidagi <strong>look</strong>, hid va ta’mni bildiruvchi <strong>smell</strong> hamda <strong>taste</strong> odatda Present simple bilan keladi. Ataylab qarash yoki ayni paytda hidlab, tatib ko‘rish kabi faol harakatlarda Present continuous ishlatilishi mumkin.</p>\n<ul><li>I see the mountains from here.<br><em>Bu yerdan tog‘lar ko‘rinadi.</em></li><li>Malika is looking at the map.<br><em>Malika xaritaga qarayapti.</em></li></ul>\n<h3>Doimiy xususiyat va vaqtinchalik xulq</h3>\n<p>Odam yoki narsaning odatiy xususiyatini aytishda <strong>be</strong> bilan Present simple ishlatiladi. Ayni paytdagi noodatiy yoki vaqtinchalik xulqni ta’kidlash uchun <strong>be being</strong> ishlatilishi mumkin.</p>\n<ul><li>Aziz is usually polite.<br><em>Aziz odatda xushmuomala.</em></li><li>You’re being very patient today.<br><em>Bugun juda sabrli bo‘lyapsiz.</em></li></ul>\n<h3>Bir fe’lning holat va harakat ma’nolari</h3>\n<table><thead><tr><th>Ma’no</th><th>Present simple</th><th>Present continuous</th></tr></thead><tbody><tr><td>Fikr</td><td>I think it’s useful.</td><td>I’m thinking about it.</td></tr><tr><td>Egalik / faoliyat</td><td>She has a bicycle.</td><td>She’s having breakfast.</td></tr><tr><td>Ko‘rinish / qarash</td><td>It looks strange.</td><td>He’s looking at it.</td></tr><tr><td>Xususiyat / vaqtinchalik xulq</td><td>He is kind.</td><td>He is being kind.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Fe’lning o‘zinigina emas, ayni gapdagi ma’nosini ham tekshiring.</li><li>Fikr yoki egalik ma’nosidagi fe’llar odatda -ing shaklida kelmaydi.</li><li><strong>Be being</strong> odatda odamning vaqtinchalik xulqini bildiradi.</li><li>Faol harakat nazarda tutilsa, o‘sha fe’l -ing shaklida kelishi mumkin.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I am knowing the answer.</s><br>✓ <strong>I know the answer.</strong><br>Bilimni bildirgan <strong>know</strong> odatda Present simple bilan ishlatiladi.</li><li>✗ <s>She is having a new laptop.</s><br>✓ <strong>She has a new laptop.</strong><br>Egalik ma’nosidagi <strong>have</strong> odatda davomli shaklda kelmaydi.</li><li>✗ <s>What are you thinking about this plan?</s><br>✓ <strong>What do you think about this plan?</strong><br>Fikr yoki munosabatni so‘rashda <strong>think</strong> Present simple bilan ishlatiladi.</li><li>✗ <s>This soup is tasting too salty.</s><br>✓ <strong>This soup tastes too salty.</strong><br>Ta’m qandayligini aytganda <strong>taste</strong> holat fe’li bo‘ladi.</li><li>✗ <s>He is being tall.</s><br>✓ <strong>He is tall.</strong><br>Bo‘y kabi doimiy xususiyatni aytishda <strong>be</strong> ning davomli shakli kerak emas.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ this is the right address.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "thinks"
+       },
+       {
+        "key": "B",
+        "text": "think"
+       },
+       {
+        "key": "C",
+        "text": "am thinking"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu yerda think fikrni bildirgani uchun Present simple ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nargiza ___ about her exam right now.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "thinks"
+       },
+       {
+        "key": "B",
+        "text": "is thinking"
+       },
+       {
+        "key": "C",
+        "text": "think"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ayni paytda davom etayotgan o‘ylash jarayoni is thinking bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ two tickets for the concert.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has"
+       },
+       {
+        "key": "B",
+        "text": "are having"
+       },
+       {
+        "key": "C",
+        "text": "have"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Chiptalarga egalik ma’nosida have ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I can’t talk; I ___ dinner.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has"
+       },
+       {
+        "key": "B",
+        "text": "am having"
+       },
+       {
+        "key": "C",
+        "text": "have"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ovqatlanish ayni paytdagi faoliyat bo‘lgani uchun am having to‘g‘ri."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This tea ___ a little bitter.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is tasting"
+       },
+       {
+        "key": "B",
+        "text": "tastes"
+       },
+       {
+        "key": "C",
+        "text": "taste"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Choyning ta’mini tasvirlashda taste holatni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Why ___ at that photograph?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "you are looking"
+       },
+       {
+        "key": "B",
+        "text": "are you looking"
+       },
+       {
+        "key": "C",
+        "text": "do you look"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Hozir suratga qarash faoliyati are you looking bilan beriladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Kamol ___ very quiet today; he’s usually chatty.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "be"
+       },
+       {
+        "key": "B",
+        "text": "is being"
+       },
+       {
+        "key": "C",
+        "text": "is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bugungi vaqtinchalik xulqni ta’kidlash uchun is being ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ what you mean now.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "am understanding"
+       },
+       {
+        "key": "B",
+        "text": "understands"
+       },
+       {
+        "key": "C",
+        "text": "understand"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Tushunish holatini bildirgan understand odatda Present simple bilan keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (believe) that every child needs support.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "believe"
+     ],
+     "explanation": "E’tiqod yoki fikrni bildirgan believe Present simple bilan ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Shahnoza ___ (think) about the offer at the moment.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is thinking"
+     ],
+     "explanation": "Ayni paytda davom etayotgan o‘ylash jarayoni Present continuousni talab qiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My parents ___ (have) a house in Bukhara.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Uyga egalik ma’nosidagi have Present simple bilan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children ___ (have) a great time at the park now.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are having"
+     ],
+     "explanation": "Bu yerda have vaqtinchalik faoliyat yoki tajribani bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This bread ___ (taste) much better toasted.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "tastes"
+     ],
+     "explanation": "Nonning ta’mini tavsiflash uchun Present simple ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (see) a dentist this afternoon.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "am seeing"
+     ],
+     "explanation": "Bu yerda see shifokor bilan uchrashishni bildiruvchi faoliyatdir."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You ___ (be) unusually generous today.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are being"
+     ],
+     "explanation": "Bugungi vaqtinchalik xulqni ifodalash uchun are being kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This box ___ (contain) old family photographs.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "contains"
+     ],
+     "explanation": "Tarkibni bildirgan contain holat fe’li sifatida Present simple bilan keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "think",
+       "this",
+       "soup",
+       "needs",
+       "more",
+       "salt"
+      ],
+      "distractors": [
+       "am"
+      ]
+     },
+     "acceptedAnswers": [
+      "I think this soup needs more salt."
+     ],
+     "explanation": "Fikr bildirilganda think Present simple shaklida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "are",
+       "having",
+       "lunch",
+       "at",
+       "the",
+       "moment"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We are having lunch at the moment."
+     ],
+     "explanation": "Ovqatlanish faoliyati hozir davom etayotgani uchun are having ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "That",
+       "blue",
+       "jacket",
+       "looks",
+       "really",
+       "warm"
+      ],
+      "distractors": [
+       "is"
+      ]
+     },
+     "acceptedAnswers": [
+      "That blue jacket looks really warm."
+     ],
+     "explanation": "Jaketning ko‘rinishini aytishda look holat ma’nosida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Murod",
+       "is",
+       "looking",
+       "for",
+       "his",
+       "keys"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Murod is looking for his keys."
+     ],
+     "explanation": "Kalitlarni qidirish hozirgi faol harakat, shuning uchun is looking deyiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "room",
+       "smells",
+       "fresh",
+       "after",
+       "cleaning"
+      ],
+      "distractors": [
+       "is"
+      ]
+     },
+     "acceptedAnswers": [
+      "This room smells fresh after cleaning."
+     ],
+     "explanation": "Xonaning hidini tasvirlayotgan smells Present simple shaklida."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "You",
+       "are",
+       "being",
+       "very",
+       "helpful",
+       "today"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "You are being very helpful today."
+     ],
+     "explanation": "Bugungi vaqtinchalik xulq are being bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They are knowing the way to the station.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "know"
+     ],
+     "explanation": "Bilishni anglatgan know odatda -ing shaklida ishlatilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I am thinking this film is too long.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "think"
+     ],
+     "explanation": "Bu gapda think fikr bildiryapti, jarayonni emas."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She has having coffee with her aunt now.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Hozir davom etayotgan faoliyat uchun is having kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The flowers are smelling lovely in the garden.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "smell"
+     ],
+     "explanation": "Gullarning hidini tasvirlashda smell Present simple bilan ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Why do you looking at the clock?",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "are"
+     ],
+     "explanation": "Hozirgi faol harakat haqidagi savolda are you looking ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He is being an engineer.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "an"
+     ],
+     "explanation": "Kasbni bildirgan be bu gapda Present simple shaklida bo‘ladi: is an engineer."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni holat ma’nosi yoki ayni paytdagi faoliyatga qarab ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Present simple"
+       },
+       {
+        "id": "c2",
+        "label": "Present continuous"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I understand the instructions.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "She is smelling the milk.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "This fabric feels soft.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "We are seeing the doctor tomorrow.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "He has a blue backpack.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "They are having a meeting.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "The soup tastes spicy.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "I am looking at the timetable.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "Madina believes your story.",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "You are being very noisy.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu fikrga ishonaman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I believe this idea."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U hozir yangi ish haqida o‘ylayapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She is thinking about a new job.",
+      "He is thinking about a new job."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bizning ikkita velosipedimiz bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We have two bicycles.",
+      "We have two bikes."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular hozir tushlik qilishyapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They are having lunch now.",
+      "They’re having lunch now."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu atir juda yoqimli hidga ega.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This perfume smells very nice.",
+      "This perfume smells really nice."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

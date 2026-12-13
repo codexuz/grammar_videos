@@ -1,0 +1,714 @@
+{
+ "unit": 94,
+ "section": "Relative clauses",
+ "sectionUz": "Nisbiy ergash gaplar",
+ "title": "Relative clauses 3: whose/whom/where",
+ "level": "B2",
+ "summary": "Egalik, shaxs va joyni bildiruvchi whose, whom va where so‘zlarini relative clause ichida ishlata olasiz.",
+ "explanation": "<p>Relative clause odam, narsa yoki joy haqida qo‘shimcha aniqlik beradi. Bu darsda uning ichida egalikni, shaxsni yoki joyni ko‘rsatish uchun whose, whom va where ishlatilishini o‘rganasiz.</p> <h3>Egalikni bildirish: whose</h3> <p>Whose biror odam yoki narsaning nimaga egaligini ko‘rsatadi va undan keyin ot keladi. Odamlar bilan ham, narsalar bilan ham ishlatiladi.</p>\n<ul><li>I know a woman whose daughter studies in Bukhara.<br><em>Qizi Buxoroda o‘qiydigan bir ayolni taniyman.</em></li><li>We visited a house whose windows face the river.<br><em>Derazalari daryoga qaragan uyga bordik.</em></li></ul>\n<h3>Shaxsni to‘ldiruvchi sifatida ko‘rsatish: whom</h3>\n<p>Whom relative clause ichida ish-harakat ta’sir qilayotgan odamni bildiradi; u ega emas, to‘ldiruvchi bo‘ladi. Whom rasmiyroq uslubda, ayniqsa to yoki with kabi predloglardan keyin ko‘p ishlatiladi.</p>\n<ul><li>The guest whom we invited arrived early.<br><em>Biz taklif qilgan mehmon erta keldi.</em></li><li>The colleague to whom I sent the file replied.<br><em>Fayl yuborgan hamkasbim javob qaytardi.</em></li></ul>\n<h3>Joyni ko‘rsatish: where</h3>\n<p>Where joyni bildiradi va undan keyin odatda ega hamda fe’l keladi. Where ishlatilganda o‘sha joyni ko‘rsatuvchi qo‘shimcha predlogni takrorlamang.</p>\n<ul><li>This is the café where we first met.<br><em>Bu biz ilk bor uchrashgan kafe.</em></li><li>They returned to the village where my grandparents live.<br><em>Ular buvim va bobom yashaydigan qishloqqa qaytishdi.</em></li></ul>\n<h3>Relative clause ichidagi so‘zlar</h3>\n<table><thead><tr><th>So‘z</th><th>Vazifasi</th><th>Qisqa qolip</th></tr></thead><tbody><tr><td>whose</td><td>Egalikni bildiradi</td><td>whose + ot</td></tr><tr><td>whom</td><td>Shaxsni to‘ldiruvchi sifatida bildiradi</td><td>whom + ega + fe’l</td></tr><tr><td>where</td><td>Joyni bildiradi</td><td>where + ega + fe’l</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Whose dan keyin egalik qilinayotgan otni qo‘ying: whose car, whose idea.</li><li>Whom odamni bildiradi; u relative clause ichida ish-harakatni bajarmaydi, balki ta’sirini qabul qiladi.</li><li>Where joydan keyin ishlatiladi; undan so‘ng at yoki in kabi predlogni yana qo‘shmang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I spoke to the woman which lives upstairs.</s><br>✓ <strong>I spoke to the woman who lives upstairs.</strong><br>Odam haqida gap ketganda ega vazifasida who ishlatiladi, which emas.</li><li>✗ <s>This is the hotel which we stayed last night.</s><br>✓ <strong>This is the hotel where we stayed last night.</strong><br>Mehmonxona joy bo‘lgani uchun bu yerda where kerak.</li><li>✗ <s>The boy who's father is a chef lives nearby.</s><br>✓ <strong>The boy whose father is a chef lives nearby.</strong><br>Egalikni bildiruvchi whose bilan who is qisqartmasi bo‘lgan who's ni adashtirmang.</li><li>✗ <s>The doctor to who I wrote was helpful.</s><br>✓ <strong>The doctor to whom I wrote was helpful.</strong><br>Rasmiy uslubda predlogdan keyin whom ishlatiladi.</li><li>✗ <s>The artist whom painted this picture is young.</s><br>✓ <strong>The artist who painted this picture is young.</strong><br>Bu gapda rassom ish-harakatni bajarayotgan ega, shuning uchun who kerak.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The student ___ project won the prize thanked her teacher.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "whose"
+       },
+       {
+        "key": "B",
+        "text": "who"
+       },
+       {
+        "key": "C",
+        "text": "where"
+       },
+       {
+        "key": "D",
+        "text": "whom"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Loyiha o‘quvchiga tegishli, shuning uchun egalik bildiruvchi whose kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Is this the café ___ you met Dilshod?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "whom"
+       },
+       {
+        "key": "B",
+        "text": "where"
+       },
+       {
+        "key": "C",
+        "text": "who"
+       },
+       {
+        "key": "D",
+        "text": "whose"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Café uchrashuv bo‘lgan joyni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The manager to ___ I sent the form replied.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "which"
+       },
+       {
+        "key": "B",
+        "text": "where"
+       },
+       {
+        "key": "C",
+        "text": "whom"
+       },
+       {
+        "key": "D",
+        "text": "whose"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Rasmiy uslubda to predlogidan keyin whom ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We stayed in a village ___ my uncle was born.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "where"
+       },
+       {
+        "key": "B",
+        "text": "whom"
+       },
+       {
+        "key": "C",
+        "text": "who"
+       },
+       {
+        "key": "D",
+        "text": "whose"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Village tug‘ilish sodir bo‘lgan joyni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The woman with ___ I shared a taxi was friendly.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "where"
+       },
+       {
+        "key": "B",
+        "text": "whom"
+       },
+       {
+        "key": "C",
+        "text": "which"
+       },
+       {
+        "key": "D",
+        "text": "whose"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "With predlogidan keyin shaxsni bildiruvchi whom keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I have a friend ___ parents run a bakery.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "whose"
+       },
+       {
+        "key": "B",
+        "text": "who"
+       },
+       {
+        "key": "C",
+        "text": "where"
+       },
+       {
+        "key": "D",
+        "text": "whom"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Do‘stning ota-onasi nazarda tutilgan, shu sababli whose kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "That is the office ___ my sister works.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "where"
+       },
+       {
+        "key": "B",
+        "text": "whom"
+       },
+       {
+        "key": "C",
+        "text": "whose"
+       },
+       {
+        "key": "D",
+        "text": "who"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Office ish joyini bildiradi, shuning uchun where ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The author about ___ we heard on the radio lives nearby.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "whose"
+       },
+       {
+        "key": "B",
+        "text": "whom"
+       },
+       {
+        "key": "C",
+        "text": "where"
+       },
+       {
+        "key": "D",
+        "text": "which"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "About predlogidan keyin odamni bildiruvchi whom keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I met a writer ___ books sell worldwide. (who)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "whose"
+     ],
+     "explanation": "Books yozuvchiga tegishli, shuning uchun whose ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This is the room ___ we held the meeting. (where)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "where"
+     ],
+     "explanation": "Room yig‘ilish o‘tkazilgan joyni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The colleague to ___ I spoke was helpful. (who)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "whom"
+     ],
+     "explanation": "To predlogidan keyin rasmiy uslubda whom ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They visited the town ___ my aunt grew up. (where)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "where"
+     ],
+     "explanation": "Town xolam ulg‘aygan joyni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Do you know the boy ___ mother is a pilot? (who)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "whose"
+     ],
+     "explanation": "Onasi bolaning qarindoshi ekanini whose ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The professor with ___ we studied was patient. (who)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "whom"
+     ],
+     "explanation": "With predlogidan keyin odamni bildiruvchi whom keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The desk ___ I do my homework is by the window. (where)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "where"
+     ],
+     "explanation": "Desk uy vazifasi bajariladigan joyni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She introduced me to a woman ___ brother lives in Tashkent. (who)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "whose"
+     ],
+     "explanation": "Brother ayolga tegishli, shu sababli whose kerak."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "woman",
+       "whose",
+       "son",
+       "studies",
+       "here",
+       "is",
+       "kind"
+      ],
+      "distractors": [
+       "who",
+       "there"
+      ]
+     },
+     "acceptedAnswers": [
+      "The woman whose son studies here is kind."
+     ],
+     "explanation": "Whose egalikni bildiradi va undan keyin son oti keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "is",
+       "the",
+       "café",
+       "where",
+       "we",
+       "first",
+       "met"
+      ],
+      "distractors": [
+       "whom"
+      ]
+     },
+     "acceptedAnswers": [
+      "This is the café where we first met."
+     ],
+     "explanation": "Where joyni bildiradi va undan keyin we first met keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "client",
+       "to",
+       "whom",
+       "I",
+       "sent",
+       "the",
+       "report",
+       "replied"
+      ],
+      "distractors": [
+       "whose"
+      ]
+     },
+     "acceptedAnswers": [
+      "The client to whom I sent the report replied."
+     ],
+     "explanation": "To predlogi whom dan oldin keladi; keyin ega va fe’l ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "know",
+       "a",
+       "teacher",
+       "whose",
+       "classes",
+       "are",
+       "fun"
+      ],
+      "distractors": [
+       "where"
+      ]
+     },
+     "acceptedAnswers": [
+      "I know a teacher whose classes are fun."
+     ],
+     "explanation": "Whose classes o‘qituvchining darslarini, ya’ni egalikni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "village",
+       "where",
+       "my",
+       "grandparents",
+       "live",
+       "is",
+       "quiet"
+      ],
+      "distractors": [
+       "whom"
+      ]
+     },
+     "acceptedAnswers": [
+      "The village where my grandparents live is quiet."
+     ],
+     "explanation": "Where relative clause ichida yashash joyini ko‘rsatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "thanked",
+       "the",
+       "friend",
+       "with",
+       "whom",
+       "she",
+       "travelled"
+      ],
+      "distractors": [
+       "whose"
+      ]
+     },
+     "acceptedAnswers": [
+      "She thanked the friend with whom she travelled."
+     ],
+     "explanation": "With predlogidan so‘ng sayohat qilingan odamni whom bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The musician whose plays the piano is my cousin.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "who"
+     ],
+     "explanation": "Musician gapda ega bo‘lib, pianino chalish harakatini bajaryapti."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We ate at the restaurant whom my aunt owns.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Restoran odam emas, shuning uchun whom ishlatilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The neighbor who's dog barks at night apologized.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "whose"
+     ],
+     "explanation": "It qo‘shniga tegishli, shuning uchun egalik bildiruvchi whose kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The person with who I travelled was from Samarkand.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "whom"
+     ],
+     "explanation": "With predlogidan keyin shaxsni bildiruvchi whom keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This is the park whom we played football.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "where"
+     ],
+     "explanation": "Park o‘yin bo‘lgan joyni bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The chef whom prepared our lunch was cheerful.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "who"
+     ],
+     "explanation": "Chef gapda ega bo‘lib, tushlikni tayyorlagan."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir birikmani relative clause ichida bildirgan ma’nosiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Egalik — whose"
+       },
+       {
+        "id": "c2",
+        "label": "Shaxs — whom"
+       },
+       {
+        "id": "c3",
+        "label": "Joy — where"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "the singer whose songs are popular",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "the client whom we called",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "the street where I grew up",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "a student whose project won",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "the neighbor with whom she spoke",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "the hotel where they stayed",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "a family whose garden is beautiful",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "the doctor to whom I wrote",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "the café where we had lunch",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men qizi shu yerda ishlaydigan ayolni bilaman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I know the woman whose daughter works here."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu biz tushlik qilgan kichik kafe.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This is the small café where we had lunch."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men maslahat olgan shifokor band edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The doctor from whom I got advice was busy."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular biz tunagan qishloqqa qaytishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They returned to the village where we stayed."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men suhbatlashgan shifokorni esladim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I remembered the doctor with whom I spoke."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

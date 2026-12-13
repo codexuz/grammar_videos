@@ -1,0 +1,673 @@
+{
+ "unit": 40,
+ "section": "if and wish",
+ "sectionUz": "if va wish",
+ "title": "If I had known … I wish I had known …",
+ "level": "B2",
+ "summary": "O‘tmishda amalga oshmagan shartlar va ular haqidagi afsuslarni ifodalashni o‘rganasiz.",
+ "explanation": "<p>O‘tmishdagi voqea boshqacha bo‘lganida nima yuz berishi mumkinligini aytish uchun if bilan Past perfect va would have ishlatiladi. O‘tgan ish-harakatdan afsuslanishda wish + Past perfect qo‘llanadi.</p>\n<h3>O‘tmishdagi shart</h3>\n<p>O‘tmishda bajarilmagan shartni ifodalash uchun <strong>if + had + past participle</strong> ishlating. Bu shakl gapirayotgan paytda shart amalga oshmaganini anglatadi.</p>\n<ul><li>If I had known about the delay, I would have waited.<br><em>Kechikish haqida bilganimda, kutgan bo‘lardim.</em></li><li>If Kamola had brought her key, she wouldn’t have called us.<br><em>Kamola kalitini olib kelganida, bizga qo‘ng‘iroq qilmagan bo‘lardi.</em></li></ul>\n<h3>Shartning xayoliy natijasi</h3>\n<p>O‘tmishda yuz bermagan natijani <strong>would have + past participle</strong> bilan ifodalang. Natija qismida inkor uchun <strong>would not have</strong> yoki <strong>wouldn’t have</strong> ishlatiladi.</p>\n<ul><li>If we had left earlier, we would have caught the train.<br><em>Biz ertaroq yo‘lga chiqqanimizda, poyezdga ulgurgan bo‘lardik.</em></li><li>If Aziz had checked the address, he wouldn’t have got lost.<br><em>Aziz manzilni tekshirganida, adashib qolmagan bo‘lardi.</em></li></ul>\n<h3>O‘tmishdan afsuslanish</h3>\n<p>O‘tmishda qilgan yoki qilmagan ishingizdan afsuslansangiz, <strong>wish + had + past participle</strong> ishlating. Salbiy afsus uchun <strong>wish + hadn’t + past participle</strong> shaklini qo‘llang.</p>\n<ul><li>I wish I had saved the receipt.<br><em>Qaniydi, chekni saqlab qo‘ygan bo‘lsam.</em></li><li>Dilnoza wishes she hadn’t sent that message.<br><em>Dilnoza o‘sha xabarni yubormaganida edi, deb afsuslanyapti.</em></li></ul>\n<h3>Shakllarni aralashtirmang</h3>\n<p>If gapida o‘tmishdagi shart, asosiy gapda esa uning xayoliy natijasi keladi. Wish bilan alohida afsus aytiladi; bu tuzilmalarda had dan keyin fe’lning past participle shakli ishlatiladi.</p>\n<ul><li>If I had taken a map, I wouldn’t have got lost.<br><em>Xarita olganimda, adashib qolmagan bo‘lardim.</em></li><li>I wish I had taken a map.<br><em>Qaniydi, xarita olgan bo‘lsam.</em></li></ul>\n<h3>O‘tmishdagi shart va afsus shakllari</h3>\n<table><thead><tr><th>Vazifa</th><th>Shakl</th></tr></thead><tbody><tr><td>If bilan shart</td><td>If + subject + had + past participle</td></tr><tr><td>Xayoliy natija</td><td>Subject + would have + past participle</td></tr><tr><td>If bilan inkor shart</td><td>If + subject + hadn’t + past participle</td></tr><tr><td>Wish bilan afsus</td><td>Subject + wish(es) + subject + had + past participle</td></tr><tr><td>Wish bilan salbiy afsus</td><td>Subject + wish(es) + subject + hadn’t + past participle</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>If gapidagi had dan keyin fe’lning past participle shaklini qo‘ying.</li><li>Xayoliy natijada would have dan keyin ham past participle keladi.</li><li>Wish dan keyin had ishlatilishi afsus o‘tmishdagi ish haqida ekanini bildiradi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>If I would have known, I would have called you.</s><br>✓ <strong>If I had known, I would have called you.</strong><br>If bilan kelgan shart qismida would have emas, had + past participle ishlatiladi.</li><li>✗ <s>I wish I have brought my umbrella.</s><br>✓ <strong>I wish I had brought my umbrella.</strong><br>O‘tmishdan afsuslanishda wish dan keyin had + past participle kerak.</li><li>✗ <s>If she had knew, she would have helped.</s><br>✓ <strong>If she had known, she would have helped.</strong><br>Had dan keyin knew emas, know fe’lining past participle shakli known keladi.</li><li>✗ <s>We wish we didn’t miss the bus.</s><br>✓ <strong>We wish we hadn’t missed the bus.</strong><br>O‘tmishda sodir bo‘lgan ishga afsus uchun Past perfect ishlatiladi.</li><li>✗ <s>If they had asked, we would help them.</s><br>✓ <strong>If they had asked, we would have helped them.</strong><br>O‘tmishdagi xayoliy natija would have + past participle bilan yasaladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If I ___ about the roadworks, I would have taken another route.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would have known"
+       },
+       {
+        "key": "B",
+        "text": "had known"
+       },
+       {
+        "key": "C",
+        "text": "knew"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "If bilan o‘tmishdagi bajarilmagan shart uchun had known kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I wish I ___ her birthday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would have remembered"
+       },
+       {
+        "key": "B",
+        "text": "remembered"
+       },
+       {
+        "key": "C",
+        "text": "had remembered"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "O‘tmishdagi unutilgan ishga afsus wish + Past perfect bilan aytiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If Ali had charged his phone, he ___ the map.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would use"
+       },
+       {
+        "key": "B",
+        "text": "had used"
+       },
+       {
+        "key": "C",
+        "text": "would have used"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "O‘tmishdagi xayoliy natija would have used shaklida bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They ___ the tickets if they had booked sooner.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would have bought"
+       },
+       {
+        "key": "B",
+        "text": "would buy"
+       },
+       {
+        "key": "C",
+        "text": "had bought"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Natija qismida would have + past participle ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If we ___ earlier, we would have caught the bus.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had left"
+       },
+       {
+        "key": "B",
+        "text": "would have left"
+       },
+       {
+        "key": "C",
+        "text": "left"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "If qismidagi o‘tmishdagi shart had left шаклида bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I wish I ___ that message last night.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "wouldn’t send"
+       },
+       {
+        "key": "B",
+        "text": "hadn’t sent"
+       },
+       {
+        "key": "C",
+        "text": "didn’t send"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "O‘tmishda yuborilgan xabardan afsus had not + past participle bilan aytiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If the shop had been open, we ___ some water.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would buy"
+       },
+       {
+        "key": "B",
+        "text": "had bought"
+       },
+       {
+        "key": "C",
+        "text": "would have bought"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "O‘tmishdagi ehtimoliy natija would have bought bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Madina wishes she ___ the invitation.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had accepted"
+       },
+       {
+        "key": "B",
+        "text": "accepted"
+       },
+       {
+        "key": "C",
+        "text": "would have accepted"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Taklifni qabul qilmaganidan afsus bildirish uchun had accepted ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If I ___ (know) about the meeting, I would have come.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had known"
+     ],
+     "explanation": "If qismidagi o‘tmishdagi shart had + past participle bilan tuziladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I wish I ___ (save) the file before the computer crashed.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had saved"
+     ],
+     "explanation": "Faylni saqlamaganidan afsus wish + had saved bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If they ___ (book) a table, they wouldn’t have waited.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had booked"
+     ],
+     "explanation": "Shart qismida had booked shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (not miss) the turn if we had used the map.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "would not have missed",
+      "wouldn't have missed"
+     ],
+     "explanation": "O‘tmishdagi xayoliy salbiy natija would not have missed bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If I had listened carefully, I ___ (avoid) that mistake.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "would have avoided"
+     ],
+     "explanation": "Natija qismida would have + past participle ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Mina wishes she ___ (bring) her camera.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had brought"
+     ],
+     "explanation": "Kamerani olib kelmaganidan afsus wish + had brought bilan aytiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If the café ___ (stay) open, we would have had dinner there.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had stayed"
+     ],
+     "explanation": "If qismidagi o‘tmishdagi shart had stayed shaklida bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They wish they ___ (not tell) him the secret.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had not told",
+      "hadn't told"
+     ],
+     "explanation": "Sirni aytib qo‘yganidan afsus had not + past participle bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "If",
+       "I",
+       "had",
+       "known,",
+       "I",
+       "would",
+       "have",
+       "called",
+       "you"
+      ],
+      "distractors": [
+       "would"
+      ]
+     },
+     "acceptedAnswers": [
+      "If I had known, I would have called you."
+     ],
+     "explanation": "If qismida had known, natija qismida would have called ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "wish",
+       "we",
+       "had",
+       "checked",
+       "the",
+       "weather",
+       "first"
+      ],
+      "distractors": [
+       "would"
+      ]
+     },
+     "acceptedAnswers": [
+      "I wish we had checked the weather first."
+     ],
+     "explanation": "Wish dan keyin o‘tmishdagi afsus uchun had checked keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "If",
+       "Sara",
+       "had",
+       "left",
+       "earlier,",
+       "she",
+       "would",
+       "have",
+       "arrived"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "If Sara had left earlier, she would have arrived."
+     ],
+     "explanation": "O‘tmishdagi shart va uning natijasi ikki qismda berilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "wish",
+       "I",
+       "had",
+       "saved",
+       "that",
+       "important",
+       "email"
+      ],
+      "distractors": [
+       "would"
+      ]
+     },
+     "acceptedAnswers": [
+      "I wish I had saved that important email."
+     ],
+     "explanation": "Had saved o‘tmishda saqlamaganidan afsusni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "If",
+       "they",
+       "had",
+       "asked,",
+       "we",
+       "would",
+       "have",
+       "helped"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "If they had asked, we would have helped."
+     ],
+     "explanation": "If qismidagi shart had asked, natija esa would have helped."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "wishes",
+       "he",
+       "had",
+       "taken",
+       "the",
+       "earlier",
+       "bus"
+      ],
+      "distractors": [
+       "would"
+      ]
+     },
+     "acceptedAnswers": [
+      "He wishes he had taken the earlier bus."
+     ],
+     "explanation": "Wish dan keyingi had taken o‘tmishdagi afsusni ko‘rsatadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I wish I have brought a jacket.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "O‘tmishdagi afsusda wish dan keyin had brought keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "If Leyla had left earlier, she would have catch the train.",
+     "config": {
+      "errorIndex": 8,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "caught"
+     ],
+     "explanation": "Have dan keyin catch fe’lining past participle shakli caught kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I wish I had went to the meeting.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "gone"
+     ],
+     "explanation": "Had dan keyin go fe’lining past participle shakli gone ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "If we had checked the address, we would found the café.",
+     "config": {
+      "errorIndex": 8,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have found"
+     ],
+     "explanation": "Xayoliy natijada found dan oldin would have kelishi kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He wishes he had took the earlier bus.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "taken"
+     ],
+     "explanation": "Had dan keyin take fe’lining past participle shakli taken ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir gap yoki bo‘lakni uning grammatik vazifasiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "If bilan shart"
+       },
+       {
+        "id": "c2",
+        "label": "Xayoliy natija"
+       },
+       {
+        "id": "c3",
+        "label": "Wish bilan afsus"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "If I had checked the time",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "would have found the right platform",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "I wish I had brought my charger",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "If they hadn’t missed the turn",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "would have finished the report",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "She wishes she had taken a taxi",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "If we had booked in advance",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "wouldn’t have lost the receipt",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "I wish I hadn’t shared that photo",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bilmaganimda, senga qo‘ng‘iroq qilardim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "If I had known, I would have called you.",
+      "I would have called you if I had known."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qaniydi, kalitni uyda qoldirmaganimda.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I wish I hadn’t left the key at home.",
+      "I wish I had not left the key at home."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular ertaroq kelishganida, joy topishardi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "If they had arrived earlier, they would have found a seat.",
+      "They would have found a seat if they had arrived earlier."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qaniydi, ob-havoni oldindan tekshirganimda.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I wish I had checked the weather beforehand.",
+      "I wish I had checked the weather in advance."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Manzilni bilganida, adashib qolmasdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "If she had known the address, she wouldn’t have got lost.",
+      "She wouldn’t have got lost if she had known the address.",
+      "If she had known the address, she would not have got lost."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

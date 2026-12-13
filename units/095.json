@@ -1,0 +1,683 @@
+{
+ "unit": 95,
+ "section": "Relative clauses",
+ "sectionUz": "Nisbiy ergash gaplar",
+ "title": "Relative clauses 4: extra information clauses (1)",
+ "level": "B2",
+ "summary": "Qo‘shimcha ma’lumot beruvchi Relative clauses tuzib, ularda who, which va whose ni to‘g‘ri ishlatasiz.",
+ "explanation": "<p>Extra information clauses gapdagi ot haqida qo‘shimcha ma’lumot beradi, lekin qaysi odam yoki narsa nazarda tutilganini aniqlash uchun zarur bo‘lmaydi. Bunday bo‘laklar odatda vergul bilan ajratiladi.</p> <h3>Qo‘shimcha ma’lumot berish</h3> <p>Extra information clause ot haqida qo‘shimcha ma’lumot beradi; uni olib tashlasak ham, gapning asosiy ma’nosi saqlanadi. Shuning uchun bu bo‘lakni vergul bilan ajratamiz.</p>\n<ul><li>Dilshod, who works at the airport, speaks Russian.<br><em>Aeroportda ishlaydigan Dilshod ruscha gapiradi.</em></li><li>Our new library, which opened in May, is very bright.<br><em>May oyida ochilgan yangi kutubxonamiz juda yorug‘.</em></li></ul>\n<h3>Odamlar va narsalar uchun</h3>\n<p>Odam haqida qo‘shimcha ma’lumot berishda <strong>who</strong>, narsa haqida gapirganda <strong>which</strong> ishlatiladi. Bu olmoshlar vergul bilan ajratilgan clause boshida keladi.</p>\n<ul><li>My aunt, who lives in Nukus, grows her own vegetables.<br><em>Nukusda yashaydigan xolam o‘zi sabzavot yetishtiradi.</em></li><li>This camera, which I bought in Tashkent, takes great photos.<br><em>Toshkentda sotib olgan bu kameram juda yaxshi suratga oladi.</em></li></ul>\n<h3>Egalikni bildirish</h3>\n<p><strong>Whose</strong> biror odam yoki narsaga tegishlilikni bildiradi va undan keyin ot keladi. U qo‘shimcha ma’lumot beruvchi clause ichida ham ishlatiladi.</p>\n<ul><li>Malika, whose brother studies in Seoul, speaks Korean.<br><em>Ukasi Seulda o‘qiydigan Malika koreyscha gapiradi.</em></li><li>Our guide, whose stories are always funny, knows Khiva well.<br><em>Hikoyalari doim kulgili bo‘lgan gidimiz Xivani yaxshi biladi.</em></li></ul>\n<h3>Vergul va olmoshni tushirmaslik</h3>\n<p>Qo‘shimcha ma’lumot gap o‘rtasida kelsa, uning ikki tomoniga vergul qo‘yiladi; gap oxirida kelsa, oldidan vergul qo‘yiladi. Bu turdagi clause’da <strong>that</strong> ishlatilmaydi va <strong>who</strong> yoki <strong>which</strong> ni ham tushirib qoldirmaymiz.</p>\n<ul><li>The Registan, which attracts many visitors, looks beautiful at night.<br><em>Ko‘plab sayyohlarni jalb qiladigan Registon tunda juda chiroyli ko‘rinadi.</em></li><li>My phone, which I use for work, is nearly five years old.<br><em>Ish uchun ishlatadigan telefonim qariyb besh yillik.</em></li></ul>\n<h3>Qo‘shimcha ma’lumot beruvchi clause shakli</h3>\n<table><thead><tr><th>Vazifa</th><th>Tuzilma</th></tr></thead><tbody><tr><td>Odam</td><td>ot, who + fe’l yoki gap bo‘lagi, ...</td></tr><tr><td>Narsa</td><td>ot, which + fe’l yoki gap bo‘lagi, ...</td></tr><tr><td>Egalik</td><td>ot, whose + ot + fe’l, ...</td></tr><tr><td>Vergul</td><td>Gap o‘rtasida: , ... ,; gap oxirida: , ...</td></tr><tr><td>Eslatma</td><td>Qo‘shimcha ma’lumot clause’ida that ishlatilmaydi.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Clause’ni olib tashlab ko‘ring: asosiy fikr saqlansa, bu qo‘shimcha ma’lumot bo‘lishi mumkin.</li><li>Odam uchun who, narsa uchun which, egalik uchun whose ishlating.</li><li>Clause gap o‘rtasida kelsa, uning ikki tomonidagi vergulni unutmang.</li><li>Qo‘shimcha ma’lumot clause’ida that ishlatmang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>My uncle, that lives nearby, often visits us.</s><br>✓ <strong>My uncle, who lives nearby, often visits us.</strong><br>Odam haqida qo‘shimcha ma’lumotda that emas, who ishlatiladi.</li><li>✗ <s>The laptop, who I use for work, is very light.</s><br>✓ <strong>The laptop, which I use for work, is very light.</strong><br>Narsa haqida qo‘shimcha ma’lumot berish uchun which kerak.</li><li>✗ <s>My aunt who lives in Bukhara, is a doctor.</s><br>✓ <strong>My aunt, who lives in Bukhara, is a doctor.</strong><br>Gap o‘rtasidagi qo‘shimcha ma’lumot ikki tomondan vergul bilan ajratiladi.</li><li>✗ <s>Aziza, whose works at a bank, starts early.</s><br>✓ <strong>Aziza, who works at a bank, starts early.</strong><br>Who dan keyin fe’l keladi, whose dan keyin esa ot kelishi kerak.</li><li>✗ <s>The Registan, which attracts many tourists is beautiful.</s><br>✓ <strong>The Registan, which attracts many tourists, is beautiful.</strong><br>Gap o‘rtasidagi qo‘shimcha ma’lumotning oxiriga ham vergul qo‘yiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My sister, ___ lives in Tashkent, is a nurse.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "which"
+       },
+       {
+        "key": "B",
+        "text": "that"
+       },
+       {
+        "key": "C",
+        "text": "who"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Odam haqida qo‘shimcha ma’lumot berilyapti, shuning uchun who kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The laptop, ___ I bought in June, is very fast.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "which"
+       },
+       {
+        "key": "B",
+        "text": "who"
+       },
+       {
+        "key": "C",
+        "text": "whose"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Laptop narsa bo‘lgani uchun which ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Aziz, ___ father works with me, is moving abroad.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "which"
+       },
+       {
+        "key": "B",
+        "text": "whose"
+       },
+       {
+        "key": "C",
+        "text": "who"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Azizning otasi haqida egalik bildirish uchun whose kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The Eiffel Tower, ___ attracts millions of visitors, is in Paris.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "which"
+       },
+       {
+        "key": "B",
+        "text": "whose"
+       },
+       {
+        "key": "C",
+        "text": "who"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Minora narsa bo‘lgani uchun which ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My neighbor, ___ is a talented cook, brought us soup.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "whose"
+       },
+       {
+        "key": "B",
+        "text": "who"
+       },
+       {
+        "key": "C",
+        "text": "which"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Neighbor odam, shu sababli who ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My new bike, ___ I use every day, has a bright red frame.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "which"
+       },
+       {
+        "key": "B",
+        "text": "that"
+       },
+       {
+        "key": "C",
+        "text": "where"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Qo‘shimcha ma’lumot beruvchi clause’da narsa uchun which ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Laylo, ___ paintings are in the gallery, is an art student.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "whose"
+       },
+       {
+        "key": "B",
+        "text": "which"
+       },
+       {
+        "key": "C",
+        "text": "who"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Rasmlar Layloga tegishli ekanini whose bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Our cat, ___ we adopted last year, loves sitting by the window.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "which"
+       },
+       {
+        "key": "B",
+        "text": "who"
+       },
+       {
+        "key": "C",
+        "text": "that"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Cat narsa yoki hayvon sifatida qaralib, qo‘shimcha ma’lumotda which bilan keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Laylo, ___ (who) lives next door, often brings us fruit.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "who"
+     ],
+     "explanation": "Laylo odam, shuning uchun who ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The train, ___ (which) leaves at six, stops at Jizzakh.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Poyezd haqidagi qo‘shimcha ma’lumot uchun which kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Bekzod, ___ (whose) mother is a doctor, studies biology.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "whose"
+     ],
+     "explanation": "Onasi Bekzodga tegishli ekanini whose bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "These shoes, ___ (which) I ordered online, arrived today.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Shoes narsa bo‘lgani uchun which ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Dr Rahimov, ___ (who) works at the clinic, is my neighbor.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "who"
+     ],
+     "explanation": "Shifokor odam bo‘lgani uchun who ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our school, ___ (which) opened in August, has a new gym.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Maktab haqidagi qo‘shimcha ma’lumot which bilan boshlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Shahnoza, ___ (whose) paintings are in the hall, is my cousin.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "whose"
+     ],
+     "explanation": "Rasmlar Shahnozaga tegishli ekanini whose bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My old phone, ___ (which) still takes good photos, is easy to use.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Telefon haqidagi qo‘shimcha ma’lumot uchun which ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Our",
+       "guide,",
+       "who",
+       "grew",
+       "up",
+       "in",
+       "Khiva,",
+       "knows",
+       "every",
+       "street"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Our guide, who grew up in Khiva, knows every street."
+     ],
+     "explanation": "Odam haqidagi qo‘shimcha ma’lumot vergul orasida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "tablet,",
+       "which",
+       "I",
+       "bought",
+       "last",
+       "year,",
+       "still",
+       "works"
+      ],
+      "distractors": [
+       "that"
+      ]
+     },
+     "acceptedAnswers": [
+      "My tablet, which I bought last year, still works."
+     ],
+     "explanation": "Narsa uchun which ishlatiladi va clause vergul bilan ajratiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Malika,",
+       "whose",
+       "brother",
+       "lives",
+       "in",
+       "Seoul,",
+       "speaks",
+       "Korean"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Malika, whose brother lives in Seoul, speaks Korean."
+     ],
+     "explanation": "Whose dan keyin tegishlilikni bildiruvchi brother oti keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "Aral",
+       "Sea,",
+       "which",
+       "has",
+       "changed",
+       "dramatically,",
+       "remains",
+       "important"
+      ],
+      "distractors": [
+       "who"
+      ]
+     },
+     "acceptedAnswers": [
+      "The Aral Sea, which has changed dramatically, remains important."
+     ],
+     "explanation": "Dengiz haqidagi qo‘shimcha ma’lumot which bilan boshlanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Mr",
+       "Karimov,",
+       "who",
+       "teaches",
+       "physics,",
+       "runs",
+       "the",
+       "science",
+       "club"
+      ],
+      "distractors": [
+       "that"
+      ]
+     },
+     "acceptedAnswers": [
+      "Mr Karimov, who teaches physics, runs the science club."
+     ],
+     "explanation": "Odam haqidagi clause who bilan boshlanib, ikki tomondan vergul bilan ajraladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "That",
+       "café,",
+       "which",
+       "opened",
+       "in",
+       "April,",
+       "serves",
+       "excellent",
+       "samsa"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "That café, which opened in April, serves excellent samsa."
+     ],
+     "explanation": "Café haqida qo‘shimcha ma’lumot berilgani uchun which ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My uncle, which lives nearby, often visits us.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "who"
+     ],
+     "explanation": "Odam haqida qo‘shimcha ma’lumot berilganda who ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The printer, who we bought yesterday, is already broken.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Printer narsa, shuning uchun which kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Mrs Yuldasheva, that teaches art, is very patient.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "who"
+     ],
+     "explanation": "Qo‘shimcha ma’lumot clause’ida that ishlatilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Zarafshan, who flows through the valley, looks beautiful in spring.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Daryo haqida gapirganda which ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Jasur, whose works at the clinic, starts early.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "who"
+     ],
+     "explanation": "Bu yerda whose dan keyin ot emas, fe’l kelgan."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The stadium, that seats ten thousand people, needs repairs.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Narsa haqidagi qo‘shimcha ma’lumot clause’ida that emas, which ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni defining clause yoki qo‘shimcha ma’lumot beruvchi clause guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Defining clause"
+       },
+       {
+        "id": "c2",
+        "label": "Qo‘shimcha ma’lumot"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "The student who won the prize is my cousin.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "My cousin, who lives in Tashkent, is a doctor.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Cars which use less fuel are cheaper to run.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Our car, which we bought in June, is electric.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "People whose tickets are missing must speak to staff.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "Aziz, whose ticket was lost, called the office.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "The book that you lent me is fascinating.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "Our school, which opened in 1998, has a large library.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "The woman who runs the shop is very friendly.",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "The shop, which opened last week, sells local crafts.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Akmal, u shifoxonada ishlaydi, bugun navbatchi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Akmal, who works at the hospital, is on duty today."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Mening velosipedim, yozda olganman, juda yengil.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "My bike, which I bought in the summer, is very light.",
+      "My bicycle, which I bought in the summer, is very light."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Gulnoza, opasi shifokor, ingliz tilini o‘rganadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Gulnoza, whose sister is a doctor, is learning English."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu muzey, u dushanba kuni yopiq, juda mashhur.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This museum, which is closed on Mondays, is very popular."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Tog‘am, u Samarqandda yashaydi, tez-tez qo‘ng‘iroq qiladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "My uncle, who lives in Samarkand, calls often.",
+      "My uncle, who lives in Samarkand, often calls."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

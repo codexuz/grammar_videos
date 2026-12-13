@@ -1,0 +1,663 @@
+{
+ "unit": 42,
+ "section": "Passive",
+ "sectionUz": "Majhul nisbat",
+ "title": "Passive 1 (is done / was done)",
+ "level": "B1",
+ "summary": "Present Simple va Past Simple’da passive gaplarni tuzish va ishlatishni o‘rganasiz.",
+ "explanation": "<p>Passive gapda ishni bajargan kishidan ko‘ra, ish ta’sir qilgan narsa yoki natija muhim bo‘ladi. <strong>Is done</strong> hozirgi odat va umumiy holatlar, <strong>was done</strong> esa o‘tmishda tugagan ishlar uchun ishlatiladi.</p> <h3>Tuzilishi</h3> <p>Present Simple passive’da <strong>am/is/are + past participle</strong> ishlatiladi. Past Simple passive’da <strong>was/were + past participle</strong> qo‘llanadi.</p>\n<ul><li>The office is cleaned every evening.<br><em>Ofis har oqshom tozalanadi.</em></li><li>The bridge was opened in 1998.<br><em>Ko‘prik 1998-yilda ochilgan.</em></li></ul>\n<h3>Ish yoki natija muhim bo‘lganda</h3>\n<p>Ishni kim bajargani noma’lum, ahamiyatsiz yoki kontekstdan ma’lum bo‘lsa, passive ishlatamiz. Bu shaklda gap ko‘pincha ish ta’sir qilgan narsa yoki natijaga qaratiladi.</p>\n<ul><li>These bags are made in Samarkand.<br><em>Bu sumkalar Samarqandda tayyorlanadi.</em></li><li>My phone was repaired last Friday.<br><em>Telefonim o‘tgan juma kuni tuzatildi.</em></li></ul>\n<h3>Ishni bajargan shaxsni aytish</h3>\n<p>Ishni kim bajarganini aytish kerak bo‘lsa, uning oldidan <strong>by</strong> ishlatiladi. Biroq bajaruvchi muhim bo‘lmasa, uni ko‘rsatmaslik tabiiyroq bo‘lishi mumkin.</p>\n<ul><li>The mural was painted by a local artist.<br><em>Devordagi rasm mahalliy rassom tomonidan chizilgan.</em></li><li>The meals are prepared by our chef.<br><em>Taomlarni oshpazimiz tayyorlaydi.</em></li></ul>\n<h3>Past participle va passive bo‘la oladigan fe’llar</h3>\n<p>Passive’da fe’lning <strong>past participle</strong> shakli ishlatiladi: masalan, <strong>make–made</strong> va <strong>find–found</strong>. Odatda passive tuzish uchun to‘ldiruvchisi bor fe’l kerak bo‘ladi, chunki gapda ish ta’sir qilgan narsa aytiladi.</p>\n<ul><li>The invitations are sent by email.<br><em>Taklifnomalar elektron pochta orqali yuboriladi.</em></li><li>The keys were found under the table.<br><em>Kalitlar stol tagidan topildi.</em></li></ul>\n<h3>Present Simple va Past Simple passive</h3>\n<table><thead><tr><th>Zamon</th><th>Darak</th><th>Inkor</th><th>So‘roq</th></tr></thead><tbody><tr><td>Present Simple</td><td>The room is cleaned.</td><td>The room isn’t cleaned.</td><td>Is the room cleaned?</td></tr><tr><td>Past Simple</td><td>The room was cleaned.</td><td>The room wasn’t cleaned.</td><td>Was the room cleaned?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Hozirgi odat yoki umumiy holat uchun <strong>is/are + past participle</strong>ni tanlang.</li><li>O‘tmishda tugagan ish uchun <strong>was/were + past participle</strong> ishlating.</li><li>Asosiy narsani aniqlang: birlik bo‘lsa <strong>is/was</strong>, ko‘plik bo‘lsa <strong>are/were</strong>.</li><li>Bajaruvchini qo‘shish shart emas; kerak bo‘lsa, uni <strong>by</strong> bilan ayting.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>The rooms is cleaned every day.</s><br>✓ <strong>The rooms are cleaned every day.</strong><br>Ko‘plikdagi <strong>rooms</strong> bilan <strong>are</strong> ishlatiladi.</li><li>✗ <s>The shop is closed yesterday.</s><br>✓ <strong>The shop was closed yesterday.</strong><br><strong>Yesterday</strong> o‘tgan vaqtni bildiradi, shuning uchun <strong>was</strong> kerak.</li><li>✗ <s>The package was deliver this morning.</s><br>✓ <strong>The package was delivered this morning.</strong><br>Passive’da asosiy fe’lning <strong>past participle</strong> shakli ishlatiladi.</li><li>✗ <s>Was the photos taken here?</s><br>✓ <strong>Were the photos taken here?</strong><br>Ko‘plikdagi <strong>photos</strong> bilan so‘roq gapda <strong>were</strong> ishlatiladi.</li><li>✗ <s>The cake was made by.</s><br>✓ <strong>The cake was made by my aunt.</strong><br><strong>By</strong>dan keyin ishni bajargan shaxs yoki narsa kelishi kerak.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This room ___ every day.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "cleaned"
+       },
+       {
+        "key": "B",
+        "text": "was cleaned"
+       },
+       {
+        "key": "C",
+        "text": "is cleaned"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Har kungi odat uchun Present Simple passive kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The emails ___ yesterday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "was sent"
+       },
+       {
+        "key": "B",
+        "text": "are sent"
+       },
+       {
+        "key": "C",
+        "text": "were sent"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Yesterday o‘tgan zamonni, emails esa ko‘plikni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Is this cheese ___ nearby?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "make"
+       },
+       {
+        "key": "B",
+        "text": "made"
+       },
+       {
+        "key": "C",
+        "text": "making"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Isdan keyin passive fe’lning past participle shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The old stadium ___ in 2005.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is built"
+       },
+       {
+        "key": "B",
+        "text": "was built"
+       },
+       {
+        "key": "C",
+        "text": "were built"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "O‘tgan zamondagi birlikdagi ega bilan was ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "These rooms ___ after each class.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "are cleaned"
+       },
+       {
+        "key": "B",
+        "text": "were cleaned"
+       },
+       {
+        "key": "C",
+        "text": "is cleaned"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu odatni bildiradi va rooms ko‘plikda."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "When ___ the first camera invented?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is"
+       },
+       {
+        "key": "B",
+        "text": "were"
+       },
+       {
+        "key": "C",
+        "text": "was"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Camera birlikda va savol o‘tgan zamon haqida."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The tickets ___ online last night.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "were bought"
+       },
+       {
+        "key": "B",
+        "text": "are bought"
+       },
+       {
+        "key": "C",
+        "text": "was bought"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Last night o‘tgan zamonni, tickets esa ko‘plikni ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My bike ___ at that shop every spring.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is repaired"
+       },
+       {
+        "key": "B",
+        "text": "are repaired"
+       },
+       {
+        "key": "C",
+        "text": "was repaired"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Har bahorda takrorlanadigan ish uchun birlikdagi is kerak."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The office ___ (clean) every evening.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is cleaned"
+     ],
+     "explanation": "Bu muntazam ish va office birlikda."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The meal ___ (prepare) by my dad on Sundays.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is prepared"
+     ],
+     "explanation": "Yakshanba kunlari takrorlanadigan ish uchun Present Simple passive ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The museum ___ (open) in 1974.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was opened"
+     ],
+     "explanation": "1974-yilda tugagan ish birlikdagi ega bilan was oladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "These photos ___ (take) during our trip.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "were taken"
+     ],
+     "explanation": "Sayohat o‘tmishda bo‘lgan va photos ko‘plikda."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (the rooms / clean) every morning?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Are the rooms cleaned"
+     ],
+     "explanation": "Present passive savolda are egadan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The final match ___ (watch) by millions last night.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was watched"
+     ],
+     "explanation": "O‘tgan zamondagi birlikdagi match bilan was watched ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our orders ___ (not / deliver) on Saturdays.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are not delivered",
+      "aren’t delivered"
+     ],
+     "explanation": "Bu odatiy holat va ko‘plikdagi ega bilan inkor shaklida are not ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Why ___ (the road / close) yesterday?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was the road closed"
+     ],
+     "explanation": "O‘tgan zamondagi passive savolda was egadan oldin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "new",
+       "library",
+       "is",
+       "used",
+       "by",
+       "local",
+       "students"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The new library is used by local students."
+     ],
+     "explanation": "Present passive tartibi: ega, is, past participle, so‘ng by bilan bajaruvchi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "These",
+       "bags",
+       "are",
+       "made",
+       "in",
+       "Samarkand"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "These bags are made in Samarkand."
+     ],
+     "explanation": "Bags ko‘plikda bo‘lgani uchun are ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "road",
+       "was",
+       "closed",
+       "after",
+       "the",
+       "storm"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The road was closed after the storm."
+     ],
+     "explanation": "O‘tgan zamondagi birlikdagi road bilan was closed keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Several",
+       "trees",
+       "were",
+       "planted",
+       "near",
+       "our",
+       "school"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Several trees were planted near our school."
+     ],
+     "explanation": "Trees ko‘plikda, ish esa o‘tmishda bajarilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "phone",
+       "was",
+       "repaired",
+       "last",
+       "Friday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "My phone was repaired last Friday."
+     ],
+     "explanation": "O‘tgan zamon belgisi bo‘lgan last Friday bilan was repaired ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Fresh",
+       "bread",
+       "is",
+       "sold",
+       "here",
+       "every",
+       "morning"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Fresh bread is sold here every morning."
+     ],
+     "explanation": "Bu har kuni takrorlanadigan umumiy holat, shuning uchun is sold tanlanadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The rooms is painted every summer.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "are"
+     ],
+     "explanation": "Rooms ko‘plikda, shu sababli are kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "That song was wrote by a local musician.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "written"
+     ],
+     "explanation": "Passive’da write fe’lining past participle shakli written bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The packages were deliver yesterday.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "delivered"
+     ],
+     "explanation": "Passive’da weredan keyin past participle keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Is this car produce in Korea?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "produced"
+     ],
+     "explanation": "Is bilan tuzilgan passive savolda fe’lning past participle shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The shop is closed by the police last night.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "was"
+     ],
+     "explanation": "Last night o‘tgan zamonni bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The reports was checked before lunch.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "were"
+     ],
+     "explanation": "Reports ko‘plikda bo‘lgani uchun were ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni Present passive, Past passive yoki Active guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Present passive"
+       },
+       {
+        "id": "c2",
+        "label": "Past passive"
+       },
+       {
+        "id": "c3",
+        "label": "Active"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "The fruit is grown here.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "The houses were built in 2010.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Maya finishes work at six.",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "The winner was chosen by the judges.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Our parcels are delivered on Mondays.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "My brother called me last night.",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "This song is known around the world.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "We opened the door carefully.",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "The missing keys were found.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu non har kuni sotiladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This bread is sold every day."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ko‘prik o‘tgan yili ta’mirlandi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The bridge was repaired last year."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu suratlarni akam olgan.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "These photos were taken by my brother."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Xonalar har kuni tozalanadimi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Are the rooms cleaned every day?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu xat kecha yuborilmadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This letter was not sent yesterday.",
+      "This letter wasn’t sent yesterday."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

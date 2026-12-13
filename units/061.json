@@ -1,0 +1,717 @@
+{
+ "unit": 61,
+ "section": "-ing and to …",
+ "sectionUz": "-ing va to …",
+ "title": "Be/get used to … (I'm used to …)",
+ "level": "B2",
+ "summary": "Be used to va get used to bilan nimagadir ko‘nikkanlikni va ko‘nikish jarayonini ifodalaysiz.",
+ "explanation": "<p>Be used to biror narsaga ko‘nikkan holatni, get used to esa unga ko‘nikish jarayonini bildiradi. Bu tuzilmalarda to dan keyin ot yoki fe’lning -ing shakli keladi.</p> <h3>Be used to: ko‘nikkan holat</h3> <p><strong>Be used to</strong> biror vaziyat siz uchun odatiy yoki tanish ekanini bildiradi. Undagi <strong>to</strong> predlog bo‘lgani uchun undan keyin ot yoki fe’lning <strong>-ing</strong> shakli ishlatiladi.</p>\n<ul><li>I’m used to the busy streets.<br><em>Men gavjum ko‘chalarga ko‘nikkanman.</em></li><li>Aziza is used to working at night.<br><em>Aziza tunda ishlashga ko‘nikkan.</em></li></ul>\n<h3>Get used to: ko‘nikish jarayoni</h3>\n<p><strong>Get used to</strong> yangi holatga asta-sekin moslashish yoki ko‘nikib qolishni anglatadi. <strong>Get</strong> fe’li zamonga va egaga qarab o‘zgaradi, ammo undan keyingi <strong>to</strong> dan so‘ng ot yoki <strong>-ing</strong> shakli keladi.</p>\n<ul><li>We’re getting used to our new flat.<br><em>Biz yangi xonadonimizga ko‘nikyapmiz.</em></li><li>Kamol got used to taking the bus.<br><em>Kamol avtobusda yurishga ko‘nikib qoldi.</em></li></ul>\n<h3>Used to do bilan farqi</h3>\n<p><strong>Be used to</strong> va <strong>get used to</strong> dan keyin ot yoki <strong>-ing</strong> shakli keladi. O‘tmishdagi odatni bildiradigan <strong>used to</strong> esa be/get siz ishlatiladi va undan keyin fe’lning oddiy shakli keladi.</p>\n<ul><li>I’m used to getting up early now.<br><em>Hozir men erta turishga ko‘nikkanman.</em></li><li>I used to get up early at school.<br><em>Maktab paytimda odatda erta turardim.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Tuzilma</th><th>Darak</th><th>Inkor</th><th>So‘roq</th></tr></thead><tbody><tr><td>Be used to</td><td>Ega + be used to + ot/-ing</td><td>Ega + be not used to + ot/-ing</td><td>Be + ega + used to + ot/-ing?</td></tr><tr><td>Get used to</td><td>Ega + get used to + ot/-ing</td><td>Ega + do/does/did not get used to + ot/-ing</td><td>Do/Does/Did + ega + get used to + ot/-ing?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Bu mavzudagi <strong>to</strong> dan keyin fe’l kelsa, unga <strong>-ing</strong> qo‘shing.</li><li><strong>Be used to</strong> — ko‘nikkan holat; <strong>get used to</strong> — ko‘nikish jarayoni.</li><li>O‘tmishdagi odat uchun keladigan <strong>used to</strong> dan keyin fe’lning oddiy shakli keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I’m used to wake up early.</s><br>✓ <strong>I’m used to waking up early.</strong><br>Bu yerda <strong>to</strong> dan keyin fe’lning <strong>-ing</strong> shakli keladi.</li><li>✗ <s>She got used to drive in the city.</s><br>✓ <strong>She got used to driving in the city.</strong><br><strong>Get used to</strong> dan keyin fe’l <strong>-ing</strong> shaklida bo‘ladi.</li><li>✗ <s>Did they got used to the noise?</s><br>✓ <strong>Did they get used to the noise?</strong><br><strong>Did</strong> dan keyin asosiy fe’lning oddiy shakli ishlatiladi.</li><li>✗ <s>He’s used to work nights.</s><br>✓ <strong>He’s used to working nights.</strong><br><strong>Be used to</strong> dan keyin fe’lga <strong>-ing</strong> qo‘shiladi.</li><li>✗ <s>We are used to live in a small flat.</s><br>✓ <strong>We are used to living in a small flat.</strong><br><strong>To</strong> bu tuzilmada predlog, shuning uchun undan keyin <strong>living</strong> keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I’m ___ working from home now.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "get use to"
+       },
+       {
+        "key": "B",
+        "text": "used to"
+       },
+       {
+        "key": "C",
+        "text": "use to"
+       },
+       {
+        "key": "D",
+        "text": "used"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Hozirgi ko‘nikkan holat be used to bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It took me weeks, but I ___ waking up early.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "am used"
+       },
+       {
+        "key": "B",
+        "text": "got used to"
+       },
+       {
+        "key": "C",
+        "text": "got use to"
+       },
+       {
+        "key": "D",
+        "text": "used to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu gap ko‘nikish jarayoni yakunlanganini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Mina isn’t ___ spicy food.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "used to eat"
+       },
+       {
+        "key": "B",
+        "text": "used to eating"
+       },
+       {
+        "key": "C",
+        "text": "get used to eating"
+       },
+       {
+        "key": "D",
+        "text": "use to eating"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Isn’t bilan ko‘nikkanlik holati, keyin esa ot yoki -ing keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you used to the new software yet?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Do"
+       },
+       {
+        "key": "B",
+        "text": "Have"
+       },
+       {
+        "key": "C",
+        "text": "Did"
+       },
+       {
+        "key": "D",
+        "text": "Are"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Ko‘nikkan holat haqidagi so‘roqda be egadan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "When I was a child, I ___ walk to school.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "got used to"
+       },
+       {
+        "key": "B",
+        "text": "used to"
+       },
+       {
+        "key": "C",
+        "text": "use to"
+       },
+       {
+        "key": "D",
+        "text": "am used to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "O‘tmishdagi odat uchun used to dan keyin oddiy fe’l keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He is getting used to ___ alone.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "lived"
+       },
+       {
+        "key": "B",
+        "text": "live"
+       },
+       {
+        "key": "C",
+        "text": "lives"
+       },
+       {
+        "key": "D",
+        "text": "living"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Get used to dan keyin fe’lning -ing shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They didn’t ___ used to the noise at first.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "getting"
+       },
+       {
+        "key": "B",
+        "text": "get"
+       },
+       {
+        "key": "C",
+        "text": "got"
+       },
+       {
+        "key": "D",
+        "text": "gets"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Didn’t dan keyin get ning oddiy shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We’re used to ___ the train every morning.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "taking"
+       },
+       {
+        "key": "B",
+        "text": "take"
+       },
+       {
+        "key": "C",
+        "text": "took"
+       },
+       {
+        "key": "D",
+        "text": "taken"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Be used to dan keyingi fe’l -ing shaklida bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (be) used to working from home now.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "am"
+     ],
+     "explanation": "I bilan hozirgi zamondagi be shakli am bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "After a month, we ___ (get) used to the new schedule.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "got"
+     ],
+     "explanation": "Tugallangan o‘tmishdagi ko‘nikish uchun got ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Are you ___ (be) used to driving on the left?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "being"
+     ],
+     "explanation": "Bo‘sh joyda be fe’lining -ing shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He isn’t used to ___ (speak) in meetings.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "speaking"
+     ],
+     "explanation": "Used to dan keyin fe’lning -ing shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I’m slowly ___ (get) used to living alone.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "getting"
+     ],
+     "explanation": "Hozir davom etayotgan ko‘nikish am getting used to bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They have ___ (be) used to cold winters for years.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "been"
+     ],
+     "explanation": "Have dan keyin be fe’lining past participle shakli been keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Did she ___ (get) used to the early starts?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "get"
+     ],
+     "explanation": "Did dan keyin fe’lning oddiy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My parents are used to ___ (take) the bus.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "taking"
+     ],
+     "explanation": "Be used to dan keyin taking kabi -ing shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I’m",
+       "used",
+       "to",
+       "taking",
+       "the",
+       "bus",
+       "to",
+       "work"
+      ],
+      "distractors": [
+       "take"
+      ]
+     },
+     "acceptedAnswers": [
+      "I’m used to taking the bus to work."
+     ],
+     "explanation": "Used to dan keyingi fe’l taking shaklida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Laylo",
+       "is",
+       "getting",
+       "used",
+       "to",
+       "her",
+       "new",
+       "school"
+      ],
+      "distractors": [
+       "get"
+      ]
+     },
+     "acceptedAnswers": [
+      "Laylo is getting used to her new school."
+     ],
+     "explanation": "Is getting used to hozir davom etayotgan ko‘nikish jarayonini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Are",
+       "you",
+       "used",
+       "to",
+       "speaking",
+       "English",
+       "at",
+       "work"
+      ],
+      "distractors": [
+       "speak"
+      ]
+     },
+     "acceptedAnswers": [
+      "Are you used to speaking English at work?"
+     ],
+     "explanation": "So‘roqda are egadan oldin keladi, speaking esa to dan keyin ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "got",
+       "used",
+       "to",
+       "sharing",
+       "a",
+       "room",
+       "quickly"
+      ],
+      "distractors": [
+       "share"
+      ]
+     },
+     "acceptedAnswers": [
+      "They got used to sharing a room quickly."
+     ],
+     "explanation": "O‘tmishdagi ko‘nikish got used to bilan, undan keyingi fe’l esa -ing bilan beriladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He’s",
+       "not",
+       "used",
+       "to",
+       "waking",
+       "up",
+       "before",
+       "sunrise"
+      ],
+      "distractors": [
+       "wake"
+      ]
+     },
+     "acceptedAnswers": [
+      "He’s not used to waking up before sunrise."
+     ],
+     "explanation": "Inkor shaklida not dan keyin ham used to + -ing tuzilmasi saqlanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "are",
+       "slowly",
+       "getting",
+       "used",
+       "to",
+       "city",
+       "life"
+      ],
+      "distractors": [
+       "get"
+      ]
+     },
+     "acceptedAnswers": [
+      "We are slowly getting used to city life."
+     ],
+     "explanation": "Are getting used to ko‘nikish jarayoni ketayotganini ko‘rsatadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I am used to wake up early.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "waking"
+     ],
+     "explanation": "Be used to dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We got used to cook together.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "cooking"
+     ],
+     "explanation": "Get used to dan keyin fe’lning -ing shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Did she got used to the cold?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "get"
+     ],
+     "explanation": "Did dan keyin fe’lning oddiy shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Are you used to drive on the left?",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "driving"
+     ],
+     "explanation": "To bu tuzilmada predlog bo‘lgani uchun undan keyin -ing keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He is getting used to live alone.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "living"
+     ],
+     "explanation": "Getting used to dan keyin fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They didn’t got used to the schedule.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "get"
+     ],
+     "explanation": "Didn’t dan keyin get ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ma’nosiga ko‘ra guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Be used to: ko‘nikkan holat"
+       },
+       {
+        "id": "c2",
+        "label": "Get used to: ko‘nikish jarayoni"
+       },
+       {
+        "id": "c3",
+        "label": "Used to + fe’l: o‘tmish odati"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I’m used to the noise.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "He’s getting used to his new job.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "I used to live near the station.",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "She’s used to working late.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "They got used to sharing a kitchen.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "We used to visit Samarkand every summer.",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "Are you getting used to the new timetable?",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "My brother is used to taking the metro.",
+        "category": "c1"
+       },
+       {
+        "id": "i9",
+        "text": "Did you use to walk to school?",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men shovqinga ko‘nikkanman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’m used to the noise.",
+      "I am used to the noise."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U erta turishga ko‘nikib qolgan.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He’s used to getting up early.",
+      "He is used to getting up early.",
+      "She’s used to getting up early.",
+      "She is used to getting up early."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular Toshkentda yashashga ko‘nikishyapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They’re getting used to living in Tashkent.",
+      "They are getting used to living in Tashkent."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Sen yangi ishingga ko‘nikyapsanmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Are you getting used to your new job?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz metroda yurishga ko‘nikib qoldik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We got used to taking the metro."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

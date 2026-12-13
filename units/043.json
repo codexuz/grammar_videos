@@ -1,0 +1,683 @@
+{
+ "unit": 43,
+ "section": "Passive",
+ "sectionUz": "Majhul nisbat",
+ "title": "Passive 2 (be done / been done / being done)",
+ "level": "B2",
+ "summary": "Modal, perfect va davomli shakllarda Passive tuzishni o‘rganasiz.",
+ "explanation": "<p>Passive 2 da asosiy fe’lga yordamchi fe’llar qo‘shilib, ish-harakatning bajaruvchisidan ko‘ra uning o‘zi yoki natijasi ta’kidlanadi. Bu shakllar kelajak, majburiyat, tugallangan ish va ayni paytda davom etayotgan jarayon haqida gapirishga yordam beradi.</p>\n<h3>Be done: modal va kelajak shakllari</h3>\n<p>Modal fe’l yoki <strong>will</strong> dan keyin Passive uchun <strong>be + past participle</strong> ishlatiladi. Infinitive shaklida esa <strong>to be + past participle</strong> keladi. Bu tuzilmalarda fe’l bajaruvchini aytmasdan, ish-harakatni yoki uning zarurligini ifodalaydi.</p>\n<ul><li>The bridge will be repaired next month.<br><em>Ko‘prik kelasi oy ta’mirlanadi.</em></li><li>All bags must be checked at the entrance.<br><em>Kirish joyida barcha sumkalar tekshirilishi shart.</em></li><li>The new café is expected to be opened in June.<br><em>Yangi qahvaxona iyunda ochilishi kutilmoqda.</em></li></ul>\n<h3>Been done: tugallangan ish</h3>\n<p><strong>Have, has</strong> yoki <strong>had</strong> dan keyin <strong>been + past participle</strong> ishlatiladi. <strong>Have/has been done</strong> ishning hozirgacha bajarilganini, <strong>had been done</strong> esa o‘tmishdagi boshqa bir voqeadan oldin bajarilganini ko‘rsatadi. Bunda <strong>been</strong> o‘zgarmaydi.</p>\n<ul><li>The invitations have been sent.<br><em>Taklifnomalar yuborildi.</em></li><li>The road had been closed before we got there.<br><em>Biz u yerga yetib borgunimizcha yo‘l yopilgan edi.</em></li></ul>\n<h3>Being done: davom etayotgan jarayon</h3>\n<p>Davomli zamon Passive shaklida <strong>be</strong> fe’lining kerakli shaklidan keyin <strong>being + past participle</strong> keladi. <strong>Is/are being done</strong> hozir davom etayotgan, <strong>was/were being done</strong> esa o‘tmishdagi muayyan vaqtda davom etgan ishni bildiradi. <strong>Being</strong> o‘rniga <strong>been</strong> ishlatmang.</p>\n<ul><li>The kitchen is being painted today.<br><em>Oshxona bugun bo‘yalmoqda.</em></li><li>The documents were being checked when I called.<br><em>Men qo‘ng‘iroq qilganimda hujjatlar tekshirilayotgan edi.</em></li></ul>\n<h3>Yordamchi fe’llar tartibi</h3>\n<p>Passive shaklida zamon yoki modal ma’noni yordamchi fe’l bildiradi, asosiy fe’l esa <strong>past participle</strong> shaklida keladi. Bir nechta yordamchi fe’l bo‘lsa, ularning tartibi muhim: avval modal yoki <strong>have</strong>, keyin <strong>be/been/being</strong> keladi. Asosiy fe’l oxirida turadi.</p>\n<ul><li>Your order can be changed online.<br><em>Buyurtmangizni internet orqali o‘zgartirish mumkin.</em></li><li>The lift has been fixed.<br><em>Lift ta’mirlandi.</em></li></ul>\n<h3>Passive 2 shakllari</h3>\n<table><thead><tr><th>Ma’no</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Modal yoki kelajak</td><td>modal / will + be + past participle</td><td>must be checked</td></tr><tr><td>Perfect</td><td>have / has / had + been + past participle</td><td>has been sent</td></tr><tr><td>Davomli</td><td>am / is / are / was / were + being + past participle</td><td>is being painted</td></tr><tr><td>Infinitive</td><td>to be + past participle</td><td>to be opened</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Modal fe’ldan keyin <strong>be</strong> keladi: <strong>can be done</strong>.</li><li><strong>Have/has/had</strong> dan keyin <strong>been</strong> ishlating: <strong>has been done</strong>.</li><li>Jarayon davom etayotgan bo‘lsa, <strong>being</strong> ni tanlang: <strong>is being done</strong>.</li><li>Asosiy fe’lni har doim <strong>past participle</strong> shaklida qo‘ying.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>The parcel will being delivered before noon.</s><br>✓ <strong>The parcel will be delivered before noon.</strong><br><strong>Will</strong> dan keyin <strong>being</strong> emas, <strong>be</strong> ishlatiladi.</li><li>✗ <s>The office has being renovated since April.</s><br>✓ <strong>The office has been renovated since April.</strong><br><strong>Has</strong> dan keyin tugallangan Passive uchun <strong>been</strong> kerak.</li><li>✗ <s>The windows are been cleaned now.</s><br>✓ <strong>The windows are being cleaned now.</strong><br>Hozir davom etayotgan ish <strong>are being + past participle</strong> bilan ifodalanadi.</li><li>✗ <s>These files must been stored safely.</s><br>✓ <strong>These files must be stored safely.</strong><br>Modal fe’ldan keyin Passive shaklida <strong>be</strong> keladi.</li><li>✗ <s>Your request have been approved.</s><br>✓ <strong>Your request has been approved.</strong><br>Birlikdagi <strong>request</strong> bilan <strong>has</strong> ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The bridge ___ next month.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is being repaired"
+       },
+       {
+        "key": "B",
+        "text": "will be repaired"
+       },
+       {
+        "key": "C",
+        "text": "has been repaired"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Kelajakdagi ish uchun will be + past participle ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "All the tickets ___ already.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have been sold"
+       },
+       {
+        "key": "B",
+        "text": "will be sold"
+       },
+       {
+        "key": "C",
+        "text": "are being sold"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Already bilan hozirgacha bajarilgan ish have been shaklida beriladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The kitchen ___ right now.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is being painted"
+       },
+       {
+        "key": "B",
+        "text": "has been painted"
+       },
+       {
+        "key": "C",
+        "text": "will be painted"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Right now ayni paytdagi jarayonni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The guests found that the table ___ before they arrived.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had been set"
+       },
+       {
+        "key": "B",
+        "text": "was being set"
+       },
+       {
+        "key": "C",
+        "text": "will be set"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Dasturxon mehmonlar kelishidan oldin tayyorlangan, shuning uchun had been kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This issue must ___ today.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "being discussed"
+       },
+       {
+        "key": "B",
+        "text": "be discussed"
+       },
+       {
+        "key": "C",
+        "text": "been discussed"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Must dan keyin be + past participle ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The new app is expected ___ in May.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to be launched"
+       },
+       {
+        "key": "B",
+        "text": "been launched"
+       },
+       {
+        "key": "C",
+        "text": "being launched"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Expected dan keyin Passive infinitive: to be launched."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The road ___ right now, so use the side street.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will be repaired"
+       },
+       {
+        "key": "B",
+        "text": "is being repaired"
+       },
+       {
+        "key": "C",
+        "text": "has been repaired"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ish hozir davom etayotgani uchun is being repaired to‘g‘ri."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The documents ___ when I called.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will be checked"
+       },
+       {
+        "key": "B",
+        "text": "were being checked"
+       },
+       {
+        "key": "C",
+        "text": "have been checked"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Qo‘ng‘iroq qilgan paytimda tekshiruv davom etayotgan edi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The museum ___ (renovate) at the moment.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is being renovated"
+     ],
+     "explanation": "At the moment davom etayotgan ishni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The invitations ___ (print) already.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have been printed"
+     ],
+     "explanation": "Ko‘plikdagi ega bilan tugallangan ish uchun have been ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The results ___ (announce) after the meeting tomorrow.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will be announced"
+     ],
+     "explanation": "Ertangi kelajakdagi ish will be + past participle bilan tuziladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "When the new owners arrived in 2018, the old factory ___ (convert) into flats already.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had been converted"
+     ],
+     "explanation": "Zavod egalar kelishidan oldin o‘zgartirilgan edi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The machine must ___ (switch off) before cleaning.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "be switched off"
+     ],
+     "explanation": "Must dan keyin Passive shaklida be keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The patient ___ (examine) at that exact moment when I arrived.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was being examined"
+     ],
+     "explanation": "O‘tmishdagi muayyan vaqtda davom etgan ish uchun was being ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The new library is expected ___ (open) in September.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to be opened"
+     ],
+     "explanation": "Expected dan keyin to be + past participle keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our kitchen ___ (redecorate) this week; the workers are here today.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is being redecorated"
+     ],
+     "explanation": "Ish ayni paytda davom etayotgani uchun is being ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "old",
+       "bridge",
+       "will",
+       "be",
+       "opened",
+       "in",
+       "June"
+      ],
+      "distractors": [
+       "been"
+      ]
+     },
+     "acceptedAnswers": [
+      "The old bridge will be opened in June."
+     ],
+     "explanation": "Kelajak Passive shaklida will dan keyin be keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Several",
+       "orders",
+       "have",
+       "been",
+       "delivered",
+       "this",
+       "morning"
+      ],
+      "distractors": [
+       "being"
+      ]
+     },
+     "acceptedAnswers": [
+      "Several orders have been delivered this morning."
+     ],
+     "explanation": "Have dan keyin been va past participle ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "office",
+       "is",
+       "being",
+       "cleaned",
+       "after",
+       "the",
+       "meeting"
+      ],
+      "distractors": [
+       "been"
+      ]
+     },
+     "acceptedAnswers": [
+      "The office is being cleaned after the meeting."
+     ],
+     "explanation": "Davom etayotgan ishda is being yordamchi fe’llari shu tartibda keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "final",
+       "decision",
+       "had",
+       "been",
+       "made",
+       "before",
+       "noon"
+      ],
+      "distractors": [
+       "being"
+      ]
+     },
+     "acceptedAnswers": [
+      "The final decision had been made before noon."
+     ],
+     "explanation": "O‘tmishdagi boshqa vaqtdan oldingi ish had been bilan ifodalanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Your",
+       "account",
+       "can",
+       "be",
+       "checked",
+       "online",
+       "at",
+       "any",
+       "time"
+      ],
+      "distractors": [
+       "been"
+      ]
+     },
+     "acceptedAnswers": [
+      "Your account can be checked online at any time."
+     ],
+     "explanation": "Can modal fe’lidan keyin be ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "broken",
+       "lift",
+       "needs",
+       "to",
+       "be",
+       "fixed",
+       "soon"
+      ],
+      "distractors": [
+       "being"
+      ]
+     },
+     "acceptedAnswers": [
+      "The broken lift needs to be fixed soon."
+     ],
+     "explanation": "Needs dan keyin Passive infinitive to be fixed keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The parcel will being delivered before noon.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "be"
+     ],
+     "explanation": "Will dan keyin fe’lning boshlang‘ich shakli be keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The office has being renovated since April.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "been"
+     ],
+     "explanation": "Perfect Passive shaklida has dan keyin been ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The windows are been cleaned now.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "being"
+     ],
+     "explanation": "Hozir davom etayotgan Passive shakli are being cleaned bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "These files must been stored safely.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "be"
+     ],
+     "explanation": "Must dan keyin be ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Your request have been approved.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "has"
+     ],
+     "explanation": "Birlikdagi ega bilan has been ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "All the seats has been reserved.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Ko‘plikdagi seats bilan have been kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Ifodalarni Passive shakliga ko‘ra guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "be done"
+       },
+       {
+        "id": "c2",
+        "label": "been done"
+       },
+       {
+        "id": "c3",
+        "label": "being done"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "will be delivered",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "must be checked",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "to be completed",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "has been repaired",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "had been announced",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "have been paid",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "is being painted",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "were being examined",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "are being prepared",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Hisoblar allaqachon to‘langan.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The bills have already been paid.",
+      "The bills have been paid already."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ko‘prik kelasi oy ta’mirlanadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The bridge will be repaired next month."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Xona hozir bo‘yalmoqda.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The room is being painted now.",
+      "The room is being painted at the moment."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Arizalar ertaga ko‘rib chiqilishi kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The applications must be reviewed tomorrow."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men kelganimda ovqat tayyorlanayotgan edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The meal was being prepared when I arrived.",
+      "When I arrived, the meal was being prepared."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

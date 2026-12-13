@@ -1,0 +1,631 @@
+{
+ "unit": 52,
+ "section": "Questions and auxiliary verbs",
+ "sectionUz": "Savollar va yordamchi fe’llar",
+ "title": "Question tags (do you? isn't it? etc.)",
+ "level": "B1",
+ "summary": "Question tag’larni to‘g‘ri tuzib, gap oxirida tasdiq yoki javob so‘rashingiz mumkin.",
+ "explanation": "<p>Question tag — gap oxiriga qo‘shiladigan qisqa savol bo‘lib, ko‘pincha tasdiq kutganda ishlatiladi. Uning yordamchi fe’li va olmoshi asosiy gapga mos kelishi kerak.</p>\n<h3>Ijobiy gapdan keyin salbiy tag</h3>\n<p>Ijobiy gapdan keyin odatda salbiy tag keladi. Tagning birinchi qismida gapdagi yordamchi fe’l yoki modal fe’l ishlatiladi.</p>\n<ul><li>You live near the station, don’t you?<br><em>Siz vokzal yaqinida yashaysiz, shundaymi?</em></li><li>Lola can drive, can’t she?<br><em>Lola mashina hayday oladi, shundaymi?</em></li></ul>\n<h3>Salbiy gapdan keyin ijobiy tag</h3>\n<p>Asosiy gap salbiy bo‘lsa, tag odatda ijobiy bo‘ladi. Gapdagi salbiylikni tagda takrorlamang.</p>\n<ul><li>They aren’t ready yet, are they?<br><em>Ular hali tayyor emas, shundaymi?</em></li><li>Kamol hasn’t called, has he?<br><em>Kamol qo‘ng‘iroq qilmadi, shundaymi?</em></li></ul>\n<h3>Yordamchi fe’l va olmoshni tanlash</h3>\n<p>Asosiy gapda yordamchi fe’l bo‘lmasa, Present Simple uchun <strong>do/does</strong>, Past Simple uchun <strong>did</strong> ishlatiladi. Tagda ega olmosh bilan ifodalanadi: masalan, ism o‘rniga <strong>he</strong> yoki <strong>she</strong> keladi.</p>\n<ul><li>Mina works at the library, doesn’t she?<br><em>Mina kutubxonada ishlaydi, shundaymi?</em></li><li>We enjoyed the trip, didn’t we?<br><em>Sayohat bizga yoqdi, shundaymi?</em></li></ul>\n<h3>Tagning ohangi</h3>\n<p>Tag oxiridagi ohang pasaysa, gapiruvchi ko‘proq tasdiq kutayotgan bo‘ladi. Ohang ko‘tarilsa, u javobni chinakamiga bilmoqchi bo‘lishi mumkin.</p>\n<ul><li>It’s a lovely day, isn’t it?<br><em>Bugun havo juda yoqimli, shundaymi?</em></li><li>You haven’t seen my keys, have you?<br><em>Kalitlarimni ko‘rmadingiz, shundaymi?</em></li></ul>\n<h3>Question tag tuzilishi</h3>\n<table><thead><tr><th>Asosiy gap</th><th>Tag</th><th>Namuna</th></tr></thead><tbody><tr><td>Ijobiy</td><td>Salbiy yordamchi fe’l + olmosh</td><td>You are free, aren’t you?</td></tr><tr><td>Salbiy</td><td>Ijobiy yordamchi fe’l + olmosh</td><td>She isn’t busy, is she?</td></tr><tr><td>Yordamchi fe’lsiz gap</td><td>do/does/did + olmosh</td><td>They play tennis, don’t they?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Avval asosiy gap ijobiymi yoki salbiymi, shuni aniqlang.</li><li>Tagda yordamchi fe’lni gapdagi zamon va modal fe’lga mos tanlang.</li><li>Ismni tagda mos olmosh bilan almashtiring.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>You speak English, doesn’t you?</s><br>✓ <strong>You speak English, don’t you?</strong><br>You bilan tagda do yordamchisining shakli ishlatiladi.</li><li>✗ <s>Nodira is at work, isn’t he?</s><br>✓ <strong>Nodira is at work, isn’t she?</strong><br>Nodira o‘rniga she olmoshi qo‘llanadi.</li><li>✗ <s>The children aren’t tired, aren’t they?</s><br>✓ <strong>The children aren’t tired, are they?</strong><br>Salbiy gapdan keyin tag ijobiy bo‘ladi.</li><li>✗ <s>We can park here, can we?</s><br>✓ <strong>We can park here, can’t we?</strong><br>Ijobiy gapdan keyin salbiy tag kerak.</li><li>✗ <s>Jasur has left, haven’t he?</s><br>✓ <strong>Jasur has left, hasn’t he?</strong><br>Jasur uchun he ishlatiladi va yordamchi fe’l has bo‘ladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You work at the clinic, ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "don’t you"
+       },
+       {
+        "key": "B",
+        "text": "doesn’t you"
+       },
+       {
+        "key": "C",
+        "text": "aren’t you"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "You bilan Present Simple tagida don’t ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Malika isn’t at home, ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is she"
+       },
+       {
+        "key": "B",
+        "text": "does she"
+       },
+       {
+        "key": "C",
+        "text": "isn’t she"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Salbiy gapdan keyin ijobiy tag keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They have finished lunch, ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "don’t they"
+       },
+       {
+        "key": "B",
+        "text": "have they"
+       },
+       {
+        "key": "C",
+        "text": "haven’t they"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ijobiy gapdagi have tagda salbiy shaklga o‘tadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I am early, ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "aren’t I"
+       },
+       {
+        "key": "B",
+        "text": "isn’t I"
+       },
+       {
+        "key": "C",
+        "text": "am I not"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "I am bilan odatiy salbiy tag aren’t I bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We didn’t miss the bus, ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "did we"
+       },
+       {
+        "key": "B",
+        "text": "didn’t we"
+       },
+       {
+        "key": "C",
+        "text": "do we"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Salbiy Past Simple gapdan keyin did we keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Your brother can cook, ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "can’t he"
+       },
+       {
+        "key": "B",
+        "text": "can he"
+       },
+       {
+        "key": "C",
+        "text": "doesn’t he"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Can modal fe’li tagda ham saqlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It was a good film, ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "isn’t it"
+       },
+       {
+        "key": "B",
+        "text": "didn’t it"
+       },
+       {
+        "key": "C",
+        "text": "wasn’t it"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Was bilan tuzilgan ijobiy gapdan keyin wasn’t it keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You haven’t met Nargiza, ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "did you"
+       },
+       {
+        "key": "B",
+        "text": "haven’t you"
+       },
+       {
+        "key": "C",
+        "text": "have you"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Salbiy gapdan keyin have you shakli ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You work nearby, ___ (do)?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "don’t you",
+      "do not you"
+     ],
+     "explanation": "Ijobiy Present Simple gapdan keyin salbiy do tagi keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Diyor is your cousin, ___ (be)?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "isn’t he",
+      "is he not"
+     ],
+     "explanation": "Is bilan tuzilgan ijobiy gapdan keyin isn’t he keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They aren’t waiting, ___ (be)?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are they"
+     ],
+     "explanation": "Salbiy gapdan keyin are they shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We have finished, ___ (have)?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "haven’t we",
+      "have we not"
+     ],
+     "explanation": "Ijobiy gapdagi have tagda salbiy bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Sardor can help us, ___ (can)?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "can’t he",
+      "can he not"
+     ],
+     "explanation": "Can modal fe’li salbiy tagda ham saqlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I am next, ___ (be)?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "aren’t I",
+      "am I not"
+     ],
+     "explanation": "I am gapining odatiy salbiy tagi aren’t I."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The keys weren’t on the table, ___ (be)?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "were they"
+     ],
+     "explanation": "Salbiy gapdan keyin were they shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Your parents don’t live here, ___ (do)?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "do they"
+     ],
+     "explanation": "Salbiy Present Simple gapdan keyin ijobiy do they keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "You",
+       "enjoy",
+       "this",
+       "podcast,",
+       "don’t",
+       "you"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "You enjoy this podcast, don’t you?"
+     ],
+     "explanation": "Ijobiy gapdan keyin don’t you salbiy tagi keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "isn’t",
+       "coming",
+       "today,",
+       "is",
+       "he"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "He isn’t coming today, is he?"
+     ],
+     "explanation": "Isn’t bilan salbiy gap tuzilgan, shuning uchun tag ijobiy."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "can",
+       "speak",
+       "Uzbek,",
+       "can’t",
+       "they"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They can speak Uzbek, can’t they?"
+     ],
+     "explanation": "Can tagda ham ishlatiladi, faqat salbiy shaklga o‘tadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Your",
+       "sister",
+       "works",
+       "here,",
+       "doesn’t",
+       "she"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Your sister works here, doesn’t she?"
+     ],
+     "explanation": "Works shakli uchun tagda doesn’t, ega uchun she kerak."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "have",
+       "seen",
+       "this",
+       "place",
+       "before,",
+       "haven’t",
+       "we"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We have seen this place before, haven’t we?"
+     ],
+     "explanation": "Yordamchi have tagda salbiy shaklda takrorlanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "shop",
+       "was",
+       "open",
+       "yesterday,",
+       "wasn’t",
+       "it"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The shop was open yesterday, wasn’t it?"
+     ],
+     "explanation": "Was yordamchi fe’li va it olmoshi tagda ham saqlanadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "You play chess, doesn’t you?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "don’t"
+     ],
+     "explanation": "You bilan do yordamchisining shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Nodira is at work, isn’t he?",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "she"
+     ],
+     "explanation": "Nodira uchun tagda she olmoshi kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He has arrived, haven’t he?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "hasn’t"
+     ],
+     "explanation": "He bilan has yordamchisining shakli mos keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni tag turiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Ijobiy gap → salbiy tag"
+       },
+       {
+        "id": "c2",
+        "label": "Salbiy gap → ijobiy tag"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "Mina is here, isn’t she?",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "They don’t eat meat, do they?",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "You can swim, can’t you?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "He wasn’t at school, was he?",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "We arrived early, didn’t we?",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "Lola hasn’t called, has she?",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "The bus is coming, isn’t it?",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "You can’t park here, can you?",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "Akmal likes this song, doesn’t he?",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "I’m not late, am I?",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bu yerda ishlaydi, shundaymi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They work here, don’t they?",
+      "They work here, do they not?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Madina bugun band emas, shundaymi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Madina isn’t busy today, is she?",
+      "Madina is not busy today, is she?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Sen meni eshitding, shundaymi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "You heard me, didn’t you?",
+      "You heard me, did you not?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Akmal inglizcha gapira oladi, shundaymi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Akmal can speak English, can’t he?",
+      "Akmal can speak English, can he not?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz bu joyga kelganmiz, shundaymi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We have been to this place, haven’t we?",
+      "We have been to this place, have we not?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,708 @@
+{
+ "unit": 34,
+ "section": "Modals",
+ "sectionUz": "Modal fe’llar",
+ "title": "Should 2",
+ "level": "B2",
+ "summary": "Should have done orqali o‘tmishdagi afsusni, should orqali esa kutilayotgan holatni ifodalaysiz.",
+ "explanation": "<p>Should 2 o‘tmishda qilish to‘g‘ri bo‘lgan, ammo qilinmagan ish yoki qilinmasligi kerak bo‘lgan ish haqida gapirishga yordam beradi. Shuningdek, ma’lumotlarga asoslanib, nimadir sodir bo‘lishini kutayotganimizni aytishda ishlatiladi.</p> <h3>O‘tmishda qilinmagan ish: should have + past participle</h3> <p>Should have + past participle o‘tmishda to‘g‘ri yoki foydali bo‘lardi, ammo bajarilmagan ishni bildiradi. Ko‘pincha bu shakl afsus yoki tanqidni ifodalaydi.</p>\n<ul><li>You should have saved a copy of the file.<br><em>Faylning nusxasini saqlab qo‘yishing kerak edi.</em></li><li>We should have left before the traffic got worse.<br><em>Tirbandlik kuchayishidan oldin yo‘lga chiqishimiz kerak edi.</em></li></ul>\n<h3>O‘tmishda qilingan noto‘g‘ri ish: shouldn’t have</h3>\n<p>Shouldn’t have + past participle ish o‘tmishda bajarilganini, lekin uni qilmaslik kerak bo‘lganini anglatadi. Bu shakl ko‘pincha pushaymonlik yoki tanqid uchun ishlatiladi.</p>\n<ul><li>I shouldn’t have shared that photo.<br><em>U suratni ulashmasligim kerak edi.</em></li><li>They shouldn’t have booked the last flight.<br><em>Ular eng oxirgi reysga chipta olmasliklari kerak edi.</em></li></ul>\n<h3>Kutilayotgan holat: should + fe’l</h3>\n<p>Should + fe’lning asosiy shakli ma’lumot yoki reja asosida nimadir sodir bo‘lishini kutayotganimizni bildiradi. Bu aniq kafolat emas, balki kutilayotgan natijadir; <strong>be</strong> dan keyin sifat yoki joy ham kelishi mumkin.</p>\n<ul><li>The delivery should arrive tomorrow.<br><em>Buyurtma ertaga yetib kelishi kerak.</em></li><li>Daler should be at the office by now.<br><em>Daler hozirgacha ofisga yetib kelgan bo‘lishi kerak.</em></li></ul>\n<h3>Savol shakli va so‘z tartibi</h3>\n<p>Savolda should egadan oldinga chiqadi; o‘tmish haqida so‘raganda undan keyin ega, have va past participle keladi. Darak gapda esa ega should dan oldin turadi.</p>\n<ul><li>Should I have called the clinic earlier?<br><em>Klinikaga oldinroq qo‘ng‘iroq qilishim kerakmidi?</em></li><li>Should the results be ready today?<br><em>Natijalar bugun tayyor bo‘lishi kerakmi?</em></li></ul>\n<h3>Should shakllari</h3>\n<table><thead><tr><th>Vazifa</th><th>Shakl</th><th>Misol</th></tr></thead><tbody><tr><td>O‘tmishda qilish kerak edi</td><td>Ega + should have + past participle</td><td>You should have called.</td></tr><tr><td>O‘tmishda qilmaslik kerak edi</td><td>Ega + shouldn’t have + past participle</td><td>You shouldn’t have called.</td></tr><tr><td>O‘tmish haqidagi savol</td><td>Should + ega + have + past participle?</td><td>Should I have called?</td></tr><tr><td>Kutilayotgan holat</td><td>Ega + should + fe’lning asosiy shakli</td><td>The bus should arrive soon.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>O‘tmishdagi ish haqida gapirganda should dan keyin have va past participle ishlating.</li><li>Should have done: qilinmadi, ammo qilish kerak edi; shouldn’t have done: qilindi, ammo qilmaslik kerak edi.</li><li>Kutilayotgan holatda have ishlatilmaydi: should arrive, should be.</li><li>Savolda should egadan oldin keladi: Should we have booked?</li></ul>",
+ "mistakes": "<ul><li>✗ <s>You should have went to the clinic.</s><br>✓ <strong>You should have gone to the clinic.</strong><br>Have dan keyin fe’lning past participle shakli keladi.</li><li>✗ <s>She shouldn't have ate the last piece.</s><br>✓ <strong>She shouldn't have eaten the last piece.</strong><br>Ate oddiy o‘tgan zamon, bu yerda esa eaten kerak.</li><li>✗ <s>The train should arrives at six.</s><br>✓ <strong>The train should arrive at six.</strong><br>Should dan keyin fe’lga -s qo‘shilmaydi.</li><li>✗ <s>Should we have to booked a table?</s><br>✓ <strong>Should we have booked a table?</strong><br>Should have dan keyin to emas, past participle keladi.</li><li>✗ <s>He should has checked the address.</s><br>✓ <strong>He should have checked the address.</strong><br>Barcha egalar bilan should dan keyin have ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You ___ have checked the route; we got lost.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "shouldn't"
+       },
+       {
+        "key": "B",
+        "text": "should"
+       },
+       {
+        "key": "C",
+        "text": "should to"
+       },
+       {
+        "key": "D",
+        "text": "should be"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Yo‘lni tekshirish foydali bo‘lardi, ammo tekshirilmagan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nora ___ have sent the file to everyone; it was confidential.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "should"
+       },
+       {
+        "key": "B",
+        "text": "should be"
+       },
+       {
+        "key": "C",
+        "text": "shouldn't"
+       },
+       {
+        "key": "D",
+        "text": "should to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Maxfiy faylni hammaga yubormaslik kerak edi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The film ___ start at 8:30, according to the ticket.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "shouldn't have"
+       },
+       {
+        "key": "B",
+        "text": "should"
+       },
+       {
+        "key": "C",
+        "text": "should have"
+       },
+       {
+        "key": "D",
+        "text": "should to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Chipta vaqti film qachon boshlanishi kutilayotganini ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Should they ___ us about the road closure?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have told"
+       },
+       {
+        "key": "B",
+        "text": "have tell"
+       },
+       {
+        "key": "C",
+        "text": "tell"
+       },
+       {
+        "key": "D",
+        "text": "to tell"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "O‘tmish haqidagi should savolida have + past participle ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She cried after I shouted, so I ___ have spoken so sharply.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "shouldn't"
+       },
+       {
+        "key": "B",
+        "text": "should"
+       },
+       {
+        "key": "C",
+        "text": "should be"
+       },
+       {
+        "key": "D",
+        "text": "should to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Gapirganingizdan afsuslanganingiz uchun shouldn’t have kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This software ___ work on older phones, according to the guide.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "should"
+       },
+       {
+        "key": "B",
+        "text": "should to"
+       },
+       {
+        "key": "C",
+        "text": "should have"
+       },
+       {
+        "key": "D",
+        "text": "shouldn't have"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Qo‘llanma dastur ishlashini kutishimizga asos beradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ have arrived before noon, but the snow delayed us.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "should be"
+       },
+       {
+        "key": "B",
+        "text": "shouldn't"
+       },
+       {
+        "key": "C",
+        "text": "should"
+       },
+       {
+        "key": "D",
+        "text": "should to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Qor sababli kechikish bo‘lmaganida, tushgacha yetib borish kerak edi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Which train ___ we have taken to reach Bukhara by 6?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "should"
+       },
+       {
+        "key": "B",
+        "text": "should to"
+       },
+       {
+        "key": "C",
+        "text": "shouldn't"
+       },
+       {
+        "key": "D",
+        "text": "should be"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "O‘tmishdagi eng to‘g‘ri tanlov haqida so‘ralmoqda."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You ___ (tell) me about the delay; I could have helped.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "should have told",
+      "should've told"
+     ],
+     "explanation": "Oldin aytish kerak edi, ammo bu ish bajarilmagan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (not / order) so much food; most is left.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "shouldn't have ordered",
+      "should not have ordered"
+     ],
+     "explanation": "Ovqat buyurtma qilingan, lekin buncha ko‘p olish kerak emas edi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Should I ___ (bring) my ID to the appointment?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have brought"
+     ],
+     "explanation": "O‘tmish haqida savolda have + past participle ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "These figures ___ (be) accurate, according to the report.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "should be"
+     ],
+     "explanation": "Hisobot ma’lumotlari raqamlarning to‘g‘riligini kutishga asos beradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Your parcel ___ (arrive) tomorrow.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "should arrive"
+     ],
+     "explanation": "Bu gap ertangi kunga oid kutilayotgan holatni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Aziza ___ (not / post) that photo without asking.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "shouldn't have posted",
+      "should not have posted"
+     ],
+     "explanation": "Surat joylangan, lekin ruxsatsiz joylamaslik kerak edi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The team ___ (finish) the setup by three, according to the schedule.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "should finish"
+     ],
+     "explanation": "Jadvalga ko‘ra ish uchgacha tugashi kutilmoqda."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You ___ (check) the date before buying tickets.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "should have checked"
+     ],
+     "explanation": "Sanani tekshirish oldinroq qilinishi kerak bo‘lgan ish edi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "You",
+       "should",
+       "have",
+       "checked",
+       "the",
+       "address",
+       "before",
+       "leaving"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "You should have checked the address before leaving."
+     ],
+     "explanation": "O‘tmishdagi maslahat uchun should have + past participle ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "shouldn't",
+       "have",
+       "shared",
+       "our",
+       "private",
+       "messages",
+       "online"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She shouldn't have shared our private messages online."
+     ],
+     "explanation": "Qilingan ishni noto‘g‘ri deb baholashda shouldn’t have ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "results",
+       "should",
+       "arrive",
+       "sometime",
+       "this",
+       "afternoon"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The results should arrive sometime this afternoon."
+     ],
+     "explanation": "Kutilayotgan hodisada should dan keyin asosiy shakl keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Should",
+       "we",
+       "have",
+       "warned",
+       "the",
+       "neighbours",
+       "about",
+       "the",
+       "noise"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Should we have warned the neighbours about the noise?"
+     ],
+     "explanation": "Savolda should egadan oldin, have esa past participle dan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Kamol",
+       "should",
+       "have",
+       "brought",
+       "a",
+       "warmer",
+       "jacket"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Kamol should have brought a warmer jacket."
+     ],
+     "explanation": "Brought — bring fe’lining past participle shakli."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "plumber",
+       "should",
+       "be",
+       "here",
+       "in",
+       "ten",
+       "minutes"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The plumber should be here in ten minutes."
+     ],
+     "explanation": "Kutilayotgan joylashuv should be bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She should has checked the figures.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Should dan keyin ega kim bo‘lishidan qat’i nazar have keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Did you should have booked a table?",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Should"
+     ],
+     "explanation": "Should bilan savol yasaganda do yordamchi fe’li kerak emas."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "That bus should arrives at six.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "arrive"
+     ],
+     "explanation": "Modal fe’ldan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He shouldn't have took my charger.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "taken"
+     ],
+     "explanation": "Have dan keyin take fe’lining past participle shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Your package should have arrive by now.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "arrived"
+     ],
+     "explanation": "Should have dan keyin arrive emas, arrived ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They should have went home earlier.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "gone"
+     ],
+     "explanation": "Have dan keyin go fe’lining past participle shakli gone keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ma’nosiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "O‘tmishdagi ish"
+       },
+       {
+        "id": "c2",
+        "label": "Kutilayotgan holat"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "You should have called the hotel.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "The shop should open at nine.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "We shouldn't have taken that road.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Mina should be home by now.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Should I have brought my passport?",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "The package should arrive this afternoon.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "They should have booked a larger room.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "The new café should be busy tonight.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "He shouldn't have ignored your message.",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "The bus should be here soon.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu haqda oldinroq aytishing kerak edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "You should have told me about it earlier.",
+      "You should've told me about it earlier."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bunchalik ko‘p ovqat olmasliklari kerak edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They shouldn't have bought so much food.",
+      "They should not have bought so much food."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Avtobus hozir kelishi kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The bus should arrive now.",
+      "The bus should be here now."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men ro‘yxatdan o‘tishim kerakmidi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Should I have registered?",
+      "Should I have signed up?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Buyurtma ertaga yetib kelishi kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The order should arrive tomorrow.",
+      "The order should be delivered tomorrow."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,707 @@
+{
+ "unit": 57,
+ "section": "-ing and to …",
+ "sectionUz": "-ing va to …",
+ "title": "Verb + -ing or to … 2 (try, need, help)",
+ "level": "B2",
+ "summary": "Try, need va help fe’llaridan keyin -ing yoki to + fe’lni to‘g‘ri ishlata olasiz.",
+ "explanation": "<p>Bu fe’llardan keyin keladigan shakl ma’noga qarab o‘zgaradi. Ayniqsa, try + -ing biror usulni sinashni, try + to esa biror ishni bajarishga urinishni bildiradi.</p> <h3>Try + -ing: bir usulni sinab ko‘rish</h3> <p><strong>Try + -ing</strong> biror usulni natijasini bilish uchun sinab ko‘rishni anglatadi.</p>\n<ul><li>Try restarting the app.<br><em>Ilovani qayta ishga tushirib ko‘ring.</em></li><li>Try adding a little lemon to the tea.<br><em>Choyga ozgina limon qo‘shib ko‘ring.</em></li></ul>\n<h3>Try + to: biror ishni bajarishga urinish</h3>\n<p><strong>Try + to + fe’l</strong> maqsadga erishish uchun harakat qilishni bildiradi; ko‘pincha ish qiyin bo‘ladi yoki natija noma’lum qoladi.</p>\n<ul><li>I tried to open the jar, but the lid was stuck.<br><em>Bankani ochishga urindim, lekin qopqog‘i qotib qolgan ekan.</em></li><li>She tried to call us before the meeting.<br><em>U yig‘ilishdan oldin bizga qo‘ng‘iroq qilishga urindi.</em></li></ul>\n<h3>Need va help bilan keladigan shakllar</h3>\n<p><strong>Need + to + fe’l</strong> biror kishining qilishi kerak bo‘lgan ishni bildiradi; narsa yoki joy <strong>need + -ing</strong> bilan kelsa, unga biror ish qilish kerakligini anglatadi. <strong>Help</strong>dan keyin esa fe’lning oddiy shakli yoki <strong>to + fe’l</strong> ishlatiladi.</p>\n<ul><li>I need to send this form today.<br><em>Bu shaklni bugun yuborishim kerak.</em></li><li>The kitchen floor needs cleaning.<br><em>Oshxona polini tozalash kerak.</em></li><li>Can you help me carry these bags?<br><em>Bu sumkalarni ko‘tarishga yordam bera olasizmi?</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Shakl</th><th>Tuzilishi</th><th>Ma’nosi</th></tr></thead><tbody><tr><td>Try + -ing</td><td>try doing</td><td>Bir usulni sinab ko‘rish</td></tr><tr><td>Try + to</td><td>try to do</td><td>Biror ishni bajarishga urinish</td></tr><tr><td>Need + to</td><td>need to do</td><td>Biror ishni bajarish zarur</td></tr><tr><td>Need + -ing</td><td>thing needs doing</td><td>Narsaga biror ish qilish kerak</td></tr><tr><td>Help</td><td>help someone (to) do</td><td>Birovga biror ishda yordam berish</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Try + -ing — usulni sinab ko‘ring; try + to — maqsadga erishishga urinib ko‘ring.</li><li>Need + -ing shaklida ishni bajaruvchi odam aytilmaydi: narsa ishni «talab qiladi».</li><li>Helpdan keyin to qo‘yish ham, tushirib qoldirish ham mumkin: ikkala shakl to‘g‘ri.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Try to restarting the router.</s><br>✓ <strong>Try restarting the router.</strong><br>Usulni sinab ko‘rishni aytganda trydan keyin -ing shakli keladi.</li><li>✗ <s>She tried to finding the address online.</s><br>✓ <strong>She tried finding the address online.</strong><br>To dan keyin fe’lning oddiy shakli keladi, ammo bu gapda usulni sinash ma’nosi uchun -ing kerak.</li><li>✗ <s>I need finishing this form today.</s><br>✓ <strong>I need to finish this form today.</strong><br>I bajarishi kerak bo‘lgan ish uchun need to + fe’l ishlatiladi.</li><li>✗ <s>The printer needs to fixing.</s><br>✓ <strong>The printer needs fixing.</strong><br>Narsaga ish qilish kerakligini aytganda needdan keyin -ing shakli keladi.</li><li>✗ <s>Can you help me carrying these bags?</s><br>✓ <strong>Can you help me carry these bags?</strong><br>Helpdan keyin fe’lning oddiy shakli yoki to + fe’l ishlatiladi, -ing emas.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "To improve the flavor, try ___ a pinch of cumin.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "adding"
+       },
+       {
+        "key": "B",
+        "text": "to adding"
+       },
+       {
+        "key": "C",
+        "text": "added"
+       },
+       {
+        "key": "D",
+        "text": "add"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu yerda yangi usulni sinab ko‘rish taklif qilinmoqda, shuning uchun -ing kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I tried ___ the front door, but the lock was jammed.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "opened"
+       },
+       {
+        "key": "B",
+        "text": "to opening"
+       },
+       {
+        "key": "C",
+        "text": "to open"
+       },
+       {
+        "key": "D",
+        "text": "open"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Eshikni ochishga urinish try + to + fe’l bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We need ___ a taxi for six o’clock.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "booking"
+       },
+       {
+        "key": "B",
+        "text": "to book"
+       },
+       {
+        "key": "C",
+        "text": "booked"
+       },
+       {
+        "key": "D",
+        "text": "book"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Biz bajarishimiz kerak bo‘lgan ish uchun need to + fe’l ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The office windows need ___ before the guests arrive.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "cleaning"
+       },
+       {
+        "key": "B",
+        "text": "cleaned"
+       },
+       {
+        "key": "C",
+        "text": "to cleaning"
+       },
+       {
+        "key": "D",
+        "text": "clean"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Derazalarni tozalash kerak degan ma’noda need + -ing ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "To get rid of the smell, try ___ the room.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "ventilating"
+       },
+       {
+        "key": "B",
+        "text": "ventilate"
+       },
+       {
+        "key": "C",
+        "text": "to ventilating"
+       },
+       {
+        "key": "D",
+        "text": "ventilated"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Xonani shamollatish bu yerda sinab ko‘riladigan usuldir."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Murod tried ___ the heavy suitcase, but it would not move.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "lift"
+       },
+       {
+        "key": "B",
+        "text": "to lifting"
+       },
+       {
+        "key": "C",
+        "text": "lifted"
+       },
+       {
+        "key": "D",
+        "text": "to lift"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Og‘ir chamadonni ko‘tarishga urinish try + to + fe’l bilan beriladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I need ___ this email before lunch.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "send"
+       },
+       {
+        "key": "B",
+        "text": "sent"
+       },
+       {
+        "key": "C",
+        "text": "to send"
+       },
+       {
+        "key": "D",
+        "text": "sending"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "I bajarishi kerak bo‘lgan ish uchun need to + fe’l kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The old gate needs ___ before winter.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "painting"
+       },
+       {
+        "key": "B",
+        "text": "painted"
+       },
+       {
+        "key": "C",
+        "text": "paint"
+       },
+       {
+        "key": "D",
+        "text": "to painting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Darvozani bo‘yash kerakligini need + -ing bilan aytamiz."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You can ___ (try) adding a little oil to the hinge.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "try"
+     ],
+     "explanation": "Can modal fe’lidan keyin try fe’lining oddiy shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (try) to reach you last night, but my phone died.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "tried"
+     ],
+     "explanation": "O‘tgan zamondagi urinish tried to + fe’l bilan tuziladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If the door sticks, try ___ (push) it gently.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "pushing"
+     ],
+     "explanation": "Eshikni ochishga yordam berishi mumkin bo‘lgan usulni sinab ko‘rish taklif qilinmoqda."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We need ___ (book) a table for six.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to book"
+     ],
+     "explanation": "Biz bajarishimiz kerak bo‘lgan ish need to bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My bike needs ___ (repair) before the trip.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "repairing"
+     ],
+     "explanation": "Velosipedni tuzatish kerak degan ma’noda need + -ing ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Could you help me ___ (move) this desk?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "move",
+      "to move"
+     ],
+     "explanation": "Helpdan keyin oddiy fe’l ham, to + fe’l ham to‘g‘ri."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Dad helped us ___ (prepare) for the move.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "prepare",
+      "to prepare"
+     ],
+     "explanation": "Helpeddan keyin ham to li va tosiz shakl ishlatilishi mumkin."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The garden gate needs ___ (paint) before winter.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "painting"
+     ],
+     "explanation": "Darvozaga bo‘yoq surish kerakligini need + -ing bilan aytamiz."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Try",
+       "adding",
+       "a",
+       "little",
+       "more",
+       "salt",
+       "to",
+       "the",
+       "soup"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Try adding a little more salt to the soup."
+     ],
+     "explanation": "Bir usulni sinash uchun trydan keyin -ing shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziz",
+       "tried",
+       "to",
+       "unlock",
+       "the",
+       "office",
+       "door",
+       "twice"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Aziz tried to unlock the office door twice."
+     ],
+     "explanation": "Biror ishni bajarishga urinish try + to + fe’l bilan ifodalanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "need",
+       "to",
+       "call",
+       "the",
+       "dentist",
+       "this",
+       "afternoon"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I need to call the dentist this afternoon."
+     ],
+     "explanation": "Need to dan keyin fe’lning oddiy shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "kitchen",
+       "tiles",
+       "need",
+       "cleaning",
+       "before",
+       "Friday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The kitchen tiles need cleaning before Friday."
+     ],
+     "explanation": "Narsaga biror ish qilish kerak bo‘lsa, need + -ing ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Can",
+       "you",
+       "help",
+       "me",
+       "carry",
+       "these",
+       "heavy",
+       "boxes"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Can you help me carry these heavy boxes?"
+     ],
+     "explanation": "Helpdan keyin to qo‘yish mumkin, lekin majburiy emas."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "cousin",
+       "helped",
+       "us",
+       "to",
+       "move",
+       "the",
+       "table"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "My cousin helped us to move the table."
+     ],
+     "explanation": "Helpning o‘tgan zamon shaklidan keyin ham to bilan yoki tosiz fe’l kelishi mumkin."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Try to adding a little more water.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "add"
+     ],
+     "explanation": "Try to dan keyin fe’lning oddiy shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Aziz tried for unlock the office door.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Biror ishga urinish try to + fe’l shaklida tuziladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The kitchen tiles need clean before Friday.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "cleaning"
+     ],
+     "explanation": "Narsaga ish qilish kerak bo‘lsa, needdan keyin -ing shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I need calling the dentist this afternoon.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to call"
+     ],
+     "explanation": "I bajarishi kerak bo‘lgan ish uchun need to + fe’l ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Can you help me carrying these boxes?",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "carry"
+     ],
+     "explanation": "Helpdan keyin fe’lning oddiy shakli yoki to + fe’l keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My cousin helped us moved the table.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "move"
+     ],
+     "explanation": "Helpeddan keyingi fe’l oddiy shaklda bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ma’nosi yoki grammatik shakliga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Usulni sinash: try + -ing"
+       },
+       {
+        "id": "c2",
+        "label": "Urinish: try + to"
+       },
+       {
+        "id": "c3",
+        "label": "Need yoki help"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "Try restarting the modem.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Try adding lemon to the tea.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "She tried to explain the delay.",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "I tried to lift the suitcase.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "The car needs washing.",
+        "category": "c3"
+       },
+       {
+        "id": "i6",
+        "text": "I need to wash the car.",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "Could you help me find my keys?",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "They helped us to book a hotel.",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "These curtains need replacing.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qopqoqni ochishga urindim, lekin ochilmadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I tried to open the lid, but it wouldn't open.",
+      "I tried to open the lid, but it did not open."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Choyga ozgina asal qo‘shib ko‘ring.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Try adding a little honey to the tea.",
+      "Try putting a little honey in the tea."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bugun ertaroq ketishim kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I need to leave earlier today.",
+      "I need to leave early today."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Velosipedni safardan oldin tuzatish kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The bike needs repairing before the trip.",
+      "The bike needs to be repaired before the trip."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu sumkalarni ko‘tarishga yordam bera olasizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Could you help me carry these bags?",
+      "Could you help me to carry these bags?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

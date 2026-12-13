@@ -1,0 +1,667 @@
+{
+ "unit": 131,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "Adjective + preposition 2",
+ "level": "B2",
+ "summary": "Keng tarqalgan sifatlarni mos predloglar bilan ishlatib, fikr va his-tuyg‘ularni aniq ifodalaysiz.",
+ "explanation": "<p>Ingliz tilida ayrim sifatlar odatda muayyan predlog bilan birga keladi, masalan, <strong>proud of</strong> yoki <strong>responsible for</strong>. Sifatdan keyingi predlogni ko‘pincha alohida so‘z sifatida emas, butun birikma sifatida yodlash kerak.</p>\n<h3>His-tuyg‘ular va munosabat</h3>\n<p>Qo‘rquv, faxr yoki xabardorlikni ifodalovchi ayrim sifatlar <strong>of</strong> bilan keladi: <strong>afraid of</strong>, <strong>proud of</strong>, <strong>aware of</strong>. Biror vaziyat yoki masala haqidagi xavotirni <strong>worried about</strong> bilan aytamiz. Har bir sifat bilan ishlatiladigan predlogni yodlab oling.</p>\n<ul><li>Malika is proud of her science project.<br><em>Malika ilmiy loyihasi bilan faxrlanadi.</em></li><li>I’m worried about the cost of the trip.<br><em>Safar xarajatidan xavotirdaman.</em></li></ul>\n<h3>Kimdandir yoki nimadandir mamnun bo‘lish</h3>\n<p>Biror natija yoki narsadan mamnun, qoniqqan bo‘lsak, <strong>pleased with</strong> yoki <strong>satisfied with</strong> ishlatamiz. Odamdan jahlimiz chiqsa, odatda <strong>angry with someone</strong> deymiz; vaziyat yoki voqeadan jahlimiz chiqsa, <strong>angry about something</strong> ishlatish mumkin. <strong>Familiar with</strong> esa biror narsa bilan tanish yoki tanish bo‘lishni bildiradi.</p>\n<ul><li>The coach was pleased with our progress.<br><em>Murabbiy yutuqlarimizdan mamnun bo‘ldi.</em></li><li>Dilshod is angry with his neighbour.<br><em>Dilshod qo‘shnisidan jahli chiqqan.</em></li></ul>\n<h3>Mas’uliyat va moslik</h3>\n<p>Biror ish yoki vazifa kimning zimmasida ekanini <strong>responsible for</strong> orqali ifodalaymiz. Narsa yoki odam bir maqsadga mos bo‘lsa, <strong>suitable for</strong> ishlatiladi. Biror joy yoki narsa nimasi bilan tanilganini aytganda, <strong>famous for</strong> birikmasidan foydalanamiz.</p>\n<ul><li>Aziza is responsible for the weekly report.<br><em>Aziza haftalik hisobot uchun mas’ul.</em></li><li>This course is suitable for new staff.<br><em>Bu kurs yangi xodimlarga mos.</em></li></ul>\n<h3>Qiziqish va o‘xshashlik</h3>\n<p>Biror mashg‘ulotga kuchli qiziqishni <strong>keen on</strong> bilan ifodalash mumkin. Ikki narsani taqqoslaganda, <strong>similar to</strong> birikmasi “...ga o‘xshash” degan ma’noni beradi. Predlogdan keyin ot, olmosh yoki fe’lning <strong>-ing</strong> shakli kelishi mumkin.</p>\n<ul><li>My brother is keen on chess.<br><em>Akam shaxmatga juda qiziqadi.</em></li><li>This pattern is similar to the one we saw yesterday.<br><em>Bu naqsh kecha ko‘rganimizga o‘xshaydi.</em></li></ul>\n<h3>Ko‘p ishlatiladigan sifat + predlog birikmalari</h3>\n<table><thead><tr><th>Sifat</th><th>Predlog</th><th>Birikma</th></tr></thead><tbody><tr><td>afraid, proud, aware</td><td>of</td><td>afraid of, proud of, aware of</td></tr><tr><td>worried, angry</td><td>about</td><td>worried about, angry about</td></tr><tr><td>pleased, satisfied, familiar</td><td>with</td><td>pleased with, satisfied with, familiar with</td></tr><tr><td>responsible, suitable, famous</td><td>for</td><td>responsible for, suitable for, famous for</td></tr><tr><td>keen, similar</td><td>on, to</td><td>keen on, similar to</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Sifat va predlogni birga yodlang: <strong>responsible for</strong>, alohida so‘zlar sifatida emas.</li><li><strong>Angry with</strong> odatda odamga, <strong>angry about</strong> esa masala yoki vaziyatga nisbatan ishlatiladi.</li><li>Predlogdan keyin fe’l kelsa, ko‘pincha uning <strong>-ing</strong> shaklini ishlating: <strong>keen on learning</strong>.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She is proud for her daughter.</s><br>✓ <strong>She is proud of her daughter.</strong><br><strong>Proud</strong> sifatidan keyin odatda <strong>of</strong> keladi.</li><li>✗ <s>We are worried for the exam.</s><br>✓ <strong>We are worried about the exam.</strong><br>Biror masala yoki voqeadan xavotirlanish uchun <strong>worried about</strong> ishlatiladi.</li><li>✗ <s>He is responsible of the budget.</s><br>✓ <strong>He is responsible for the budget.</strong><br><strong>Responsible</strong> sifatining to‘g‘ri birikmasi <strong>responsible for</strong>.</li><li>✗ <s>This room is suitable with meetings.</s><br>✓ <strong>This room is suitable for meetings.</strong><br>Biror maqsadga moslikni <strong>suitable for</strong> bilan ifodalaymiz.</li><li>✗ <s>My sister is keen in photography.</s><br>✓ <strong>My sister is keen on photography.</strong><br><strong>Keen</strong> sifatidan keyin qiziqishni bildirish uchun <strong>on</strong> keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Ravshan is ___ his exam results.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "proud for"
+       },
+       {
+        "key": "B",
+        "text": "proud with"
+       },
+       {
+        "key": "C",
+        "text": "proud of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Proud sifatidan keyin of ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I’m ___ the long delay.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "worried for"
+       },
+       {
+        "key": "B",
+        "text": "worried with"
+       },
+       {
+        "key": "C",
+        "text": "worried about"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Kechikish haqidagi xavotir worried about bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Our guide is ___ the safety checks.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "responsible of"
+       },
+       {
+        "key": "B",
+        "text": "responsible for"
+       },
+       {
+        "key": "C",
+        "text": "responsible with"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Responsible bilan for ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The new schedule is ___ everyone.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "suitable to"
+       },
+       {
+        "key": "B",
+        "text": "suitable for"
+       },
+       {
+        "key": "C",
+        "text": "suitable with"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Biror kishiga moslik suitable for bilan aytiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Laylo is ___ modern art.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "keen with"
+       },
+       {
+        "key": "B",
+        "text": "keen at"
+       },
+       {
+        "key": "C",
+        "text": "keen on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Biror narsaga qiziqishni keen on bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I’m very ___ this software.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "familiar about"
+       },
+       {
+        "key": "B",
+        "text": "familiar of"
+       },
+       {
+        "key": "C",
+        "text": "familiar with"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Biror narsani yaxshi bilish yoki u bilan tanish bo‘lish familiar with deyiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This village is ___ its spring festival.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "famous with"
+       },
+       {
+        "key": "B",
+        "text": "famous for"
+       },
+       {
+        "key": "C",
+        "text": "famous of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Nimasi bilan tanilganini famous for orqali aytamiz."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The two designs are ___ each other.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "similar to"
+       },
+       {
+        "key": "B",
+        "text": "similar for"
+       },
+       {
+        "key": "C",
+        "text": "similar with"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "O‘xshashlikni ifodalovchi birikma similar to."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Sardor is ___ (proud) his daughter’s achievement.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "proud of"
+     ],
+     "explanation": "Proud sifatidan keyin of keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We’re ___ (worried) the sudden change.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "worried about"
+     ],
+     "explanation": "Vaziyat haqidagi xavotir worried about bilan aytiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The team is ___ (pleased) its progress.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "pleased with"
+     ],
+     "explanation": "Natijadan mamnun bo‘lish uchun pleased with ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Who is ___ (responsible) booking the tickets?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "responsible for"
+     ],
+     "explanation": "Ish yoki vazifa uchun javobgarlik responsible for bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This book is ___ (suitable) young readers.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "suitable for"
+     ],
+     "explanation": "Kimlargadir moslikni suitable for bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Are you ___ (familiar) this type of equipment?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "familiar with"
+     ],
+     "explanation": "Biror narsani bilish yoki u bilan tanish bo‘lish uchun familiar with deyiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My cousins are ___ (keen) hiking in the mountains.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "keen on"
+     ],
+     "explanation": "Mashg‘ulotga qiziqish keen on bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The two plans are ___ (similar) each other.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "similar to"
+     ],
+     "explanation": "O‘xshashlik uchun similar to ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Madina",
+       "is",
+       "proud",
+       "of",
+       "her",
+       "latest",
+       "painting"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Madina is proud of her latest painting."
+     ],
+     "explanation": "Proud of birikmasida sifatdan keyin of keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "are",
+       "worried",
+       "about",
+       "the",
+       "final",
+       "cost"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They are worried about the final cost."
+     ],
+     "explanation": "Xarajat haqidagi xavotir worried about bilan ifodalanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Our",
+       "manager",
+       "is",
+       "responsible",
+       "for",
+       "staff",
+       "training"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Our manager is responsible for staff training."
+     ],
+     "explanation": "Vazifa yoki ish uchun mas’ul bo‘lish responsible for deyiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "quiet",
+       "café",
+       "is",
+       "suitable",
+       "for",
+       "studying"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "This quiet café is suitable for studying."
+     ],
+     "explanation": "Suitable for dan keyin bu yerda fe’lning -ing shakli kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Kamol",
+       "is",
+       "keen",
+       "on",
+       "learning",
+       "Italian"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Kamol is keen on learning Italian."
+     ],
+     "explanation": "Qiziqishni keen on bildiradi; undan keyin learning ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "two",
+       "villages",
+       "are",
+       "similar",
+       "to",
+       "each",
+       "other"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The two villages are similar to each other."
+     ],
+     "explanation": "Ikki narsaning o‘xshashligini similar to bilan ifodalaymiz."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Nodira is afraid from large dogs.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Afraid sifatidan keyin of ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The students are satisfied about their results.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "with"
+     ],
+     "explanation": "Natijadan qoniqishni satisfied with orqali aytamiz."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This jacket is suitable with cold weather.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Biror sharoitga moslik uchun suitable for ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My uncle is famous of his bread.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Nimasi bilan tanilganini famous for bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I’m familiar about this local tradition.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "with"
+     ],
+     "explanation": "Biror mavzu yoki narsa bilan tanishlik familiar with deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Her new job is similar with her old one.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "O‘xshashlikni ifodalovchi birikma similar to."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir birikmani undan keyin keladigan predlog guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "of"
+       },
+       {
+        "id": "c2",
+        "label": "with"
+       },
+       {
+        "id": "c3",
+        "label": "for"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "afraid",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "proud",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "aware",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "pleased",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "satisfied",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "familiar",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "responsible",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "suitable",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "famous",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U natijasidan juda mamnun.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She is very pleased with her result.",
+      "He is very pleased with his result.",
+      "They are very pleased with their result."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz yakuniy narxdan xavotirdamiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We are worried about the final price.",
+      "We're worried about the final price."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu xona mashg‘ulotlar uchun mos.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This room is suitable for classes.",
+      "This room is suitable for lessons."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Jasur eski uyidan faxrlanadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Jasur is proud of his old house."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu an’ana bilan tanishman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I am familiar with this tradition.",
+      "I'm familiar with this tradition."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

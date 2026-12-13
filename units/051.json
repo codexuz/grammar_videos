@@ -1,0 +1,678 @@
+{
+ "unit": 51,
+ "section": "Questions and auxiliary verbs",
+ "sectionUz": "Savollar va yordamchi fe’llar",
+ "title": "Auxiliary verbs (have/do/can etc.); I think so / I hope so etc.",
+ "level": "B2",
+ "summary": "Yordamchi fe’llar bilan qisqa javob berish va fikrni takrorlamasdan ifodalashni o‘rganasiz.",
+ "explanation": "<p>Ingliz tilida yordamchi fe’l ba’zan butun fe’l birikmasini takrorlamaslik uchun ishlatiladi. U qisqa javoblarda va boshqa birovning fikriga qo‘shilishda ham kerak bo‘ladi.</p>\n<h3>Takrorni yordamchi fe’l bilan almashtirish</h3>\n<p>Bir fikrda fe’l yoki fe’l birikmasi takrorlanmasligi uchun uning o‘rnida mos yordamchi fe’l ishlatiladi. Yordamchi fe’l zamon va ma’noga mos bo‘lishi kerak: <strong>be</strong>, <strong>have</strong>, modal fe’l yoki kerak bo‘lsa <strong>do</strong>.</p>\n<ul><li>Nodira has finished the report, and I have too.<br><em>Nodira hisobotni tugatdi, men ham tugatdim.</em></li><li>He can speak Korean, but his sister can’t.<br><em>U koreyscha gapira oladi, ammo singlisi gapira olmaydi.</em></li></ul>\n<h3>Qisqa javoblar</h3>\n<p>Savolga qisqa javob berishda asosiy fe’lni qaytarmay, savoldagi yordamchi fe’lni ishlating. Ijobiy javobda odatda fe’lning tasdiq shakli, inkor javobda esa uning inkor shakli keladi. <strong>Do</strong> yordamchi fe’li esa savolda boshqa yordamchi fe’l bo‘lmaganda ishlatiladi.</p>\n<ul><li>“Have you seen this film?” “Yes, I have.”<br><em>“Bu filmni ko‘rganmisan?” “Ha, ko‘rganman.”</em></li><li>“Did they call?” “No, they didn’t.”<br><em>“Ular qo‘ng‘iroq qilishdimi?” “Yo‘q, qilishmadi.”</em></li></ul>\n<h3>Fikrga qo‘shilish: so va neither</h3>\n<p>Ijobiy gapga qo‘shilish uchun <strong>so + yordamchi fe’l + ega</strong> tartibidan foydalaning. Inkor gapga qo‘shilish uchun <strong>neither + yordamchi fe’l + ega</strong> tartibini qo‘llang. Yordamchi fe’l birinchi gapdagi zamon va fe’l turiga mos keladi.</p>\n<ul><li>“I’m exhausted.” “So am I.”<br><em>“Juda charchadim.” “Men ham.”</em></li><li>“I don’t eat meat.” “Neither does Aziz.”<br><em>“Men go‘sht yemayman.” “Aziz ham yemaydi.”</em></li></ul>\n<h3>I think so va o‘xshash iboralar</h3>\n<p><strong>I think so</strong>, <strong>I hope so</strong> va <strong>I suppose so</strong> kabi iboralar oldingi gapdagi fikrni to‘liq takrorlamaslikka yordam beradi. Salbiy javob uchun <strong>I don’t think so</strong> yoki <strong>I hope not</strong> deyish mumkin. Bu iboralarda <strong>so</strong> odatda “shunday” yoki “ha” ma’nosini, <strong>not</strong> esa inkorni bildiradi.</p>\n<ul><li>“Is the café still open?” “I think so.”<br><em>“Kafe hali ham ochiqmi?” “Menimcha, ha.”</em></li><li>“Will the rain stop soon?” “I hope not.”<br><em>“Yomg‘ir tez orada to‘xtaydimi?” “Umid qilamanki, yo‘q.”</em></li></ul>\n<h3>Asosiy qoliplar</h3>\n<table><thead><tr><th>Vazifa</th><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>Qisqa ijobiy javob</td><td>Yes, + ega + yordamchi fe’l</td><td>Yes, she has.</td></tr><tr><td>Qisqa inkor javob</td><td>No, + ega + yordamchi fe’l + not</td><td>No, she hasn’t.</td></tr><tr><td>Ijobiy fikrga qo‘shilish</td><td>So + yordamchi fe’l + ega</td><td>So do I.</td></tr><tr><td>Inkor fikrga qo‘shilish</td><td>Neither + yordamchi fe’l + ega</td><td>Neither can I.</td></tr><tr><td>Taxmin yoki umid</td><td>I think/hope + so/not</td><td>I hope so.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Javobdagi yordamchi fe’lni savoldagi zamon va fe’l turiga qarab tanlang.</li><li>So bilan tuzilgan qo‘shilish qolipida yordamchi fe’l egadan oldin keladi.</li><li>Boshqa odamning inkor fikriga qo‘shilganda neither ishlating.</li><li>“Menimcha, yo‘q” deyish uchun ko‘pincha I don’t think so deyiladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She has arrived, and so do I.</s><br>✓ <strong>She has arrived, and so have I.</strong><br>Birinchi gapda Present perfect ishlatilgani uchun have yordamchi fe’li kerak.</li><li>✗ <s>I can’t drive, and so can my brother.</s><br>✓ <strong>I can’t drive, and neither can my brother.</strong><br>Inkor fikrga qo‘shilishda so emas, neither ishlatiladi.</li><li>✗ <s>“Did you call?” “Yes, I have.”</s><br>✓ <strong>“Did you call?” “Yes, I did.”</strong><br>Qisqa javobda did savoldagi yordamchi fe’lga mos keladi.</li><li>✗ <s>Neither I can.</s><br>✓ <strong>Neither can I.</strong><br>Neither bilan yordamchi fe’l egadan oldin keladi.</li><li>✗ <s>I hope it so.</s><br>✓ <strong>I hope so.</strong><br>Bu iborada so oldingi fikrning o‘rnini bosadi va undan oldin it qo‘yilmaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "“Have they booked a table?” “Yes, they ___.”",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "are"
+       },
+       {
+        "key": "B",
+        "text": "do"
+       },
+       {
+        "key": "C",
+        "text": "have"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Savolda have ishlatilgani uchun qisqa javobda ham have kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "“Did Malika send the email?” “No, she ___.”",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "doesn’t"
+       },
+       {
+        "key": "B",
+        "text": "didn’t"
+       },
+       {
+        "key": "C",
+        "text": "hasn’t"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Savol o‘tgan zamondagi did bilan berilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "“I’m a little nervous.” “So ___ I.”",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "am"
+       },
+       {
+        "key": "B",
+        "text": "have"
+       },
+       {
+        "key": "C",
+        "text": "do"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Birinchi gapdagi am yordamchi fe’li takrorlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "“We can’t stay long.” “Neither ___ I.”",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "can"
+       },
+       {
+        "key": "B",
+        "text": "am"
+       },
+       {
+        "key": "C",
+        "text": "do"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Birinchi gapdagi can yordamchi fe’li mos keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "“Is the library open today?” “I think ___.”",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "so"
+       },
+       {
+        "key": "B",
+        "text": "it"
+       },
+       {
+        "key": "C",
+        "text": "do"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "I think so oldingi savolga ijobiy taxmin bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "“Will the bus be late?” “I hope ___.”",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "isn’t"
+       },
+       {
+        "key": "B",
+        "text": "not"
+       },
+       {
+        "key": "C",
+        "text": "no"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "I hope not “umid qilamanki, yo‘q” ma’nosini beradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "“I don’t enjoy crowded places.” “Neither ___ Laylo.”",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is"
+       },
+       {
+        "key": "B",
+        "text": "does"
+       },
+       {
+        "key": "C",
+        "text": "has"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Present simple inkor gapdagi asosiy fe’l uchun does ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "“Has your brother arrived?” “No, he ___.”",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "hasn’t"
+       },
+       {
+        "key": "B",
+        "text": "didn’t"
+       },
+       {
+        "key": "C",
+        "text": "isn’t"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Qisqa javobda savoldagi has inkor shaklida qaytariladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "“Are you ready?” “Yes, I ___ (be).”",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "am"
+     ],
+     "explanation": "Are you savoliga qisqa ijobiy javobda am ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Did he ___ (call) you yesterday?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "call"
+     ],
+     "explanation": "Did dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Have you ___ (see) the new café?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "seen"
+     ],
+     "explanation": "Have dan keyin past participle shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Aziza can sing, and ___ can I.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Ijobiy fikrga qo‘shilish uchun so qolipi ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "“Is the post office open?” “I think ___.”",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "I think so oldingi savolga ijobiy taxmin bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "“Will we find a taxi?” “I hope ___.”",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "I hope so umidni qisqa ifodalaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "“Is the road clear?” “I hope ___; it’s snowing.”",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "not"
+     ],
+     "explanation": "Umid qilinayotgan holat ro‘y bermasligini aytish uchun not ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They weren’t late, but we ___.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "were"
+     ],
+     "explanation": "Birinchi qismdagi be fe’li o‘tgan zamonda were shaklida takrorlanadi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "haven't",
+       "seen",
+       "that",
+       "film,",
+       "but",
+       "Dilshod",
+       "has"
+      ],
+      "distractors": [
+       "did"
+      ]
+     },
+     "acceptedAnswers": [
+      "I haven't seen that film, but Dilshod has."
+     ],
+     "explanation": "Ikkinchi qismda has birinchi qismdagi have seen birikmasining o‘rnida turibdi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Neither",
+       "can",
+       "Malika",
+       "join",
+       "us",
+       "tonight"
+      ],
+      "distractors": [
+       "does"
+      ]
+     },
+     "acceptedAnswers": [
+      "Neither can Malika join us tonight."
+     ],
+     "explanation": "Neither dan keyin yordamchi fe’l, so‘ng ega keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "“Are",
+       "you",
+       "free?”",
+       "“Yes,",
+       "I",
+       "am.”"
+      ],
+      "distractors": [
+       "do"
+      ]
+     },
+     "acceptedAnswers": [
+      "“Are you free?” “Yes, I am.”"
+     ],
+     "explanation": "Qisqa javobda savoldagi are fe’li am shaklida qaytariladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "think",
+       "so;",
+       "the",
+       "weather",
+       "looks",
+       "fine"
+      ],
+      "distractors": [
+       "not"
+      ]
+     },
+     "acceptedAnswers": [
+      "I think so; the weather looks fine."
+     ],
+     "explanation": "I think so oldingi fikrga ijobiy munosabat bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "“She",
+       "works",
+       "nearby.”",
+       "“So",
+       "does",
+       "my",
+       "cousin.”"
+      ],
+      "distractors": [
+       "has"
+      ]
+     },
+     "acceptedAnswers": [
+      "“She works nearby.” “So does my cousin.”"
+     ],
+     "explanation": "Present simple dagi works uchun so dan keyin does keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "“We",
+       "weren’t",
+       "invited.”",
+       "“Neither",
+       "were",
+       "our",
+       "neighbours.”"
+      ],
+      "distractors": [
+       "did"
+      ]
+     },
+     "acceptedAnswers": [
+      "“We weren’t invited.” “Neither were our neighbours.”"
+     ],
+     "explanation": "Birinchi gapdagi were yordamchi fe’li ikkinchi gapda ham ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She is tired, and so do I.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "am"
+     ],
+     "explanation": "Birinchi gapda is ishlatilgani uchun qo‘shilishda am kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They didn’t order dessert, and neither were we.",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "did"
+     ],
+     "explanation": "Birinchi gap Past simple da bo‘lgani uchun neither dan keyin did keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "“Have you met Rustam?” “Yes, I do.”",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Savoldagi have qisqa javobda ham saqlanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "“Did Kamola call?” “No, she hasn’t.”",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "didn’t"
+     ],
+     "explanation": "Did bilan berilgan savolga qisqa javobda did ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They can cook, and so are we.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "can"
+     ],
+     "explanation": "Birinchi gapdagi can ikkinchi qismda ham ishlatilishi kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I don’t think so the shop is open.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "that"
+     ],
+     "explanation": "To‘liq fikrni davom ettirganda so emas, that ishlatilishi mumkin."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni vazifasiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Qisqa javob"
+       },
+       {
+        "id": "c2",
+        "label": "Fikrga qo‘shilish"
+       },
+       {
+        "id": "c3",
+        "label": "Taxmin yoki umid"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "No, she hasn’t.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Yes, we do.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "So can I.",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "Neither does Aziz.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "I think so.",
+        "category": "c3"
+       },
+       {
+        "id": "i6",
+        "text": "I hope not.",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "No, they didn’t.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "So am I.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "I suppose so.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men ham bu qo‘shiqni bilaman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "So do I.",
+      "I do too."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular hali kelishmadimi? Yo‘q.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Haven’t they arrived yet? No, they haven’t.",
+      "Have they not arrived yet? No, they haven’t."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Menimcha, do‘kon hali ochiq.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I think so; the shop is still open.",
+      "I think the shop is still open."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men ham mashina hayday olmayman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Neither can I.",
+      "I can’t either."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Umid qilamanki, ular adashishmagan.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I hope not.",
+      "I hope they aren’t mistaken."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

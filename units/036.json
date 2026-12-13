@@ -1,0 +1,676 @@
+{
+ "unit": 36,
+ "section": "Modals",
+ "sectionUz": "Modal fe’llar",
+ "title": "Would",
+ "level": "B2",
+ "summary": "Would yordamida faraziy natijalar, o‘tmishdagi odatlar va o‘tmishda kelajak deb ko‘rilgan ishlarni ifodalaysiz.",
+ "explanation": "<p>Would modal fe’li faraziy vaziyatlar, o‘tmishda takrorlangan ishlar va o‘tmish nuqtasidan keyin sodir bo‘lishi kutilgan voqealarni ifodalaydi. Undan keyin fe’lning boshlang‘ich shakli keladi.</p> <h3>Faraziy vaziyat va natija</h3> <p>Tasavvur qilinayotgan vaziyatning natijasini aytishda would ishlatiladi. Ko‘pincha u if bilan boshlangan shartdan keyin keladi; would dan so‘ng fe’lning boshlang‘ich shakli qo‘yiladi.</p>\n<ul><li>If I had more free time, I would learn to cook.<br><em>Bo‘sh vaqtim ko‘proq bo‘lsa, ovqat pishirishni o‘rganardim.</em></li><li>Would you move abroad if you found a good job?<br><em>Yaxshi ish topsangiz, chet elga ko‘chib ketarmidingiz?</em></li></ul>\n<h3>O‘tmishda takrorlangan ishlar</h3>\n<p>Would o‘tmishda muntazam takrorlangan harakat yoki odatni ko‘rsatishi mumkin. Bu ma’noda ko‘pincha every day, often yoki when I was young kabi vaqt ifodalari yordam beradi.</p>\n<ul><li>Every summer, we would visit our cousins in Bukhara.<br><em>Har yozda Buxorodagi amakivachchalarimiznikiga borardik.</em></li><li>After dinner, my grandfather would tell us funny stories.<br><em>Kechki ovqatdan keyin bobom bizga kulgili hikoyalar aytib berardi.</em></li></ul>\n<h3>O‘tmish nuqtasidan keyingi kelajak</h3>\n<p>Biror kishi o‘tmishda aytgan yoki o‘ylagan paytda hali kelajakda bo‘lgan ishni would bilan ifodalash mumkin. Bu holatda would ko‘pincha said, knew yoki thought kabi o‘tmishdagi fe’llardan keyin keladi.</p>\n<ul><li>Nodira said she would call after the meeting.<br><em>Nodira yig‘ilishdan keyin qo‘ng‘iroq qilishini aytdi.</em></li><li>We knew the road would be busy on Friday.<br><em>Juma kuni yo‘l tirband bo‘lishini bilardik.</em></li></ul>\n<h3>O‘tmishdagi istak yoki ishlamay qolish</h3>\n<p>Wouldn’t ba’zan o‘tmishda kimdir biror ishni qilishni istamaganini bildiradi. Shuningdek, biror narsa ishlamaganini yoki kutilganidek bo‘lmaganini aytishda ham ishlatiladi.</p>\n<ul><li>He wouldn’t share the password with anyone.<br><em>U parolni hech kimga aytishni istamadi.</em></li><li>The old printer wouldn’t work this morning.<br><em>Eski printer bugun ertalab ishlamay qo‘ydi.</em></li></ul>\n<h3>Would shakllari</h3>\n<table><thead><tr><th>Turi</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Bo‘lishli</td><td>Ega + would + fe’lning boshlang‘ich shakli</td><td>I would stay.</td></tr><tr><td>Bo‘lishsiz</td><td>Ega + would not (wouldn’t) + fe’lning boshlang‘ich shakli</td><td>I wouldn’t stay.</td></tr><tr><td>So‘roq</td><td>Would + ega + fe’lning boshlang‘ich shakli?</td><td>Would you stay?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Would dan keyin fe’lga -s yoki -ed qo‘shmang: would go, would have.</li><li>Would o‘tmishdagi takroriy harakatlar uchun ishlatiladi, lekin odatda holatni bildiruvchi fe’llar bilan ishlatilmaydi.</li><li>O‘tmishda aytilgan kelajak haqidagi gaplarda will o‘rniga would ishlatilishi mumkin.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>If I will have time, I would join you.</s><br>✓ <strong>If I had time, I would join you.</strong><br>Bu faraziy gapda if qismida will emas, had ishlatiladi.</li><li>✗ <s>We would visited this park every summer.</s><br>✓ <strong>We would visit this park every summer.</strong><br>Would dan keyin fe’lning boshlang‘ich shakli keladi.</li><li>✗ <s>She said she will arrive by noon.</s><br>✓ <strong>She said she would arrive by noon.</strong><br>O‘tmishda aytilgan kelajak haqidagi gapda will o‘rniga would keladi.</li><li>✗ <s>During that year, he would owned a small café.</s><br>✓ <strong>During that year, he owned a small café.</strong><br>Would dan keyin fe’lning boshlang‘ich shakli keladi; bu yerda owned fe’li o‘tmishdagi holatni bildiradi.</li><li>✗ <s>As a child, I would drew maps for hours.</s><br>✓ <strong>As a child, I would draw maps for hours.</strong><br>O‘tmishdagi odatni bildirgan would dan keyin draw shakli ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If Malika lived nearer, she ___ to work.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "cycled"
+       },
+       {
+        "key": "B",
+        "text": "would cycle"
+       },
+       {
+        "key": "C",
+        "text": "will cycle"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Faraziy natijada would dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Every Sunday, my grandfather ___ us to the market.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will take"
+       },
+       {
+        "key": "B",
+        "text": "would take"
+       },
+       {
+        "key": "C",
+        "text": "would took"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Would take o‘tmishda takrorlangan harakatni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He promised that he ___ the results on Monday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would sent"
+       },
+       {
+        "key": "B",
+        "text": "would send"
+       },
+       {
+        "key": "C",
+        "text": "will sent"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "O‘tmishda berilgan va’da ortidan would send ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "If we had more time, we ___ Khiva.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will visit"
+       },
+       {
+        "key": "B",
+        "text": "would visited"
+       },
+       {
+        "key": "C",
+        "text": "would visit"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Would dan keyin visit boshlang‘ich shaklda keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "As a child, Samira ___ for hours.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would drew"
+       },
+       {
+        "key": "B",
+        "text": "will draw"
+       },
+       {
+        "key": "C",
+        "text": "would draw"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Would draw bolalikdagi takroriy odatni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They thought the prices ___ the following year.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "would rose"
+       },
+       {
+        "key": "B",
+        "text": "would rise"
+       },
+       {
+        "key": "C",
+        "text": "will rose"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "O‘tmishdagi fikrdan keyin kelajakdagi voqea would rise bilan beriladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The old lift ___, so we took the stairs.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "wouldn’t work"
+       },
+       {
+        "key": "B",
+        "text": "wouldn’t worked"
+       },
+       {
+        "key": "C",
+        "text": "won’t worked"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Wouldn’t dan keyin work boshlang‘ich shaklda keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you choose the blue one if it were cheaper?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Would"
+       },
+       {
+        "key": "B",
+        "text": "Did"
+       },
+       {
+        "key": "C",
+        "text": "Will"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Faraziy savolda would egadan oldin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If we had a car, we ___ (travel) more often.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "would travel"
+     ],
+     "explanation": "Bu faraziy natijada would travel ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "At university, we ___ (meet) in the library on Fridays.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "would meet"
+     ],
+     "explanation": "Would meet o‘tmishdagi muntazam odatni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Samir said he ___ (bring) tea for everyone.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "would bring"
+     ],
+     "explanation": "O‘tmishdagi gapdan keyin kelajakdagi harakat would bring bilan beriladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The old printer ___ (not work) this morning.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "would not work",
+      "wouldn't work"
+     ],
+     "explanation": "Wouldn’t work qurilmaning ishlamay qolganini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "If I were you, I ___ (choose) the earlier train.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "would choose"
+     ],
+     "explanation": "Faraziy vaziyatning natijasi would choose bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "When she was a child, she ___ (read) before bed every night.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "would read"
+     ],
+     "explanation": "Would read bolalikdagi takroriy odatni ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We knew the weather ___ (get) colder by evening.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "would get"
+     ],
+     "explanation": "O‘tmishdagi nuqtadan keyingi kutilgan o‘zgarish would get bilan beriladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He ___ (not tell) anyone where he had hidden the key.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "would not tell",
+      "wouldn't tell"
+     ],
+     "explanation": "Wouldn’t tell o‘tmishdagi istamaslikni bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "If",
+       "I",
+       "knew",
+       "her",
+       "number,",
+       "I",
+       "would",
+       "call",
+       "her"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "If I knew her number, I would call her."
+     ],
+     "explanation": "If qismidan keyin faraziy natija would call bilan beriladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "After",
+       "school,",
+       "we",
+       "would",
+       "play",
+       "chess",
+       "outside"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "After school, we would play chess outside."
+     ],
+     "explanation": "Would play o‘tmishda muntazam takrorlangan ishni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziz",
+       "said",
+       "he",
+       "would",
+       "bring",
+       "the",
+       "documents",
+       "tomorrow"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Aziz said he would bring the documents tomorrow."
+     ],
+     "explanation": "O‘tmishda aytilgan kelajakdagi ish would bring bilan ifodalanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "old",
+       "gate",
+       "wouldn’t",
+       "open",
+       "in",
+       "the",
+       "rain"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The old gate wouldn’t open in the rain."
+     ],
+     "explanation": "Wouldn’t dan keyin open fe’li boshlang‘ich shaklda keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Would",
+       "you",
+       "live",
+       "abroad",
+       "if",
+       "work",
+       "allowed"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Would you live abroad if work allowed?"
+     ],
+     "explanation": "Faraziy savolda Would ega oldidan qo‘yiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "When",
+       "she",
+       "was",
+       "young,",
+       "she",
+       "would",
+       "visit",
+       "her",
+       "aunt"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "When she was young, she would visit her aunt."
+     ],
+     "explanation": "Would visit o‘tmishdagi odatiy harakatni bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "If I will have time, I would join you.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "Faraziy gapda if qismida had ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My brother would went fishing every weekend.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "go"
+     ],
+     "explanation": "Would dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They said they will arrive by noon.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "would"
+     ],
+     "explanation": "O‘tmishdagi xabar ortidan kelajakdagi ish would bilan ifodalanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Every summer, we would drove to the lake.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "drive"
+     ],
+     "explanation": "Would dan keyin drove emas, drive ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I would knows the answer if I studied.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "know"
+     ],
+     "explanation": "Would dan keyin fe’lga -s qo‘shilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The children wouldn’t stayed indoors all day.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "stay"
+     ],
+     "explanation": "Wouldn’t dan keyin fe’lning boshlang‘ich shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni would ning vazifasiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Faraziy vaziyat"
+       },
+       {
+        "id": "c2",
+        "label": "O‘tmishdagi odat"
+       },
+       {
+        "id": "c3",
+        "label": "O‘tmishda kelajak"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "If I had a boat, I would sail every weekend.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "We would cycle to school every day.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Nargiza said she would email me.",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "I would buy the blue coat if it fit.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "As children, they would build tents in the garden.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "The forecast said it would snow overnight.",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "Would you live in Seoul for a year?",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "Our teacher would tell us a story on Fridays.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "He knew the train would be late.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Pulim ko‘proq bo‘lsa, uy olardim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "If I had more money, I would buy a house.",
+      "I would buy a house if I had more money."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bolaligimizda yozda tog‘ga borardik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "When we were children, we would go to the mountains in summer.",
+      "As children, we would go to the mountains in summer."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U ertasi kuni qaytishini aytdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He said he would return the next day.",
+      "She said she would return the next day."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Eski eshik ochilmay qo‘ydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The old door wouldn’t open.",
+      "The old door would not open."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men o‘rningizda bo‘lsam, unga yozardim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "If I were you, I would write to him.",
+      "If I were you, I would write to her.",
+      "If I were you, I’d write to them."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

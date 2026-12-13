@@ -1,0 +1,680 @@
+{
+ "unit": 119,
+ "section": "Conjunctions and prepositions",
+ "sectionUz": "Bog‘lovchilar va predloglar",
+ "title": "During, for and while",
+ "level": "B2",
+ "summary": "During, for va while yordamida vaqt va davomiylikni to‘g‘ri ifodalashni o‘rganasiz.",
+ "explanation": "<p>During, for va while vaqtga oid ma’nolarni bildiradi, ammo ulardan keyin keladigan so‘zlar turlicha bo‘ladi. Bu farqni bilish voqea qachon bo‘lganini yoki qancha davom etganini aniq aytishga yordam beradi.</p>\n<h3>During + ot: biror voqea yoki davr ichida</h3>\n<p><strong>During</strong> dan keyin ot yoki otli birikma keladi. U biror voqea yoki vaqt oralig‘i ichida sodir bo‘lgan ishni bildiradi; qancha davom etganini aytmaydi.</p>\n<ul><li>We talked during the train journey.<br><em>Poyezd safarida suhbatlashdik.</em></li><li>Madinah worked in Samarkand during the summer.<br><em>Madina yoz davomida Samarqandda ishladi.</em></li></ul>\n<h3>For + vaqt davomiyligi</h3>\n<p><strong>For</strong> dan keyin vaqt davomiyligi keladi: masalan, bir necha daqiqa, soat yoki kun. U ish qancha vaqt davom etganini bildiradi.</p>\n<ul><li>The meeting lasted for forty minutes.<br><em>Yig‘ilish qirq daqiqa davom etdi.</em></li><li>We stayed with my aunt for a week.<br><em>Xolamnikida bir hafta turdik.</em></li></ul>\n<h3>While + ega va fe’l</h3>\n<p><strong>While</strong> dan keyin ega va fe’ldan iborat gap keladi. U bir ish davom etayotgan paytda boshqa ish sodir bo‘lganini ko‘rsatadi.</p>\n<ul><li>I listened to a podcast while I was cooking.<br><em>Ovqat pishirayotganimda podkast tingladim.</em></li><li>While Aziz was studying, his sister made tea.<br><em>Aziz dars qilayotganida, singlisi choy damladi.</em></li></ul>\n<h3>Ma’nodagi farqni tanlash</h3>\n<p><strong>For</strong> davomiylikni, <strong>during</strong> esa voqea yoki davrni bildiradi. <strong>While</strong> dan keyin to‘liq gap kelgani uchun undan so‘ng darhol faqat otni qo‘yib bo‘lmaydi.</p>\n<ul><li>I slept for two hours during the flight.<br><em>Parvoz paytida ikki soat uxladim.</em></li><li>The children played outside while their parents talked.<br><em>Ota-onasi suhbatlashayotganida bolalar tashqarida o‘ynashdi.</em></li></ul>\n<h3>Asosiy qoliplar</h3>\n<table><thead><tr><th>So‘z</th><th>Keyin nima keladi?</th><th>Misol qolip</th></tr></thead><tbody><tr><td>during</td><td>ot yoki otli birikma</td><td>during the lesson</td></tr><tr><td>for</td><td>vaqt davomiyligi</td><td>for three days</td></tr><tr><td>while</td><td>ega + fe’l qatnashgan gap</td><td>while I was working</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>“Qancha vaqt?” degan savolga javob bersangiz, odatda for ishlating.</li><li>During dan keyin voqea yoki davr nomi keladi: during the match, during winter.</li><li>While dan keyin ega va fe’l borligini tekshiring.</li><li>Bir gapda bir nechta vaqt ifodasi bo‘lishi mumkin: for two hours during the trip.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I waited during three hours.</s><br>✓ <strong>I waited for three hours.</strong><br>Uch soat — davomiylik, shuning uchun for ishlatiladi.</li><li>✗ <s>We met while the concert.</s><br>✓ <strong>We met during the concert.</strong><br>The concert otli birikma, shuning uchun undan oldin during keladi.</li><li>✗ <s>She called me during I was driving.</s><br>✓ <strong>She called me while I was driving.</strong><br>I was driving ega va fe’lli gap bo‘lgani uchun while kerak.</li><li>✗ <s>He lived in Tashkent during two years.</s><br>✓ <strong>He lived in Tashkent for two years.</strong><br>Ikki yil vaqt davomiyligini bildiradi.</li><li>✗ <s>While the lunch, we discussed the plan.</s><br>✓ <strong>During lunch, we discussed the plan.</strong><br>Lunch bu gapda ot bo‘lib, undan oldin during ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They stayed in Khiva ___ four nights.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "during"
+       },
+       {
+        "key": "C",
+        "text": "while"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Four nights qancha vaqt qolishganini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I saw Nodira ___ the conference.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "during"
+       },
+       {
+        "key": "B",
+        "text": "while"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "The conference — voqea nomi, undan oldin during keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please keep your phone silent ___ the film is on.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "while"
+       },
+       {
+        "key": "B",
+        "text": "during"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "The film is on ega va fe’lli gap, shuning uchun while kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The bus stopped ___ a few minutes.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "during"
+       },
+       {
+        "key": "B",
+        "text": "while"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "A few minutes davomiylikni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Rustam took notes ___ the lecture.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "during"
+       },
+       {
+        "key": "B",
+        "text": "while"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "The lecture — otli birikma."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ I was waiting, I checked my messages.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "While"
+       },
+       {
+        "key": "B",
+        "text": "During"
+       },
+       {
+        "key": "C",
+        "text": "For"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "I was waiting to‘liq gap bo‘lgani uchun while ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The shop is closed ___ the winter break.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "during"
+       },
+       {
+        "key": "C",
+        "text": "while"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "The winter break — vaqt davrining nomi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My brother practised the piano ___ an hour.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "while"
+       },
+       {
+        "key": "B",
+        "text": "during"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "An hour mashq qancha davom etganini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We waited ___ (twenty minutes) for the taxi.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Twenty minutes kutish qancha davom etganini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I met my old teacher ___ (the book fair).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "during"
+     ],
+     "explanation": "The book fair — voqea nomi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (we were travelling), we listened to music.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "While"
+     ],
+     "explanation": "We were travelling ega va fe’l qatnashgan gap."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The baby slept ___ (the whole afternoon).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "The whole afternoon bu yerda uyqu davomiyligini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "A lot changed ___ (the last decade).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "during"
+     ],
+     "explanation": "The last decade — muayyan vaqt davri."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (I was making breakfast), my sister set the table.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "While"
+     ],
+     "explanation": "I was making breakfast to‘liq gap bo‘lgani uchun while kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They practised the song ___ (an hour) every day.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "An hour mashqning davomiyligini ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We took photos ___ (our visit to the old city).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "during"
+     ],
+     "explanation": "Our visit to the old city otli birikma."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "talked",
+       "during",
+       "the",
+       "long",
+       "bus",
+       "ride"
+      ],
+      "distractors": [
+       "for"
+      ]
+     },
+     "acceptedAnswers": [
+      "We talked during the long bus ride."
+     ],
+     "explanation": "During dan keyin the long bus ride otli birikmasi keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Dilnoza",
+       "studied",
+       "for",
+       "three",
+       "hours",
+       "after",
+       "work"
+      ],
+      "distractors": [
+       "during"
+      ]
+     },
+     "acceptedAnswers": [
+      "Dilnoza studied for three hours after work."
+     ],
+     "explanation": "For dan keyin uch soatlik davomiylik kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "called",
+       "him",
+       "while",
+       "I",
+       "was",
+       "walking",
+       "home"
+      ],
+      "distractors": [
+       "during"
+      ]
+     },
+     "acceptedAnswers": [
+      "I called him while I was walking home."
+     ],
+     "explanation": "While dan keyin I was walking home gapi keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "ate",
+       "lunch",
+       "during",
+       "the",
+       "short",
+       "break"
+      ],
+      "distractors": [
+       "while"
+      ]
+     },
+     "acceptedAnswers": [
+      "We ate lunch during the short break."
+     ],
+     "explanation": "The short break otli birikmasi oldidan during ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "students",
+       "waited",
+       "for",
+       "twenty",
+       "minutes",
+       "outside"
+      ],
+      "distractors": [
+       "during"
+      ]
+     },
+     "acceptedAnswers": [
+      "The students waited for twenty minutes outside."
+     ],
+     "explanation": "For yigirma daqiqalik davomiylikni ko‘rsatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "While",
+       "Farida",
+       "was",
+       "reading,",
+       "the",
+       "lights",
+       "went",
+       "out"
+      ],
+      "distractors": [
+       "During"
+      ]
+     },
+     "acceptedAnswers": [
+      "While Farida was reading, the lights went out."
+     ],
+     "explanation": "While dan keyin Farida was reading ega va fe’lli gapi keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We walked during two hours.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Ikki soat davomiylik bo‘lgani uchun for ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I fell asleep for the lecture.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "during"
+     ],
+     "explanation": "The lecture voqea nomi bo‘lgani uchun during kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "While the match, it started raining.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "During"
+     ],
+     "explanation": "The match otli birikma, undan oldin during keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She smiled during I told the story.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "while"
+     ],
+     "explanation": "I told the story to‘liq gap bo‘lgani uchun while ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He worked at the café during six months.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Six months ishlash davomiyligini bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "For the game, nobody checked their phones.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "During"
+     ],
+     "explanation": "The game voqea nomi bo‘lgani uchun during ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir birikmani undan oldin mos keladigan so‘z guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "during + ot"
+       },
+       {
+        "id": "c2",
+        "label": "for + davomiylik"
+       },
+       {
+        "id": "c3",
+        "label": "while + gap"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "the school holiday",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "ten minutes",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "the guests were arriving",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "the football match",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "a whole month",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "we were having dinner",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "the morning lesson",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "three days",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "I was looking for my keys",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Uchrashuvda men uni ko‘rdim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I saw him during the meeting.",
+      "I saw her during the meeting."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular ikki hafta kutishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They waited for two weeks."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men ovqat pishirayotganimda u qo‘ng‘iroq qildi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He called while I was cooking.",
+      "She called while I was cooking.",
+      "They called while I was cooking."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Safar davomida ko‘p surat oldik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We took many photos during the trip.",
+      "We took a lot of photos during the trip."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Aziz o‘qiyotganida, men choy damladim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I made tea while Aziz was studying."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,663 @@
+{
+ "unit": 2,
+ "section": "Present and past",
+ "sectionUz": "Hozirgi va o‘tgan zamon",
+ "title": "Present simple (I do)",
+ "level": "B1",
+ "summary": "Present simple yordamida odatlar, muntazam ishlar va umumiy faktlar haqida gapira olasiz.",
+ "explanation": "<p>Present simple hozirgi paytdagi odatlar, muntazam takrorlanadigan ishlar va odatda to‘g‘ri bo‘lgan faktlarni ifodalaydi. Bu zamonda fe’l shakli egaga qarab o‘zgaradi, inkor va savollarda esa ko‘pincha do yoki does ishlatiladi.</p> <h3>Odatlar va muntazam ishlar</h3> <p>Takrorlanadigan ishlar, kundalik tartib va odatlarni aytishda Present simple ishlatiladi. Ko‘pincha <strong>every day</strong>, <strong>usually</strong> yoki <strong>on Mondays</strong> kabi vaqt iboralari keladi.</p>\n<ul><li>I walk to work every day.<br><em>Men har kuni ishga piyoda boraman.</em></li><li>Aziza usually calls her grandmother on Sundays.<br><em>Aziza odatda yakshanba kunlari buvisiga qo‘ng‘iroq qiladi.</em></li></ul>\n<h3>Umumiy faktlar</h3>\n<p>Umumiy haqiqatlar, ilmiy faktlar va odatda o‘zgarmaydigan holatlar uchun ham Present simple qo‘llanadi. Bu gaplarda ish muayyan bir daqiqada sodir bo‘layotgani emas, balki umumiy holat muhim.</p>\n<ul><li>Water freezes at zero degrees Celsius.<br><em>Suv Selsiy bo‘yicha nol darajada muzlaydi.</em></li><li>My parents live in Bukhara.<br><em>Ota-onam Buxoroda yashaydi.</em></li></ul>\n<h3>He, she, it bilan fe’l shakli</h3>\n<p>I, you, we va they bilan fe’lning oddiy shakli ishlatiladi. He, she yoki it bilan darak gapda fe’lga odatda <strong>-s</strong> qo‘shiladi; ayrim fe’llarga <strong>-es</strong> qo‘shiladi yoki imlosi o‘zgaradi.</p>\n<ul><li>We study English after dinner.<br><em>Biz kechki ovqatdan keyin ingliz tilini o‘rganamiz.</em></li><li>Otabek watches the news every evening.<br><em>Otabek har kuni kechqurun yangiliklarni ko‘radi.</em></li></ul>\n<h3>Inkor va savollar</h3>\n<p>Oddiy fe’llar bilan inkor gapda I, you, we, they dan keyin <strong>do not</strong>, he, she, it dan keyin esa <strong>does not</strong> ishlatiladi. Savolda do yoki does egadan oldin keladi; undan keyingi fe’l doim oddiy shaklda bo‘ladi.</p>\n<ul><li>They don’t eat meat.<br><em>Ular go‘sht yemaydi.</em></li><li>Does your brother drive to work?<br><em>Akangiz ishga mashinada boradimi?</em></li></ul>\n<h3>Oddiy fe’llar bilan Present simple shakllari</h3>\n<table><thead><tr><th>Gap turi</th><th>I / you / we / they</th><th>He / she / it</th></tr></thead><tbody><tr><td>Darak</td><td>work</td><td>works</td></tr><tr><td>Inkor</td><td>do not (don’t) work</td><td>does not (doesn’t) work</td></tr><tr><td>Savol</td><td>Do ... work?</td><td>Does ... work?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Darak gapda he, she, it bilan fe’lga odatda -s qo‘shing.</li><li>Does ishlatilganda fe’lga yana -s qo‘shmang: Does she work?</li><li>Do va does dan keyin fe’lning oddiy shaklini ishlating.</li><li>Vaqt iboralari odat yoki takrorlanish borligini ko‘rsatishi mumkin.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She work in a small café.</s><br>✓ <strong>She works in a small café.</strong><br>Darak gapda she bilan fe’lga odatda -s qo‘shiladi.</li><li>✗ <s>He doesn't likes spicy food.</s><br>✓ <strong>He doesn't like spicy food.</strong><br>Doesn't dan keyin fe’lning oddiy shakli keladi.</li><li>✗ <s>Do your sister speak Russian?</s><br>✓ <strong>Does your sister speak Russian?</strong><br>Your sister birlikdagi uchinchi shaxs bo‘lgani uchun does kerak.</li><li>✗ <s>They doesn't open the shop on Sundays.</s><br>✓ <strong>They don't open the shop on Sundays.</strong><br>They bilan inkor gapda don't ishlatiladi.</li><li>✗ <s>Does Jamshid lives near the station?</s><br>✓ <strong>Does Jamshid live near the station?</strong><br>Does dan keyingi fe’lga -s qo‘shilmaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My cousins ___ in Samarkand.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "lives"
+       },
+       {
+        "key": "B",
+        "text": "live"
+       },
+       {
+        "key": "C",
+        "text": "living"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "My cousins ko‘plikdagi ega, shuning uchun fe’lning oddiy shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Dilnoza ___ the bus to university.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "takes"
+       },
+       {
+        "key": "B",
+        "text": "take"
+       },
+       {
+        "key": "C",
+        "text": "taking"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Darak gapda Dilnoza bilan fe’lga -s qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ coffee after lunch.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "don't drink"
+       },
+       {
+        "key": "B",
+        "text": "not drink"
+       },
+       {
+        "key": "C",
+        "text": "doesn't drink"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "We bilan inkor gapda don't va fe’lning oddiy shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ your father work at the hospital?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Does"
+       },
+       {
+        "key": "B",
+        "text": "Do"
+       },
+       {
+        "key": "C",
+        "text": "Is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Your father birlikdagi uchinchi shaxs, shuning uchun savolda does kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The library ___ at nine on weekdays.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "open"
+       },
+       {
+        "key": "B",
+        "text": "opens"
+       },
+       {
+        "key": "C",
+        "text": "opening"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "The library birlikdagi ega bo‘lgani uchun fe’lga -s qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ my emails before breakfast.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "checks"
+       },
+       {
+        "key": "B",
+        "text": "check"
+       },
+       {
+        "key": "C",
+        "text": "does check"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "I bilan darak gapda fe’lning oddiy shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Madina ___ meat.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "doesn't eat"
+       },
+       {
+        "key": "B",
+        "text": "don't eat"
+       },
+       {
+        "key": "C",
+        "text": "doesn't eats"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Madina bilan doesn't ishlatiladi va undan keyin fe’l oddiy shaklda keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Where ___ these buses stop?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "do"
+       },
+       {
+        "key": "B",
+        "text": "does"
+       },
+       {
+        "key": "C",
+        "text": "are"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "These buses ko‘plikdagi ega, shuning uchun do ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My aunt ___ (teach) mathematics at school.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "teaches"
+     ],
+     "explanation": "My aunt birlikdagi uchinchi shaxs, teach fe’li esa -es oladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (not, buy) bread at that shop.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "don't buy",
+      "do not buy"
+     ],
+     "explanation": "We bilan inkor uchun don't va fe’lning oddiy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The baby ___ (sleep) for ten hours.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "sleeps"
+     ],
+     "explanation": "The baby birlikdagi ega bo‘lgani uchun sleep fe’liga -s qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (carry) a water bottle to work.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "carry"
+     ],
+     "explanation": "I bilan darak gapda fe’lning oddiy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ your parents ___ (visit) Khiva often?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Do, visit"
+     ],
+     "explanation": "Your parents ko‘plikdagi ega, shuning uchun savolda do va oddiy fe’l shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Akmal ___ (not, watch) sports on television.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "doesn't watch",
+      "does not watch"
+     ],
+     "explanation": "Akmal bilan doesn't ishlatiladi va watch oddiy shaklda qoladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our dog ___ (catch) the ball in the garden.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "catches"
+     ],
+     "explanation": "Our dog birlikdagi ega, catch fe’li esa -es oladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Where ___ Laylo ___ (keep) her keys?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "does, keep"
+     ],
+     "explanation": "Laylo bilan savolda does ishlatiladi, keep esa oddiy shaklda qoladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "uncle",
+       "repairs",
+       "bicycles",
+       "in",
+       "his",
+       "garage"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "My uncle repairs bicycles in his garage."
+     ],
+     "explanation": "My uncle uchinchi shaxs birlik bo‘lgani uchun repair fe’liga -s qo‘shiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "visit",
+       "their",
+       "grandparents",
+       "every",
+       "month"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They visit their grandparents every month."
+     ],
+     "explanation": "They bilan fe’lning oddiy shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Does",
+       "your",
+       "neighbour",
+       "grow",
+       "tomatoes",
+       "at",
+       "home"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Does your neighbour grow tomatoes at home?"
+     ],
+     "explanation": "Savolda does egadan oldin keladi, grow esa oddiy shaklda qoladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Our",
+       "train",
+       "leaves",
+       "the",
+       "station",
+       "at",
+       "six"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Our train leaves the station at six."
+     ],
+     "explanation": "Our train birlikdagi ega, shuning uchun leave fe’liga -s qo‘shiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "don't",
+       "watch",
+       "television",
+       "during",
+       "dinner"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I don't watch television during dinner."
+     ],
+     "explanation": "I bilan inkor uchun don't va fe’lning oddiy shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "students",
+       "ask",
+       "many",
+       "useful",
+       "questions"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The students ask many useful questions."
+     ],
+     "explanation": "The students ko‘plikdagi ega, shu sababli ask o‘zgarmaydi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Sardor cook dinner for his family.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "cooks"
+     ],
+     "explanation": "Sardor bilan darak gapdagi fe’lga -s qo‘shiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We doesn't need a taxi.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "don't"
+     ],
+     "explanation": "We bilan inkor shakli don't bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Does Malika speaks Turkish?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "speak"
+     ],
+     "explanation": "Does dan keyin fe’l oddiy shaklda keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My neighbours doesn't have a car.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "don't"
+     ],
+     "explanation": "My neighbours ko‘plikda, shuning uchun don't ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The museum close at five on Fridays.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "closes"
+     ],
+     "explanation": "The museum birlikdagi ega bo‘lgani uchun fe’lga -s qo‘shiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Do your brother play chess?",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Does"
+     ],
+     "explanation": "Your brother birlikdagi uchinchi shaxs, savolda does kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni darak, inkor yoki savol guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Darak"
+       },
+       {
+        "id": "c2",
+        "label": "Inkor"
+       },
+       {
+        "id": "c3",
+        "label": "Savol"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "My sister reads before bed.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "We don't use this road.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Do you know the answer?",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "The shop opens at eight.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "He doesn't drive to work.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "Does Nargiza speak Korean?",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "I drink tea after lunch.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "They don't live near the airport.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "Where do these buses stop?",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U har kuni ertalab yuguradi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He runs every morning.",
+      "She runs every morning."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz yakshanba kunlari ishlamaymiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We don't work on Sundays.",
+      "We do not work on Sundays."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Singlingiz musiqa tinglaydimi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Does your sister listen to music?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu poyezd Toshkentda to‘xtaydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This train stops in Tashkent."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular odatda uyda nonushta qilishadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They usually have breakfast at home."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,673 @@
+{
+ "unit": 105,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "Comparative 1 (cheaper, more expensive etc.)",
+ "level": "B1",
+ "summary": "Sifat va ravishlarning qiyosiy shaklini yasab, ikki narsa yoki harakatni taqqoslay olasiz.",
+ "explanation": "<p>Comparative ikki odam, narsa yoki harakatni taqqoslash uchun ishlatiladi. Qisqa so‘zlarga odatda -er qo‘shiladi, uzunroq so‘zlardan oldin esa more keladi.</p>\n<h3>Qisqa so‘zlarga -er qo‘shing</h3>\n<p>Ko‘p qisqa sifat va ravishlarda qiyosiy shakl yasash uchun so‘z oxiriga <strong>-er</strong> qo‘shiladi. So‘z oxiri <strong>-e</strong> bo‘lsa, faqat <strong>-r</strong> qo‘shiladi; undosh + unli + undosh bilan tugagan ayrim so‘zlarda oxirgi undosh ikki marta yoziladi. <strong>-y</strong> bilan tugagan so‘zlarda esa <strong>y</strong> o‘rniga <strong>i</strong> yozilib, <strong>-er</strong> qo‘shiladi.</p>\n<ul><li>This jacket is cheaper than the blue one.<br><em>Bu kurtka ko‘k kurtkadan arzonroq.</em></li><li>The road is wider near the village.<br><em>Qishloq yaqinida yo‘l kengroq.</em></li></ul>\n<h3>Uzunroq so‘zlardan oldin more ishlating</h3>\n<p>Ko‘p uzun sifatlarda qiyosiy shakl <strong>more + sifat</strong> tarzida yasaladi. <strong>-ly</strong> bilan tugaydigan ko‘p ravishlarda ham <strong>more</strong> ishlatiladi. Odatda bunday so‘zlarga yana <strong>-er</strong> qo‘shilmaydi.</p>\n<ul><li>This museum is more interesting than the old one.<br><em>Bu muzey eskisidan qiziqarliroq.</em></li><li>The nurse spoke more gently to the child.<br><em>Hamshira bola bilan muloyimroq gaplashdi.</em></li></ul>\n<h3>Ayrim so‘zlarning maxsus shakllari bor</h3>\n<p>Ba’zi sifat va ravishlarning qiyosiy shakli odatiy qoida bilan yasal­maydi, shuning uchun ularni alohida eslab qoling. Masalan, <strong>good</strong> va <strong>well</strong> so‘zlarining qiyosiy shakli <strong>better</strong>, <strong>bad</strong> va <strong>badly</strong> so‘zlariniki esa <strong>worse</strong> bo‘ladi.</p>\n<ul><li>The second meal tasted better than the first.<br><em>Ikkinchi taom birinchisidan mazaliroq edi.</em></li><li>The team played worse after the break.<br><em>Tanaffusdan keyin jamoa yomonroq o‘ynadi.</em></li></ul>\n<h3>Taqqoslashda than ishlating</h3>\n<p>Ikki narsani taqqoslaganda qiyosiy shakldan keyin odatda <strong>than</strong> keladi. Sifat otning belgisini, ravish esa ish-harakatning qanday bajarilishini bildiradi. <strong>More</strong> va <strong>-er</strong>ni bir so‘zda birga ishlatmang.</p>\n<ul><li>The bus is slower than the train.<br><em>Avtobus poyezddan sekinroq.</em></li><li>Sardor answered more confidently than I did.<br><em>Sardor mendan ishonchliroq javob berdi.</em></li></ul>\n<h3>Qiyosiy shakl yasash</h3>\n<table><thead><tr><th>So‘z turi</th><th>Asosiy shakl</th><th>Qiyosiy shakl</th></tr></thead><tbody><tr><td>Qisqa sifat</td><td>cheap</td><td>cheaper</td></tr><tr><td>-e bilan tugagan sifat</td><td>large</td><td>larger</td></tr><tr><td>Undosh + unli + undosh bilan tugagan qisqa sifat</td><td>hot</td><td>hotter</td></tr><tr><td>-y bilan tugagan sifat</td><td>easy</td><td>easier</td></tr><tr><td>Uzun sifat</td><td>expensive</td><td>more expensive</td></tr><tr><td>-ly bilan tugagan ravish</td><td>carefully</td><td>more carefully</td></tr><tr><td>Maxsus shakllar</td><td>good / well; bad / badly</td><td>better; worse</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Qiyosiy shakldan keyin taqqoslanayotgan ikkinchi narsani ko‘rsatish uchun ko‘pincha than ishlatiladi.</li><li>Sifatga -er qo‘shilganini ko‘rsangiz, unga more qo‘shmang: cheaper, more cheaper emas.</li><li>Ravish ish-harakat qanday bajarilganini bildiradi: more carefully, quicker kabi shakllarga e’tibor bering.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>This bag is more cheaper than that one.</s><br>✓ <strong>This bag is cheaper than that one.</strong><br>Cheaper shaklida qiyosiy ma’no allaqachon bor, shuning uchun more kerak emas.</li><li>✗ <s>My sister is tall than me.</s><br>✓ <strong>My sister is taller than me.</strong><br>Qisqa tall sifatining qiyosiy shakli taller bo‘ladi.</li><li>✗ <s>He speaks English fluentlier than before.</s><br>✓ <strong>He speaks English more fluently than before.</strong><br>Fluently ravishining qiyosiy shakli more bilan yasaladi.</li><li>✗ <s>This test is difficulter than the last one.</s><br>✓ <strong>This test is more difficult than the last one.</strong><br>Difficult uzun sifat bo‘lgani uchun uning oldidan more keladi.</li><li>✗ <s>She runs more fast than I do.</s><br>✓ <strong>She runs faster than I do.</strong><br>Fast so‘zining qiyosiy shakli faster bo‘ladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This laptop is ___ than mine.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "cheaper"
+       },
+       {
+        "key": "B",
+        "text": "cheapest"
+       },
+       {
+        "key": "C",
+        "text": "more cheap"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Cheap qisqa sifat bo‘lgani uchun unga -er qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The new café is ___ than the old one.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "popularer"
+       },
+       {
+        "key": "B",
+        "text": "most popular"
+       },
+       {
+        "key": "C",
+        "text": "more popular"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Popular uzunroq sifat bo‘lgani uchun uning oldidan more keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "A train usually moves ___ than a bus.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "faster"
+       },
+       {
+        "key": "B",
+        "text": "more fastly"
+       },
+       {
+        "key": "C",
+        "text": "fastest"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Fast ravishining qiyosiy shakli faster bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Dilnoza speaks English ___ than last year.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "most confidently"
+       },
+       {
+        "key": "B",
+        "text": "more confidently"
+       },
+       {
+        "key": "C",
+        "text": "confidentlier"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Confidently ravishi qiyosiy shaklda more bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Her second attempt was ___ than the first.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "better"
+       },
+       {
+        "key": "B",
+        "text": "gooder"
+       },
+       {
+        "key": "C",
+        "text": "best"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Good so‘zining qiyosiy shakli better bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This phone is ___ than my old one.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "usefuler"
+       },
+       {
+        "key": "B",
+        "text": "most useful"
+       },
+       {
+        "key": "C",
+        "text": "more useful"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Useful sifatining qiyosiy shakli more useful bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Aziz arrived ___ than his friends.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "earlier"
+       },
+       {
+        "key": "B",
+        "text": "earliest"
+       },
+       {
+        "key": "C",
+        "text": "more early"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Early so‘zida y harfi i ga almashib, -er qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The team played ___ after the break.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "badly"
+       },
+       {
+        "key": "B",
+        "text": "worse"
+       },
+       {
+        "key": "C",
+        "text": "more bad"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Badly ravishining maxsus qiyosiy shakli worse."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This chair is ___ (comfortable) than that one.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "more comfortable"
+     ],
+     "explanation": "Comfortable uzun sifat bo‘lgani uchun uning oldidan more keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Aziz finished ___ (early) than I did.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "earlier"
+     ],
+     "explanation": "Early so‘zida y harfi i ga almashib, -er qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Your answer sounds ___ (good) than mine.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "better"
+     ],
+     "explanation": "Good sifatining qiyosiy shakli better bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The driver turned ___ (careful) than before.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "more carefully"
+     ],
+     "explanation": "Turned harakatini careful emas, carefully ravishi izohlaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Today is ___ (hot) than yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "hotter"
+     ],
+     "explanation": "Hot qisqa sifatida oxirgi undosh ikki marta yoziladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This phone is ___ (expensive) than that model.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "more expensive"
+     ],
+     "explanation": "Expensive uzun sifat bo‘lgani uchun more ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She solved the puzzle ___ (quickly) than her brother.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "more quickly"
+     ],
+     "explanation": "Quickly ravishining qiyosiy shakli more bilan yasaladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "That book was ___ (bad) than the film.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "worse"
+     ],
+     "explanation": "Bad sifatining qiyosiy shakli worse bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "That",
+       "blue",
+       "jacket",
+       "is",
+       "cheaper",
+       "than",
+       "this",
+       "one"
+      ],
+      "distractors": [
+       "more"
+      ]
+     },
+     "acceptedAnswers": [
+      "That blue jacket is cheaper than this one."
+     ],
+     "explanation": "Cheaper qiyosiy shakl bo‘lgani uchun uning oldidan more kelmaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Madina",
+       "walks",
+       "more",
+       "slowly",
+       "than",
+       "her",
+       "cousin"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Madina walks more slowly than her cousin."
+     ],
+     "explanation": "Slowly ravishining qiyosiy shakli more slowly bo‘ladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "exercise",
+       "is",
+       "easier",
+       "than",
+       "the",
+       "previous",
+       "one"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "This exercise is easier than the previous one."
+     ],
+     "explanation": "Easy so‘zida y harfi i ga almashib, -er qo‘shiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Our",
+       "new",
+       "teacher",
+       "explains",
+       "things",
+       "more",
+       "clearly",
+       "than",
+       "before"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Our new teacher explains things more clearly than before."
+     ],
+     "explanation": "Clearly ravishi qiyosiy shaklda more bilan ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Today",
+       "the",
+       "weather",
+       "is",
+       "worse",
+       "than",
+       "yesterday"
+      ],
+      "distractors": [
+       "more"
+      ]
+     },
+     "acceptedAnswers": [
+      "Today the weather is worse than yesterday."
+     ],
+     "explanation": "Bad so‘zining qiyosiy shakli worse bo‘ladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Your",
+       "car",
+       "looks",
+       "newer",
+       "than",
+       "my",
+       "father's"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Your car looks newer than my father's."
+     ],
+     "explanation": "New qisqa sifatining qiyosiy shakli newer bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This river is widest than the canal.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "wider"
+     ],
+     "explanation": "Than bilan taqqoslashda wider qiyosiy shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Kamol works more careful than his teammate.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "carefully"
+     ],
+     "explanation": "Works harakatini izohlash uchun sifat emas, carefully ravishi kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This painting is beautifuler than that one.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "more beautiful"
+     ],
+     "explanation": "Beautiful uzun sifat bo‘lgani uchun more bilan qiyoslanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She arrived latest than we did.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "later"
+     ],
+     "explanation": "Than bilan qiyoslashda later ishlatiladi, latest emas."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This suitcase is heavyer than mine.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "heavier"
+     ],
+     "explanation": "Heavy so‘zida y harfi i ga almashib, -er qo‘shiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He can play the piano gooder than me.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "better"
+     ],
+     "explanation": "Well ravishining qiyosiy shakli better bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "So‘zlarni qiyosiy shakl yasash usuliga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "-er qo‘shiladi"
+       },
+       {
+        "id": "c2",
+        "label": "more ishlatiladi"
+       },
+       {
+        "id": "c3",
+        "label": "Maxsus shakl"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "cheap → cheaper",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "tall → taller",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "early → earlier",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "expensive → more expensive",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "carefully → more carefully",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "difficult → more difficult",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "good → better",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "badly → worse",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "well → better",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu yo‘l avvalgisidan kengroq.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This road is wider than the previous one.",
+      "This road is wider than the old one."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Nodira mendan tezroq yuguradi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Nodira runs faster than I do.",
+      "Nodira runs faster than me."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu mehmonxona ancha qulayroq.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This hotel is more comfortable."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Jasur bugun ehtiyotkorroq haydayapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Jasur is driving more carefully today."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kecha havo bugungidan yomonroq edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The weather was worse yesterday than today.",
+      "Yesterday the weather was worse than today's."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

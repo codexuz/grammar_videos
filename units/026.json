@@ -1,0 +1,648 @@
+{
+ "unit": 26,
+ "section": "Modals",
+ "sectionUz": "Modal fe’llar",
+ "title": "Can, could and (be) able to",
+ "level": "B1",
+ "summary": "Can, could va (be) able to bilan qobiliyat, imkon va ruxsatni ifodalay olasiz.",
+ "explanation": "<p>Bu shakllar biror ishni qila olishni yoki ruxsat so‘rashni ifodalaydi. Ularni zamon va vaziyatga mos tanlash muhim.</p> <h3>Hozirgi qobiliyat: can</h3> <p><strong>Can</strong> hozirgi yoki umumiy qobiliyatni, ba’zan esa ayni paytdagi imkonni bildiradi. Undan keyin fe’lning boshlang‘ich shakli keladi; inkor shakli <strong>can’t</strong> yoki <strong>cannot</strong> bo‘ladi.</p>\n<ul><li>I can understand the instructions.<br><em>Ko‘rsatmalarni tushuna olaman.</em></li><li>Aziza can’t come to the meeting today.<br><em>Aziza bugun yig‘ilishga kela olmaydi.</em></li></ul>\n<h3>O‘tmishdagi qobiliyat: could</h3>\n<p>O‘tmishda uzoqroq vaqt davomida mavjud bo‘lgan yoki odatiy qobiliyat uchun <strong>could</strong> ishlatiladi. Bu shakldan keyin ham fe’lning boshlang‘ich shakli keladi.</p>\n<ul><li>When I was ten, I could swim quite well.<br><em>O‘n yoshimda ancha yaxshi suza olardim.</em></li><li>My grandfather couldn’t use a computer then.<br><em>O‘shanda bobom kompyuterdan foydalana olmasdi.</em></li></ul>\n<h3>Bir martalik muvaffaqiyat: was/were able to</h3>\n<p>O‘tmishdagi muayyan bir vaziyatda ishni uddalaganingizni aytishda odatda <strong>was/were able to</strong> ishlatiladi. Bunday vaziyatda <strong>could</strong> emas, <strong>was/were able to</strong> tanlang.</p>\n<ul><li>The road was blocked, but we were able to reach the village.<br><em>Yo‘l berk edi, lekin biz qishloqqa yetib bora oldik.</em></li><li>Lola wasn’t able to unlock the door.<br><em>Lola eshik qulfini ocha olmadi.</em></li></ul>\n<h3>Boshqa zamonlar va muloyim so‘rovlar</h3>\n<p><strong>Can</strong>ning kelasi zamon yoki Perfect shakli yo‘q, shuning uchun bu o‘rinlarda <strong>will be able to</strong> va <strong>have/has been able to</strong> ishlatiladi. Ruxsatni muloyim so‘rash uchun <strong>Could I...?</strong> shakli mos keladi.</p>\n<ul><li>I’ll be able to call you after work.<br><em>Ishdan keyin sizga qo‘ng‘iroq qila olaman.</em></li><li>Could I leave my bag here?<br><em>Sumkamni shu yerda qoldirsam maylimi?</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Vaziyat</th><th>Tasdiq</th><th>Inkor</th><th>Savol</th></tr></thead><tbody><tr><td>Hozirgi qobiliyat</td><td>can + fe’l</td><td>can’t + fe’l</td><td>Can + ega + fe’l?</td></tr><tr><td>O‘tmishdagi umumiy qobiliyat</td><td>could + fe’l</td><td>couldn’t + fe’l</td><td>Could + ega + fe’l?</td></tr><tr><td>O‘tmishdagi bir martalik natija</td><td>was/were able to + fe’l</td><td>wasn’t/weren’t able to + fe’l</td><td>Was/Were + ega + able to + fe’l?</td></tr><tr><td>Kelasi zamon yoki hozirgacha</td><td>will be able to / have been able to + fe’l</td><td>won’t be able to / haven’t been able to + fe’l</td><td>Will/Have + ega + be/been able to + fe’l?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Can va could dan keyin fe’lga -s yoki to qo‘shmang.</li><li>O‘tmishdagi umumiy qobiliyat uchun could, bir martalik muvaffaqiyat uchun was/were able to ishlating.</li><li>Kelasi zamon va Present perfect shakllarida be able to dan foydalaning.</li><li>Muloyim ruxsat so‘rashda Could I...? shakli odatda Can I...? dan odobliroq eshitiladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>He can to drive a car.</s><br>✓ <strong>He can drive a car.</strong><br>Can dan keyin fe’lning boshlang‘ich shakli to siz keladi.</li><li>✗ <s>She can speaks Spanish.</s><br>✓ <strong>She can speak Spanish.</strong><br>Can dan keyingi fe’lga -s qo‘shilmaydi.</li><li>✗ <s>Yesterday, we could fix the printer after an hour.</s><br>✓ <strong>Yesterday, we were able to fix the printer after an hour.</strong><br>Muayyan o‘tmishdagi muvaffaqiyat uchun odatda were able to ishlatiladi.</li><li>✗ <s>I will can join the class tomorrow.</s><br>✓ <strong>I will be able to join the class tomorrow.</strong><br>Kelasi zamonda can emas, will be able to ishlatiladi.</li><li>✗ <s>Have you could find your passport?</s><br>✓ <strong>Have you been able to find your passport?</strong><br>Present perfect shaklida have/has been able to kerak.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The microphone is on. ___ you hear me clearly right now?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Can"
+       },
+       {
+        "key": "B",
+        "text": "Were able to"
+       },
+       {
+        "key": "C",
+        "text": "Will be able to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hozirgi paytdagi qobiliyat yoki imkon uchun can ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "When Malika was eight, she ___ swim 200 metres.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "could"
+       },
+       {
+        "key": "B",
+        "text": "can"
+       },
+       {
+        "key": "C",
+        "text": "will be able to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu o‘tmishdagi umumiy qobiliyat."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The lift stopped, but the firefighters ___ get everyone out.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "were able to"
+       },
+       {
+        "key": "B",
+        "text": "could"
+       },
+       {
+        "key": "C",
+        "text": "are able to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ular muayyan vaziyatda ishni muvaffaqiyatli bajargan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Next month, she ___ work from home.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will be able to"
+       },
+       {
+        "key": "B",
+        "text": "could"
+       },
+       {
+        "key": "C",
+        "text": "has been able to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Next month kelajakni bildiradi, shuning uchun will be able to kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I haven’t ___ book an appointment yet.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "been able to"
+       },
+       {
+        "key": "B",
+        "text": "could"
+       },
+       {
+        "key": "C",
+        "text": "can"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Haven’t dan keyin Present perfect uchun been able to keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ I use your phone for a moment?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Was able to"
+       },
+       {
+        "key": "B",
+        "text": "Could"
+       },
+       {
+        "key": "C",
+        "text": "Have been able to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Muloyim ruxsat so‘rash uchun Could I...? ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My grandfather ___ fix almost anything when he was young.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will be able to"
+       },
+       {
+        "key": "B",
+        "text": "can"
+       },
+       {
+        "key": "C",
+        "text": "could"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "When he was young o‘tmishdagi umumiy qobiliyatni ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "After the treatment, he ___ walk without help again.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will be able to"
+       },
+       {
+        "key": "B",
+        "text": "has been able to"
+       },
+       {
+        "key": "C",
+        "text": "could"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "After the treatment kelajakdagi qobiliyatni bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (speak) to the receptionist now.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "can speak"
+     ],
+     "explanation": "Now hozirgi imkonni bildiradi, shuning uchun can speak kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "As a child, she ___ (read) before bed without help.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "could read"
+     ],
+     "explanation": "Bolalikdagi odatiy qobiliyat could bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "After a long search, we ___ (find) the keys.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "were able to find"
+     ],
+     "explanation": "Kalitlarni topish muayyan vaziyatdagi muvaffaqiyatdir."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (hear) the speaker from the back of the room.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "couldn’t hear",
+      "could not hear"
+     ],
+     "explanation": "Bu o‘tmishdagi qobiliyatsizlikni ifodalaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Next year, they ___ (move) to a bigger office.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will be able to move"
+     ],
+     "explanation": "Next year kelajakdagi imkoniyatni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Have you ___ (contact) the hotel yet?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "been able to contact"
+     ],
+     "explanation": "Have bilan Present perfect shakli been able to bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (borrow) your umbrella for today?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Could I borrow",
+      "Can I borrow"
+     ],
+     "explanation": "Ruxsat so‘rashda Could I yoki Can I ishlatilishi mumkin."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The baby ___ (sleep) through the night last week for the first time.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was able to sleep"
+     ],
+     "explanation": "Bu o‘tmishda birinchi marta yuz bergan aniq muvaffaqiyat."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Can",
+       "you",
+       "send",
+       "me",
+       "the",
+       "address",
+       "again"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Can you send me the address again?"
+     ],
+     "explanation": "Can dan keyin send fe’li to siz keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "were",
+       "able",
+       "to",
+       "find",
+       "a",
+       "quiet",
+       "café",
+       "nearby"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They were able to find a quiet café nearby."
+     ],
+     "explanation": "O‘tmishdagi bir martalik muvaffaqiyatda were able to ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Could",
+       "I",
+       "borrow",
+       "your",
+       "charger",
+       "until",
+       "lunch"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Could I borrow your charger until lunch?"
+     ],
+     "explanation": "Muloyim ruxsat so‘rashda Could I + fe’l tartibi ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Ravshan",
+       "will",
+       "be",
+       "able",
+       "to",
+       "drive",
+       "after",
+       "lessons"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Ravshan will be able to drive after lessons."
+     ],
+     "explanation": "Kelajakdagi qobiliyat will be able to bilan ifodalanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "couldn’t",
+       "hear",
+       "the",
+       "announcement",
+       "from",
+       "outside"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We couldn’t hear the announcement from outside."
+     ],
+     "explanation": "O‘tmishdagi qobiliyatsizlik couldn’t bilan ifodalanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "have",
+       "been",
+       "able",
+       "to",
+       "sleep",
+       "better",
+       "lately"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I have been able to sleep better lately."
+     ],
+     "explanation": "Hozirgacha davom etgan imkoniyat uchun have been able to kerak."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "At six, I can read simple books.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "could"
+     ],
+     "explanation": "At six o‘tmishdagi qobiliyatni bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She was able for finish the report.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Able so‘zidan keyin to va fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They will can visit us next week.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "be able to"
+     ],
+     "explanation": "Will dan keyin can emas, be able to ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Have you ever could use this app?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "been able to"
+     ],
+     "explanation": "Have dan keyingi Present perfect shakli been able to bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni qalin yozilgan shaklga qarab mos guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Can: hozirgi qobiliyat"
+       },
+       {
+        "id": "c2",
+        "label": "Could: o‘tmish yoki muloyim so‘rov"
+       },
+       {
+        "id": "c3",
+        "label": "Be able to: boshqa zamon yoki aniq natija"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I can repair this chair.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Mina can speak Korean.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "She can’t come tonight.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "We could see the mountains from our hotel.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Could I sit here?",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "Could you repeat the last question?",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "They were able to catch the last bus.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "He will be able to start next week.",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "Have you been able to reach Aziza?",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu faylni ocholmayman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I can’t open this file.",
+      "I cannot open this file."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bolaligimda velosiped hayday olardim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I could ride a bike as a child.",
+      "When I was a child, I could ride a bike."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kecha ular poyezdga ulgurishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They were able to catch the train yesterday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ertaga siz bilan gaplasha olaman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’ll be able to talk to you tomorrow.",
+      "I will be able to talk to you tomorrow."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Telefoningizdan foydalansam maylimi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Could I use your phone?",
+      "Can I use your phone?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

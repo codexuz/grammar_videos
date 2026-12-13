@@ -1,0 +1,705 @@
+{
+ "unit": 68,
+ "section": "-ing and to …",
+ "sectionUz": "-ing va to …",
+ "title": "-ing clauses (He hurt his knee playing football.)",
+ "level": "C1",
+ "summary": "Bir vaqtda yoki sabab sifatida kechadigan ishlarni -ing clauses yordamida ifodalashni o‘rganasiz.",
+ "explanation": "<p>-ing clause asosiy gap bilan bir vaqtda bo‘layotgan ishni, sababni yoki undan oldin tugagan ishni ixcham ifodalaydi. Bu shakl yozma va og‘zaki ingliz tilida fikrlarni ravon bog‘lashga yordam beradi.</p>\n<h3>Bir vaqtda kechadigan ish</h3>\n<p>Asosiy gapdagi ish bilan bir vaqtda bo‘layotgan ishni fe’lga -ing qo‘shib ko‘rsatish mumkin. Odatda -ing clause va asosiy gapning egasi bir xil bo‘ladi, shuning uchun -ing clause ichida ega aytilmaydi. {{examples}}</p>\n<ul><li>Murod twisted his ankle playing basketball.<br><em>Murod basketbol o‘ynayotib to‘pig‘ini qayirib oldi.</em></li><li>Walking to work, I listened to a podcast.<br><em>Ishga piyoda ketayotib, podkast tingladim.</em></li></ul>\n<h3>Sababni ko‘rsatish</h3>\n<p>Ba’zan -ing clause asosiy gapdagi ishning sababini tushuntiradi. Inkor shaklida -ing fe’lidan oldin not keladi; sababni tushunish uchun ikkala qismning egasi bir xil ekaniga e’tibor bering. {{examples}}</p>\n<ul><li>Feeling unwell, Dilnoza stayed home.<br><em>O‘zini yomon his qilgani uchun Dilnoza uyda qoldi.</em></li><li>Not knowing the address, we called Aziz.<br><em>Manzilni bilmaganimiz uchun Azizga qo‘ng‘iroq qildik.</em></li></ul>\n<h3>Oldin tugagan ish</h3>\n<p>Asosiy gapdagi ishdan oldin tugagan ishni ta’kidlash uchun having + past participle ishlatiladi. Past participle fe’lning uchinchi shaklidir; masalan, finish fe’lining shakli finished bo‘ladi. {{examples}}</p>\n<ul><li>Having checked the address, they called a taxi.<br><em>Manzilni tekshirib bo‘lgach, ular taksi chaqirishdi.</em></li><li>Having finished her shift, Lola went home.<br><em>Smenasini tugatgach, Lola uyiga ketdi.</em></li></ul>\n<h3>Bog‘lovchilar va ega</h3>\n<p>While, when, before va after so‘zlaridan keyin ham -ing clause kelishi mumkin. Bu qisqartirilgan shaklni faqat undagi ishni bajarayotgan shaxs asosiy gap egasi bilan bir xil bo‘lsa ishlating. Ega boshqacha bo‘lsa, to‘liq gap tuzing. {{examples}}</p>\n<ul><li>While waiting for the bus, I read the news.<br><em>Avtobus kutayotib, yangiliklarni o‘qidim.</em></li><li>Wash the knife before putting it away.<br><em>Pichoqni joyiga qo‘yishdan oldin yuvib oling.</em></li></ul>\n<h3>-ing clause shakllari</h3>\n<table><thead><tr><th>Vazifa</th><th>Shakl</th><th>Tuzilishi</th></tr></thead><tbody><tr><td>Bir vaqtdagi ish</td><td>verb + -ing</td><td>playing, walking</td></tr><tr><td>Sabab</td><td>(Not) + verb + -ing</td><td>feeling, not knowing</td></tr><tr><td>Oldin tugagan ish</td><td>having + past participle</td><td>having finished</td></tr><tr><td>Bog‘lovchidan keyin</td><td>while / when / before / after + verb-ing</td><td>while waiting, before leaving</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Ega takrorlanmasa ham, -ing clause kimning harakatini anglatayotganini tekshiring.</li><li>Sababni bildirishda fe’ldan oldin not qo‘yib inkor yasang: not knowing.</li><li>Ish asosiy gapdan oldin tugaganini aniq ko‘rsatmoqchi bo‘lsangiz, having + past participle ishlating.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>He hurt his knee to play football.</s><br>✓ <strong>He hurt his knee playing football.</strong><br>Bu yerda futbol o‘ynash jarayonida jarohat olgani aytilgan, shuning uchun -ing clause kerak.</li><li>✗ <s>Having ate lunch, we returned to work.</s><br>✓ <strong>Having eaten lunch, we returned to work.</strong><br>Having dan keyin past participle, ya’ni fe’lning uchinchi shakli keladi.</li><li>✗ <s>Not knowing the answer, so I stayed quiet.</s><br>✓ <strong>Not knowing the answer, I stayed quiet.</strong><br>Not knowing allaqachon sababni bildiradi, shuning uchun so kerak emas.</li><li>✗ <s>While crossing the street, the rain began.</s><br>✓ <strong>While I was crossing the street, the rain began.</strong><br>Qisqartirilgan qismdagi ishni asosiy gapning egasi bajarishi kerak; bu misolda egalar mos emas.</li><li>✗ <s>After finish the lesson, we went for tea.</s><br>✓ <strong>After finishing the lesson, we went for tea.</strong><br>After dan keyin fe’l ishlatilsa, bu tuzilmada uning -ing shakli keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ the bus, I noticed my wallet was missing.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Getting on"
+       },
+       {
+        "key": "B",
+        "text": "Got on"
+       },
+       {
+        "key": "C",
+        "text": "Get on"
+       },
+       {
+        "key": "D",
+        "text": "To get on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu yerda avtobusga chiqish va hamyon yo‘qligini sezish bir vaqtda sodir bo‘lgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ all morning, he took a rest.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Having work"
+       },
+       {
+        "key": "B",
+        "text": "To have worked"
+       },
+       {
+        "key": "C",
+        "text": "Worked"
+       },
+       {
+        "key": "D",
+        "text": "Having worked"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Dam olishdan oldin tugagan ish having + past participle bilan beriladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Mira hurt her shoulder ___ volleyball.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "play"
+       },
+       {
+        "key": "B",
+        "text": "to play"
+       },
+       {
+        "key": "C",
+        "text": "played"
+       },
+       {
+        "key": "D",
+        "text": "playing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Jarohat voleybol o‘ynash jarayonida olinishini -ing shakli ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ the address, I asked a passer-by.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Didn't knowing"
+       },
+       {
+        "key": "B",
+        "text": "Not knew"
+       },
+       {
+        "key": "C",
+        "text": "Not knowing"
+       },
+       {
+        "key": "D",
+        "text": "Not to know"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Sababni inkor shaklida bildirish uchun not + -ing ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please wash your hands before ___ the food.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "handled"
+       },
+       {
+        "key": "B",
+        "text": "handle"
+       },
+       {
+        "key": "C",
+        "text": "handling"
+       },
+       {
+        "key": "D",
+        "text": "to handle"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Before dan keyin bu tuzilmada fe’lning -ing shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ for the dentist, we read the news.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "While waiting"
+       },
+       {
+        "key": "B",
+        "text": "While waited"
+       },
+       {
+        "key": "C",
+        "text": "While to wait"
+       },
+       {
+        "key": "D",
+        "text": "While we waiting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "While dan keyingi qisqartirilgan clause -ing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ the lights, they left the office.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Having switched off"
+       },
+       {
+        "key": "B",
+        "text": "Switched off"
+       },
+       {
+        "key": "C",
+        "text": "Having switch off"
+       },
+       {
+        "key": "D",
+        "text": "To switching off"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Chiroqlarni o‘chirish ketishdan oldin tugagan, shu sababli having + past participle ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He opened the window, ___ some fresh air.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to letting in"
+       },
+       {
+        "key": "B",
+        "text": "lets in"
+       },
+       {
+        "key": "C",
+        "text": "letting in"
+       },
+       {
+        "key": "D",
+        "text": "let in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Derazani ochish bilan birga sodir bo‘lgan natijani -ing clause ifodalaydi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (walk) through the park, I found a wallet.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Walking"
+     ],
+     "explanation": "Parkdan yurib o‘tish hamyonni topish bilan bir vaqtda sodir bo‘lgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She cut her finger ___ (cook) dinner.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "cooking"
+     ],
+     "explanation": "Barmog‘ini kesib olgan paytda u kechki ovqat tayyorlayotgan edi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (feel) nervous, Bekzod took a deep breath.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Feeling"
+     ],
+     "explanation": "Asabiylashish chuqur nafas olishga sabab bo‘lgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Not ___ (know) the password, I couldn't log in.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "knowing"
+     ],
+     "explanation": "Not dan keyin fe’lning -ing shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Having ___ (send) the application, he waited for a reply.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "sent"
+     ],
+     "explanation": "Having dan keyin send fe’lining past participle shakli sent keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Before ___ (leave), turn off the lights.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "leaving"
+     ],
+     "explanation": "Before dan keyingi fe’l bu tuzilmada -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "While ___ (wait) for the train, they bought coffee.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "waiting"
+     ],
+     "explanation": "While dan keyin qisqartirilgan clause da waiting ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Having ___ (finish) the call, Lola wrote a note.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "finished"
+     ],
+     "explanation": "Finish fe’lining past participle shakli finished."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Ali",
+       "hurt",
+       "his",
+       "wrist",
+       "playing",
+       "volleyball"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Ali hurt his wrist playing volleyball.",
+      "Playing volleyball, Ali hurt his wrist."
+     ],
+     "explanation": "Playing volleyball harakati jarohat olish bilan bir vaqtda bo‘lganini ko‘rsatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Feeling",
+       "cold,",
+       "Malika",
+       "put",
+       "on",
+       "her",
+       "coat"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Feeling cold, Malika put on her coat.",
+      "Malika put on her coat feeling cold."
+     ],
+     "explanation": "Feeling cold asosiy gapdagi ishning sababini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Not",
+       "having",
+       "the",
+       "key,",
+       "we",
+       "waited",
+       "outside"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Not having the key, we waited outside.",
+      "We waited outside, not having the key."
+     ],
+     "explanation": "Not having the key kutishimizga sabab bo‘lgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Having",
+       "booked",
+       "the",
+       "tickets,",
+       "they",
+       "chose",
+       "their",
+       "seats"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Having booked the tickets, they chose their seats.",
+      "They chose their seats having booked the tickets."
+     ],
+     "explanation": "Having booked chipta tanlashdan oldin tugagan ishni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "While",
+       "waiting",
+       "for",
+       "Nodira,",
+       "I",
+       "checked",
+       "my",
+       "email"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "While waiting for Nodira, I checked my email.",
+      "I checked my email while waiting for Nodira."
+     ],
+     "explanation": "While waiting kutish va xatni tekshirish bir vaqtda kechganini anglatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "slipped",
+       "on",
+       "the",
+       "ice",
+       "while",
+       "running",
+       "to",
+       "class"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She slipped on the ice while running to class.",
+      "While running to class, she slipped on the ice."
+     ],
+     "explanation": "Running to class sirpanib ketish bilan bir vaqtda bo‘lgan."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "While walk to work, I found a lost glove.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "walking"
+     ],
+     "explanation": "While dan keyingi qisqartirilgan clause da fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Having ate lunch, we returned to the office.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "eaten"
+     ],
+     "explanation": "Having dan keyin eat fe’lining past participle shakli eaten ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Not knew the code, she asked her colleague.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "knowing"
+     ],
+     "explanation": "Inkor sabab clause ida not dan keyin fe’lning -ing shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Feeling tiring, we cancelled the hike.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "tired"
+     ],
+     "explanation": "Bu gapda odamlarning charchagan holati sabab bo‘lyapti, shuning uchun tired kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Before leave the office, call me.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "leaving"
+     ],
+     "explanation": "Before dan keyingi qisqartirilgan clause fe’lning -ing shaklini oladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Having finish the report, she sent it to her manager.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "finished"
+     ],
+     "explanation": "Having dan keyin finish fe’lining past participle shakli finished keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni -ing clause qanday ma’no bildirayotganiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Bir vaqtdagi ish"
+       },
+       {
+        "id": "c2",
+        "label": "Sabab"
+       },
+       {
+        "id": "c3",
+        "label": "Oldin tugagan ish"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "She hurt her back lifting a box.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Feeling hungry, I made a sandwich.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Having paid, they left the shop.",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "Walking home, we talked about work.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "Not understanding the question, he asked for help.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "Having locked the door, she went downstairs.",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "Arman injured his ankle skating.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "Knowing the area well, Dilorom led us to the café.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "Having saved enough money, they booked a holiday.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Uyga yugurib ketayotib, yiqildim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I fell running home.",
+      "I fell while running home."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Charchagani uchun u erta yotdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Feeling tired, he went to bed early.",
+      "Feeling tired, she went to bed early."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Manzilni bilmaganim uchun, taksi haydovchisiga qo‘ng‘iroq qildim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Not knowing the address, I called the taxi driver."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biletlarni sotib olgach, biz vokzalga bordik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Having bought the tickets, we went to the station."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Avtobus kutayotib, Umida dugonasiga xabar yozdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "While waiting for the bus, Umida texted her friend."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

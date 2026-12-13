@@ -1,0 +1,655 @@
+{
+ "unit": 72,
+ "section": "Articles and nouns",
+ "sectionUz": "Artikllar va otlar",
+ "title": "A/an and the",
+ "level": "B1",
+ "summary": "A/an va the artikllarini to‘g‘ri tanlab, gaplarda ishlata olasiz.",
+ "explanation": "<p>Ingliz tilida artikl otning ma’lum yoki noma’lum ekanini ko‘rsatadi. A/an va the ni tanlashda otning talaffuzi hamda suhbatdoshlar uni taniy olishi muhim.</p>\n<h3>Yangi yoki noma’lum narsa: a/an</h3>\n<p>Narsa ilk bor tilga olinganda yoki aynan qaysi biri ekani muhim bo‘lmaganda <strong>a/an</strong> ishlatiladi. Bu artikllar birlikdagi sanaladigan ot oldidan keladi.</p>\n<ul><li>I saw a fox near the river.<br><em>Daryo bo‘yida bir tulkini ko‘rdim.</em></li><li>We rented an apartment in Tashkent.<br><em>Toshkentdan bir kvartira ijaraga oldik.</em></li></ul>\n<h3>A yoki an: tovushga qarang</h3>\n<p><strong>An</strong> unli tovush bilan boshlanadigan so‘zdan, <strong>a</strong> esa undosh tovushdan oldin keladi. Harfga emas, so‘zning qanday talaffuz qilinishiga qarang: <strong>useful</strong> so‘zi undosh tovush bilan boshlanadi.</p>\n<ul><li>He needs an umbrella.<br><em>Unga soyabon kerak.</em></li><li>She bought a useful guidebook.<br><em>U foydali qo‘llanma sotib oldi.</em></li></ul>\n<h3>Aniq yoki tanish narsa: the</h3>\n<p>Narsa oldin aytilgan bo‘lsa yoki suhbatdoshlar qaysi narsa nazarda tutilganini bilsa, <strong>the</strong> ishlatiladi. Dunyoda yoki vaziyatda yagona deb tushuniladigan narsalar oldidan ham shu artikl keladi.</p>\n<ul><li>I found a key. The key was under the sofa.<br><em>Bir kalit topdim. Kalit divan tagida ekan.</em></li><li>The moon looks bright tonight.<br><em>Bugun kechasi oy yorqin ko‘rinyapti.</em></li></ul>\n<h3>Kasb va aniqlovchi iboralar</h3>\n<p>Bir kishining kasbini aytganda odatda <strong>a/an</strong> ishlatiladi. Ot qaysi biri ekanini ko‘rsatuvchi ibora bilan aniqlansa, masalan, joyini bildiruvchi so‘zlar bilan kelsa, <strong>the</strong> qo‘llanadi.</p>\n<ul><li>My sister is an architect.<br><em>Opam me’mor.</em></li><li>Please take the seat beside the window.<br><em>Iltimos, deraza yonidagi o‘rindiqqa o‘tiring.</em></li></ul>\n<h3>Artiklni tanlash</h3>\n<table><thead><tr><th>Artikl</th><th>Qachon ishlatiladi?</th><th>Misol</th></tr></thead><tbody><tr><td>a</td><td>Yangi yoki noaniq ot; keyingi so‘z undosh tovush bilan boshlanadi</td><td>a useful book — foydali bir kitob</td></tr><tr><td>an</td><td>Yangi yoki noaniq ot; keyingi so‘z unli tovush bilan boshlanadi</td><td>an old house — eski bir uy</td></tr><tr><td>the</td><td>Aniq, tanish yoki yagona deb bilinadigan ot</td><td>the old house — o‘sha eski uy</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>A/an tanlashda keyingi so‘zning yozilishiga emas, birinchi tovushiga quloq soling.</li><li>Narsani birinchi marta tilga olganda ko‘pincha a/an, yana shu narsa haqida gapirganda the ishlatiladi.</li><li>Kasb nomi birlikda kelsa, oldidan odatda a yoki an qo‘ying.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I need a umbrella.</s><br>✓ <strong>I need an umbrella.</strong><br>Umbrella unli tovush bilan boshlangani uchun an ishlatiladi.</li><li>✗ <s>He is an pilot.</s><br>✓ <strong>He is a pilot.</strong><br>Pilot undosh tovush bilan boshlanadi va kasb oldidan a keladi.</li><li>✗ <s>We waited for a hour.</s><br>✓ <strong>We waited for an hour.</strong><br>Hour so‘zidagi h talaffuz qilinmaydi, shuning uchun u unli tovush bilan boshlanadi.</li><li>✗ <s>She studies at an university.</s><br>✓ <strong>She studies at a university.</strong><br>University boshidagi tovush undosh y tovushidir.</li><li>✗ <s>A sun is very bright today.</s><br>✓ <strong>The sun is very bright today.</strong><br>Bu gapda yagona quyosh nazarda tutilgani uchun the ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I saw ___ fox for the first time.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "an"
+       },
+       {
+        "key": "B",
+        "text": "a"
+       },
+       {
+        "key": "C",
+        "text": "the"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Fox undosh tovush bilan boshlanadi va u ilk bor tilga olinmoqda."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She ate ___ orange on the way home.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a"
+       },
+       {
+        "key": "B",
+        "text": "the"
+       },
+       {
+        "key": "C",
+        "text": "an"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Orange unli tovush bilan boshlanadi va bu yangi narsa."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We found a puppy. ___ puppy followed us home.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "An"
+       },
+       {
+        "key": "B",
+        "text": "The"
+       },
+       {
+        "key": "C",
+        "text": "A"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Puppy oldingi gapda tilga olingani uchun the kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please open ___ door beside the lift.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a"
+       },
+       {
+        "key": "B",
+        "text": "an"
+       },
+       {
+        "key": "C",
+        "text": "the"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Beside the lift iborasi qaysi eshik ekanini aniqlab turibdi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My cousin is ___ architect.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "an"
+       },
+       {
+        "key": "B",
+        "text": "a"
+       },
+       {
+        "key": "C",
+        "text": "the"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Kasb oldidan an keladi, architect esa unli tovush bilan boshlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I need ___ notebook; any blank one will do.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "an"
+       },
+       {
+        "key": "B",
+        "text": "a"
+       },
+       {
+        "key": "C",
+        "text": "the"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Qaysi daftar ekani muhim emas, notebook undosh tovush bilan boshlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ sun is setting behind the hills.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "An"
+       },
+       {
+        "key": "B",
+        "text": "A"
+       },
+       {
+        "key": "C",
+        "text": "The"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Sun yagona deb bilinadigan narsa sifatida ishlatilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He waited for ___ hour outside.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a"
+       },
+       {
+        "key": "B",
+        "text": "an"
+       },
+       {
+        "key": "C",
+        "text": "the"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Hour so‘zidagi h talaffuz qilinmaydi, shuning uchun an kerak."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I need ___ (pen); any one is fine.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "a pen"
+     ],
+     "explanation": "Istalgan bitta ruchka nazarda tutilgan va pen undosh tovush bilan boshlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She packed ___ (umbrella) for the trip.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "an umbrella"
+     ],
+     "explanation": "Umbrella unli tovush bilan boshlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I spoke to ___ (doctor) who treated me yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the doctor"
+     ],
+     "explanation": "Who treated me yesterday iborasi aynan qaysi shifokor ekanini ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We saw ___ (eagle) for the first time.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "an eagle"
+     ],
+     "explanation": "Burgut yangi tilga olinmoqda va eagle unli tovush bilan boshlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I bought a mug. ___ (mug) has blue stripes.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The mug"
+     ],
+     "explanation": "Ikkinchi gapda avval sotib olingan krujka nazarda tutilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please turn off ___ (light) above your desk.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the light"
+     ],
+     "explanation": "Above your desk iborasi qaysi chiroq ekanini aniqlab turibdi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Omar hopes to be ___ (actor).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "an actor"
+     ],
+     "explanation": "Kasb oldidan an keladi, actor unli tovush bilan boshlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (moon) looks huge tonight.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The moon"
+     ],
+     "explanation": "Moon bu yerda yagona deb bilinadigan osmon jismi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "saw",
+       "an",
+       "owl",
+       "near",
+       "the",
+       "old",
+       "bridge"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I saw an owl near the old bridge."
+     ],
+     "explanation": "Owl unli tovush bilan boshlangani uchun undan oldin an keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "bought",
+       "a",
+       "red",
+       "scarf",
+       "at",
+       "the",
+       "market"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She bought a red scarf at the market."
+     ],
+     "explanation": "Scarf yangi narsa sifatida a bilan kelgan; market esa aniq joy."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "bus",
+       "is",
+       "waiting",
+       "outside",
+       "the",
+       "main",
+       "entrance"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The bus is waiting outside the main entrance."
+     ],
+     "explanation": "The bus va the main entrance gapda aniq deb ko‘rsatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "aunt",
+       "is",
+       "an",
+       "excellent",
+       "cook"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "My aunt is an excellent cook."
+     ],
+     "explanation": "Kasb oldidan an keladi; excellent unli tovush bilan boshlanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "found",
+       "a",
+       "small",
+       "café",
+       "beside",
+       "the",
+       "station"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We found a small café beside the station."
+     ],
+     "explanation": "Café ilk bor tilga olingani uchun a, station esa aniq joy."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Could",
+       "you",
+       "pass",
+       "me",
+       "the",
+       "salt,",
+       "please"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Could you pass me the salt, please?"
+     ],
+     "explanation": "Vaziyatda qaysi tuz nazarda tutilgani ma’lum, shuning uchun the ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I bought a umbrella yesterday.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "an"
+     ],
+     "explanation": "Umbrella so‘zi unli tovush bilan boshlanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She is an teacher at our school.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "Teacher undosh tovush bilan boshlanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We waited for a hour in the lobby.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "an"
+     ],
+     "explanation": "Hour so‘zidagi h talaffuz qilinmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He studies at an university in Bukhara.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "University so‘zining boshidagi tovush undoshdir."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I saw a owl in the garden.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "an"
+     ],
+     "explanation": "Owl unli tovush bilan boshlanadi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "So‘z birikmalarini ularda ishlatilgan artikl bo‘yicha guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "a"
+       },
+       {
+        "id": "c2",
+        "label": "an"
+       },
+       {
+        "id": "c3",
+        "label": "the"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "a jacket",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "an email",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "the front door",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "a useful app",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "an honest answer",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "the same street",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "a European city",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "an hour",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "the nearest shop",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men yangi lug‘at sotib oldim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I bought a new dictionary."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U universitetda muhandis bo‘lishni o‘rganyapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She is studying to become an engineer at a university.",
+      "He is studying to become an engineer at a university."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men izlayotgan telefon stol ustida.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The phone I’m looking for is on the table.",
+      "The phone I am looking for is on the table."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Quyosh bugun juda yorqin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The sun is very bright today."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U kecha bir soat kutdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She waited for an hour yesterday.",
+      "He waited for an hour yesterday."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,678 @@
+{
+ "unit": 64,
+ "section": "-ing and to …",
+ "sectionUz": "-ing va to …",
+ "title": "To … , for … and so that …",
+ "level": "B2",
+ "summary": "Maqsadni to + fe’l, for + ot yoki -ing, hamda so that bilan ifodalashni o‘rganasiz.",
+ "explanation": "<p>Maqsadni ifodalashda ingliz tilida bir necha tuzilma ishlatiladi. Qaysi tuzilmani tanlash maqsadni fe’l bilanmi, ot bilanmi yoki alohida gap bilanmi ifodalashingizga bog‘liq.</p> <h3>Maqsad uchun to + fe’l</h3> <p>Biror ishni nima maqsadda qilganingizni aytish uchun ko‘pincha <strong>to + fe’lning boshlang‘ich shakli</strong> ishlatiladi. Odatda bu tuzilmadagi ishni bajaruvchi asosiy gapdagi ishni bajaruvchi bilan bir xil bo‘ladi.</p>\n<ul><li>We left early to avoid the traffic.<br><em>Tirbandlikka tushmaslik uchun erta yo‘lga chiqdik.</em></li><li>Dilshod opened the window to let in some fresh air.<br><em>Dilshod toza havo kirishi uchun derazani ochdi.</em></li></ul>\n<h3>Maqsad uchun for + ot</h3>\n<p><strong>For + ot</strong> biror narsani olish yoki ma’lum maqsad uchun qayergadir borishni bildirishi mumkin. Bu tuzilmadan keyin ot yoki ot vazifasidagi birikma keladi, fe’lning oddiy shakli emas.</p>\n<ul><li>I went to the pharmacy for some painkillers.<br><em>Og‘riq qoldiruvchi dori olish uchun dorixonaga bordim.</em></li><li>They stopped at a café for lunch.<br><em>Ular tushlik qilish uchun kafeda to‘xtashdi.</em></li></ul>\n<h3>Narsaning vazifasi: for + -ing</h3>\n<p><strong>For + -ing</strong> ko‘pincha biror narsa nima ishga mo‘ljallanganini yoki qanday vazifani bajarishini aytadi. Bu tuzilmada fe’lga <strong>-ing</strong> qo‘shiladi; shaxsiy maqsadni aytishda esa odatda <strong>to + fe’l</strong> ishlatiladi.</p>\n<ul><li>This small brush is for cleaning keyboards.<br><em>Bu kichkina cho‘tka klaviaturalarni tozalash uchun.</em></li><li>We use this room for team meetings.<br><em>Bu xonadan jamoa yig‘ilishlari uchun foydalanamiz.</em></li></ul>\n<h3>So that + ega + fe’l</h3>\n<p><strong>So that</strong> dan keyin ega va tuslangan fe’l kelib, maqsad alohida gap bilan ifodalanadi. Bu usul, ayniqsa, maqsadga erishuvchi shaxs asosiy gapdagi shaxsdan farq qilganda yoki <strong>can</strong>, <strong>could</strong> kabi fe’l kerak bo‘lganda qulay.</p>\n<ul><li>I wrote down the address so that I wouldn’t forget it.<br><em>Manzilni unutib qo‘ymaslik uchun yozib oldim.</em></li><li>Maya spoke slowly so that everyone could understand her.<br><em>Hamma uni tushunishi uchun Maya sekin gapirdi.</em></li></ul>\n<h3>Maqsadni ifodalash shakllari</h3>\n<table><thead><tr><th>Tuzilma</th><th>Shakl</th><th>Misol</th></tr></thead><tbody><tr><td>To‘liq maqsad</td><td>to + fe’l</td><td>She called to ask a question.</td></tr><tr><td>Maqsad yoki olinadigan narsa</td><td>for + ot</td><td>We went out for dinner.</td></tr><tr><td>Narsaning vazifasi</td><td>for + fe’l-ing</td><td>This tool is for opening cans.</td></tr><tr><td>Maqsad alohida gap bilan</td><td>so that + ega + fe’l</td><td>I whispered so that the baby could sleep.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Shaxsning nima maqsadda ish qilganini aytsangiz, odatda <strong>to + fe’l</strong> ni tanlang.</li><li>Biror narsaning vazifasini aytsangiz, ko‘pincha <strong>for + -ing</strong> ishlating.</li><li><strong>So that</strong> dan keyin ega bo‘lishi kerak: <strong>so that they can hear</strong>.</li><li><strong>For</strong> dan keyin maqsad fe’li kelsa, uning oddiy shaklini emas, odatda <strong>-ing</strong> shaklini ishlating.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I went outside for get some air.</s><br>✓ <strong>I went outside to get some air.</strong><br>Shaxsiy maqsaddagi harakat oldidan odatda <strong>to + fe’l</strong> keladi.</li><li>✗ <s>This machine is for cut vegetables.</s><br>✓ <strong>This machine is for cutting vegetables.</strong><br><strong>For</strong> dan keyin narsaning vazifasini bildiruvchi fe’lga <strong>-ing</strong> qo‘shiladi.</li><li>✗ <s>She spoke slowly so that understand everyone.</s><br>✓ <strong>She spoke slowly so that everyone could understand.</strong><br><strong>So that</strong> dan keyin ega va tuslangan fe’l keladi.</li><li>✗ <s>We bought a bag to our groceries.</s><br>✓ <strong>We bought a bag for our groceries.</strong><br>Bu yerda maqsad ot bilan berilgan, shuning uchun <strong>for</strong> ishlatiladi.</li><li>✗ <s>He called me for tell the news.</s><br>✓ <strong>He called me to tell the news.</strong><br>Qo‘ng‘iroq qilish maqsadini fe’l bilan ifodalash uchun <strong>to + fe’l</strong> ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We left early ___ avoid the traffic.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "so that"
+       },
+       {
+        "key": "C",
+        "text": "to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Bu yerda ishning maqsadi fe’l bilan ifodalangan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This shelf is ___ storing heavy boxes.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "so that"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Javonning vazifasi for + -ing bilan beriladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I called the clinic ___ make an appointment.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to"
+       },
+       {
+        "key": "B",
+        "text": "so that"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Qo‘ng‘iroq qilish maqsadidan oldin to + fe’l keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She spoke slowly ___ everyone could follow.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "so that"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Maqsad alohida ega va fe’l bilan ifodalangan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They went to the market ___ fresh herbs.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "so that"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu yerda borish maqsadi ot bilan ifodalangan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I keep a notebook ___ writing down new words.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "so that"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Daftarning ishlatilish vazifasi for + -ing bilan berilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We moved closer ___ hear the guide.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "so that"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Yaqinroq borish maqsadini fe’l bilan aytish uchun to kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He lowered his voice ___ the baby wouldn’t wake up.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "so that"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Keyingi qismda alohida ega va fe’l bor."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We took a taxi ___ (reach) the airport on time.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to reach"
+     ],
+     "explanation": "Maqsad fe’l bilan ifodalangan, shuning uchun to + fe’l ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This box is ___ (store) old photographs.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "for storing"
+     ],
+     "explanation": "Qutining vazifasi for + -ing bilan beriladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Nodira went to the bank ___ (get) some cash.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to get"
+     ],
+     "explanation": "Bankka borish maqsadi fe’l bilan ifodalangan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I turned on the subtitles ___ (understand) the dialogue.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to understand"
+     ],
+     "explanation": "Subtitrlarni yoqishdan ko‘zlangan maqsadni to + fe’l bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This cloth is ___ (clean) glasses.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "for cleaning"
+     ],
+     "explanation": "Mato qanday ishga mo‘ljallanganini for + -ing ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They left a note ___ (we / know) where to meet.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "so that we would know"
+     ],
+     "explanation": "So that dan keyin ega va tuslangan fe’l keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I gave him my number ___ (he / contact) me later.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "so that he could contact"
+     ],
+     "explanation": "Bu maqsad alohida ega va could bilan ifodalangan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We visited the library ___ (find) information for our project.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to find"
+     ],
+     "explanation": "Kutubxonaga borish maqsadi to + fe’l bilan berilgan."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Mina",
+       "saved",
+       "money",
+       "to",
+       "buy",
+       "a",
+       "new",
+       "laptop"
+      ],
+      "distractors": [
+       "for"
+      ]
+     },
+     "acceptedAnswers": [
+      "Mina saved money to buy a new laptop."
+     ],
+     "explanation": "Maqsadni ifodalovchi to buy fe’l birikmasi asosiy gapdan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "container",
+       "is",
+       "for",
+       "storing",
+       "fresh",
+       "herbs"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "This container is for storing fresh herbs."
+     ],
+     "explanation": "Idishning vazifasi for + storing bilan ifodalangan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "took",
+       "a",
+       "taxi",
+       "to",
+       "catch",
+       "the",
+       "early",
+       "train"
+      ],
+      "distractors": [
+       "for"
+      ]
+     },
+     "acceptedAnswers": [
+      "I took a taxi to catch the early train."
+     ],
+     "explanation": "Taksi olish maqsadini to catch bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "moved",
+       "the",
+       "chairs",
+       "so",
+       "that",
+       "everyone",
+       "could",
+       "see"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We moved the chairs so that everyone could see."
+     ],
+     "explanation": "So that dan keyin ega va tuslangan fe’l keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Arman",
+       "went",
+       "to",
+       "the",
+       "shop",
+       "for",
+       "some",
+       "batteries"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Arman went to the shop for some batteries."
+     ],
+     "explanation": "Olinadigan narsani bildiruvchi ot oldidan for ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "turned",
+       "on",
+       "the",
+       "lamp",
+       "to",
+       "read",
+       "her",
+       "notes"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She turned on the lamp to read her notes."
+     ],
+     "explanation": "Chiroqni yoqish maqsadi to read bilan berilgan."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We use this pan to frying eggs.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "fry"
+     ],
+     "explanation": "To dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She went to the station for meet her cousin.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Uchrashish maqsadi fe’l bilan berilgani uchun to kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I spoke quietly so my brother could sleep.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "so that"
+     ],
+     "explanation": "Maqsadni bildiruvchi alohida gap oldidan so that ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "These gloves are for protect your hands.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "protecting"
+     ],
+     "explanation": "Narsaning vazifasini aytishda for dan keyin -ing shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He took a map to he wouldn’t get lost.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "so that"
+     ],
+     "explanation": "Keyingi qismda ega va tuslangan fe’l borligi uchun so that kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They stopped at a café for have lunch.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Tushlik qilish harakatini maqsad sifatida fe’l bilan ifodalash uchun to ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni maqsadni ifodalash shakliga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "to + fe’l"
+       },
+       {
+        "id": "c2",
+        "label": "for + ot yoki -ing"
+       },
+       {
+        "id": "c3",
+        "label": "so that + gap"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "to charge my phone",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "for a quick snack",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "so that we could hear",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "to check the address",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "for cutting paper",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "so that she can relax",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "for some warm clothes",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "to save time",
+        "category": "c1"
+       },
+       {
+        "id": "i9",
+        "text": "so that nobody would worry",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Avtobusga ulgurish uchun yugurdim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I ran to catch the bus."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular nonushta uchun kafega kirishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They went into a café for breakfast."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu tugma chiroqni yoqish uchun.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This button is for turning on the light."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U manzilni yozib oldi, unutib qo‘ymaslik uchun.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She wrote down the address so that she wouldn’t forget it.",
+      "She wrote down the address so she wouldn’t forget it."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Hamma ko‘rishi uchun pardalarni ochdik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We opened the curtains so that everyone could see.",
+      "We opened the curtains so everyone could see."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

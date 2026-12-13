@@ -1,0 +1,680 @@
+{
+ "unit": 137,
+ "section": "Phrasal verbs",
+ "sectionUz": "Frazali fe’llar",
+ "title": "Phrasal verbs 1: introduction",
+ "level": "B2",
+ "summary": "Phrasal verb’larni tanib, ularning ma’nosi va gapdagi o‘rnini tushunasiz.",
+ "explanation": "<p>Phrasal verb fe’l va undan keyin keladigan particle’dan tuziladi; ular ko‘pincha birgalikda yangi ma’no beradi. Ularni tanish va so‘zlarni to‘g‘ri joylashtirish kundalik ingliz tilini tushunishga yordam beradi.</p>\n<h3>Tuzilishi</h3>\n<p>Phrasal verb odatda fe’l va particle’dan, masalan, <strong>wake up</strong> yoki <strong>find out</strong> birikmasidan tuziladi. Bu birikmadagi ikki so‘z bitta fe’l vazifasini bajaradi.</p>\n<ul><li>I usually wake up before seven.<br><em>Men odatda yettidan oldin uyg‘onaman.</em></li><li>We found out the answer yesterday.<br><em>Biz javobni kecha bilib oldik.</em></li></ul>\n<h3>Ma’no har doim ham so‘zma-so‘z emas</h3>\n<p>Ba’zi phrasal verb’larning ma’nosini alohida so‘zlardan taxmin qilish qiyin. Masalan, <strong>look after</strong> “qaramoq” degani; uni har bir so‘zini alohida tarjima qilib tushunib bo‘lmaydi.</p>\n<ul><li>Please turn off the radio.<br><em>Iltimos, radioni o‘chiring.</em></li><li>Maya looks after her little brother.<br><em>Maya ukasiga qaraydi.</em></li></ul>\n<h3>To‘ldiruvchi o‘rtada kelishi mumkin</h3>\n<p>Ayrim phrasal verb’larda to‘ldiruvchi particle’dan oldin ham, keyin ham kelishi mumkin. To‘ldiruvchi olmosh bo‘lsa, odatda fe’l bilan particle orasiga qo‘yiladi.</p>\n<ul><li>Please turn the lights off.<br><em>Iltimos, chiroqlarni o‘chiring.</em></li><li>Please turn them off.<br><em>Iltimos, ularni o‘chiring.</em></li></ul>\n<h3>Ayrimlari ajralmaydi</h3>\n<p>Boshqa phrasal verb’larda esa fe’l va particle birga qoladi, to‘ldiruvchi ulardan keyin keladi. Shuning uchun yangi phrasal verb’ni faqat ma’nosi bilan emas, balki to‘ldiruvchining o‘rni bilan ham yodlang.</p>\n<ul><li>Sara looks after her niece on Fridays.<br><em>Sara jiyaniga juma kunlari qaraydi.</em></li><li>Sara looks after her.<br><em>Sara unga qaraydi.</em></li></ul>\n<h3>Esda tuting</h3>\n<ul><li>Phrasal verb’ni bitta lug‘aviy birlik sifatida o‘rganing.</li><li>Yangi birikma to‘ldiruvchi bilan ajraladimi yoki ajralmaydimi, tekshiring.</li><li>Ajraladigan phrasal verb’dan keyin olmosh kelsa, uni fe’l va particle orasiga qo‘ying.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Please turn off it.</s><br>✓ <strong>Please turn it off.</strong><br>Ajraladigan phrasal verb’da olmosh fe’l bilan particle orasida keladi.</li><li>✗ <s>She looks her nephew after.</s><br>✓ <strong>She looks after her nephew.</strong><br><strong>Look after</strong> ajralmaydi, shuning uchun to‘ldiruvchi particle’dan keyin turadi.</li><li>✗ <s>He wakes his alarm up every morning.</s><br>✓ <strong>He wakes up his alarm every morning.</strong><br>Bu gapda <strong>wake up</strong> birikmasi “budilnikni uyg‘otmoq” ma’nosida noto‘g‘ri qo‘llangan; budilnik uchun <strong>set</strong> ishlatiladi: <strong>He sets his alarm every morning.</strong></li><li>✗ <s>I found out it yesterday.</s><br>✓ <strong>I found it out yesterday.</strong><br>Bu tuzilmada <strong>it</strong> olmoshi phrasal verb’ning o‘rtasiga qo‘yiladi.</li><li>✗ <s>We looked the children after.</s><br>✓ <strong>We looked after the children.</strong><br><strong>Look after</strong> birikmasining bo‘laklari orasiga to‘ldiruvchi kiritilmaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I usually ___ before seven on weekdays.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "look after"
+       },
+       {
+        "key": "B",
+        "text": "wake up"
+       },
+       {
+        "key": "C",
+        "text": "give up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Wake up “uyg‘onmoq” degani."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please ___ the radio; I’m studying.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "pick up"
+       },
+       {
+        "key": "B",
+        "text": "put on"
+       },
+       {
+        "key": "C",
+        "text": "turn off"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Radioni o‘chirish uchun turn off ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nodira ___ her niece every Friday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "gives up"
+       },
+       {
+        "key": "B",
+        "text": "turns off"
+       },
+       {
+        "key": "C",
+        "text": "looks after"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Look after “g‘amxo‘rlik qilmoq, qaramoq” degani."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Could you ___ some bread on your way home?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "find out"
+       },
+       {
+        "key": "B",
+        "text": "wake up"
+       },
+       {
+        "key": "C",
+        "text": "pick up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Bu yerda pick up “olib kelmoq, xarid qilib olmoq” ma’nosida."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ the news this morning.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "looked after"
+       },
+       {
+        "key": "B",
+        "text": "put on"
+       },
+       {
+        "key": "C",
+        "text": "found out"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Find out yangi ma’lumotni bilib olmoq degani."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He ___ coffee last month.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "picked up"
+       },
+       {
+        "key": "B",
+        "text": "turned off"
+       },
+       {
+        "key": "C",
+        "text": "gave up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Give up biror odatni tashlamoq degani."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It’s cold, so ___ a warm jacket.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "take off"
+       },
+       {
+        "key": "B",
+        "text": "put on"
+       },
+       {
+        "key": "C",
+        "text": "find out"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Put on kiyimni kiymoq degani."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please ___ your shoes before entering.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "turn off"
+       },
+       {
+        "key": "B",
+        "text": "take off"
+       },
+       {
+        "key": "C",
+        "text": "look after"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Take off kiyim yoki poyabzalni yechmoq degani."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (wake) at six every morning.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "wake up"
+     ],
+     "explanation": "Odatdagi harakat uchun wake up ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please ___ (turn) the television off before bed.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "turn"
+     ],
+     "explanation": "To‘ldiruvchi the television fe’l bilan particle orasida kelgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Mina ___ (look) after her grandfather on Sundays.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "looks"
+     ],
+     "explanation": "Ega Mina bo‘lgani uchun Present Simple’da fe’lga -s qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (find) out the result yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "found"
+     ],
+     "explanation": "Yesterday o‘tgan vaqtni bildiradi, shuning uchun find fe’lining o‘tgan zamon shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He ___ (give) up sugary drinks last year.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "gave"
+     ],
+     "explanation": "Last year sababli give fe’lining o‘tgan zamon shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It’s chilly outside; ___ (put) your coat on.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "put"
+     ],
+     "explanation": "Buyruq gapda fe’lning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Nargiza ___ (pick) her son up after school yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "picked"
+     ],
+     "explanation": "O‘tgan zamonda pick fe’liga -ed qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The guests ___ (show) up just before dinner.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "showed"
+     ],
+     "explanation": "O‘tgan zamonda show fe’lining shakli showed bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "turn",
+       "off",
+       "the",
+       "lights",
+       "before",
+       "you",
+       "leave"
+      ],
+      "distractors": [
+       "at"
+      ]
+     },
+     "acceptedAnswers": [
+      "Please turn off the lights before you leave."
+     ],
+     "explanation": "Turn off ajraladigan phrasal verb, shuning uchun to‘ldiruvchi particle’dan oldin yoki keyin kelishi mumkin."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "usually",
+       "wake",
+       "up",
+       "early",
+       "on",
+       "weekdays"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I usually wake up early on weekdays."
+     ],
+     "explanation": "Wake up bu gapda to‘ldiruvchisiz qo‘llangan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Sara",
+       "looks",
+       "after",
+       "her",
+       "niece",
+       "every",
+       "Friday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Sara looks after her niece every Friday."
+     ],
+     "explanation": "Look after ajralmaydi; to‘ldiruvchi birikmadan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Can",
+       "you",
+       "pick",
+       "up",
+       "some",
+       "bread",
+       "on",
+       "your",
+       "way",
+       "home"
+      ],
+      "distractors": [
+       "at"
+      ]
+     },
+     "acceptedAnswers": [
+      "Can you pick up some bread on your way home?"
+     ],
+     "explanation": "Pick up ajraladigan phrasal verb, bu yerda to‘ldiruvchi undan keyin kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "gave",
+       "up",
+       "coffee",
+       "after",
+       "his",
+       "doctor’s",
+       "advice"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "He gave up coffee after his doctor’s advice."
+     ],
+     "explanation": "Give up biror narsani tashlamoq degani; to‘ldiruvchi particle’dan keyin kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "found",
+       "out",
+       "the",
+       "answer",
+       "yesterday",
+       "at",
+       "school"
+      ],
+      "distractors": [
+       "on"
+      ]
+     },
+     "acceptedAnswers": [
+      "We found out the answer yesterday at school."
+     ],
+     "explanation": "Find out birikmasidan keyin bu gapda to‘ldiruvchi keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Please turn off the lights; it’s too dark.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Xona qorong‘i bo‘lsa, chiroqni yoqish uchun turn on ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Rafiq took on his shoes before coming inside.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "off"
+     ],
+     "explanation": "Oyoq kiyimni yechish uchun take off deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She looks up her little brother after school.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "after"
+     ],
+     "explanation": "Ukasiga qaramoq ma’nosida look after ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I picked off my cousin at the airport.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "up"
+     ],
+     "explanation": "Kimnidir mashinada olib ketish uchun pick up ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The children grew down in a small village.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "up"
+     ],
+     "explanation": "Voyaga yetmoq ma’nosidagi birikma grow up bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Please put your coat off; it’s cold outside.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Kiyimni kiymoq uchun put on ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birikmalarni to‘ldiruvchining o‘rniga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Ajratiladigan"
+       },
+       {
+        "id": "c2",
+        "label": "Ajralmaydigan"
+       },
+       {
+        "id": "c3",
+        "label": "To‘ldiruvchisiz"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "turn the radio off",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "pick the bag up",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "put your coat on",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "look after the dog",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "look for my keys",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "get over a cold",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "The baby woke up.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "The children grew up.",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "Our guests showed up.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men har kuni erta uyg‘onaman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I wake up early every day.",
+      "I wake up early each day."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Iltimos, chiroqni o‘chiring.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Please turn off the light.",
+      "Please turn the light off."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U singlisiga qaraydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She looks after her younger sister.",
+      "He looks after his younger sister.",
+      "She looks after her sister.",
+      "He looks after his sister."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular javobni kecha bilib olishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They found out the answer yesterday.",
+      "They found the answer out yesterday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men o‘tgan oy qahvani tashladim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I gave up coffee last month."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

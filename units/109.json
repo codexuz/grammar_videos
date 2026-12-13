@@ -1,0 +1,667 @@
+{
+ "unit": 109,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "Word order 1: verb + object; place and time",
+ "level": "B2",
+ "summary": "Fe’l, to‘ldiruvchi, joy va vaqt iboralarini inglizcha gapda odatiy tartibda joylashtira olasiz.",
+ "explanation": "<p>Ingliz tilida so‘z tartibi gapning ma’nosini aniq ko‘rsatadi. Bu darsda fe’l va to‘ldiruvchi, shuningdek joy va vaqt iboralarining odatiy o‘rnini o‘rganasiz.</p> <h3>Fe’l va to‘ldiruvchi</h3> <p>Oddiy gapda fe’l odatda to‘ldiruvchidan oldin keladi: ega + fe’l + to‘ldiruvchi. Fe’l bilan to‘ldiruvchini joy yoki vaqt iborasi bilan ajratmaslikka harakat qiling.</p>\n<ul><li>We invited our neighbours to dinner.<br><em>Biz qo‘shnilarimizni kechki ovqatga taklif qildik.</em></li><li>Nodira found her keys at home.<br><em>Nodira kalitlarini uyda topdi.</em></li></ul>\n<h3>To‘ldiruvchidan keyin joy</h3>\n<p>Joyni bildiradigan ibora odatda to‘ldiruvchidan keyin keladi. Shu sababli odatiy tartib ega + fe’l + to‘ldiruvchi + joy bo‘ladi.</p>\n<ul><li>I left my umbrella by the door.<br><em>Soyabonimni eshik yonida qoldirdim.</em></li><li>The children played football in the yard.<br><em>Bolalar hovlida futbol o‘ynashdi.</em></li></ul>\n<h3>Joy va vaqt tartibi</h3>\n<p>Joy va vaqt ikkalasi ham gap oxirida kelsa, odatda avval joy, keyin vaqt aytiladi. Bu neytral gaplarda eng ko‘p ishlatiladigan tartibdir.</p>\n<ul><li>They visited their aunt in Khiva last summer.<br><em>Ular o‘tgan yozda Xivadagi xolasinikiga borishdi.</em></li><li>We watched a film at home on Saturday.<br><em>Shanba kuni uyda film tomosha qildik.</em></li></ul>\n<h3>Gapdagi odatiy tartib</h3>\n<table><thead><tr><th>Qism</th><th>Tartib</th><th>Misol</th></tr></thead><tbody><tr><td>Asosiy gap</td><td>Ega + fe’l + to‘ldiruvchi</td><td>We packed our bags.</td></tr><tr><td>Joy qo‘shilganda</td><td>Ega + fe’l + to‘ldiruvchi + joy</td><td>We packed our bags at home.</td></tr><tr><td>Joy va vaqt qo‘shilganda</td><td>Ega + fe’l + to‘ldiruvchi + joy + vaqt</td><td>We packed our bags at home yesterday.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Avval fe’lni, uning ortidan esa to‘ldiruvchini qo‘ying.</li><li>Joy va vaqt ikkalasi ham gapda bo‘lsa, odatda joyni vaqt oldidan yozing.</li><li>Joy va vaqt iboralarini fe’l bilan to‘ldiruvchi orasiga qo‘ymang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She bought at the market some oranges yesterday.</s><br>✓ <strong>She bought some oranges at the market yesterday.</strong><br>To‘ldiruvchi odatda fe’ldan keyin, joy iborasidan oldin keladi.</li><li>✗ <s>We ate at home dinner last night.</s><br>✓ <strong>We ate dinner at home last night.</strong><br>Joy iborasidan oldin fe’lning to‘ldiruvchisi keladi.</li><li>✗ <s>They visited last summer their aunt in Khiva.</s><br>✓ <strong>They visited their aunt in Khiva last summer.</strong><br>To‘ldiruvchi fe’ldan keyin keladi, vaqt esa odatda gap oxirida turadi.</li><li>✗ <s>We discussed yesterday the new schedule.</s><br>✓ <strong>We discussed the new schedule yesterday.</strong><br>Vaqt ifodasi fe’l bilan to‘ldiruvchini ajratmaydi.</li><li>✗ <s>Mina read at work the report this morning.</s><br>✓ <strong>Mina read the report at work this morning.</strong><br>Odatiy tartibda to‘ldiruvchi joy iborasidan oldin keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ yesterday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "bought at the market vegetables"
+       },
+       {
+        "key": "B",
+        "text": "at the market bought vegetables"
+       },
+       {
+        "key": "C",
+        "text": "bought vegetables at the market"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Fe’l to‘ldiruvchidan oldin, joy esa vaqt ifodasidan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Dilshod ___ on Monday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "sent from the office the files"
+       },
+       {
+        "key": "B",
+        "text": "sent the files from the office"
+       },
+       {
+        "key": "C",
+        "text": "from the office sent the files"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "To‘ldiruvchi fe’ldan keyin, joy va vaqt esa undan keyin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They ___ last weekend.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in Qarshi visited their grandparents"
+       },
+       {
+        "key": "B",
+        "text": "visited in Qarshi their grandparents"
+       },
+       {
+        "key": "C",
+        "text": "visited their grandparents in Qarshi"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "To‘ldiruvchi joydan, joy esa vaqtdan oldin turadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ at noon.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "met outside the gym my coach"
+       },
+       {
+        "key": "B",
+        "text": "met my coach outside the gym"
+       },
+       {
+        "key": "C",
+        "text": "outside the gym met my coach"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Fe’ldan keyin to‘ldiruvchi, undan keyin joy keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children ___ after school.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "played football in the yard"
+       },
+       {
+        "key": "B",
+        "text": "played in the yard football"
+       },
+       {
+        "key": "C",
+        "text": "in the yard played football"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "To‘ldiruvchi joy iborasidan oldin kelishi kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She ___ this morning.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "found her phone under the sofa"
+       },
+       {
+        "key": "B",
+        "text": "found under the sofa her phone"
+       },
+       {
+        "key": "C",
+        "text": "under the sofa found her phone"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "To‘ldiruvchi fe’ldan keyin, joy esa to‘ldiruvchidan keyin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ every summer.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "by the lake took family photos"
+       },
+       {
+        "key": "B",
+        "text": "took by the lake family photos"
+       },
+       {
+        "key": "C",
+        "text": "took family photos by the lake"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "To‘ldiruvchi fe’ldan so‘ng, joy vaqtdan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My uncle ___ last night.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at home cooked dinner"
+       },
+       {
+        "key": "B",
+        "text": "cooked dinner at home"
+       },
+       {
+        "key": "C",
+        "text": "cooked at home dinner"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "To‘ldiruvchi joy va vaqt iboralaridan oldin turadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (buy) bread at the bakery yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "bought"
+     ],
+     "explanation": "Fe’l to‘ldiruvchidan oldin, joy esa vaqt ifodasidan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Nargiza ___ (put) her coat on the chair this morning.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "put"
+     ],
+     "explanation": "To‘ldiruvchi fe’ldan keyin, joy va vaqt undan keyin turadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They ___ (watch) a comedy at home last night.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "watched"
+     ],
+     "explanation": "Gapda to‘ldiruvchi, joy va vaqt shu tartibda joylashgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (meet) my cousin near the station on Friday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "met"
+     ],
+     "explanation": "To‘ldiruvchi joydan oldin, joy esa vaqtdan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our class ___ (visit) the history museum last week.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "visited"
+     ],
+     "explanation": "Fe’ldan keyin to‘ldiruvchi, undan keyin vaqt ifodasi kelgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He ___ (leave) his phone in the taxi yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "left"
+     ],
+     "explanation": "To‘ldiruvchi joydan, joy esa vaqtdan oldin turadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The team ___ (play) basketball in the gym after lunch.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "played"
+     ],
+     "explanation": "To‘ldiruvchi, joy va vaqt odatiy tartibda berilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My parents ___ (cook) dinner at home on Sunday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "cooked"
+     ],
+     "explanation": "Fe’ldan keyin to‘ldiruvchi, so‘ng joy va vaqt keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziz",
+       "carried",
+       "the",
+       "boxes",
+       "into",
+       "the",
+       "garage",
+       "yesterday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Aziz carried the boxes into the garage yesterday."
+     ],
+     "explanation": "To‘ldiruvchi fe’ldan keyin, joy va vaqt esa undan keyin kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "ordered",
+       "fresh",
+       "noodles",
+       "at",
+       "the",
+       "café",
+       "last",
+       "night"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They ordered fresh noodles at the café last night."
+     ],
+     "explanation": "Gapda to‘ldiruvchi, joy va vaqt odatiy tartibda joylashgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "found",
+       "my",
+       "old",
+       "notebook",
+       "under",
+       "the",
+       "bed",
+       "this",
+       "morning"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I found my old notebook under the bed this morning."
+     ],
+     "explanation": "To‘ldiruvchi joydan, joy esa vaqt ifodasidan oldin kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Malika",
+       "sent",
+       "the",
+       "documents",
+       "from",
+       "Tashkent",
+       "on",
+       "Friday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Malika sent the documents from Tashkent on Friday."
+     ],
+     "explanation": "To‘ldiruvchi fe’ldan keyin, joy va vaqt undan so‘ng keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Guests",
+       "left",
+       "their",
+       "coats",
+       "near",
+       "the",
+       "entrance",
+       "after",
+       "lunch"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Guests left their coats near the entrance after lunch."
+     ],
+     "explanation": "Avval to‘ldiruvchi, keyin joy, so‘ng vaqt berilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "practiced",
+       "English",
+       "in",
+       "the",
+       "garden",
+       "every",
+       "evening"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We practiced English in the garden every evening."
+     ],
+     "explanation": "To‘ldiruvchi joydan oldin, joy esa vaqtdan oldin kelgan."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She placed keys drawer yesterday.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in the drawer"
+     ],
+     "explanation": "Joyni bildiruvchi iborada buyumning qayerda ekanini ko‘rsatish uchun in the ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They left suitcases hotel yesterday.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "at the hotel"
+     ],
+     "explanation": "Joy iborasi to‘ldiruvchidan keyin kelib, odatda vaqt ifodasidan oldin turadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Ravi read books train this morning.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on the train"
+     ],
+     "explanation": "Transportdagi joy on the train shaklida beriladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We ate sandwiches garden at noon.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in the garden"
+     ],
+     "explanation": "Joy iborasi to‘ldiruvchidan keyin kelishi kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Ali bought fruit market yesterday.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "at the market"
+     ],
+     "explanation": "At the market joyni bildiradi va odatda vaqt iborasidan oldin keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Mom left her glasses kitchen this morning.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in the kitchen"
+     ],
+     "explanation": "Joyni bildiruvchi iborada in the kitchen ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni odatiy so‘z tartibiga mos yoki mos emasligiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "To‘g‘ri tartib"
+       },
+       {
+        "id": "c2",
+        "label": "Tartibini tuzatish kerak"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "We packed our bags at home yesterday.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "We packed at home our bags yesterday.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Mina read the report at work this morning.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Mina read at work the report this morning.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "They played volleyball on the beach last Sunday.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "They played on the beach volleyball last Sunday.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "I met my cousin near the station at noon.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "I met near the station my cousin at noon.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kecha do‘konda non sotib oldim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I bought bread at the shop yesterday.",
+      "I bought bread at the store yesterday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular dushanba kuni ofisda yangi loyihani muhokama qilishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They discussed the new project in the office on Monday.",
+      "They discussed the new project at the office on Monday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kechqurun uyda film tomosha qildik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We watched a film at home in the evening.",
+      "We watched a movie at home in the evening."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Madina ertalab maktabda maqola o‘qidi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Madina read an article at school this morning."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Jasur yakshanba kuni bog‘da futbol o‘ynadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Jasur played football in the park on Sunday.",
+      "Jasur played soccer in the park on Sunday."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

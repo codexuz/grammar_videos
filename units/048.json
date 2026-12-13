@@ -1,0 +1,663 @@
+{
+ "unit": 48,
+ "section": "Reported speech",
+ "sectionUz": "O‘zlashtirma gap",
+ "title": "Reported speech 2",
+ "level": "B2",
+ "summary": "Buyruq, iltimos va maslahatlarni ingliz tilida bilvosita nutqqa aylantirasiz.",
+ "explanation": "<p>Reported speech’da birovning buyrug‘i, iltimosi yoki maslahatini o‘z so‘zlarimiz bilan yetkazamiz. Bunda ko‘pincha reporting verb + kishi + to + fe’l shakli ishlatiladi.</p>\n<h3>Buyruq va iltimoslarni yetkazish</h3>\n<p>Buyruq yoki iltimosni yetkazishda <strong>tell</strong> va <strong>ask</strong> fe’llaridan keyin kimga aytilgani, so‘ng <strong>to + fe’l</strong> keladi. <strong>Ask</strong> odatda muloyim iltimosni, <strong>tell</strong> esa ko‘rsatma yoki buyruqni bildiradi.</p>\n<ul><li>The receptionist asked me to wait.<br><em>Qabulxonadagi xodim mendan kutib turishimni so‘radi.</em></li><li>Dad told us to be quiet.<br><em>Dadam bizga jim bo‘lishni aytdi.</em></li></ul>\n<h3>Inkor buyruqlar</h3>\n<p>Birovga biror ishni qilmaslik aytilgan bo‘lsa, <strong>not to + fe’l</strong> ishlatiladi. <strong>Not</strong> so‘zi <strong>to</strong> dan oldin keladi; bu shaklda fe’lning oddiy asosiy ko‘rinishi saqlanadi.</p>\n<ul><li>The guard told us not to enter.<br><em>Qo‘riqchi bizga ichkariga kirmaslikni aytdi.</em></li><li>She asked him not to call late.<br><em>U undan kech payt qo‘ng‘iroq qilmaslikni so‘radi.</em></li></ul>\n<h3>Maslahat, ogohlantirish va eslatma</h3>\n<p><strong>Advise</strong>, <strong>warn</strong> va <strong>remind</strong> kabi fe’llardan keyin ham kishi va <strong>to + fe’l</strong> keladi. Bu fe’llar maslahat, ehtiyot bo‘lish haqidagi ogohlantirish yoki eslatmani yetkazadi. Bu tuzilmada kishi ko‘rsatiladi: masalan, kimga maslahat berilgani.</p>\n<ul><li>The doctor advised me to rest.<br><em>Shifokor menga dam olishni maslahat berdi.</em></li><li>Nodira reminded us to bring our passports.<br><em>Nodira pasportlarimizni olib kelishimizni eslatdi.</em></li></ul>\n<h3>Reporting verb va so‘z tartibi</h3>\n<p>Buyruq va iltimosni yetkazishda <strong>say</strong> fe’lini bevosita kishi va <strong>to + fe’l</strong> bilan ishlatmaymiz; bu o‘rinda <strong>tell</strong>, <strong>ask</strong> yoki ma’noga mos boshqa reporting verb kerak. Kishi odatda reporting verb’dan keyin keladi, undan so‘ng <strong>to + fe’l</strong> ishlatiladi.</p>\n<ul><li>The coach encouraged Lena to keep trying.<br><em>Murabbiy Lenani urinishda davom etishga ruhlantirdi.</em></li><li>They invited us to join them.<br><em>Ular bizni o‘zlariga qo‘shilishga taklif qilishdi.</em></li></ul>\n<h3>Bilvosita buyruq va iltimos shakllari</h3>\n<table><thead><tr><th>Ma’no</th><th>Tuzilma</th><th>Misol</th></tr></thead><tbody><tr><td>Ijobiy buyruq yoki iltimos</td><td>reporting verb + kishi + to + fe’l</td><td>She asked me to stay.</td></tr><tr><td>Inkor buyruq yoki iltimos</td><td>reporting verb + kishi + not to + fe’l</td><td>He told us not to worry.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Fe’l oldidan to kelishini unutmang: tell someone to do something.</li><li>Inkor shaklida not to tartibini ishlating.</li><li>Kimga aytilganini bildirish uchun tell yoki ask’dan keyin kishini ko‘rsating.</li><li>Iltimos uchun ask, ko‘rsatma uchun tell ko‘pincha mos keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She said me to wait here.</s><br>✓ <strong>She told me to wait here.</strong><br>Bu tuzilmada kishidan oldin odatda tell yoki ask ishlatiladi, say emas.</li><li>✗ <s>He asked me wait outside.</s><br>✓ <strong>He asked me to wait outside.</strong><br>Ask’dan keyin fe’l to bilan keladi.</li><li>✗ <s>They told us to not touch the screen.</s><br>✓ <strong>They told us not to touch the screen.</strong><br>Inkor shaklida not to fe’ldan oldin keladi.</li><li>✗ <s>Our teacher advised to revise every day.</s><br>✓ <strong>Our teacher advised us to revise every day.</strong><br>Maslahat kimga berilganini ko‘rsatish uchun advise’dan keyin kishi kerak.</li><li>✗ <s>The guide warned them don't swim here.</s><br>✓ <strong>The guide warned them not to swim here.</strong><br>Bilvosita inkor buyruqda don’t emas, not to ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The receptionist ___ to take a seat.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "said me"
+       },
+       {
+        "key": "B",
+        "text": "asked that me"
+       },
+       {
+        "key": "C",
+        "text": "asked me"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ask’dan keyin kishi va to + fe’l keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Our coach told us ___ after the match.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to stretch"
+       },
+       {
+        "key": "B",
+        "text": "stretching"
+       },
+       {
+        "key": "C",
+        "text": "that stretch"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Tell someone’dan keyin to + fe’l ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The sign warned visitors ___ the grass.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "not walk on"
+       },
+       {
+        "key": "B",
+        "text": "to not walking on"
+       },
+       {
+        "key": "C",
+        "text": "not to walk on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Inkor buyruq shakli not to + fe’l bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nargiza reminded me ___ my keys.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "bringing"
+       },
+       {
+        "key": "B",
+        "text": "bring"
+       },
+       {
+        "key": "C",
+        "text": "to bring"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Remind’dan keyin kishi va to + fe’l keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The doctor advised him ___ more water.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "drink"
+       },
+       {
+        "key": "B",
+        "text": "drinking"
+       },
+       {
+        "key": "C",
+        "text": "to drink"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Advise someone’dan keyingi fe’l to bilan ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They invited us ___ them for dinner.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "joining"
+       },
+       {
+        "key": "B",
+        "text": "join"
+       },
+       {
+        "key": "C",
+        "text": "to join"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Invite someone’dan keyin to + fe’l ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My aunt asked the children ___ so loudly.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "not to shout"
+       },
+       {
+        "key": "B",
+        "text": "don't shout"
+       },
+       {
+        "key": "C",
+        "text": "to not shouting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Inkor iltimos not to + fe’l bilan tuziladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The officer ___ to show our tickets.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "said us"
+       },
+       {
+        "key": "B",
+        "text": "told us"
+       },
+       {
+        "key": "C",
+        "text": "told that us"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Tell’dan keyin kishi bevosita keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The receptionist asked me ___ (wait) near the entrance.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to wait"
+     ],
+     "explanation": "Ask me’dan keyin to + fe’l keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My father told us ___ (not / touch) the oven.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "not to touch"
+     ],
+     "explanation": "Inkor buyruqda not to + fe’l ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The doctor advised Lola ___ (take) a short break.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to take"
+     ],
+     "explanation": "Advise someone’dan keyin to + fe’l kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The guide warned the hikers ___ (not / go) near the river.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "not to go"
+     ],
+     "explanation": "Warn’dan keyingi inkor shakli not to + fe’l bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Kamol reminded me ___ (send) the form today.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to send"
+     ],
+     "explanation": "Remind me’dan keyin to + fe’l ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The host invited us ___ (join) the celebration.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to join"
+     ],
+     "explanation": "Invite someone’dan keyin to + fe’l keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our manager encouraged the team ___ (share) their ideas.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to share"
+     ],
+     "explanation": "Encourage someone’dan keyin to + fe’l ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The librarian asked the students ___ (not / talk) loudly.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "not to talk"
+     ],
+     "explanation": "Inkor iltimos not to + fe’l bilan tuziladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Laylo",
+       "asked",
+       "me",
+       "to",
+       "carry",
+       "her",
+       "suitcase"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Laylo asked me to carry her suitcase."
+     ],
+     "explanation": "Ask’dan keyin me, so‘ng to carry keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "told",
+       "us",
+       "not",
+       "to",
+       "touch",
+       "the",
+       "wires"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "He told us not to touch the wires."
+     ],
+     "explanation": "Inkor buyruqda not to touch tartibi ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Our",
+       "teacher",
+       "advised",
+       "me",
+       "to",
+       "revise",
+       "daily"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Our teacher advised me to revise daily."
+     ],
+     "explanation": "Advice tuzilmasida kishi fe’ldan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "guard",
+       "warned",
+       "them",
+       "not",
+       "to",
+       "enter"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The guard warned them not to enter."
+     ],
+     "explanation": "Warn’dan so‘ng kishi va not to + fe’l keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziz",
+       "reminded",
+       "me",
+       "to",
+       "bring",
+       "my",
+       "passport"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Aziz reminded me to bring my passport."
+     ],
+     "explanation": "Remind me’dan keyin to bring ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "invited",
+       "us",
+       "to",
+       "have",
+       "lunch",
+       "together"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She invited us to have lunch together."
+     ],
+     "explanation": "Invite us’dan keyin to + fe’l keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Mina asked me wait outside.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to wait"
+     ],
+     "explanation": "Ask’dan keyin asosiy fe’l oldidan to qo‘yiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He said us to leave early.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "told"
+     ],
+     "explanation": "Kishiga ko‘rsatma berishda say us emas, told us ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The guide warned us don't swim here.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "not to"
+     ],
+     "explanation": "Bilvosita inkor buyruq not to + fe’l bilan tuziladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My dad reminded me bring my coat.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to bring"
+     ],
+     "explanation": "Remind someone’dan keyin to + fe’l kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They advised take a taxi.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "advised us to"
+     ],
+     "explanation": "Advise tuzilmasida maslahat kimga berilgani va to + fe’l ko‘rsatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The nurse told him to not worry.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "not to"
+     ],
+     "explanation": "Inkor shaklida not so‘zi to’dan oldin turadi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni shakliga ko‘ra guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Ijobiy topshiriq"
+       },
+       {
+        "id": "c2",
+        "label": "Inkor topshiriq"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "She asked me to open the window.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "He told us not to panic.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "They invited Ali to sit with them.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "The sign warned people not to park here.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "My sister reminded me to call Mum.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "The teacher asked us not to use phones.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "The doctor advised him to rest.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "Dad told me not to stay up late.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "The coach encouraged her to keep going.",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U mendan eshikni yopishimni so‘radi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She asked me to close the door.",
+      "He asked me to close the door."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Murabbiy bizga shoshilmaslikni aytdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The coach told us not to hurry."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Shifokor unga ko‘proq dam olishni maslahat berdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The doctor advised him to rest more.",
+      "The doctor advised her to rest more."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bizni tushlikka taklif qilishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They invited us to have lunch.",
+      "They invited us to lunch."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Dadam menga kalitni olishimni eslatdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "My dad reminded me to take the key.",
+      "My father reminded me to take the key."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

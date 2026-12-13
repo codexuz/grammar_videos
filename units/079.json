@@ -1,0 +1,667 @@
+{
+ "unit": 79,
+ "section": "Articles and nouns",
+ "sectionUz": "Artikllar va otlar",
+ "title": "Singular and plural",
+ "level": "B1",
+ "summary": "Otlarning birlik va ko‘plik shakllarini tuzish va gapda to‘g‘ri ishlatishni o‘rganasiz.",
+ "explanation": "<p>Ingliz tilida otning birlik yoki ko‘plik shakli bitta yoki bir nechta narsa haqida gapirayotganimizni ko‘rsatadi. Bu shaklni to‘g‘ri tanlash artikl va fe’lni ham to‘g‘ri ishlatishga yordam beradi.</p> <h3>Birlik va ko‘plik</h3> <p>Birlikdagi ot bitta odam yoki narsani bildiradi; ko‘plikdagi ot esa bir nechta ekanini ko‘rsatadi. Ko‘plikdagi ot bilan odatda <strong>these</strong> yoki <strong>those</strong> ishlatiladi.</p>\n<ul><li>This suitcase is heavy.<br><em>Bu chamadon og‘ir.</em></li><li>These suitcases are heavy.<br><em>Bu chamadonlar og‘ir.</em></li></ul>\n<h3>Ko‘plik shaklini yasash</h3>\n<p>Ko‘p otlarga ko‘plik yasash uchun <strong>-s</strong> qo‘shiladi; <strong>-s, -sh, -ch, -x</strong> bilan tugagan otlarga odatda <strong>-es</strong> qo‘shiladi. Undosh harf + <strong>y</strong> bilan tugagan otlarda <strong>y</strong> tushib, <strong>-ies</strong> keladi.</p>\n<ul><li>Two buses stop near our school.<br><em>Ikkita avtobus maktabimiz yaqinida to‘xtaydi.</em></li><li>The babies are asleep.<br><em>Chaqaloqlar uxlayapti.</em></li></ul>\n<h3>Noto‘g‘ri ko‘plik shakllari</h3>\n<p>Ayrim otlar ko‘plikda odatdagi qo‘shimchani olmaydi, shuning uchun ularning shaklini eslab qolish kerak. Masalan, <strong>tooth</strong> so‘zi <strong>teeth</strong>, <strong>goose</strong> esa <strong>geese</strong> bo‘ladi.</p>\n<ul><li>Two teeth hurt.<br><em>Ikkita tishim og‘riyapti.</em></li><li>The geese are crossing the road.<br><em>G‘ozlar yo‘lni kesib o‘tyapti.</em></li></ul>\n<h3>A/an va ko‘plikdagi otlar</h3>\n<p>Sanaladigan birlikdagi ot oldidan odatda <strong>a</strong> yoki <strong>an</strong> keladi. Ko‘plikdagi otdan oldin bu artikllar ishlatilmaydi.</p>\n<ul><li>I need a clean towel.<br><em>Menga toza sochiq kerak.</em></li><li>We need clean towels.<br><em>Bizga toza sochiqlar kerak.</em></li></ul>\n<h3>Birlikdan ko‘plikka</h3>\n<table><thead><tr><th>Qoida</th><th>Birlik</th><th>Ko‘plik</th></tr></thead><tbody><tr><td>Odatda -s qo‘shiladi</td><td>book</td><td>books</td></tr><tr><td>-s, -sh, -ch, -x dan keyin -es</td><td>box</td><td>boxes</td></tr><tr><td>Undosh + y → -ies</td><td>city</td><td>cities</td></tr><tr><td>Noto‘g‘ri shakl</td><td>child</td><td>children</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Ko‘plikdagi ot oldidan son kelsa, otni ham ko‘plik shaklida ishlating: two books.</li><li>Yangi so‘z o‘rganayotganda uning noto‘g‘ri ko‘plik shakli bor-yo‘qligini tekshiring.</li><li>A/an faqat birlikdagi sanaladigan ot bilan ishlatiladi; ko‘plikdagi otdan oldin qo‘ymang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I have two sister.</s><br>✓ <strong>I have two sisters.</strong><br>Two sonidan keyin ot ko‘plik shaklida bo‘ladi.</li><li>✗ <s>Those childs are playing.</s><br>✓ <strong>Those children are playing.</strong><br>Child so‘zining noto‘g‘ri ko‘plik shakli children bo‘ladi.</li><li>✗ <s>This apples are sweet.</s><br>✓ <strong>These apples are sweet.</strong><br>Ko‘plikdagi ot bilan this emas, these ishlatiladi.</li><li>✗ <s>There are five box.</s><br>✓ <strong>There are five boxes.</strong><br>Box ko‘plikda boxes shaklini oladi.</li><li>✗ <s>She has many book.</s><br>✓ <strong>She has many books.</strong><br>Many dan keyin ko‘plikdagi ot keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There is one ___ in my bag.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "books"
+       },
+       {
+        "key": "B",
+        "text": "coins"
+       },
+       {
+        "key": "C",
+        "text": "coin"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "One bitta narsani bildiradi, shuning uchun birlikdagi ot kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Mira bought two ___ at the bakery.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "loaves"
+       },
+       {
+        "key": "B",
+        "text": "loaf"
+       },
+       {
+        "key": "C",
+        "text": "loafs"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Loaf so‘zining ko‘plik shakli loaves bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Those ___ are waiting for the bus.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "women"
+       },
+       {
+        "key": "B",
+        "text": "woman"
+       },
+       {
+        "key": "C",
+        "text": "womans"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Those dan keyin ko‘plikdagi ot kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I can see three ___ on the wall.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "photoes"
+       },
+       {
+        "key": "B",
+        "text": "photo"
+       },
+       {
+        "key": "C",
+        "text": "photos"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Photo so‘zining ko‘plik shakliga -s qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "One ___ is open.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "windows"
+       },
+       {
+        "key": "B",
+        "text": "windowes"
+       },
+       {
+        "key": "C",
+        "text": "window"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "One dan keyin birlikdagi ot ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The ___ are playing chess.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "men"
+       },
+       {
+        "key": "B",
+        "text": "man"
+       },
+       {
+        "key": "C",
+        "text": "mans"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Man so‘zining ko‘plik shakli men bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We found several ___ in the garden.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "leaf"
+       },
+       {
+        "key": "B",
+        "text": "leafs"
+       },
+       {
+        "key": "C",
+        "text": "leaves"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Leaf so‘zining ko‘plik shakli leaves bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ are very friendly.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Dogs"
+       },
+       {
+        "key": "B",
+        "text": "Dog"
+       },
+       {
+        "key": "C",
+        "text": "A dog"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Are bilan ko‘plikdagi Dogs shakli mos keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We saw three ___ (bus) near the station.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "buses"
+     ],
+     "explanation": "Bus so‘zining ko‘plik shakli buses bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "One ___ (key) is missing.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "key"
+     ],
+     "explanation": "One dan keyin birlikdagi key shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The ___ (child) are over there.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "children"
+     ],
+     "explanation": "Child so‘zining noto‘g‘ri ko‘plik shakli children."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Dana bought two ___ (dress).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "dresses"
+     ],
+     "explanation": "Dress so‘zining ko‘plik shakliga -es qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Several ___ (mouse) were sleeping.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "mice"
+     ],
+     "explanation": "Mouse so‘zining ko‘plik shakli mice bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "These ___ (dish) need washing.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "dishes"
+     ],
+     "explanation": "Dish so‘zining ko‘plik shakli dishes bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "A ___ (woman) is waiting outside.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "woman"
+     ],
+     "explanation": "A artiklidan keyin birlikdagi ot keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The ___ (shelf) are full.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "shelves"
+     ],
+     "explanation": "Shelf so‘zining ko‘plik shakli shelves bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "boys",
+       "are",
+       "playing",
+       "near",
+       "the",
+       "old",
+       "bridge"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The boys are playing near the old bridge."
+     ],
+     "explanation": "Boys ko‘plikda bo‘lgani uchun are ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "bought",
+       "three",
+       "oranges",
+       "at",
+       "the",
+       "market"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I bought three oranges at the market."
+     ],
+     "explanation": "Three sonidan keyin oranges ko‘plik shaklida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "These",
+       "boxes",
+       "are",
+       "too",
+       "heavy",
+       "for",
+       "me"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "These boxes are too heavy for me."
+     ],
+     "explanation": "These va are ko‘plikdagi boxes bilan ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "A",
+       "child",
+       "is",
+       "sitting",
+       "beside",
+       "the",
+       "window"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "A child is sitting beside the window."
+     ],
+     "explanation": "A dan keyin child birlikda keladi va is bilan moslashadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Our",
+       "feet",
+       "were",
+       "wet",
+       "after",
+       "the",
+       "long",
+       "walk"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Our feet were wet after the long walk."
+     ],
+     "explanation": "Feet — foot so‘zining ko‘pligi, shu sababli were ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "women",
+       "have",
+       "new",
+       "coats",
+       "for",
+       "winter"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The women have new coats for winter."
+     ],
+     "explanation": "Women ko‘plikdagi ot, shuning uchun have shakli kerak."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There are many book in the library.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "books"
+     ],
+     "explanation": "Many dan keyin sanaladigan ot ko‘plikda keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Those woman work with my aunt.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "women"
+     ],
+     "explanation": "Those ko‘plikdagi otni talab qiladi; woman ko‘pligi women."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Two mouses ran under the cupboard.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "mice"
+     ],
+     "explanation": "Mouse so‘zining ko‘plik shakli mice bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "These shoes is too small.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "are"
+     ],
+     "explanation": "Ko‘plikdagi shoes bilan are ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "That apples look fresh.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Those"
+     ],
+     "explanation": "Ko‘plikdagi apples oldidan those ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She has three watch.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "watches"
+     ],
+     "explanation": "Watch so‘zining ko‘plik shakliga -es qo‘shiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Otlarni birlik yoki ko‘plik guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Birlik"
+       },
+       {
+        "id": "c2",
+        "label": "Ko‘plik"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "a pencil",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "three chairs",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "one person",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "many people",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "a tomato",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "two tomatoes",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "this child",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "these children",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "one city",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "four cities",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Menda uchta yangi daftar bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I have three new notebooks."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Uning to‘rtta singlisi bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He has four sisters.",
+      "She has four sisters."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Stolda bir nechta piyola bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There are several cups on the table.",
+      "There are some cups on the table."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu javonlar juda eski.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "These shelves are very old."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular ikkita yangi ko‘ylak sotib olishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They bought two new dresses."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

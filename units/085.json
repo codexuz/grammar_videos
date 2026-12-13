@@ -1,0 +1,664 @@
+{
+ "unit": 85,
+ "section": "Pronouns and determiners",
+ "sectionUz": "Olmoshlar va aniqlovchilar",
+ "title": "Some and any",
+ "level": "B1",
+ "summary": "Some va any bilan miqdor, inkor va savollarni to‘g‘ri ifodalashni o‘rganasiz.",
+ "explanation": "<p>Some va any sanaladigan ko‘plikdagi otlar hamda sanalmaydigan otlar bilan keladi. Ularni to‘g‘ri tanlash gapning tasdiq, inkor yoki savol ekaniga va so‘zlovchining maqsadiga bog‘liq.</p> <h3>Tasdiq gaplarda some</h3> <p>Tasdiq gaplarda miqdori aniq bo‘lmagan bir nechta narsa yoki biroz miqdorni aytish uchun <strong>some</strong> ishlatiladi. U ko‘plikdagi sanaladigan otlar va sanalmaydigan otlar oldidan keladi.</p>\n<ul><li>We bought some apples at the market.<br><em>Bozordan bir nechta olma sotib oldik.</em></li><li>There is some juice in the fridge.<br><em>Muzlatkichda biroz sharbat bor.</em></li></ul>\n<h3>Inkor gaplarda any</h3>\n<p>Inkor gaplarda odatda <strong>any</strong> qo‘llanadi; u ko‘plikdagi sanaladigan va sanalmaydigan otlar bilan ishlatiladi. Bunday gaplarda inkor <strong>not</strong> bilan ifodalanadi, <strong>any</strong> esa miqdorni bildiradi.</p>\n<ul><li>We don’t have any clean cups.<br><em>Bizda birorta ham toza piyola yo‘q.</em></li><li>Dilnoza didn’t buy any bread.<br><em>Dilnoza non sotib olmadi.</em></li></ul>\n<h3>Savollarda any va some</h3>\n<p>Ma’lumotni xolis so‘rayotgan odatiy savollarda <strong>any</strong> ishlatiladi. Taklif yoki iltimos qilganda esa, odatda, <strong>some</strong> tanlanadi, chunki so‘zlovchi javob yoki rozilikni kutadi.</p>\n<ul><li>Do you have any questions?<br><em>Savollaringiz bormi?</em></li><li>Would you like some tea?<br><em>Choy ichasizmi?</em></li></ul>\n<h3>Ot bilan va otsiz qo‘llanishi</h3>\n<p><strong>Some</strong> va <strong>any</strong> otdan oldin kelib, aniqlovchi vazifasini bajaradi. Ot oldin tilga olingan yoki vaziyatdan ma’lum bo‘lsa, ular o‘sha otni takrorlamasdan ham ishlatilishi mumkin.</p>\n<ul><li>I need some tomatoes.<br><em>Menga bir nechta pomidor kerak.</em></li><li>We have some, but not many.<br><em>Bizda bir nechtasi bor, lekin ko‘p emas.</em></li></ul>\n<h3>Some va any shakllari</h3>\n<table><thead><tr><th>Gap turi</th><th>Sanaladigan ko‘plikdagi ot</th><th>Sanalmaydigan ot</th></tr></thead><tbody><tr><td>Tasdiq</td><td>some apples</td><td>some water</td></tr><tr><td>Inkor</td><td>not … any apples</td><td>not … any water</td></tr><tr><td>Odatdagi savol</td><td>any apples?</td><td>any water?</td></tr><tr><td>Taklif yoki iltimos</td><td>some apples?</td><td>some water?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Some ko‘pincha tasdiq gapda, any esa inkor va odatiy savollarda keladi.</li><li>Taklif va iltimoslarda savol bo‘lsa ham, odatda some ishlatiladi.</li><li>Some va any sanalmaydigan otlar bilan ham qo‘llanishi mumkin: some milk, any information.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I have any free time this evening.</s><br>✓ <strong>I have some free time this evening.</strong><br>Tasdiq gapda miqdori noma’lum bo‘lgan vaqt uchun odatda some ishlatiladi.</li><li>✗ <s>We bought any tomatoes at the market.</s><br>✓ <strong>We bought some tomatoes at the market.</strong><br>Tasdiq gapdagi ko‘plikdagi ot oldidan some keladi.</li><li>✗ <s>There isn’t some cheese in the fridge.</s><br>✓ <strong>There isn’t any cheese in the fridge.</strong><br>Inkor gapda sanalmaydigan ot oldidan odatda any ishlatiladi.</li><li>✗ <s>They didn’t find some useful information.</s><br>✓ <strong>They didn’t find any useful information.</strong><br>Inkor gapda any sanalmaydigan information so‘zi bilan keladi.</li><li>✗ <s>Would you like any tea?</s><br>✓ <strong>Would you like some tea?</strong><br>Taklif shaklidagi savollarda odatda some ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We need ___ eggs for breakfast.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "any"
+       },
+       {
+        "key": "B",
+        "text": "a"
+       },
+       {
+        "key": "C",
+        "text": "some"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Tasdiq gapda ko‘plikdagi ot bilan some ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Is there ___ milk in the fridge?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "some"
+       },
+       {
+        "key": "B",
+        "text": "any"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu odatiy ma’lumot so‘raydigan savol, shuning uchun any kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I don’t have ___ cash with me.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "any"
+       },
+       {
+        "key": "B",
+        "text": "many"
+       },
+       {
+        "key": "C",
+        "text": "some"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Inkor gapda sanalmaydigan cash bilan any ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Would you like ___ biscuits?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "some"
+       },
+       {
+        "key": "B",
+        "text": "any"
+       },
+       {
+        "key": "C",
+        "text": "much"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu taklif savoli bo‘lgani uchun some tanlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Murod bought ___ cheese at the shop.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "any"
+       },
+       {
+        "key": "B",
+        "text": "an"
+       },
+       {
+        "key": "C",
+        "text": "some"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Tasdiq gapdagi sanalmaydigan cheese bilan some ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Did you see ___ birds near the lake?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "any"
+       },
+       {
+        "key": "B",
+        "text": "much"
+       },
+       {
+        "key": "C",
+        "text": "some"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu odatiy savolda ko‘plikdagi ot bilan any keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There isn’t ___ coffee left.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "many"
+       },
+       {
+        "key": "B",
+        "text": "some"
+       },
+       {
+        "key": "C",
+        "text": "any"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Inkor gapdagi sanalmaydigan coffee bilan any ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Could I have ___ water, please?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "some"
+       },
+       {
+        "key": "B",
+        "text": "any"
+       },
+       {
+        "key": "C",
+        "text": "many"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Iltimos bildiruvchi savolda odatda some ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (some/any) have fresh bread for lunch.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Tasdiq gapda some ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She didn’t buy ___ (some/any) fruit yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Inkor gapda any keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Are there ___ (some/any) empty seats near the door?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Bu odatiy savolda any tanlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Would you like ___ (some/any) lemonade?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Taklif savolida some ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I need ___ (some/any) help with this form.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Tasdiq gapda sanalmaydigan help bilan some keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We don’t have ___ (some/any) clean towels.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Inkor gapda any clean towels deyiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Could I have ___ (some/any) more information, please?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Iltimos savolida sanalmaydigan information bilan some ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Did Akmal make ___ (some/any) phone calls this morning?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Bu odatiy savolda any ko‘plikdagi ot bilan keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "bought",
+       "some",
+       "fresh",
+       "apples",
+       "at",
+       "the",
+       "market"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We bought some fresh apples at the market."
+     ],
+     "explanation": "Tasdiq gapda some otdan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "has",
+       "some",
+       "interesting",
+       "books",
+       "about",
+       "space"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She has some interesting books about space."
+     ],
+     "explanation": "Some ko‘plikdagi sanaladigan books so‘zini aniqlaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "didn’t",
+       "order",
+       "any",
+       "food",
+       "for",
+       "the",
+       "meeting"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They didn’t order any food for the meeting."
+     ],
+     "explanation": "Inkor gapda any food birikmasi ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Do",
+       "you",
+       "have",
+       "any",
+       "plans",
+       "for",
+       "Saturday",
+       "evening"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Do you have any plans for Saturday evening?"
+     ],
+     "explanation": "Odatdagi savolda any otdan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Would",
+       "you",
+       "like",
+       "some",
+       "soup",
+       "before",
+       "dinner"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Would you like some soup before dinner?"
+     ],
+     "explanation": "Taklif savolida some ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Could",
+       "I",
+       "ask",
+       "you",
+       "some",
+       "questions",
+       "after",
+       "class"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Could I ask you some questions after class?"
+     ],
+     "explanation": "Iltimos ohangidagi savolda some questions tabiiy qo‘llanadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I have any free time after work.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Tasdiq gapda miqdori noma’lum bo‘lgan vaqt uchun some ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We bought any oranges for the picnic.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Tasdiq gapda ko‘plikdagi ot bilan some keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There isn’t some rice in the cupboard.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Inkor gapda sanalmaydigan rice bilan any ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He didn’t bring some documents to the office.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Inkor gapda ko‘plikdagi documents bilan any kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Would you like any coffee with your cake?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Taklif bildiruvchi savolda odatda some tanlanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Could I borrow any pens for the test?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Iltimos bildiruvchi savolda some ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni bo‘sh joyga mos keladigan so‘z turiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "some"
+       },
+       {
+        "id": "c2",
+        "label": "any"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "We bought ___ pears for the children.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Is there ___ soup left?",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Would you like ___ orange juice?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "They didn’t see ___ taxis outside.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Could I ask you ___ questions?",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "Do you have ___ plans for tomorrow?",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "I need ___ paper for my homework.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "There isn’t ___ butter in the fridge.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "Would you like ___ more rice?",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bizda biroz sut bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We have some milk."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Menda birorta ham savol yo‘q.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I don’t have any questions.",
+      "I do not have any questions."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Sizda bo‘sh vaqt bormi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Do you have any free time?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yana biroz choy ichasizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Would you like some more tea?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular hech qanday non sotib olishmadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They didn’t buy any bread.",
+      "They did not buy any bread."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

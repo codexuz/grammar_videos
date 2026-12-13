@@ -1,0 +1,674 @@
+{
+ "unit": 18,
+ "section": "Present perfect and past",
+ "sectionUz": "Present perfect va o‘tgan zamon",
+ "title": "Used to (do)",
+ "level": "B1",
+ "summary": "O‘tmishdagi odatlar va holatlarni used to bilan aytish va savol hamda inkor shakllarini tuzishni o‘rganasiz.",
+ "explanation": "<p>Used to o‘tmishda muntazam bo‘lgan, ammo hozir davom etmaydigan odat yoki holatni ifodalaydi. Bu tuzilma o‘tmish va hozir orasidagi farqni ko‘rsatishga yordam beradi.</p>\n<h3>O‘tmishdagi odatlar</h3>\n<p>O‘tmishda takrorlangan, hozir esa odatda bajarilmaydigan ish-harakatlarni aytishda <strong>used to + fe’lning birinchi shakli</strong> ishlatiladi. Bu shakl harakatning o‘tmishda muntazam bo‘lganini bildiradi.</p>\n<ul><li>I used to cycle to school every morning.<br><em>Men har tong maktabga velosipedda borardim.</em></li><li>They used to visit their grandparents on Sundays.<br><em>Ular yakshanba kunlari buvi-bobolarinikiga borishardi.</em></li></ul>\n<h3>O‘tmishdagi holatlar</h3>\n<p>Used to avvalgi holat yoki vaziyatni ham ifodalaydi; bu holat hozir o‘zgarganini anglatadi. U fe’lning birinchi shakli bilan keladi, jumladan <strong>be</strong> va <strong>have</strong> bilan ham ishlatiladi.</p>\n<ul><li>There used to be a small shop on this street.<br><em>Bu ko‘chada ilgari kichkina do‘kon bor edi.</em></li><li>Nargiza used to have very long hair.<br><em>Nargizaning ilgari sochi juda uzun edi.</em></li></ul>\n<h3>Inkor va savol shakli</h3>\n<p>Inkor va savolda <strong>did</strong> ishlatilgani uchun <strong>used</strong> emas, <strong>use to</strong> deyiladi. Inkor shakli <strong>didn’t use to</strong>, savol shakli esa <strong>Did + ega + use to</strong> tartibida tuziladi.</p>\n<ul><li>We didn’t use to eat out very often.<br><em>Biz ilgari tashqarida tez-tez ovqatlanmasdik.</em></li><li>Did you use to play chess after school?<br><em>Maktabdan keyin shaxmat o‘ynarmidingiz?</em></li></ul>\n<h3>Bitta o‘tmish voqeasidan farqi</h3>\n<p>Used to takroriy harakat yoki davom etgan holat haqida gapiradi, bitta tugallangan voqea haqida emas. Muayyan paytda sodir bo‘lgan alohida ish-harakat uchun odatda Past Simple ishlatiladi.</p>\n<ul><li>We used to live in Samarkand.<br><em>Biz ilgari Samarqandda yashardik.</em></li><li>We moved to Samarkand in 2022.<br><em>Biz 2022-yilda Samarqandga ko‘chib o‘tdik.</em></li></ul>\n<h3>Used to shakllari</h3>\n<table><thead><tr><th>Turi</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Darak</td><td>Ega + used to + fe’l</td><td>He used to run.</td></tr><tr><td>Inkor</td><td>Ega + didn’t use to + fe’l</td><td>He didn’t use to run.</td></tr><tr><td>Savol</td><td>Did + ega + use to + fe’l?</td><td>Did he use to run?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Darak gapda used to dan keyin fe’lning birinchi shaklini qo‘ying.</li><li>Did yoki didn’t bo‘lsa, used emas, use to yoziladi.</li><li>Used to hozirgi odatni emas, o‘tmishdagi odat yoki holatni bildiradi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Did you used to walk to school?</s><br>✓ <strong>Did you use to walk to school?</strong><br>Did savol yordamchisi kelganda used shakli use bo‘ladi.</li><li>✗ <s>She didn’t used to drink coffee.</s><br>✓ <strong>She didn’t use to drink coffee.</strong><br>Didn’t dan keyin fe’lning birinchi shakli ishlatiladi.</li><li>✗ <s>We use to live near the park.</s><br>✓ <strong>We used to live near the park.</strong><br>Darak gapda o‘tmish odati used to bilan ifodalanadi.</li><li>✗ <s>My brother used to played tennis.</s><br>✓ <strong>My brother used to play tennis.</strong><br>Used to dan keyin fe’lning birinchi shakli keladi.</li><li>✗ <s>There used to was a café here.</s><br>✓ <strong>There used to be a café here.</strong><br>Used to dan keyin be fe’lining birinchi shakli, ya’ni be ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ ride my bike to school.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "use to"
+       },
+       {
+        "key": "B",
+        "text": "did used to"
+       },
+       {
+        "key": "C",
+        "text": "used to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Darak gapda o‘tmish odati used to bilan tuziladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They didn’t ___ in Tashkent.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "use live"
+       },
+       {
+        "key": "B",
+        "text": "used to live"
+       },
+       {
+        "key": "C",
+        "text": "use to live"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Didn’t dan keyin use to va fe’lning birinchi shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Did Malika ___ long hair?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "use have"
+       },
+       {
+        "key": "B",
+        "text": "used to have"
+       },
+       {
+        "key": "C",
+        "text": "use to have"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Savolda Did dan keyin use to ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ live near the station, but we moved.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "use to"
+       },
+       {
+        "key": "B",
+        "text": "used to"
+       },
+       {
+        "key": "C",
+        "text": "did used to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu gap avvalgi yashash holatini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My father ___ drink tea, but now he prefers coffee.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "use to"
+       },
+       {
+        "key": "B",
+        "text": "used to"
+       },
+       {
+        "key": "C",
+        "text": "did use to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "O‘tmishdagi odat darak gapda used to bilan aytiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you and Aziz ___ play chess after school?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Did / use to"
+       },
+       {
+        "key": "B",
+        "text": "Did / used to"
+       },
+       {
+        "key": "C",
+        "text": "Do / used to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Savol Did bilan boshlanadi va undan keyin use to keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There ___ be a cinema on this street.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "did used to"
+       },
+       {
+        "key": "B",
+        "text": "use to"
+       },
+       {
+        "key": "C",
+        "text": "used to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Avvalgi holatni darak gapda used to be bilan ifodalaymiz."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He ___ like spicy food when he was a child.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "didn’t use to"
+       },
+       {
+        "key": "B",
+        "text": "not used to"
+       },
+       {
+        "key": "C",
+        "text": "didn’t used to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Inkor shaklida didn’t use to ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (walk) to school with my neighbour.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "used to walk"
+     ],
+     "explanation": "Darak gapdagi o‘tmish odati used to va fe’lning birinchi shakli bilan tuziladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My grandparents ___ (live) in a small village.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "used to live"
+     ],
+     "explanation": "Avvalgi yashash holati used to bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (not / have) a television at home.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "did not use to have",
+      "didn't use to have"
+     ],
+     "explanation": "Inkor shakli did not use to va fe’lning birinchi shaklidan tuziladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ your brother ___ (play) the dutar?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Did / use to play"
+     ],
+     "explanation": "Savolda Did egadan oldin, use to esa fe’ldan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There ___ (be) a pond near our house.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "used to be"
+     ],
+     "explanation": "Avvalgi joylashuv yoki mavjudlik used to be bilan aytiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Dilshod ___ (not / like) vegetables as a child.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "did not use to like",
+      "didn't use to like"
+     ],
+     "explanation": "Didn’t dan keyin use to va fe’lning birinchi shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ you ___ (visit) your aunt during the holidays?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Did / use to visit"
+     ],
+     "explanation": "Used to haqidagi savol Did bilan boshlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our teacher ___ (wear) glasses, but now she wears contact lenses.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "used to wear"
+     ],
+     "explanation": "Bu gap hozir o‘zgargan avvalgi holatni bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "sister",
+       "used",
+       "to",
+       "walk",
+       "to",
+       "school"
+      ],
+      "distractors": [
+       "did"
+      ]
+     },
+     "acceptedAnswers": [
+      "My sister used to walk to school."
+     ],
+     "explanation": "Darak gapda ega ortidan used to, so‘ng fe’l keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "used",
+       "to",
+       "swim",
+       "in",
+       "the",
+       "river"
+      ],
+      "distractors": [
+       "didn’t"
+      ]
+     },
+     "acceptedAnswers": [
+      "We used to swim in the river."
+     ],
+     "explanation": "O‘tmishdagi odat used to va fe’lning birinchi shakli bilan tuziladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Did",
+       "your",
+       "family",
+       "use",
+       "to",
+       "visit",
+       "Bukhara",
+       "every",
+       "summer"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Did your family use to visit Bukhara every summer?"
+     ],
+     "explanation": "Savolda Did egadan oldin keladi, use to esa undan keyin ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "didn’t",
+       "use",
+       "to",
+       "enjoy",
+       "early",
+       "mornings"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I didn’t use to enjoy early mornings."
+     ],
+     "explanation": "Inkor gapda didn’t use to dan keyin fe’lning birinchi shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There",
+       "used",
+       "to",
+       "be",
+       "a",
+       "garden",
+       "behind",
+       "our",
+       "house"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "There used to be a garden behind our house."
+     ],
+     "explanation": "Used to dan keyin be ning birinchi shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Did",
+       "Kamol",
+       "use",
+       "to",
+       "have",
+       "a",
+       "bicycle"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Did Kamol use to have a bicycle?"
+     ],
+     "explanation": "Savolda Did dan keyin use to have tartibi keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Did you used to visit your cousins?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "use"
+     ],
+     "explanation": "Did dan keyin fe’lning birinchi shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We didn’t used to take the bus.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "use"
+     ],
+     "explanation": "Didn’t bilan use to shaklini qo‘llaymiz."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I use to play outside after dinner.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "used"
+     ],
+     "explanation": "Darak gapda o‘tmish odati used to bilan ifodalanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They used to went camping each spring.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "go"
+     ],
+     "explanation": "Used to dan keyin fe’lning birinchi shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There used to was a bakery here.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "be"
+     ],
+     "explanation": "Used to dan keyin be shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Did he use to played football at school?",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "play"
+     ],
+     "explanation": "Use to dan keyin fe’lning birinchi shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni darak, inkor yoki savol shakliga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Darak"
+       },
+       {
+        "id": "c2",
+        "label": "Inkor"
+       },
+       {
+        "id": "c3",
+        "label": "Savol"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I used to draw cartoons.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "She didn’t use to eat breakfast.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Did they use to live in Andijon?",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "There used to be a bridge here.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "We didn’t use to own a car.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "Did Rustam use to play the piano?",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "My friends used to meet after class.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "He didn’t use to wear glasses.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "Did your parents use to travel by train?",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men ilgari kech turardim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I used to get up late."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular ilgari bu yerda yashashmasdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They didn’t use to live here.",
+      "They did not use to live here."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Siz ilgari ko‘p kitob o‘qirmidingiz?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Did you use to read many books?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu yerda ilgari katta daraxt bor edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There used to be a big tree here."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Akmal bolaligida shaxmat o‘ynardi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Akmal used to play chess as a child.",
+      "As a child, Akmal used to play chess."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

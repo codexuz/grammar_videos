@@ -1,0 +1,701 @@
+{
+ "unit": 111,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "Still, any more, yet, already",
+ "level": "B1",
+ "summary": "Still, any more, yet va already yordamida davomiylik va vaqtga oid ma’nolarni farqlaysiz.",
+ "explanation": "<p>Bu so‘zlar ish-harakat davom etayotganini, endi bajarilmayotganini yoki kutilgan vaqtda bajarilgan-bajarilmaganini bildiradi. Ularning gapdagi o‘rni va ma’nosini farqlash tabiiy inglizcha gapirishga yordam beradi.</p> <h3>Still: holat yoki ish davom etmoqda</h3> <p><strong>Still</strong> holat yoki ish hozirgacha davom etayotganini ko‘rsatadi. Odatda asosiy fe’ldan oldin, <strong>be</strong> fe’lidan keyin keladi.</p>\n<ul><li>Malika still works at the clinic.<br><em>Malika hali ham klinikada ishlaydi.</em></li><li>Are you still waiting for the bus?<br><em>Hali ham avtobus kutyapsizmi?</em></li></ul>\n<h3>Yet: hozirgacha bajarilmadi yoki kutilmoqda</h3>\n<p><strong>Yet</strong> odatda inkor va so‘roq gaplarda, gap oxirida ishlatiladi. Inkor gapda ish hozirgacha bajarilmaganini, savolda esa uning bajarilgan-bajarilmaganini kutayotganimizni bildiradi.</p>\n<ul><li>I haven't read the message yet.<br><em>Men xabarni hali o‘qimadim.</em></li><li>Has the meeting started yet?<br><em>Yig‘ilish boshlandimi?</em></li></ul>\n<h3>Already: kutilganidan oldin yoki hozirgacha bajarilgan</h3>\n<p><strong>Already</strong> ish kutilganidan oldin yoki shu paytgacha bajarilganini bildiradi. Odatda asosiy fe’ldan oldin, <strong>be</strong> fe’lidan keyin keladi; savolda esa hayrat yoki ajablanishni ham anglatishi mumkin.</p>\n<ul><li>We've already booked the tickets.<br><em>Biz chiptalarni allaqachon band qildik.</em></li><li>Is Otabek already home?<br><em>Otabek allaqachon uyga keldimi?</em></li></ul>\n<h3>Any more: endi avvalgidek emas</h3>\n<p><strong>Not... any more</strong> avval bo‘lgan, ammo hozir to‘xtagan holat yoki ishni bildiradi; <strong>any more</strong> gap oxirida keladi. So‘roq gapda esa u “yana, qo‘shimcha” degan ma’noda ishlatilishi mumkin.</p>\n<ul><li>I don't use that old laptop any more.<br><em>Men u eski noutbukdan endi foydalanmayman.</em></li><li>Do you need any more time?<br><em>Sizga yana vaqt kerakmi?</em></li></ul>\n<h3>Asosiy shakllar va o‘rin</h3>\n<table><thead><tr><th>So‘z yoki birikma</th><th>Odatiy o‘rni</th><th>Asosiy ma’nosi</th></tr></thead><tbody><tr><td>still</td><td>Asosiy fe’ldan oldin; be fe’lidan keyin</td><td>Hali ham davom etmoqda</td></tr><tr><td>yet</td><td>Inkor yoki so‘roq gap oxirida</td><td>Hozirgacha bajarilmadi yoki bajarilganmi?</td></tr><tr><td>already</td><td>Asosiy fe’ldan oldin; be fe’lidan keyin</td><td>Allaqachon bajarilgan</td></tr><tr><td>not ... any more</td><td>Inkor gap oxirida</td><td>Endi davom etmaydi</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Still ko‘pincha gap o‘rtasida, yet esa gap oxirida keladi.</li><li>I haven't ... yet — “hali ... qilmadim”; I don't ... any more — “endi ... qilmayman”.</li><li>Already oddiy gaplarda ko‘pincha asosiy fe’ldan oldin keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I haven't finished the report already.</s><br>✓ <strong>I haven't finished the report yet.</strong><br>Inkor gapda ish hozirgacha bajarilmaganini bildirish uchun gap oxirida yet ishlatiladi.</li><li>✗ <s>She still works there any more.</s><br>✓ <strong>She still works there.</strong><br>Still davom etayotgan holatni, any more esa odatda inkor bilan to‘xtagan holatni bildiradi.</li><li>✗ <s>Have you finished your homework still?</s><br>✓ <strong>Have you finished your homework yet?</strong><br>Bajarilgan-bajarilmaganini so‘raydigan neytral savolda yet gap oxirida keladi.</li><li>✗ <s>We already are at the station.</s><br>✓ <strong>We are already at the station.</strong><br>Already be fe’lidan keyin keladi.</li><li>✗ <s>He doesn't live here still.</s><br>✓ <strong>He doesn't live here any more.</strong><br>Endi davom etmayotgan holatni inkor bilan any more ifodalaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Dilnoza ___ lives with her parents; she hasn't moved out.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "already"
+       },
+       {
+        "key": "B",
+        "text": "any more"
+       },
+       {
+        "key": "C",
+        "text": "still"
+       },
+       {
+        "key": "D",
+        "text": "yet"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Still u hozir ham ota-onasi bilan yashayotganini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The shop has ___ opened, so we can go in now.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "already"
+       },
+       {
+        "key": "B",
+        "text": "still"
+       },
+       {
+        "key": "C",
+        "text": "yet"
+       },
+       {
+        "key": "D",
+        "text": "any more"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Do‘kon ochilib bo‘lganini already bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We don't sell that model ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "already"
+       },
+       {
+        "key": "B",
+        "text": "yet"
+       },
+       {
+        "key": "C",
+        "text": "still"
+       },
+       {
+        "key": "D",
+        "text": "any more"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Inkor gap oxiridagi any more avvalgi holat endi yo‘qligini anglatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Have you checked the train times ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "any more"
+       },
+       {
+        "key": "B",
+        "text": "already"
+       },
+       {
+        "key": "C",
+        "text": "yet"
+       },
+       {
+        "key": "D",
+        "text": "still"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Yet savolda ish bajarilgan-bajarilmaganini so‘raydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My brother is ___ working at the café; he hasn't quit.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "still"
+       },
+       {
+        "key": "B",
+        "text": "already"
+       },
+       {
+        "key": "C",
+        "text": "any more"
+       },
+       {
+        "key": "D",
+        "text": "yet"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Still ish-harakat davom etayotganini ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The guests haven't arrived ___, so dinner can wait.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "yet"
+       },
+       {
+        "key": "B",
+        "text": "already"
+       },
+       {
+        "key": "C",
+        "text": "still"
+       },
+       {
+        "key": "D",
+        "text": "any more"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Inkor gap oxirida yet hali bajarilmagan ishni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I have ___ printed the forms; here they are.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "already"
+       },
+       {
+        "key": "B",
+        "text": "still"
+       },
+       {
+        "key": "C",
+        "text": "yet"
+       },
+       {
+        "key": "D",
+        "text": "any more"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Already shakllar chop etib bo‘linganini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Do you need ___ time to finish the application?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "still"
+       },
+       {
+        "key": "B",
+        "text": "already"
+       },
+       {
+        "key": "C",
+        "text": "yet"
+       },
+       {
+        "key": "D",
+        "text": "any more"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Savolda any more qo‘shimcha vaqtni anglatadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (still wait) for the technician; he is late.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "am still waiting"
+     ],
+     "explanation": "Still davom etayotgan kutish holatini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The parcel ___ (not arrive) ___; the tracking page says it is in transit.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "hasn't arrived yet",
+      "has not arrived yet"
+     ],
+     "explanation": "Inkor gapda hali bajarilmagan ish uchun yet gap oxirida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (already book) a table for six.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have already booked"
+     ],
+     "explanation": "Already bajarilgan ishni ko‘rsatib, have va asosiy fe’l orasida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My uncle ___ (still live) in Bukhara.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "still lives"
+     ],
+     "explanation": "Still asosiy fe’ldan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (you / send) the photos ___? I need them now.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Have you sent the photos yet"
+     ],
+     "explanation": "Yet bajarilgan-bajarilmaganini so‘raydigan savol oxirida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I don't use that old email address ___ (any more).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "any more",
+      "anymore"
+     ],
+     "explanation": "Any more inkor gap oxirida avvalgi holat tugaganini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The café ___ (already be) open, so let's go inside.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is already"
+     ],
+     "explanation": "Already be fe’lidan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Are the students ___ (still) in the library?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "still"
+     ],
+     "explanation": "Savolda still holat hozir ham davom etayotganini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Madina",
+       "is",
+       "still",
+       "looking",
+       "for",
+       "her",
+       "keys"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Madina is still looking for her keys."
+     ],
+     "explanation": "Still be fe’lidan keyin, asosiy fe’ldan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "haven't",
+       "chosen",
+       "a",
+       "hotel",
+       "yet"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We haven't chosen a hotel yet."
+     ],
+     "explanation": "Yet inkor gapda odatda oxirida turadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "have",
+       "already",
+       "cleaned",
+       "the",
+       "kitchen"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They have already cleaned the kitchen."
+     ],
+     "explanation": "Already yordamchi fe’ldan keyin, asosiy fe’ldan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "don't",
+       "watch",
+       "that",
+       "channel",
+       "any",
+       "more"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I don't watch that channel any more."
+     ],
+     "explanation": "Any more inkor gapda gap oxiriga qo‘yiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Is",
+       "your",
+       "mother",
+       "still",
+       "at",
+       "the",
+       "office"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Is your mother still at the office?"
+     ],
+     "explanation": "Still be fe’lidan keyin kelib, holat davom etayotganini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Have",
+       "you",
+       "paid",
+       "the",
+       "electricity",
+       "bill",
+       "yet"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Have you paid the electricity bill yet?"
+     ],
+     "explanation": "Yet so‘roq gap oxirida ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I haven't called him already.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "yet"
+     ],
+     "explanation": "Inkor gapda hozirgacha bajarilmagan ish uchun yet ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Rano is yet waiting outside.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "still"
+     ],
+     "explanation": "Davom etayotgan ishni still bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Have they arrived still?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "yet"
+     ],
+     "explanation": "Bajarilgan-bajarilmaganini so‘raydigan savol oxirida yet keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We are yet at the station.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "still"
+     ],
+     "explanation": "Hozir ham o‘sha joyda ekanini still bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She doesn't work at the bank still.",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "any more"
+     ],
+     "explanation": "Endi davom etmaydigan ish inkor gap oxiridagi any more bilan aytiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The children have still eaten lunch.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "already"
+     ],
+     "explanation": "Tushlik allaqachon yeyilganini already bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir gapni undagi so‘zning asosiy ma’nosiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Davom etmoqda: still"
+       },
+       {
+        "id": "c2",
+        "label": "Hozirgacha / allaqachon: yet yoki already"
+       },
+       {
+        "id": "c3",
+        "label": "Endi emas yoki qo‘shimcha: any more"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I still take the bus to work.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Is Kamol still asleep?",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "We haven't chosen a date yet.",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "Have you seen this documentary yet?",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "She has already paid for the course.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "They are already on the train.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "We don't keep paper files any more.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "Would you like any more soup?",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "Does Aziza need any more information?",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U hali ham shu yerda ishlaydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He still works here.",
+      "She still works here."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men hali javob olmadim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I haven't received an answer yet.",
+      "I have not received an answer yet."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz chiptalarni allaqachon sotib oldik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We've already bought the tickets.",
+      "We have already bought the tickets."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular endi bu uyda yashamaydilar.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They don't live in this house any more.",
+      "They do not live in this house any more.",
+      "They don't live in this house anymore.",
+      "They do not live in this house anymore."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Sizga yana bir kun kerakmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Do you need any more time?",
+      "Do you need one more day?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

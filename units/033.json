@@ -1,0 +1,684 @@
+{
+ "unit": 33,
+ "section": "Modals",
+ "sectionUz": "Modal fe’llar",
+ "title": "Should 1",
+ "level": "B1",
+ "summary": "Should yordamida maslahat berish, tavsiya so‘rash va kerakli ishni aytishni o‘rganasiz.",
+ "explanation": "<p>Should biror ishni qilish yaxshi fikr yoki to‘g‘ri yo‘l ekanini aytish uchun ishlatiladi. U maslahat berishda ham, maslahat so‘rashda ham qulay.</p>\n<h3>Maslahat va tavsiya</h3>\n<p>Should bilan biror kishiga qanday yo‘l tutish ma’qul ekanini aytamiz. Should barcha shaxslar bilan bir xil shaklda keladi va undan keyin fe’lning oddiy shakli ishlatiladi.</p>\n<ul><li>You should take a short break.<br><em>Biroz tanaffus qilganingiz ma’qul.</em></li><li>Aziz should talk to his teacher.<br><em>Aziz o‘qituvchisi bilan gaplashgani yaxshi.</em></li></ul>\n<h3>Qilmaslikni tavsiya qilish</h3>\n<p>Biror ishni qilmaslikni tavsiya qilish uchun shouldn’t ishlatiladi. Undan keyin ham fe’lning oddiy shakli keladi.</p>\n<ul><li>You shouldn’t skip breakfast.<br><em>Nonushtani tashlab ketmaganingiz ma’qul.</em></li><li>They shouldn’t leave the door open.<br><em>Ular eshikni ochiq qoldirmagani yaxshi.</em></li></ul>\n<h3>Maslahat so‘rash</h3>\n<p>Savol tuzishda should egadan oldinga chiqadi. Maxsus so‘roq so‘zi bo‘lsa, u shoulddan avval keladi.</p>\n<ul><li>Should I book the tickets today?<br><em>Chiptalarni bugun band qilaymi?</em></li><li>What should we bring to the picnic?<br><em>Piknikka nima olib borganimiz ma’qul?</em></li></ul>\n<h3>Fikr bildirish</h3>\n<p>Should shaxsiy fikr yoki tavsiyani muloyim ifodalashga yordam beradi. I think yoki Do you think bilan birga ishlatilishi mumkin.</p>\n<ul><li>I think we should call Malika first.<br><em>Menimcha, avval Malikaga qo‘ng‘iroq qilganimiz ma’qul.</em></li><li>Do you think I should apply for the course?<br><em>Sizningcha, kursga ariza topshirganim ma’qulmi?</em></li></ul>\n<h3>Should shakllari</h3>\n<table><thead><tr><th>Turi</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Darak</td><td>Ega + should + fe’l</td><td>She should rest.</td></tr><tr><td>Inkor</td><td>Ega + shouldn’t + fe’l</td><td>She shouldn’t worry.</td></tr><tr><td>So‘roq</td><td>Should + ega + fe’l?</td><td>Should she call?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Shoulddan keyin fe’lga -s yoki to qo‘shmang.</li><li>Should barcha egalar bilan o‘zgarmaydi: I should, he should, they should.</li><li>Shouldn’t — should not shaklining qisqartmasi.</li><li>Savolda should egadan oldin turadi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>He should to see a doctor.</s><br>✓ <strong>He should see a doctor.</strong><br>Shoulddan keyin fe’lning oddiy shakli to siz keladi.</li><li>✗ <s>She shoulds call her mother.</s><br>✓ <strong>She should call her mother.</strong><br>Should uchinchi shaxs birlikda ham o‘zgarmaydi.</li><li>✗ <s>You shouldn’t eats so quickly.</s><br>✓ <strong>You shouldn’t eat so quickly.</strong><br>Shouldn’tdan keyingi fe’lga -s qo‘shilmaydi.</li><li>✗ <s>Should I to wait here?</s><br>✓ <strong>Should I wait here?</strong><br>So‘roq gapda ham shoulddan keyin fe’lning oddiy shakli keladi.</li><li>✗ <s>What we should do now?</s><br>✓ <strong>What should we do now?</strong><br>Should bilan tuzilgan savolda should egadan oldin keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You ___ drink some water after your run.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "should"
+       },
+       {
+        "key": "B",
+        "text": "should to"
+       },
+       {
+        "key": "C",
+        "text": "shoulds"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Shoulddan keyin fe’lning oddiy shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You ___ use your phone while driving.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "shouldn’t"
+       },
+       {
+        "key": "B",
+        "text": "should to"
+       },
+       {
+        "key": "C",
+        "text": "should"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Haydash paytida telefondan foydalanmaslik tavsiya qilinmoqda."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Should we ___ a table before we go?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "booking"
+       },
+       {
+        "key": "B",
+        "text": "books"
+       },
+       {
+        "key": "C",
+        "text": "book"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Shoulddan keyin fe’lning oddiy shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Mina should ___ her notes before the exam.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to review"
+       },
+       {
+        "key": "B",
+        "text": "reviews"
+       },
+       {
+        "key": "C",
+        "text": "review"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Shoulddan keyin review shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "What ___ I wear to the interview?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "should"
+       },
+       {
+        "key": "B",
+        "text": "do should"
+       },
+       {
+        "key": "C",
+        "text": "should to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Maxsus so‘roq so‘zidan keyin should, so‘ng ega keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They ___ leave their bags unattended.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "shouldn’t to"
+       },
+       {
+        "key": "B",
+        "text": "doesn’t should"
+       },
+       {
+        "key": "C",
+        "text": "shouldn’t"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Shouldn’tdan keyin fe’lning oddiy shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ I ask the receptionist for directions?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Do should"
+       },
+       {
+        "key": "B",
+        "text": "Should to"
+       },
+       {
+        "key": "C",
+        "text": "Should"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Should bilan savol shoulddan boshlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I think Omar ___ apologize to his neighbour.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "shoulds"
+       },
+       {
+        "key": "B",
+        "text": "should to"
+       },
+       {
+        "key": "C",
+        "text": "should"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Should barcha shaxslar bilan bir xil shaklda ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You ___ (take) a warm coat to the mountains.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "should take"
+     ],
+     "explanation": "Tog‘ga issiq kiyim olish tavsiya qilinyapti."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You ___ (share) your password with anyone.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "shouldn’t share",
+      "should not share"
+     ],
+     "explanation": "Parolni boshqalarga bermaslik kerakligi tavsiya qilinyapti."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ I ___ (call) the clinic before I go?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Should I call"
+     ],
+     "explanation": "Should savolda egadan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Akmal ___ (ask) for help if he is confused.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "should ask"
+     ],
+     "explanation": "Tushunmay qolsa, yordam so‘rash ma’qul."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (not / leave) our bikes in the rain.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "shouldn’t leave",
+      "should not leave"
+     ],
+     "explanation": "Velosipedlarni yomg‘irda qoldirmaslik tavsiya qilinyapti."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "What ___ they ___ (bring) to the meeting?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "should they bring"
+     ],
+     "explanation": "So‘roq so‘zidan keyin should va ega keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I think you ___ (try) the pumpkin soup.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "should try"
+     ],
+     "explanation": "Bu gapda taomni tatib ko‘rish tavsiya qilinyapti."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ we ___ (wait) for Dilshod at the entrance?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Should we wait"
+     ],
+     "explanation": "Should bilan tuzilgan savolda should egadan oldin turadi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "You",
+       "should",
+       "ask",
+       "Maya",
+       "for",
+       "a",
+       "quieter",
+       "room"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "You should ask Maya for a quieter room."
+     ],
+     "explanation": "Shoulddan keyin ask fe’li oddiy shaklda keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "should",
+       "check",
+       "the",
+       "bus",
+       "times",
+       "before",
+       "leaving"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "We should check the bus times before leaving."
+     ],
+     "explanation": "Shoulddan keyin check ishlatiladi, to kerak emas."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "shouldn’t",
+       "eat",
+       "so",
+       "much",
+       "late",
+       "at",
+       "night"
+      ],
+      "distractors": [
+       "doesn’t"
+      ]
+     },
+     "acceptedAnswers": [
+      "He shouldn’t eat so much late at night."
+     ],
+     "explanation": "Inkor tavsiya shouldn’t bilan tuziladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Should",
+       "I",
+       "bring",
+       "a",
+       "jacket",
+       "to",
+       "Samarkand"
+      ],
+      "distractors": [
+       "Do"
+      ]
+     },
+     "acceptedAnswers": [
+      "Should I bring a jacket to Samarkand?"
+     ],
+     "explanation": "Savolda should egadan oldin joylashadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "What",
+       "should",
+       "we",
+       "order",
+       "for",
+       "the",
+       "whole",
+       "family"
+      ],
+      "distractors": [
+       "do"
+      ]
+     },
+     "acceptedAnswers": [
+      "What should we order for the whole family?"
+     ],
+     "explanation": "Whatdan keyin should, undan keyin ega keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "think",
+       "Laylo",
+       "should",
+       "rest",
+       "after",
+       "her",
+       "long",
+       "shift"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "I think Laylo should rest after her long shift."
+     ],
+     "explanation": "I thinkdan keyingi tavsiyada should + fe’l shakli ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My brother shoulds get more sleep.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "should"
+     ],
+     "explanation": "Should he yoki she bilan ham o‘zgarmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "You shouldn’t drives so fast here.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "drive"
+     ],
+     "explanation": "Shouldn’tdan keyingi fe’l oddiy shaklda bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Should they waits outside?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "wait"
+     ],
+     "explanation": "Shoulddan keyin fe’lga -s qo‘shilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I should went to bed earlier.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "go"
+     ],
+     "explanation": "Shoulddan keyin fe’lning oddiy shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Where we should meet after class?",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "should we"
+     ],
+     "explanation": "Savolda should egadan oldin turadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Should you to tell the manager?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "tell"
+     ],
+     "explanation": "Shoulddan keyin to ishlatilmaydi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni tuzilishiga ko‘ra guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Ijobiy tavsiya"
+       },
+       {
+        "id": "c2",
+        "label": "Salbiy tavsiya"
+       },
+       {
+        "id": "c3",
+        "label": "Maslahat so‘rash"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "You should wear a helmet.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "We should check the address.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "You shouldn’t touch that wire.",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "He shouldn’t skip lunch.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Should I email the hotel?",
+        "category": "c3"
+       },
+       {
+        "id": "i6",
+        "text": "What should we bring?",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "Malika should save a copy.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "They shouldn’t park here.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "Should he take the earlier train?",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ko‘proq suv ichganing ma’qul.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "You should drink more water."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu xabarni e’tiborsiz qoldirmaganingiz yaxshi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "You shouldn’t ignore this message.",
+      "You should not ignore this message."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men unga hozir qo‘ng‘iroq qilaymi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Should I call him now?",
+      "Should I call her now?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Menimcha, biz ertaroq jo‘nashimiz kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I think we should leave earlier."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular uchrashuvga nima olib kelishlari ma’qul?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "What should they bring to the meeting?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

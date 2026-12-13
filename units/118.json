@@ -1,0 +1,701 @@
+{
+ "unit": 118,
+ "section": "Conjunctions and prepositions",
+ "sectionUz": "Bog‘lovchilar va predloglar",
+ "title": "Like and as if",
+ "level": "B2",
+ "summary": "Like va as if bilan “go‘yo” ma’nosidagi o‘xshatishlarni tuza olasiz.",
+ "explanation": "<p>Like va as if biror holat yoki xatti-harakat nimaga o‘xshashini aytadi. Ko‘rinish haqiqatga yaqinmi yoki tasavvuriy ekaniga qarab fe’l zamoni o‘zgarishi mumkin.</p>\n<h3>Like va as if bilan to‘liq gap</h3>\n<p>Og‘zaki, norasmiy nutqda like dan keyin ega va fe’lli to‘liq gap kelib, “go‘yo” ma’nosini beradi. As if ham shu ma’noda ishlatiladi va uslub jihatidan betarafroq.</p>\n<ul><li>It sounds like the lift is moving.<br><em>Lift harakatlanayotganga o‘xshaydi.</em></li><li>She looked as if she knew me.<br><em>U meni tanigandek ko‘rindi.</em></li></ul>\n<h3>Haqiqatga yaqin ko‘rinish</h3>\n<p>Aytayotganingiz haqiqatan ham shunday bo‘lishi mumkin deb o‘ylasangiz, odatda present zamon ishlatiladi. Bunda ko‘rinish, tovush yoki taassurot haqiqiy vaziyatga mos keladi.</p>\n<ul><li>It looks as if the road is wet.<br><em>Yo‘l ho‘lga o‘xshaydi.</em></li><li>Nodira sounds like she has a cold.<br><em>Nodiraning ovozi shamollaganga o‘xshaydi.</em></li></ul>\n<h3>Hozirgi haqiqatga zid tasavvur</h3>\n<p>Hozirgi vaziyat haqiqatga to‘g‘ri kelmayotgandek ko‘rsatilsa, as if yoki like dan keyin ko‘pincha past simple ishlatiladi. Be fe’lining were shakli barcha shaxslar bilan kelishi mumkin; was ham norasmiy nutqda uchraydi.</p>\n<ul><li>He talks as if he owned the whole building.<br><em>U butun binoning egasidek gapiradi.</em></li><li>Maya acts like she were the captain, but she isn’t.<br><em>Maya o‘zini sardordek tutadi, ammo u sardor emas.</em></li></ul>\n<h3>O‘tmishdagi haqiqatga zid tasavvur</h3>\n<p>O‘tmishda bo‘lmagan yoki haqiqatga zid holatni tasvirlashda as if yoki like dan keyin past perfect ishlatiladi. Bu shakl o‘sha tasavvurdagi hodisa undan keyingi o‘tmish holatidan oldinroq bo‘lganini ko‘rsatadi.</p>\n<ul><li>They stared at me as if they had seen a ghost.<br><em>Ular menga go‘yo arvoh ko‘rgandek tikilib qolishdi.</em></li><li>She spoke as if nothing had happened.<br><em>U hech narsa bo‘lmagandek gapirdi.</em></li></ul>\n<h3>Asosiy qoliplar</h3>\n<table><thead><tr><th>Ma’no</th><th>Qolip</th><th>Fe’l shakli</th></tr></thead><tbody><tr><td>Haqiqatga yaqin ko‘rinish</td><td>look/sound/feel + like yoki as if + ega + fe’l</td><td>Odatda present</td></tr><tr><td>Hozirgi haqiqatga zid tasavvur</td><td>like/as if + ega + fe’l</td><td>Past simple; be bilan were (was ham norasmiy)</td></tr><tr><td>O‘tmishdagi haqiqatga zid tasavvur</td><td>like/as if + ega + fe’l</td><td>Past perfect</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Like dan keyin ega va fe’l kelsa, u og‘zaki nutqda “go‘yo” ma’nosida ishlatilishi mumkin.</li><li>As if dan keyin odatda to‘liq gap keladi: ega va fe’lni qoldirmang.</li><li>Hozirgi haqiqatga zid holat uchun past simple, o‘tmishdagi zid holat uchun past perfectni eslang.</li><li>As if bilan were ishlatish barcha shaxslar uchun to‘g‘ri; was ham norasmiy nutqda qo‘llanadi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>It looks as the road is wet.</s><br>✓ <strong>It looks as if the road is wet.</strong><br>As if dan keyin ergash gapni boshlash uchun if kerak.</li><li>✗ <s>He acts as if he is the owner, but he isn't.</s><br>✓ <strong>He acts as if he were the owner, but he isn't.</strong><br>Hozirgi haqiqatga zid tasavvurda past shakli ishlatiladi.</li><li>✗ <s>She looked as if she has forgotten her ticket.</s><br>✓ <strong>She looked as if she had forgotten her ticket.</strong><br>O‘tmishdagi tasavvurdan oldin sodir bo‘lgan ish uchun past perfect kerak.</li><li>✗ <s>They behaved as if nothing has happened.</s><br>✓ <strong>They behaved as if nothing had happened.</strong><br>O‘tmishdagi vaziyat tasvirlangani uchun has emas, had ishlatiladi.</li><li>✗ <s>It sounds like if the fan is broken.</s><br>✓ <strong>It sounds as if the fan is broken.</strong><br>Like if emas, as if shakli ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It looks ___ the road is wet.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "as if that"
+       },
+       {
+        "key": "B",
+        "text": "as"
+       },
+       {
+        "key": "C",
+        "text": "as if"
+       },
+       {
+        "key": "D",
+        "text": "like if"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "As if dan keyin ega va fe’ldan iborat gap keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He acts as ___ he were the owner.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "as"
+       },
+       {
+        "key": "B",
+        "text": "that"
+       },
+       {
+        "key": "C",
+        "text": "like"
+       },
+       {
+        "key": "D",
+        "text": "if"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Bu qolipda as dan keyin if keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Yesterday, she looked as if she ___ the news already.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has heard"
+       },
+       {
+        "key": "B",
+        "text": "had heard"
+       },
+       {
+        "key": "C",
+        "text": "hearing"
+       },
+       {
+        "key": "D",
+        "text": "hears"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "O‘tmishdagi ko‘rinishdan oldingi hodisa past perfect bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Yesterday, they ___ as if they were lost.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "walk"
+       },
+       {
+        "key": "B",
+        "text": "walking"
+       },
+       {
+        "key": "C",
+        "text": "walks"
+       },
+       {
+        "key": "D",
+        "text": "walked"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Yesterday o‘tmishni bildiradi, shuning uchun walked kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It sounds ___ the printer has stopped.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "as"
+       },
+       {
+        "key": "B",
+        "text": "if like"
+       },
+       {
+        "key": "C",
+        "text": "as if"
+       },
+       {
+        "key": "D",
+        "text": "if as"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "As if tovush taassurotini to‘liq gap bilan bog‘laydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He speaks as if he ___ the answer, but he doesn't.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "knowing"
+       },
+       {
+        "key": "B",
+        "text": "knows"
+       },
+       {
+        "key": "C",
+        "text": "knew"
+       },
+       {
+        "key": "D",
+        "text": "know"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "U javobni bilmaydi, shuning uchun haqiqatga zid tasavvurda past simple ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She looked as if she ___ a long journey.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "completing"
+       },
+       {
+        "key": "B",
+        "text": "has completed"
+       },
+       {
+        "key": "C",
+        "text": "had completed"
+       },
+       {
+        "key": "D",
+        "text": "completes"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Safarni tugatish o‘tmishdagi ko‘rinishdan oldin bo‘lgan deb tasvirlangan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The child is staring at me as ___ I had taken his toy.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "if"
+       },
+       {
+        "key": "B",
+        "text": "as"
+       },
+       {
+        "key": "C",
+        "text": "that"
+       },
+       {
+        "key": "D",
+        "text": "like"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "As if qolipidagi as dan keyin if keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Husan looks as if he ___ (need) a break.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "needs"
+     ],
+     "explanation": "Haqiqatga yaqin ko‘rinish present simple bilan berilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She talks as if she ___ (be) the owner, but she isn't.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "were",
+      "was"
+     ],
+     "explanation": "Hozirgi haqiqatga zid holatda be fe’lining past shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He looked as if he ___ (see) a ghost.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had seen"
+     ],
+     "explanation": "Ko‘rish hodisasi o‘tmishdagi qarashdan oldin sodir bo‘lgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It sounds like the neighbors ___ (have) an argument right now.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are having"
+     ],
+     "explanation": "Right now ayni paytda davom etayotgan ishni ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I felt as if I ___ (fly) during that ride.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was flying"
+     ],
+     "explanation": "O‘tmishdagi davomli taassurot was flying bilan beriladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children acted as if nothing ___ (happen) before they arrived.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had happened"
+     ],
+     "explanation": "Hodisa ularning kelishidan oldin bo‘lgan, shuning uchun past perfect kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This tea tastes as if it ___ (contain) mint.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "contains"
+     ],
+     "explanation": "Haqiqatga yaqin ta’m taassuroti present simple bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You look as if you ___ (not / sleep) well last night.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "didn't sleep",
+      "did not sleep"
+     ],
+     "explanation": "Last night o‘tmishdagi holatni bildiradi, shuning uchun past simple ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "talks",
+       "as",
+       "if",
+       "he",
+       "knew",
+       "the",
+       "answer"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "He talks as if he knew the answer."
+     ],
+     "explanation": "As if dan keyin ega va haqiqatga zid holatni bildiruvchi fe’l keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "It",
+       "looks",
+       "like",
+       "the",
+       "bus",
+       "is",
+       "coming"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "It looks like the bus is coming."
+     ],
+     "explanation": "Norasmiy nutqda like dan keyin to‘liq gap kelishi mumkin."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "behaved",
+       "as",
+       "if",
+       "nothing",
+       "had",
+       "happened"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They behaved as if nothing had happened."
+     ],
+     "explanation": "O‘tmishdagi tasavvur uchun had happened shakli ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "sounds",
+       "as",
+       "if",
+       "she",
+       "needs",
+       "a",
+       "break"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She sounds as if she needs a break."
+     ],
+     "explanation": "Haqiqatga yaqin taassurot present zamon bilan berilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "felt",
+       "like",
+       "I",
+       "was",
+       "dreaming",
+       "last",
+       "night"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I felt like I was dreaming last night."
+     ],
+     "explanation": "Like dan keyin ega va fe’lli gap kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "dog",
+       "stared",
+       "as",
+       "if",
+       "it",
+       "recognized",
+       "me"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The dog stared as if it recognized me."
+     ],
+     "explanation": "As if dan keyingi past simple tasavvurdagi holatni bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It sounds as if the engine are running.",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Engine birlikdagi ega, shuning uchun is ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "These shoes feels like they are too small.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "feel"
+     ],
+     "explanation": "Shoes ko‘plikdagi ega bo‘lgani uchun fe’lga -s qo‘shilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The soup smell as if it contains garlic.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "smells"
+     ],
+     "explanation": "Soup birlikdagi ega, shuning uchun present simple shakli smells bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "At the time, she looked as if she has forgotten her ticket.",
+     "config": {
+      "errorIndex": 8,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "O‘tmishdagi tasavvurdan oldingi harakat past perfect bilan beriladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "That sounds like if the fan is broken.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "as"
+     ],
+     "explanation": "Like if o‘rniga as if qolipi ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "During the ride yesterday, it felt like I am flying.",
+     "config": {
+      "errorIndex": 8,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "was"
+     ],
+     "explanation": "O‘tmishdagi his-tuyg‘u haqida gap ketgani uchun am emas, was kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ko‘rinish haqiqatga yaqinmi yoki haqiqatga zid tasavvurmi, shunga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Haqiqatga yaqin ko‘rinish"
+       },
+       {
+        "id": "c2",
+        "label": "Haqiqatga zid tasavvur"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "It sounds as if the kettle is boiling.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "The street looks as if it has just rained.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "She looks like she needs some rest.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "His voice sounds as if he has a cold.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "He talks as if he owned the hotel, but he doesn't.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "They acted as if nothing had happened, though it had.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "Rano walked in as if she were the guest of honor, but she wasn't.",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "Aziz treats me as if I were his assistant, but I'm not.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "He stared at the empty chair as if someone had been sitting there.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U hammasini bilgandek gapiradi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He talks as if he knew everything.",
+      "He talks like he knew everything."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular hech narsa bo‘lmagandek davom etishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They carried on as if nothing had happened.",
+      "They carried on like nothing had happened."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Xona go‘yo kichrayib qolgandek tuyuldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The room felt as if it had become smaller.",
+      "The room felt like it had become smaller."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Menga hamma narsa tushdek tuyuldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It felt like I was dreaming.",
+      "It felt as if I was dreaming."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Mushuk och qolgandek miyovlayapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The cat is meowing as if it is hungry.",
+      "The cat is meowing like it is hungry."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

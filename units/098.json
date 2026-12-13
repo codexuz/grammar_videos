@@ -1,0 +1,667 @@
+{
+ "unit": 98,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "Adjectives ending in -ing and -ed (boring/bored etc.)",
+ "level": "B1",
+ "summary": "-ing va -ed sifatlarini farqlab, his-tuyg‘u va uning sababini tasvirlay olasiz.",
+ "explanation": "<p>Ba’zi sifatlar fe’lga -ing yoki -ed qo‘shish orqali yasaladi: biri hisni keltirib chiqaradigan narsani, ikkinchisi esa bu hisni boshdan kechirayotgan odamni tasvirlaydi. Bu farqni bilish film, voqea yoki o‘z kayfiyatingiz haqida aniq gapirishga yordam beradi.</p> <h3>-ing: hisni keltirib chiqaradigan narsa</h3> <p>-ing bilan tugaydigan sifat odatda biror narsa yoki vaziyat odamda qanday his uyg‘otishini bildiradi.</p>\n<ul><li>The podcast is fascinating.<br><em>Podkast juda qiziqarli.</em></li><li>The long meeting was tiring.<br><em>Uzoq majlis charchatdi.</em></li></ul>\n<h3>-ed: hisni boshdan kechirayotgan odam</h3>\n<p>-ed bilan tugaydigan sifat ko‘pincha odamning his-tuyg‘usi yoki holatini bildiradi.</p>\n<ul><li>I’m fascinated by space.<br><em>Men koinotga juda qiziqaman.</em></li><li>We were tired after the walk.<br><em>Sayrdan keyin charchadik.</em></li></ul>\n<h3>Bir fe’l, ikki xil ma’no</h3>\n<p>Bir fe’ldan yasalgan ikki sifatning farqi ko‘pincha shunda: -ing sababni, -ed esa shu sababga munosabatni ko‘rsatadi.</p>\n<ul><li>The game is exciting, so the children are excited.<br><em>O‘yin hayajonli, shuning uchun bolalar hayajonda.</em></li><li>The news was surprising, and I was surprised.<br><em>Xabar hayratlanarli edi, men esa hayratda qoldim.</em></li></ul>\n<h3>Bu shakllar o‘tgan zamon emas</h3>\n<p>Bu yerda -ed sifat yasaydi; u gapni o‘z-o‘zidan o‘tgan zamonga aylantirmaydi. Sifatlar be, feel yoki look kabi fe’llardan keyin kelishi mumkin.</p>\n<ul><li>Maya feels bored in this class.<br><em>Maya bu darsda zerikyapti.</em></li><li>The class is boring.<br><em>Dars zerikarli.</em></li></ul>\n<h3>Asosiy gap shakllari</h3>\n<table><thead><tr><th>Gap turi</th><th>-ing: sabab</th><th>-ed: his yoki holat</th></tr></thead><tbody><tr><td>Darak</td><td>The film is boring. (Film zerikarli.)</td><td>I am bored. (Men zerikdim.)</td></tr><tr><td>Inkor</td><td>The film isn’t boring. (Film zerikarli emas.)</td><td>I’m not bored. (Men zerikkanim yo‘q.)</td></tr><tr><td>So‘roq</td><td>Is the film boring? (Film zerikarlimi?)</td><td>Are you bored? (Zerikdingizmi?)</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>-ing shaklini “his uyg‘otadi”, -ed shaklini esa “shunday his qiladi” deb eslab qoling.</li><li>O‘zingizning hisingizni aytganda odatda -ed shakli ishlatiladi: I’m confused.</li><li>Narsa yoki vaziyatni ta’riflaganda ko‘pincha -ing shakli kerak bo‘ladi: The map is confusing.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I felt boring during the long wait.</s><br>✓ <strong>I felt bored during the long wait.</strong><br>Bu gapda odamning zerikkan holati aytilyapti, shuning uchun -ed kerak.</li><li>✗ <s>The bus ride was tired.</s><br>✓ <strong>The bus ride was tiring.</strong><br>Safar charchoqni keltirib chiqargani uchun -ing shakli ishlatiladi.</li><li>✗ <s>Ali is very interesting in astronomy.</s><br>✓ <strong>Ali is very interested in astronomy.</strong><br>Ali qiziqish his qilayotgan odam, shu sabab -ed ishlatiladi.</li><li>✗ <s>The ending was moved.</s><br>✓ <strong>The ending was moving.</strong><br>Bu yerda yakun odamlarda his uyg‘otadi, demak -ing kerak.</li><li>✗ <s>Her answer left me confusing.</s><br>✓ <strong>Her answer left me confused.</strong><br>Javobdan keyingi holatim tasvirlangan, shuning uchun -ed kerak.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The film was ___, so we watched it twice.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "interest"
+       },
+       {
+        "key": "B",
+        "text": "interested"
+       },
+       {
+        "key": "C",
+        "text": "interesting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Film qiziqish uyg‘otadi, shu sabab -ing shakli kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I felt ___ during the three-hour wait.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "boring"
+       },
+       {
+        "key": "B",
+        "text": "bore"
+       },
+       {
+        "key": "C",
+        "text": "bored"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Gap kutish paytidagi hisni bildiradi, shuning uchun -ed tanlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The students were ___ by the experiment.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "fascinating"
+       },
+       {
+        "key": "B",
+        "text": "fascinate"
+       },
+       {
+        "key": "C",
+        "text": "fascinated"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Talabalar tajribadan ta’sirlandi, ya’ni hisni boshdan kechirdi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "That was a ___ story; I couldn't stop reading.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "move"
+       },
+       {
+        "key": "B",
+        "text": "moved"
+       },
+       {
+        "key": "C",
+        "text": "moving"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Hikoya his uyg‘otadi, shu sabab -ing ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Laylo looked ___ after hearing the good news.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "delight"
+       },
+       {
+        "key": "B",
+        "text": "delighted"
+       },
+       {
+        "key": "C",
+        "text": "delighting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Layloning xushxabarni eshitgandagi holati tasvirlangan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The instructions are ___; I can't understand them.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "confuse"
+       },
+       {
+        "key": "B",
+        "text": "confused"
+       },
+       {
+        "key": "C",
+        "text": "confusing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ko‘rsatmalar tushunishni qiyinlashtiryapti, ya’ni sabab bo‘lyapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We were ___ to learn that the café was closed.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "disappointed"
+       },
+       {
+        "key": "B",
+        "text": "disappointing"
+       },
+       {
+        "key": "C",
+        "text": "disappoint"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bizning hisimiz aytilgani uchun -ed shakli kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Are you ___ in local history?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "interesting"
+       },
+       {
+        "key": "B",
+        "text": "interested"
+       },
+       {
+        "key": "C",
+        "text": "interest"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Biror narsaga qiziqadigan odam -ed shaklini ishlatadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The documentary was ___ (interest).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "interesting"
+     ],
+     "explanation": "Hujjatli film qiziqish uyg‘otadi, shu sabab -ing shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I was ___ by the speaker's long speech (bore).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "bored"
+     ],
+     "explanation": "Nutq tinglovchida zerikish hissini uyg‘otdi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children were ___ about the trip (excite).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "excited"
+     ],
+     "explanation": "Bolalar hayajonni his qilgani uchun -ed shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Her explanation was ___ for everyone (confuse).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "confusing"
+     ],
+     "explanation": "Tushuntirish odamlarni chalg‘itgan, ya’ni sabab bo‘lgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We were ___ by the sudden announcement (surprise).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "surprised"
+     ],
+     "explanation": "Biz xabarni eshitib hayratlandik."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The final level looks ___ (challenge).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "challenging"
+     ],
+     "explanation": "Bosqich o‘yinchini qiynashi mumkin, shuning uchun -ing keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Omar felt ___ when his team lost (disappoint).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "disappointed"
+     ],
+     "explanation": "Omarning his-tuyg‘usi tasvirlangan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The ending was ___ (move).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "moving"
+     ],
+     "explanation": "Hikoyaning yakuni his uyg‘otadi, demak -ing kerak."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "That",
+       "documentary",
+       "was",
+       "surprisingly",
+       "interesting"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "That documentary was surprisingly interesting."
+     ],
+     "explanation": "Hujjatli film qiziqish uyg‘otgani uchun interesting ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziza",
+       "felt",
+       "exhausted",
+       "after",
+       "the",
+       "long",
+       "journey"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Aziza felt exhausted after the long journey."
+     ],
+     "explanation": "Azizaning holati tasvirlangani uchun -ed sifat kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "children",
+       "were",
+       "excited",
+       "about",
+       "the",
+       "science",
+       "fair"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The children were excited about the science fair."
+     ],
+     "explanation": "Bolalar hayajonni his qilgani uchun excited ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "His",
+       "explanation",
+       "sounds",
+       "confusing",
+       "to",
+       "new",
+       "students"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "His explanation sounds confusing to new students."
+     ],
+     "explanation": "Tushuntirish chalkashlikka sabab bo‘layotgani uchun -ing kerak."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "was",
+       "embarrassed",
+       "by",
+       "my",
+       "silly",
+       "mistake"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I was embarrassed by my silly mistake."
+     ],
+     "explanation": "Bu gapda xatodan keyingi his-tuyg‘u tasvirlangan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Are",
+       "you",
+       "interested",
+       "in",
+       "learning",
+       "to",
+       "cook"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Are you interested in learning to cook?"
+     ],
+     "explanation": "Odamning qiziqishi haqida so‘ralganda interested ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The audience was exciting by the goal.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "excited"
+     ],
+     "explanation": "Tomoshabinlar hayajonni his qilgan, demak -ed shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The bus ride was tired.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "tiring"
+     ],
+     "explanation": "Safar odamni charchatgan, shuning uchun -ing ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Her answer left me confusing.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "confused"
+     ],
+     "explanation": "Gap javobdan keyingi holatimni bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The ending was moved.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "moving"
+     ],
+     "explanation": "Yakun his uyg‘otgan, shu sabab -ing shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Ali is very interesting in astronomy.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "interested"
+     ],
+     "explanation": "Ali qiziqish his qilayotgan odam."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Those children seem frightening of dogs.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "frightened"
+     ],
+     "explanation": "Bolalarning qo‘rquv holati tasvirlanmoqda."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Sifatlarni hisni keltirib chiqaradigan yoki hisni boshdan kechirayotgan shaklga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Hisni keltirib chiqaradi (-ing)"
+       },
+       {
+        "id": "c2",
+        "label": "Hisni boshdan kechiradi (-ed)"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "boring",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "tired",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "surprising",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "interested",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "confusing",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "excited",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "frightening",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "disappointed",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "relaxing",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "amazed",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu kitob juda qiziqarli.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This book is very interesting.",
+      "This is a very interesting book."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men avtobusda zerikdim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I was bored on the bus.",
+      "I felt bored on the bus."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular natijadan hayratda qolishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They were surprised by the result.",
+      "They were amazed by the result."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ko‘rsatmalar juda chalkash ekan.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The instructions are very confusing.",
+      "The instructions are really confusing."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu yangilik meni hayajonga soldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This news made me excited.",
+      "This news excited me."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,642 @@
+{
+ "unit": 112,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "Even",
+ "level": "B2",
+ "summary": "Even yordamida kutilmagan shaxs, harakat yoki belgini ta’kidlay olasiz.",
+ "explanation": "<p>Even biror shaxs yoki narsa kutilmaganini, yoxud biror daraja ayniqsa yuqori ekanini ta’kidlaydi. U ta’kidlayotgan so‘z yoki iboraning oldidan keladi, shuning uchun joyi o‘zgarsa, urg‘u ham o‘zgaradi.</p>\n<h3>Kutilmagan shaxs yoki narsani ta’kidlash</h3>\n<p><strong>Even</strong> ta’kidlamoqchi bo‘lgan shaxs yoki narsaning bevosita oldidan keladi. Shu holatda, aynan o‘sha odam yoki narsa bu ishni qilgani kutilmaganini bildiramiz.</p>\n<ul><li>Even Kamola knew the answer.<br><em>Hatto Kamola ham javobni bilardi.</em></li><li>We invited even our neighbours.<br><em>Hatto qo‘shnilarimizni ham taklif qildik.</em></li></ul>\n<h3>Fe’lni ta’kidlash</h3>\n<p>Yordamchi fe’l bo‘lmasa, <strong>even</strong> odatda asosiy fe’ldan oldin keladi. Yordamchi yoki modal fe’l bo‘lsa, <strong>even</strong> undan keyin, asosiy fe’ldan oldin ishlatiladi.</p>\n<ul><li>He even called me after midnight.<br><em>U hatto yarim tundan keyin ham menga qo‘ng‘iroq qildi.</em></li><li>They have even visited Khiva.<br><em>Ular hatto Xivaga ham borishgan.</em></li></ul>\n<h3>Sifat, ravish va qiyosiy darajani ta’kidlash</h3>\n<p><strong>Even</strong> sifat yoki ravishdan oldin kelib, belgining kutilganidan ham kuchli ekanini ko‘rsatadi. Qiyosiy darajada u <strong>even</strong> va qiyosiy shakl orasida turadi.</p>\n<ul><li>The second test was even harder.<br><em>Ikkinchi sinov bundan ham qiyinroq edi.</em></li><li>She explained the plan even more clearly.<br><em>U rejani yanada aniqroq tushuntirdi.</em></li></ul>\n<h3>Urg‘u o‘rniga qarab o‘zgaradi</h3>\n<p>Birinchi gapda urg‘u Azizda: uning yordam bergani kutilmagan. Ikkinchi gapda esa urg‘u harakatda: Azizning yordam bergani ta’kidlanadi.</p>\n<ul><li>Even Aziz helped us.<br><em>Hatto Aziz ham bizga yordam berdi.</em></li><li>Aziz even helped us.<br><em>Aziz hatto yordam berdi ham.</em></li></ul>\n<h3>Even ning odatiy o‘rni</h3>\n<table><thead><tr><th>Ta’kidlanayotgan qism</th><th>Tuzilishi</th></tr></thead><tbody><tr><td>Shaxs yoki narsa</td><td>even + ot yoki olmosh</td></tr><tr><td>Asosiy fe’l</td><td>even + asosiy fe’l</td></tr><tr><td>Yordamchi yoki modal fe’l</td><td>yordamchi/modal fe’l + even + asosiy fe’l</td></tr><tr><td>Sifat yoki ravish</td><td>even + sifat/ravish</td></tr><tr><td>Qiyosiy daraja</td><td>even + qiyosiy shakl</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Even qaysi so‘zning oldida turganiga qarab, gapdagi urg‘uni aniqlang.</li><li>Asosiy fe’lning o‘zidan oldin even qo‘ying: even works.</li><li>Yordamchi yoki modal fe’l bo‘lsa, even ni undan keyin qo‘ying: can even work.</li><li>Even taller kabi shaklda even qiyosiy darajadan oldin keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She even can speak Korean.</s><br>✓ <strong>She can even speak Korean.</strong><br>Modal fe’l can bo‘lganda, even undan keyin keladi.</li><li>✗ <s>They have visited even the museum.</s><br>✓ <strong>They have even visited the museum.</strong><br>Bu gapda harakat ta’kidlanadi, shuning uchun even yordamchi fe’ldan keyin turadi.</li><li>✗ <s>The blue bag is very cheaper.</s><br>✓ <strong>The blue bag is even cheaper.</strong><br>Qiyosiy darajani ta’kidlash uchun even cheaper ishlatiladi.</li><li>✗ <s>He spoke even polite to the guests.</s><br>✓ <strong>He spoke even politely to the guests.</strong><br>Fe’lni ravish bilan tavsiflaymiz, shuning uchun polite emas, politely kerak.</li><li>✗ <s>Even of my friends came to the show.</s><br>✓ <strong>Even my friends came to the show.</strong><br>Even dan keyin bu ma’noda of ishlatilmaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ Malika remembered my birthday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Much"
+       },
+       {
+        "key": "B",
+        "text": "Very"
+       },
+       {
+        "key": "C",
+        "text": "Even"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Malikaning eslagani kutilmaganini ta’kidlash uchun even ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He ___ finished the whole book.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "more"
+       },
+       {
+        "key": "B",
+        "text": "even"
+       },
+       {
+        "key": "C",
+        "text": "very"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Yordamchi fe’l bo‘lmaganda even asosiy fe’ldan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We can ___ take the earlier train.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "even take"
+       },
+       {
+        "key": "B",
+        "text": "take even"
+       },
+       {
+        "key": "C",
+        "text": "very take"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Modal fe’l can dan keyin even, undan so‘ng asosiy fe’l keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The final question was ___ harder.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "very much"
+       },
+       {
+        "key": "B",
+        "text": "even"
+       },
+       {
+        "key": "C",
+        "text": "most"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Even qiyosiy darajadagi harder dan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She explained the rules even ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "clearest"
+       },
+       {
+        "key": "B",
+        "text": "clear"
+       },
+       {
+        "key": "C",
+        "text": "clearly"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Explained fe’li ravish bilan tavsiflanadi, bu yerda even clearly ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ the smallest shop had fresh bread.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Very"
+       },
+       {
+        "key": "B",
+        "text": "Much"
+       },
+       {
+        "key": "C",
+        "text": "Even"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Even kutilmagan narsani ta’kidlab, ot birikmasidan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The new route is even ___ than the old one.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "shorter"
+       },
+       {
+        "key": "B",
+        "text": "shortest"
+       },
+       {
+        "key": "C",
+        "text": "short"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Than bilan taqqoslashda shorter qiyosiy shakli kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I have ___ met your cousin.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "more"
+       },
+       {
+        "key": "B",
+        "text": "even"
+       },
+       {
+        "key": "C",
+        "text": "very"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Even yordamchi have dan keyin, asosiy fe’l met dan oldin turadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (Even) my neighbour offered to help.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Even"
+     ],
+     "explanation": "Kutilmagan shaxsni ta’kidlash uchun even ot birikmasidan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Farida ___ (even) makes tea for the whole office.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "even"
+     ],
+     "explanation": "Yordamchi fe’l bo‘lmasa, even asosiy fe’ldan oldin turadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children can ___ (even) build a small robot.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "even"
+     ],
+     "explanation": "Even modal can dan keyin va build dan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This chapter is ___ (even) more interesting than the first.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "even"
+     ],
+     "explanation": "Even qiyosiy darajadagi more interesting birikmasidan oldin ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our youngest player ran ___ (even) faster today.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "even"
+     ],
+     "explanation": "Even faster qiyosiy ravishini ta’kidlaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (Even) the old lift works perfectly.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Even"
+     ],
+     "explanation": "Kutilmagan narsani ta’kidlash uchun even the old lift dan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She has ___ (even) learned a few Korean songs.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "even"
+     ],
+     "explanation": "Even yordamchi has dan keyin, learned dan oldin joylashadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The new café serves ___ (even) better coffee.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "even"
+     ],
+     "explanation": "Even qiyosiy sifat better dan oldin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Even",
+       "my",
+       "cousins",
+       "enjoyed",
+       "the",
+       "quiet",
+       "picnic"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Even my cousins enjoyed the quiet picnic."
+     ],
+     "explanation": "Kutilmagan shaxslarni ta’kidlash uchun even ot birikmasidan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Nodira",
+       "even",
+       "brought",
+       "homemade",
+       "bread",
+       "for",
+       "everyone"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Nodira even brought homemade bread for everyone."
+     ],
+     "explanation": "Harakat ta’kidlangani uchun even asosiy fe’ldan oldin turadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Our",
+       "team",
+       "can",
+       "even",
+       "win",
+       "the",
+       "final",
+       "match"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Our team can even win the final match."
+     ],
+     "explanation": "Even modal can dan keyin, win fe’lidan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "second",
+       "road",
+       "is",
+       "even",
+       "safer",
+       "at",
+       "night"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The second road is even safer at night."
+     ],
+     "explanation": "Even qiyosiy sifat safer dan oldin joylashadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "answered",
+       "even",
+       "more",
+       "politely",
+       "this",
+       "time"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "He answered even more politely this time."
+     ],
+     "explanation": "Even ravish birikmasidagi qiyosiy shakldan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Even",
+       "our",
+       "youngest",
+       "guest",
+       "stayed",
+       "until",
+       "midnight"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Even our youngest guest stayed until midnight."
+     ],
+     "explanation": "Even kutilmagan mehmonni ta’kidlab, ot birikmasining oldidan keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The blue gate is very taller than ours.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "even"
+     ],
+     "explanation": "Taller qiyosiy shaklini ta’kidlash uchun even ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He spoke even quiet during the film.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "quietly"
+     ],
+     "explanation": "Spoke fe’lini ravish quietly tavsiflaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Our second attempt was even good than the first.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "better"
+     ],
+     "explanation": "Than bilan kelgan qiyoslashda good ning qiyosiy shakli better bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They have even wrote a song for the festival.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "written"
+     ],
+     "explanation": "Have dan keyin fe’lning past participle shakli ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni even ta’kidlayotgan qismga ko‘ra guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Fe’l yoki harakat"
+       },
+       {
+        "id": "c2",
+        "label": "Boshqa qism"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "He even remembered my address.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Even Dilshod joined the discussion.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "They can even repair the old radio.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "The soup was even hotter today.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "I have even tried making sushi.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "Even the youngest student knew.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "She even carried our bags upstairs.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "The final version looks even clearer.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "We could even stay for dinner.",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "Even my old phone takes good photos.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Hatto akam ham ovqat pishirdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Even my brother cooked dinner.",
+      "Even my older brother cooked dinner."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U hatto xaritani ham chizdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She even drew the map.",
+      "He even drew the map."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz bundan ham tezroq yetib keldik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We arrived even faster.",
+      "We got there even faster."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular hatto bu ko‘prikni ta’mirlay olishadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They can even repair this bridge."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Hatto eng kichik xona ham yorug‘ edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Even the smallest room was bright."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

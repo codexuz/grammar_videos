@@ -1,0 +1,711 @@
+{
+ "unit": 16,
+ "section": "Present perfect and past",
+ "sectionUz": "Present perfect va o‘tgan zamon",
+ "title": "Past perfect continuous (I had been doing)",
+ "level": "B2",
+ "summary": "O‘tmishdagi bir voqea oldidan davom etgan ish-harakatni Past perfect continuous bilan ifodalay olasiz.",
+ "explanation": "<p>Past perfect continuous o‘tmishdagi muayyan vaqt yoki voqeadan oldin davom etib turgan ish-harakatni ko‘rsatadi. U harakatning davomiyligi yoki keyingi vaziyatga sabab bo‘lgan jarayonni ta’kidlash uchun kerak.</p> <h3>O‘tmishdagi boshqa vaqtdan oldin davom etgan harakat</h3> <p>Bu zamon bir ish-harakat o‘tmishdagi boshqa bir voqea yoki vaqtgacha davom etganini bildiradi.</p>\n<ul><li>We had been driving for hours when the car stopped.<br><em>Mashina to‘xtaganida, biz bir necha soatdan beri yo‘lda edik.</em></li><li>Malika had been studying before her friends arrived.<br><em>Do‘stlari kelishidan oldin Malika ancha vaqt o‘qiyotgan edi.</em></li></ul>\n<h3>Davomiylikni ko‘rsatish</h3>\n<p>Harakat qancha vaqt davom etganini aytishda ko‘pincha <strong>for</strong> yoki <strong>since</strong> ishlatiladi. For davomiylikni, since esa boshlanish nuqtasini ko‘rsatadi.</p>\n<ul><li>Aziz had been waiting for forty minutes.<br><em>Aziz qirq daqiqadan beri kutayotgan edi.</em></li><li>They had been living in Bukhara since May.<br><em>Ular may oyidan beri Buxoroda yashayotgan edi.</em></li></ul>\n<h3>O‘tmishdagi holatning sababini tushuntirish</h3>\n<p>Bu zamon o‘tmishdagi natija yoki holatga olib kelgan davomli jarayonni ko‘rsatishi mumkin. Odatda jarayonning o‘zi muhim bo‘ladi, uning qancha davom etgani esa aniq aytilishi ham, aytilmasligi ham mumkin.</p>\n<ul><li>The ground was wet because it had been raining.<br><em>Yomg‘ir yog‘ib turgani uchun yer ho‘l edi.</em></li><li>I was tired because I had been working all night.<br><em>Tun bo‘yi ishlaganim uchun charchagan edim.</em></li></ul>\n<h3>Bo‘lishsiz va so‘roq shakllari</h3>\n<p>Bo‘lishsiz shaklda <strong>had</strong> dan keyin <strong>not</strong> keladi, so‘roqda esa <strong>had</strong> egadan oldinga chiqadi. Har qanday shaklda <strong>been</strong> dan keyin fe’lning <strong>-ing</strong> shakli ishlatiladi.</p>\n<ul><li>She hadn’t been sleeping well.<br><em>U yaxshi uxlamayotgan edi.</em></li><li>Had you been waiting long?<br><em>Ko‘pdan beri kutayotgan edingizmi?</em></li></ul>\n<h3>Past perfect continuous shakli</h3>\n<table><thead><tr><th>Turi</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Darak</td><td>Ega + had been + fe’l-ing</td><td>They had been talking.</td></tr><tr><td>Bo‘lishsiz</td><td>Ega + had not been + fe’l-ing</td><td>They had not been talking.</td></tr><tr><td>So‘roq</td><td>Had + ega + been + fe’l-ing?</td><td>Had they been talking?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Tuzilmani eslab qoling: <strong>had been + fe’l-ing</strong>.</li><li><strong>For</strong> dan keyin vaqt davomiyligi, <strong>since</strong> dan keyin boshlanish vaqti keladi.</li><li>Bu zamon o‘tmishdagi aniq nuqtadan oldin davom etgan jarayonni ta’kidlaydi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I had been work all morning.</s><br>✓ <strong>I had been working all morning.</strong><br><strong>Been</strong> dan keyin fe’lning <strong>-ing</strong> shakli keladi.</li><li>✗ <s>She has been waiting before the bus came.</s><br>✓ <strong>She had been waiting before the bus came.</strong><br>O‘tmishdagi voqeadan oldingi davomli harakat uchun <strong>had been</strong> ishlatiladi.</li><li>✗ <s>They had being playing outside.</s><br>✓ <strong>They had been playing outside.</strong><br>Bu zamon tarkibida <strong>being</strong> emas, <strong>been</strong> ishlatiladi.</li><li>✗ <s>Had he been wait long?</s><br>✓ <strong>Had he been waiting long?</strong><br><strong>Been</strong> dan keyin asosiy fe’lga <strong>-ing</strong> qo‘shiladi.</li><li>✗ <s>We had been waiting since three hours.</s><br>✓ <strong>We had been waiting for three hours.</strong><br>Vaqt davomiyligi oldidan <strong>for</strong> ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "When I called, Samira ___ dinner.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has been cooking"
+       },
+       {
+        "key": "B",
+        "text": "was been cooking"
+       },
+       {
+        "key": "C",
+        "text": "had cooking"
+       },
+       {
+        "key": "D",
+        "text": "had been cooking"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Qo‘ng‘iroqdan oldin davom etgan ish uchun had been + fe’l-ing kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They ___ for the train for an hour before it arrived.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "were been waiting"
+       },
+       {
+        "key": "B",
+        "text": "had been waiting"
+       },
+       {
+        "key": "C",
+        "text": "have been waiting"
+       },
+       {
+        "key": "D",
+        "text": "had waited been"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "O‘tmishdagi kelish vaqtidan oldingi davomiylik shu shaklda beriladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children were muddy because they ___ in the garden.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "were been playing"
+       },
+       {
+        "key": "B",
+        "text": "have been playing"
+       },
+       {
+        "key": "C",
+        "text": "had playing"
+       },
+       {
+        "key": "D",
+        "text": "had been playing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "O‘tmishdagi holatga sabab bo‘lgan davomli harakat uchun had been playing ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you been learning English before you moved to Tashkent?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Have"
+       },
+       {
+        "key": "B",
+        "text": "Were"
+       },
+       {
+        "key": "C",
+        "text": "Had"
+       },
+       {
+        "key": "D",
+        "text": "Did"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "So‘roq shaklida had egadan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He ___ well, so he felt exhausted.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "wasn’t been sleeping"
+       },
+       {
+        "key": "B",
+        "text": "hadn’t been sleeping"
+       },
+       {
+        "key": "C",
+        "text": "hasn’t been sleeping"
+       },
+       {
+        "key": "D",
+        "text": "hadn’t sleeping"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bo‘lishsiz shakl hadn’t been + fe’l-ing tarzida tuziladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "How long ___ before the doctor saw you?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had been you waiting"
+       },
+       {
+        "key": "B",
+        "text": "have you been waiting"
+       },
+       {
+        "key": "C",
+        "text": "had you been waiting"
+       },
+       {
+        "key": "D",
+        "text": "you had been waiting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "So‘roq tartibida had egadan oldin, been esa undan keyin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Aziz ___ at the café since 8 a.m. before I arrived.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "was been working"
+       },
+       {
+        "key": "B",
+        "text": "has been working"
+       },
+       {
+        "key": "C",
+        "text": "had been working"
+       },
+       {
+        "key": "D",
+        "text": "had working"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "O‘tmishdagi kelishdan oldingi davom etgan ish uchun had been working kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It ___ for hours before the sky finally cleared.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has been snowing"
+       },
+       {
+        "key": "B",
+        "text": "had been snowing"
+       },
+       {
+        "key": "C",
+        "text": "had snowing"
+       },
+       {
+        "key": "D",
+        "text": "was been snowing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Qor yog‘ishi o‘tmishdagi boshqa hodisagacha davom etgan."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (work) for an hour when the lights went out.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had been working",
+      "’d been working"
+     ],
+     "explanation": "Chiroq o‘chishidan oldin davom etgan ish had been working bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Nargiza ___ (wait) since noon before the bus arrived.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had been waiting",
+      "’d been waiting"
+     ],
+     "explanation": "O‘tmishdagi kelishdan oldingi davomli kutish uchun shu shakl kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They ___ (not / sleep) well before their flight.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had not been sleeping",
+      "hadn’t been sleeping",
+      "’d not been sleeping"
+     ],
+     "explanation": "Bo‘lishsiz shaklda not had dan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ you ___ (practice) long before the concert started?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Had, been practicing"
+     ],
+     "explanation": "So‘roq gap Had bilan boshlanib, keyin ega va been + fe’l-ing keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The road was slippery because it ___ (rain).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had been raining",
+      "’d been raining"
+     ],
+     "explanation": "Yomg‘ir yog‘ishi o‘tmishdagi sirpanchiq yo‘lga sabab bo‘lgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (live) in Qarshi for five years before we moved.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had been living",
+      "’d been living"
+     ],
+     "explanation": "Ko‘chishdan oldin davom etgan yashash jarayoni shu zamonda beriladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "How long ___ he ___ (drive) before he stopped?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had, been driving"
+     ],
+     "explanation": "So‘roq tartibi How long + had + ega + been + fe’l-ing bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The students ___ (study) all afternoon before the teacher gave them a break.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had been studying",
+      "’d been studying"
+     ],
+     "explanation": "Tanaffusdan oldingi davomli o‘qish harakati ta’kidlanmoqda."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "had",
+       "been",
+       "walking",
+       "since",
+       "early",
+       "morning"
+      ],
+      "distractors": [
+       "are"
+      ]
+     },
+     "acceptedAnswers": [
+      "We had been walking since early morning."
+     ],
+     "explanation": "Had been dan keyin walking keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Dilnoza",
+       "had",
+       "been",
+       "reading",
+       "for",
+       "two",
+       "hours"
+      ],
+      "distractors": [
+       "has"
+      ]
+     },
+     "acceptedAnswers": [
+      "Dilnoza had been reading for two hours."
+     ],
+     "explanation": "Davomiylik for two hours bilan ko‘rsatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "had",
+       "been",
+       "repairing",
+       "the",
+       "road",
+       "all",
+       "week"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They had been repairing the road all week."
+     ],
+     "explanation": "Davomli ishni had been repairing ifodalaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Had",
+       "you",
+       "been",
+       "studying",
+       "before",
+       "the",
+       "exam"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Had you been studying before the exam?"
+     ],
+     "explanation": "So‘roq gap Had bilan boshlanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "had",
+       "not",
+       "been",
+       "feeling",
+       "well",
+       "that",
+       "day"
+      ],
+      "distractors": [
+       "is"
+      ]
+     },
+     "acceptedAnswers": [
+      "He had not been feeling well that day."
+     ],
+     "explanation": "Bo‘lishsizlik had not been orqali yasaladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "workers",
+       "had",
+       "been",
+       "painting",
+       "the",
+       "bridge"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The workers had been painting the bridge."
+     ],
+     "explanation": "Had been dan keyin painting ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I had been clean the kitchen before lunch.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "cleaning"
+     ],
+     "explanation": "Been dan keyin fe’lning -ing shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Had they been discuss the plan all morning?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "discussing"
+     ],
+     "explanation": "So‘roq shaklida ham asosiy fe’l -ing bilan keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The dog had being barking for an hour.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "been"
+     ],
+     "explanation": "Zamonning to‘g‘ri yordamchi qismi had been."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She had been working since three hours.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Soat bilan berilgan davomiylik oldidan for ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We has been travelling before the storm began.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "O‘tmishdagi voqeadan oldingi harakatda had kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He had been waited for the bus.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "waiting"
+     ],
+     "explanation": "Been dan keyin fe’lning -ing shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni Past perfect continuous tuzilishidagi to‘g‘ri o‘rniga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Yordamchi qism"
+       },
+       {
+        "id": "c2",
+        "label": "Fe’l-ing qismi"
+       },
+       {
+        "id": "c3",
+        "label": "Davomiylik ifodasi"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "had",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "been",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "not",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "waiting",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "studying",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "raining",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "for two hours",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "since Monday",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "all morning",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bir soatdan beri kutayotgan edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They had been waiting for an hour."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men kelganimda, u ovqat pishirayotgan edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She had been cooking when I arrived.",
+      "He had been cooking when I arrived."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular ko‘chishdan oldin Buxoroda yashayotgan edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They had been living in Bukhara before they moved."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U tun bo‘yi ishlagani uchun charchagan edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He was tired because he had been working all night.",
+      "She was tired because she had been working all night."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Avtobus kelguncha ko‘p kutganmidingiz?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Had you been waiting long before the bus arrived?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

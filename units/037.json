@@ -1,0 +1,686 @@
+{
+ "unit": 37,
+ "section": "Modals",
+ "sectionUz": "Modal fe’llar",
+ "title": "Can/could/would you … ? etc. (Requests, offers, permission and invitations)",
+ "level": "B1",
+ "summary": "Iltimos so‘rash, ruxsat olish, yordam taklif qilish va taklifnoma berishda modal shakllarni ishlata olasiz.",
+ "explanation": "<p>Can, could, would va shall yordamida iltimos, ruxsat, taklif yoki taklifnomani muloyim ifodalash mumkin. Qaysi shakl mosligi vaziyatga va gapning tuzilishiga bog‘liq.</p>\n<h3>Iltimos so‘rash</h3>\n<p><strong>Can you …?</strong> odatiy iltimos uchun, <strong>Could you …?</strong> esa ko‘pincha yanada muloyim ohang uchun ishlatiladi. Ulardan keyin fe’lning boshlang‘ich shakli keladi; <strong>Would you mind</strong> dan keyin esa fe’lga <strong>-ing</strong> qo‘shiladi.</p>\n<ul><li>Could you check this address, please?<br><em>Iltimos, shu manzilni tekshirib bera olasizmi?</em></li><li>Would you pass me the salt?<br><em>Tuzni uzatib yuborasizmi?</em></li></ul>\n<h3>Ruxsat so‘rash</h3>\n<p>O‘zingiz biror ishni qilishga ruxsat so‘raganda <strong>Can I …?</strong> yoki muloyimroq <strong>Could I …?</strong> shaklini ishlating. Ulardan keyin fe’lning boshlang‘ich shakli keladi.</p>\n<ul><li>Can I leave my bag here?<br><em>Sumkamni shu yerda qoldirsam bo‘ladimi?</em></li><li>Could I use your charger for a minute?<br><em>Zaryadlagichingizni bir daqiqaga ishlatsam maylimi?</em></li></ul>\n<h3>Yordam yoki biror narsa taklif qilish</h3>\n<p>Biror ishni bajarishni taklif qilish uchun <strong>Shall I …?</strong> ishlatiladi. Biror narsa taklif qilganda <strong>Would you like …?</strong> deyish mumkin; undan keyin ot yoki <strong>to</strong> bilan kelgan fe’l ishlatiladi.</p>\n<ul><li>Shall I carry those folders for you?<br><em>U papkalarni ko‘tarib beraymi?</em></li><li>Would you like some tea?<br><em>Choy ichasizmi?</em></li></ul>\n<h3>Taklifnoma berish</h3>\n<p>Biror tadbirga taklif qilishda <strong>Would you like to …?</strong> shaklini ishlating. Bu tuzilishda <strong>like</strong> dan keyin <strong>to</strong> va fe’lning boshlang‘ich shakli keladi.</p>\n<ul><li>Would you like to join us for lunch?<br><em>Tushlikda bizga qo‘shilishni xohlaysizmi?</em></li><li>Would you like to come to our picnic?<br><em>Piknigimizga kelishni xohlaysizmi?</em></li></ul>\n<h3>So‘rov, taklif va taklifnoma shakllari</h3>\n<table><thead><tr><th>Vazifa</th><th>Shakl</th><th>Tuzilish</th></tr></thead><tbody><tr><td>Iltimos</td><td>Can/Could/Would you …?</td><td>modal + you + fe’lning boshlang‘ich shakli</td></tr><tr><td>Ruxsat</td><td>Can/Could I …?</td><td>modal + I + fe’lning boshlang‘ich shakli</td></tr><tr><td>Ishni taklif qilish</td><td>Shall I …?</td><td>shall + I + fe’lning boshlang‘ich shakli</td></tr><tr><td>Narsa taklif qilish</td><td>Would you like …?</td><td>would + you + like + ot</td></tr><tr><td>Taklifnoma</td><td>Would you like to …?</td><td>would + you + like + to + fe’l</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li><strong>Could you</strong> dan keyin fe’lning boshlang‘ich shaklini qo‘ying: <strong>Could you help …?</strong></li><li><strong>Would you mind</strong> dan keyin fe’lga <strong>-ing</strong> qo‘shing.</li><li><strong>Shall I …?</strong> odatda o‘zingiz bajarib berishni taklif qiladi.</li><li><strong>Would you like</strong> dan keyin ot kelsa <strong>to</strong> kerak emas; fe’l kelsa <strong>to</strong> ishlatiladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Could you to open the window?</s><br>✓ <strong>Could you open the window?</strong><br>Modal fe’ldan keyin <strong>to</strong> emas, fe’lning boshlang‘ich shakli keladi.</li><li>✗ <s>Would you mind to wait here?</s><br>✓ <strong>Would you mind waiting here?</strong><br><strong>Would you mind</strong> dan keyin fe’lga <strong>-ing</strong> qo‘shiladi.</li><li>✗ <s>Would you like join our team?</s><br>✓ <strong>Would you like to join our team?</strong><br>Fe’l bilan kelgan <strong>Would you like</strong> tuzilishida <strong>to</strong> kerak.</li><li>✗ <s>Can I to borrow your pen?</s><br>✓ <strong>Can I borrow your pen?</strong><br><strong>Can I</strong> dan keyin fe’lning boshlang‘ich shakli keladi.</li><li>✗ <s>Shall I carrying your bags?</s><br>✓ <strong>Shall I carry your bags?</strong><br><strong>Shall I</strong> dan keyin fe’lning boshlang‘ich shakli ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you mind waiting a moment?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Shall"
+       },
+       {
+        "key": "B",
+        "text": "Can"
+       },
+       {
+        "key": "C",
+        "text": "Would"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Would you mind dan keyin fe’lga -ing qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you like to come to dinner?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Would"
+       },
+       {
+        "key": "B",
+        "text": "Can"
+       },
+       {
+        "key": "C",
+        "text": "Shall"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Taklifnoma berishda Would you like to …? ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Could you ___ the door, please?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to open"
+       },
+       {
+        "key": "B",
+        "text": "opening"
+       },
+       {
+        "key": "C",
+        "text": "open"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Could you dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Would you like ___ coffee?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to some"
+       },
+       {
+        "key": "B",
+        "text": "some"
+       },
+       {
+        "key": "C",
+        "text": "having some"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ichimlik taklifida Would you like dan keyin ot birikmasi kelishi mumkin."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Can you ___ me your notes?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "lend"
+       },
+       {
+        "key": "B",
+        "text": "to lend"
+       },
+       {
+        "key": "C",
+        "text": "borrowing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Modal fe’ldan keyin lend fe’lining boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Could you tell me ___ the station is?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "where is"
+       },
+       {
+        "key": "B",
+        "text": "where"
+       },
+       {
+        "key": "C",
+        "text": "to where"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bilvosita savolda so‘z tartibi ega, keyin fe’l bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I see you have many bags. ___ I carry one?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Do"
+       },
+       {
+        "key": "B",
+        "text": "Would"
+       },
+       {
+        "key": "C",
+        "text": "Shall"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Yordam taklif qilishda Shall I …? tabiiy shakldir."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ I use your phone for a quick call?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Do"
+       },
+       {
+        "key": "B",
+        "text": "May"
+       },
+       {
+        "key": "C",
+        "text": "Am"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ruxsat so‘rashda May I …? ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (you / open) the window, please?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Could you open",
+      "Can you open"
+     ],
+     "explanation": "Iltimosda Could you yoki Can you dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (you / mind) closing the door?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Would you mind"
+     ],
+     "explanation": "Would you mind dan keyin -ing shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (I / use) your desk for a minute?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Can I use",
+      "Could I use"
+     ],
+     "explanation": "Ruxsat so‘rash uchun Can I yoki muloyimroq Could I ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (I / carry) those folders for you?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Shall I carry",
+      "Can I carry"
+     ],
+     "explanation": "Bu gap yordam taklif qiladi, shuning uchun modal shakldan keyin carry keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (you / like) to join us for dinner?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Would you like"
+     ],
+     "explanation": "Biror joyga taklif qilish uchun Would you like to …? ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (you / like) some coffee?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Would you like"
+     ],
+     "explanation": "Ichimlik taklifida Would you like dan keyin ot keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (I / book) the tickets for you?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Shall I book",
+      "Can I book"
+     ],
+     "explanation": "Gap chipta olib berishni taklif qiladi; modal fe’ldan keyin book keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (you / pass) me the pepper, please?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Could you pass",
+      "Can you pass",
+      "Would you pass"
+     ],
+     "explanation": "Uchala shakl ham iltimos bildira oladi; ulardan keyin pass keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Could",
+       "you",
+       "help",
+       "me",
+       "with",
+       "this",
+       "suitcase"
+      ],
+      "distractors": [
+       "do"
+      ]
+     },
+     "acceptedAnswers": [
+      "Could you help me with this suitcase?"
+     ],
+     "explanation": "Could you dan keyin fe’l keladi, so‘rovda so‘z tartibi o‘zgarmaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Would",
+       "you",
+       "mind",
+       "turning",
+       "down",
+       "the",
+       "music"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Would you mind turning down the music?"
+     ],
+     "explanation": "Would you mind dan keyin -ing shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Can",
+       "I",
+       "leave",
+       "my",
+       "coat",
+       "here"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Can I leave my coat here?"
+     ],
+     "explanation": "Can I dan keyin fe’lning boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Shall",
+       "I",
+       "book",
+       "a",
+       "table",
+       "for",
+       "tonight"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Shall I book a table for tonight?"
+     ],
+     "explanation": "Shall I yordam yoki ishni bajarishni taklif qiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Would",
+       "you",
+       "like",
+       "to",
+       "come",
+       "to",
+       "our",
+       "picnic"
+      ],
+      "distractors": [
+       "coming"
+      ]
+     },
+     "acceptedAnswers": [
+      "Would you like to come to our picnic?"
+     ],
+     "explanation": "Taklifnomada Would you like to dan keyin fe’l keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Could",
+       "you",
+       "send",
+       "the",
+       "photos",
+       "to",
+       "Dilnoza"
+      ],
+      "distractors": [
+       "sending"
+      ]
+     },
+     "acceptedAnswers": [
+      "Could you send the photos to Dilnoza?"
+     ],
+     "explanation": "Could you dan keyin send kabi boshlang‘ich shakl ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Could you borrowing me your dictionary?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "lend"
+     ],
+     "explanation": "Iltimos shaklida modal fe’ldan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Would you mind to wait outside?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "waiting"
+     ],
+     "explanation": "Would you mind dan keyin -ing shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Shall I carrying those boxes?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "carry"
+     ],
+     "explanation": "Shall I dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Can you to turn off the lights?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "please"
+     ],
+     "explanation": "Can you dan keyin bevosita fe’l keladi; please esa iltimosni muloyim qiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Would you like joining us for lunch?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to join"
+     ],
+     "explanation": "Taklifnomada Would you like dan keyin to va fe’l keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Would you like to having some tea?",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "To dan keyin fe’lning boshlang‘ich shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni vazifasiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Iltimos"
+       },
+       {
+        "id": "c2",
+        "label": "Yordam yoki narsa taklifi"
+       },
+       {
+        "id": "c3",
+        "label": "Taklifnoma"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "Could you hold this for me?",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Would you mind closing the gate?",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "Can you send me the link?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Shall I get you a glass of water?",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Would you like some biscuits?",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "Can I carry that bag for you?",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "Would you like to see the new café?",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "Would you like to join us tomorrow?",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "Would you like to come to my birthday party?",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Iltimos, derazani yopib bera olasizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Could you close the window, please?",
+      "Can you close the window, please?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu yerda telefon qilsam maylimi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Can I make a call here?",
+      "Could I make a call here?",
+      "May I make a call here?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Sizga bir piyola choy quyib beraymi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Shall I pour you a cup of tea?",
+      "Can I pour you a cup of tea?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bugun biz bilan kechki ovqatlanishni xohlaysizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Would you like to have dinner with us today?",
+      "Would you like to have dinner with us tonight?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bir oz kutib turishga qarshi emasmisiz?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Would you mind waiting a little?",
+      "Would you mind waiting for a moment?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

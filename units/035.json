@@ -1,0 +1,692 @@
+{
+ "unit": 35,
+ "section": "Modals",
+ "sectionUz": "Modal fe’llar",
+ "title": "I'd better … it's time …",
+ "level": "B2",
+ "summary": "Had better va it’s time shakllari bilan maslahat, ogohlantirish va vaqt yetganini ifodalashni o‘rganasiz.",
+ "explanation": "<p>Had better biror ishni qilish yoki qilmaslik ma’qul ekanini, ko‘pincha oqibati bo‘lishi mumkinligini bildiradi. It’s time esa biror ishni qilish vaqti kelganini aytadi; undan keyin keladigan fe’l shakliga e’tibor berish muhim.</p>\n<h3>Had better: maslahat yoki ogohlantirish</h3>\n<p>Had better hozir yoki kelajak uchun kuchli maslahat, ogohlantirish beradi. Undan keyin fe’lning boshlang‘ich shakli keladi; he yoki she bilan ham had o‘zgarmaydi. Talaffuzda va yozuvda ko‘pincha qisqa <strong>’d better</strong> ishlatiladi.</p>\n<ul><li>You’d better take an umbrella.<br><em>Yaxshisi, soyabon ol.</em></li><li>We’d better leave before it gets dark.<br><em>Qorong‘i tushishidan oldin ketganimiz ma’qul.</em></li></ul>\n<h3>Inkor va so‘roq shakli</h3>\n<p>Inkor shaklida <strong>not</strong> fe’lning boshlang‘ich shaklidan oldin keladi. So‘roqda <strong>had</strong> egadan oldinga o‘tadi. Had better maslahatni ancha qat’iy qiladi, shuning uchun uni oddiy, betaraf taklif o‘rnida ishlatmang.</p>\n<ul><li>You’d better not touch that wire.<br><em>Anavi simga tegmaganing ma’qul.</em></li><li>Had we better book a table?<br><em>Stol band qilganimiz ma’qulmi?</em></li></ul>\n<h3>It’s time + ega + past simple</h3>\n<p><strong>It’s time</strong> dan keyin ega va past simple ishlatilsa, bu o‘tgan zamonni emas, hozir yoki yaqin kelajak uchun vaqt kelganini anglatadi. Shakl odatdagi o‘tgan zamon shakliga o‘xshaydi. Bu tuzilma ba’zan ishni kechiktirib yuborganimizni ham sezdiradi.</p>\n<ul><li>It’s time we went home.<br><em>Uyga ketishimiz vaqti bo‘ldi.</em></li><li>It’s time you spoke to the teacher.<br><em>O‘qituvchi bilan gaplashadigan vaqting bo‘ldi.</em></li></ul>\n<h3>It’s time to va It’s time for</h3>\n<p>Ega aytilmasa, <strong>It’s time to + fe’l</strong> ishlatiladi. Ishni kim bajarishi ko‘rsatilsa, <strong>It’s time for + ega + to + fe’l</strong> tuzilmasini tanlang. <strong>It’s high time</strong> ham shu ma’noni kuchliroq ta’kidlaydi.</p>\n<ul><li>It’s time to get ready.<br><em>Tayyorgarlik ko‘rish vaqti bo‘ldi.</em></li><li>It’s time for us to go.<br><em>Bizning ketishimiz vaqti bo‘ldi.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Vazifa</th><th>Tuzilma</th><th>Misol</th></tr></thead><tbody><tr><td>Had better — darak</td><td>Ega + had better + fe’l</td><td>You had better wait.</td></tr><tr><td>Had better — inkor</td><td>Ega + had better not + fe’l</td><td>You had better not wait.</td></tr><tr><td>Had better — so‘roq</td><td>Had + ega + better + fe’l?</td><td>Had you better wait?</td></tr><tr><td>It’s time — ega bilan</td><td>It’s time + ega + past simple</td><td>It’s time we left.</td></tr><tr><td>It’s time — ega aytilmasa</td><td>It’s time + to + fe’l</td><td>It’s time to leave.</td></tr><tr><td>It’s time — bajaruvchi aytilsa</td><td>It’s time for + ega + to + fe’l</td><td>It’s time for us to leave.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Had better dan keyin fe’lga -s yoki to qo‘shmang.</li><li>Inkor shaklida not fe’ldan oldin keladi: had better not go.</li><li>It’s time + ega dan keyingi past simple ko‘pincha o‘tgan vaqtni emas, hozirgi zaruratni bildiradi.</li><li>Kim ish qilishi aytilmasa, it’s time to; ega ko‘rsatilsa, it’s time for + ega + to ishlating.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>You’d better to leave now.</s><br>✓ <strong>You’d better leave now.</strong><br>Had better dan keyin to emas, fe’lning boshlang‘ich shakli keladi.</li><li>✗ <s>She had better goes home.</s><br>✓ <strong>She had better go home.</strong><br>Had better dan keyingi fe’l he yoki she bilan ham o‘zgarmaydi.</li><li>✗ <s>We’d better don’t wait.</s><br>✓ <strong>We’d better not wait.</strong><br>Inkor uchun don’t emas, had better dan keyin not ishlatiladi.</li><li>✗ <s>It’s time we go home.</s><br>✓ <strong>It’s time we went home.</strong><br>It’s time + ega tuzilmasida fe’l past simple shaklida keladi.</li><li>✗ <s>It’s time for us went home.</s><br>✓ <strong>It’s time for us to go home.</strong><br>For + ega dan keyin fe’l to bilan boshlang‘ich shaklda keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You ___ take a warm coat; it’s freezing.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had better to"
+       },
+       {
+        "key": "B",
+        "text": "had better"
+       },
+       {
+        "key": "C",
+        "text": "better had"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Had better dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We’d better ___ the train schedule before leaving.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "check"
+       },
+       {
+        "key": "B",
+        "text": "to check"
+       },
+       {
+        "key": "C",
+        "text": "checking"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Had better dan keyin fe’l to siz ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You’d better ___ your password with anyone.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "don’t share"
+       },
+       {
+        "key": "B",
+        "text": "not share"
+       },
+       {
+        "key": "C",
+        "text": "not to share"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Inkor shakli had better not + fe’l tartibida tuziladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ I better call the clinic now?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Do"
+       },
+       {
+        "key": "B",
+        "text": "Had"
+       },
+       {
+        "key": "C",
+        "text": "Did"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Had better so‘rog‘ida had egadan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It’s time we ___ for the airport.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "left"
+       },
+       {
+        "key": "B",
+        "text": "will leave"
+       },
+       {
+        "key": "C",
+        "text": "leave"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "It’s time + ega dan keyin past simple ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It’s time ___ the meeting.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for start"
+       },
+       {
+        "key": "B",
+        "text": "start"
+       },
+       {
+        "key": "C",
+        "text": "to start"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ega aytilmaganda it’s time dan keyin to + fe’l keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It’s time for the guests ___ inside.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "came"
+       },
+       {
+        "key": "B",
+        "text": "to come"
+       },
+       {
+        "key": "C",
+        "text": "come"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "For + ega dan keyin fe’l to bilan boshlang‘ich shaklda keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It’s high time Arman ___ his doctor.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "called"
+       },
+       {
+        "key": "B",
+        "text": "calls"
+       },
+       {
+        "key": "C",
+        "text": "will call"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "It’s high time + ega dan keyin past simple ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You ___ (take) a jacket; the evening may be cold.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had better take",
+      "’d better take"
+     ],
+     "explanation": "Maslahatda had better dan keyin take ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (not / wait) any longer.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had better not wait",
+      "’d better not wait"
+     ],
+     "explanation": "Inkor not had better dan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (call) the dentist before the office closes.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had better call",
+      "’d better call"
+     ],
+     "explanation": "Had better dan keyingi fe’l boshlang‘ich shaklda bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They ___ (not / tell) anyone about the surprise.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had better not tell",
+      "’d better not tell"
+     ],
+     "explanation": "Inkor tuzilmasi had better not + fe’l shaklida bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It’s time ___ (we / leave) for the station.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "we left"
+     ],
+     "explanation": "It’s time dan keyin ega kelsa, fe’l past simple bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It’s time ___ (go) home.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to go"
+     ],
+     "explanation": "Ega ko‘rsatilmaganida it’s time dan keyin to + fe’l keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It’s time for ___ (they / start) the lesson.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "them to start"
+     ],
+     "explanation": "For dan keyin olmoshning object shakli va to + fe’l keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It’s high time ___ (you / speak) to your neighbour.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "you spoke"
+     ],
+     "explanation": "It’s high time dan keyin ega bilan past simple ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "You’d",
+       "better",
+       "take",
+       "an",
+       "umbrella",
+       "before",
+       "we",
+       "leave"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "You’d better take an umbrella before we leave."
+     ],
+     "explanation": "Had better dan keyin take fe’li to siz keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Kamola",
+       "had",
+       "better",
+       "not",
+       "share",
+       "that",
+       "password",
+       "with",
+       "anyone"
+      ],
+      "distractors": [
+       "doesn’t"
+      ]
+     },
+     "acceptedAnswers": [
+      "Kamola had better not share that password with anyone."
+     ],
+     "explanation": "Inkor not had better dan keyin, asosiy fe’ldan oldin turadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Had",
+       "we",
+       "better",
+       "book",
+       "a",
+       "table",
+       "for",
+       "tonight"
+      ],
+      "distractors": [
+       "Do"
+      ]
+     },
+     "acceptedAnswers": [
+      "Had we better book a table for tonight?"
+     ],
+     "explanation": "So‘roq gapda had egadan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "It’s",
+       "time",
+       "the",
+       "children",
+       "went",
+       "to",
+       "bed",
+       "now"
+      ],
+      "distractors": [
+       "go"
+      ]
+     },
+     "acceptedAnswers": [
+      "It’s time the children went to bed now."
+     ],
+     "explanation": "It’s time + ega dan keyin went kabi past simple shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "It’s",
+       "time",
+       "for",
+       "us",
+       "to",
+       "head",
+       "back",
+       "home"
+      ],
+      "distractors": [
+       "went"
+      ]
+     },
+     "acceptedAnswers": [
+      "It’s time for us to head back home."
+     ],
+     "explanation": "For us dan keyin to head shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "It’s",
+       "high",
+       "time",
+       "you",
+       "apologized",
+       "to",
+       "your",
+       "sister"
+      ],
+      "distractors": [
+       "apologize"
+      ]
+     },
+     "acceptedAnswers": [
+      "It’s high time you apologized to your sister."
+     ],
+     "explanation": "It’s high time + ega dan keyin past simple shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She had better goes straight home.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "go"
+     ],
+     "explanation": "Had better dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We’d better don’t miss the last bus.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "not"
+     ],
+     "explanation": "Had better inkori had better not shaklida tuziladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Did you better ask the receptionist?",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Had"
+     ],
+     "explanation": "Had better so‘rog‘ida had egadan oldin keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It’s time Ali calls his mother.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "called"
+     ],
+     "explanation": "It’s time + ega dan keyin past simple ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It’s time for them went inside.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to go"
+     ],
+     "explanation": "For + ega dan keyin to + fe’l ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It’s high time we leave.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "left"
+     ],
+     "explanation": "It’s high time + ega dan keyin past simple shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ishlatilgan tuzilmasiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Had better"
+       },
+       {
+        "id": "c2",
+        "label": "It’s time"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "You’d better check the address.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "It’s time we ordered dinner.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Had I better bring my ID?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "It’s time to turn off the lights.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "They’d better not miss the bus.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "It’s time for Mina to call home.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "We had better leave before noon.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "It’s high time he apologized.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "Had the team better ask for help?",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yaxshisi, men hozir unga qo‘ng‘iroq qilay.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’d better call him now.",
+      "I had better call him now.",
+      "I’d better call her now.",
+      "I had better call her now."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular hozir ketmagani ma’qul.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They’d better not leave now.",
+      "They had better not leave now."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bizning uyga ketishimiz vaqti bo‘ldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It’s time we went home.",
+      "It is time we went home.",
+      "It’s time for us to go home.",
+      "It is time for us to go home."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men undan yordam so‘raganim ma’qulmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Had I better ask him for help?",
+      "Had I better ask her for help?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bolalar uxlash vaqti bo‘ldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It’s time the children went to bed.",
+      "It is time the children went to bed.",
+      "It’s time for the children to go to bed.",
+      "It is time for the children to go to bed."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

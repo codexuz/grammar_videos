@@ -1,0 +1,670 @@
+{
+ "unit": 8,
+ "section": "Present perfect and past",
+ "sectionUz": "Present perfect va o‘tgan zamon",
+ "title": "Present perfect 2 (I have done)",
+ "level": "B1",
+ "summary": "Present perfect va Past simple orasidagi farqni tushunib, vaziyatga mos zamonni tanlaysiz.",
+ "explanation": "<p>Present perfect va Past simple ikkalasi ham o‘tmish haqida gapiradi, ammo vaqtga munosabati farq qiladi. Voqea qachon bo‘lganini aytish yoki vaqtni aniq ko‘rsatish kerak bo‘lsa, zamonni to‘g‘ri tanlash muhim.</p>\n<h3>Aniq o‘tgan vaqt</h3>\n<p>Tugagan vaqt davri aniq aytilsa, Past simple ishlatiladi. Masalan, <strong>yesterday</strong>, <strong>last year</strong> yoki <strong>in 2022</strong> kabi iboralar tugagan vaqtni bildiradi. Present perfect bilan bunday aniq o‘tgan vaqt ko‘rsatilmaydi.</p>\n<ul><li>Dilnoza visited Bukhara last spring.<br><em>Dilnoza o‘tgan bahorda Buxoroga bordi.</em></li><li>We watched that film in 2022.<br><em>Biz o‘sha filmni 2022-yilda ko‘rdik.</em></li></ul>\n<h3>Tajriba va aniq bo‘lmagan vaqt</h3>\n<p>Biror ish hayotingizda bo‘lgan-bo‘lmaganini, lekin qachon bo‘lganini aytmasdan so‘rasangiz yoki bildirsangiz, Present perfect ishlatiladi. <strong>Ever</strong> ko‘pincha tajriba haqida savolda, <strong>never</strong> esa hech qachon bo‘lmagan tajriba haqida gapirganda keladi. Vaqtni aniq aytmoqchi bo‘lsangiz, Past simple bilan davom eting.</p>\n<ul><li>Have you ever tried Korean food?<br><em>Koreys taomini hech tatib ko‘rganmisiz?</em></li><li>I tried it during my trip to Seoul.<br><em>Uni Seulga safarimda tatib ko‘rdim.</em></li></ul>\n<h3>Hozirgi natija va o‘tgan voqea</h3>\n<p>O‘tmishdagi ishning hozirgi natijasi yoki ahamiyati bor bo‘lsa, ko‘pincha Present perfect tanlanadi. <strong>Just</strong>, <strong>already</strong> va <strong>yet</strong> bu zamon bilan tez-tez ishlatiladi. Voqeaning o‘zi tugagan o‘tgan vaqtga tegishli bo‘lsa, Past simple ishlating.</p>\n<ul><li>I’ve just sent the email.<br><em>Hozirgina xatni yubordim.</em></li><li>I sent it before lunch.<br><em>Uni tushlikdan oldin yubordim.</em></li></ul>\n<h3>Savollarda zamon tanlash</h3>\n<p>Tajriba haqida umumiy savol berish uchun Present perfect ishlatiladi; aniq vaqtni so‘rash yoki aytish uchun esa Past simple kerak. <strong>When</strong> bilan berilgan savol odatda Past simple’da bo‘ladi. Shu sababli umumiy savoldan keyin voqea tafsilotlarini Past simple’da so‘rash mumkin.</p>\n<ul><li>Have you met our new teacher?<br><em>Yangi o‘qituvchimiz bilan tanishganmisiz?</em></li><li>When did you meet her?<br><em>U bilan qachon tanishdingiz?</em></li></ul>\n<h3>Present perfect va Past simple shakllari</h3>\n<table><thead><tr><th>Gap turi</th><th>Present perfect</th><th>Past simple</th></tr></thead><tbody><tr><td>Darak</td><td>I have finished.</td><td>I finished yesterday.</td></tr><tr><td>Inkor</td><td>I haven’t finished yet.</td><td>I didn’t finish yesterday.</td></tr><tr><td>So‘roq</td><td>Have you finished?</td><td>Did you finish yesterday?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Vaqt iborasi tugagan davrni aniq ko‘rsatsa, Past simple ishlating.</li><li>Tajriba haqida gapirganda vaqtni aniq aytmasangiz, Present perfect tanlang.</li><li><strong>When</strong> bilan savol tuzsangiz, odatda Past simple ishlatiladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I have seen him yesterday.</s><br>✓ <strong>I saw him yesterday.</strong><br><strong>Yesterday</strong> tugagan vaqtni bildiradi, shuning uchun Past simple kerak.</li><li>✗ <s>Did you ever visit Samarkand?</s><br>✓ <strong>Have you ever visited Samarkand?</strong><br>Aniq vaqt aytilmagan hayotiy tajriba haqida Present perfect ishlatiladi.</li><li>✗ <s>When have you bought this phone?</s><br>✓ <strong>When did you buy this phone?</strong><br><strong>When</strong> voqeaning aniq vaqtini so‘raydi, shuning uchun Past simple kerak.</li><li>✗ <s>She has went to the dentist.</s><br>✓ <strong>She has gone to the dentist.</strong><br>Present perfect’da <strong>have</strong> dan keyin fe’lning past participle shakli keladi.</li><li>✗ <s>We didn’t saw that exhibition.</s><br>✓ <strong>We didn’t see that exhibition.</strong><br><strong>Didn’t</strong> dan keyin fe’lning asosiy shakli ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ my passport last week.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have lost"
+       },
+       {
+        "key": "B",
+        "text": "has lost"
+       },
+       {
+        "key": "C",
+        "text": "lost"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Last week tugagan vaqt bo‘lgani uchun Past simple ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Have you ever ___ in a tent?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "sleep"
+       },
+       {
+        "key": "B",
+        "text": "sleeping"
+       },
+       {
+        "key": "C",
+        "text": "slept"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Present perfect’da have dan keyin past participle keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nodira ___ her project already.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has finished"
+       },
+       {
+        "key": "B",
+        "text": "finished yesterday"
+       },
+       {
+        "key": "C",
+        "text": "have finished"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Already bilan hozirgi natija ta’kidlangan, shu sababli Present perfect mos."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "When ___ your parents move to Tashkent?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has"
+       },
+       {
+        "key": "B",
+        "text": "have"
+       },
+       {
+        "key": "C",
+        "text": "did"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "When aniq o‘tgan vaqtni so‘raydi, shuning uchun Past simple kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ that actor at a café in 2021.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has met"
+       },
+       {
+        "key": "B",
+        "text": "have met"
+       },
+       {
+        "key": "C",
+        "text": "met"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "In 2021 tugagan vaqtni aniq ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ the new café yet.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "haven’t tried"
+       },
+       {
+        "key": "B",
+        "text": "didn’t try"
+       },
+       {
+        "key": "C",
+        "text": "aren’t tried"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hali bajarilmagan ishni bildirishda yet bilan Present perfect ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you see the doctor this morning?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Did"
+       },
+       {
+        "key": "B",
+        "text": "Has"
+       },
+       {
+        "key": "C",
+        "text": "Have"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "This morning tugagan vaqt sifatida berilgan, shuning uchun Past simple tanlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My cousins ___ never ___ snow before.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has / saw"
+       },
+       {
+        "key": "B",
+        "text": "have / seen"
+       },
+       {
+        "key": "C",
+        "text": "did / saw"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Aniq vaqtsiz tajribani Present perfect va past participle bilan ifodalaymiz."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (finish) my report an hour ago.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "finished"
+     ],
+     "explanation": "An hour ago aniq o‘tgan vaqtni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Have you ever ___ (ride) a camel?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "ridden"
+     ],
+     "explanation": "Tajriba haqidagi Present perfect savolida past participle ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Jasur ___ (not / see) this film yet.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "hasn't seen",
+      "has not seen"
+     ],
+     "explanation": "Yet bilan hali bajarilmagan ish uchun Present perfect kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "When ___ you ___ (meet) your neighbour?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "did / meet"
+     ],
+     "explanation": "When aniq vaqt so‘raydi va Past simple’da did ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They ___ (move) to Qarshi in 2020.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "moved"
+     ],
+     "explanation": "In 2020 tugagan vaqtni aniq ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My sister ___ (already / choose) a university.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has already chosen"
+     ],
+     "explanation": "Hozirgi natijasi bor tanlovda Present perfect va past participle ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ you ___ (call) the dentist yesterday?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Did / call"
+     ],
+     "explanation": "Yesterday bilan Past simple savoli tuziladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (never / try) Uzbek honey cake before.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have never tried"
+     ],
+     "explanation": "Aniq vaqt berilmagan tajribani Present perfect bilan ifodalaymiz."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Have",
+       "you",
+       "ever",
+       "ridden",
+       "a",
+       "horse"
+      ],
+      "distractors": [
+       "did"
+      ]
+     },
+     "acceptedAnswers": [
+      "Have you ever ridden a horse?"
+     ],
+     "explanation": "Umумий tajriba haqidagi savolda Have egadan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "visited",
+       "Khiva",
+       "during",
+       "our",
+       "holiday"
+      ],
+      "distractors": [
+       "have"
+      ]
+     },
+     "acceptedAnswers": [
+      "We visited Khiva during our holiday."
+     ],
+     "explanation": "Tugagan ta’til vaqti aytilgani uchun fe’l Past simple’da keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "has",
+       "already",
+       "booked",
+       "the",
+       "train",
+       "tickets"
+      ],
+      "distractors": [
+       "did"
+      ]
+     },
+     "acceptedAnswers": [
+      "She has already booked the train tickets."
+     ],
+     "explanation": "Hozirgi natijasi bor ishda has va past participle ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "When",
+       "did",
+       "you",
+       "last",
+       "call",
+       "your",
+       "uncle"
+      ],
+      "distractors": [
+       "have"
+      ]
+     },
+     "acceptedAnswers": [
+      "When did you last call your uncle?"
+     ],
+     "explanation": "When bilan aniq o‘tgan vaqt so‘ralgani uchun yordamchi fe’l did bo‘ladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "have",
+       "never",
+       "eaten",
+       "sushi",
+       "at",
+       "home"
+      ],
+      "distractors": [
+       "did"
+      ]
+     },
+     "acceptedAnswers": [
+      "I have never eaten sushi at home."
+     ],
+     "explanation": "Hech qachon bo‘lmagan tajribada have never va past participle ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziz",
+       "didn’t",
+       "bring",
+       "his",
+       "jacket",
+       "yesterday"
+      ],
+      "distractors": [
+       "brought"
+      ]
+     },
+     "acceptedAnswers": [
+      "Aziz didn’t bring his jacket yesterday."
+     ],
+     "explanation": "Inkor Past simple’da didn’t bilan tuziladi, undan keyin fe’lning asosiy shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We have arrived at noon.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "arrived"
+     ],
+     "explanation": "At noon aniq o‘tgan vaqtni bildiradi, shu sababli Present perfect emas, Past simple ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Have you ever ate oysters?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "eaten"
+     ],
+     "explanation": "Present perfect’da have dan keyin past participle, ya’ni eaten keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "When have they opened the shop?",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "did"
+     ],
+     "explanation": "When bilan aniq vaqt so‘ralgani uchun did kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He didn’t took the bus yesterday.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "take"
+     ],
+     "explanation": "Didn’t dan keyin fe’l asosiy shaklda ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Malika has wrote three emails today.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "written"
+     ],
+     "explanation": "Present perfect’da has dan keyin past participle keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I have seen that play last month.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "saw"
+     ],
+     "explanation": "Last month tugagan vaqt bo‘lgani uchun Past simple ishlatamiz."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Quyidagi gaplarni ishlatilgan zamonga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Present perfect"
+       },
+       {
+        "id": "c2",
+        "label": "Past simple"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I’ve just cleaned the kitchen.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "They bought a new sofa last month.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Have you ever flown alone?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "We didn’t hear the announcement.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "She hasn’t replied yet.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "Aziz met his coach in 2019.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "My parents have never visited Canada.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "When did you leave the office?",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "I’ve already paid for the tickets.",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu qo‘shiqni hech eshitmaganman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I have never heard this song.",
+      "I've never heard this song."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular o‘tgan yakshanba Toshkentga kelishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They came to Tashkent last Sunday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Sen ilgari o‘zbek palovini yeb ko‘rganmisan?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Have you ever tried Uzbek plov?",
+      "Have you ever eaten Uzbek plov?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Dilorom yangi ishini allaqachon boshlagan.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Dilorom has already started her new job."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bu ko‘prikni qachon qurishdi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "When did they build this bridge?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

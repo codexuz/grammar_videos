@@ -1,0 +1,547 @@
+1
+00:00:00,500 --> 00:00:02,329
+Hozir nima qilyapsiz?
+
+2
+00:00:02,450 --> 00:00:05,160
+To‘g‘ri, siz shu videoni ko‘ryapsiz!
+
+3
+00:00:05,280 --> 00:00:06,963
+You are watching this video.
+
+4
+00:00:07,412 --> 00:00:09,962
+Shu gapni ingliz tilida qanday tuzamiz?
+
+5
+00:00:09,892 --> 00:00:14,682
+Sakkiz daqiqada o‘rganasiz, oxirida esa o‘zingizni testda sinab ko‘rasiz.
+
+6
+00:00:15,752 --> 00:00:18,382
+Birinchi dars. Present Continuous,
+
+7
+00:00:18,312 --> 00:00:20,702
+ya’ni hozirgi davomiy zamon.
+
+8
+00:00:21,772 --> 00:00:24,162
+Avval bitta suhbatni tinglaymiz.
+
+9
+00:00:24,092 --> 00:00:26,722
+Aziz do‘sti Madinaga qo‘ng‘iroq qilyapti.
+
+10
+00:00:26,842 --> 00:00:28,989
+Hi Madina! What are you doing?
+
+11
+00:00:29,439 --> 00:00:31,214
+Hi Aziz! I'm cooking plov.
+
+12
+00:00:31,664 --> 00:00:34,461
+Wow! And what is your brother doing?
+
+13
+00:00:34,911 --> 00:00:36,872
+He's watching football on TV.
+
+14
+00:00:37,323 --> 00:00:39,795
+And my parents are drinking tea in the garden.
+
+15
+00:00:40,245 --> 00:00:43,195
+E’tibor bering: cooking, watching,
+
+16
+00:00:43,125 --> 00:00:46,795
+drinking. Bu harakatlarning barchasi aynan hozir,
+
+17
+00:00:46,725 --> 00:00:48,795
+gapirayotgan paytda davom etyapti.
+
+18
+00:00:48,725 --> 00:00:50,955
+Ana shu Present Continuous!
+
+19
+00:00:52,025 --> 00:00:54,735
+Present Continuous qachon ishlatiladi?
+
+20
+00:00:54,665 --> 00:00:56,495
+Uchta asosiy holat bor.
+
+21
+00:00:57,565 --> 00:01:00,515
+Birinchi holat. Harakat aynan hozir,
+
+22
+00:01:00,445 --> 00:01:02,835
+gapirayotgan paytimizda davom etyapti.
+
+23
+00:01:02,955 --> 00:01:05,241
+The children are playing in the garden now.
+
+24
+00:01:05,691 --> 00:01:08,081
+Bolalar hozir bog‘da o‘ynashyapti.
+
+25
+00:01:08,201 --> 00:01:10,255
+I am waiting for the bus at the moment.
+
+26
+00:01:10,705 --> 00:01:13,335
+Men ayni paytda avtobus kutyapman.
+
+27
+00:01:13,455 --> 00:01:15,765
+Bunday gaplarda ko‘pincha now,
+
+28
+00:01:15,695 --> 00:01:19,045
+right now, at the moment kabi so‘zlar keladi.
+
+29
+00:01:18,975 --> 00:01:22,805
+Look va Listen so‘zlaridan keyin ham shu zamon ishlatiladi.
+
+30
+00:01:23,875 --> 00:01:28,025
+Ikkinchi holat. Harakat aynan shu soniyada bo‘lmasligi mumkin,
+
+31
+00:01:27,955 --> 00:01:31,225
+lekin hozirgi davrda vaqtincha davom etyapti.
+
+32
+00:01:31,345 --> 00:01:33,771
+Aziz is staying with his cousin this week.
+
+33
+00:01:34,220 --> 00:01:37,170
+Aziz bu hafta amakivachchasinikida turibdi.
+
+34
+00:01:37,290 --> 00:01:39,483
+I am learning to drive these days.
+
+35
+00:01:39,934 --> 00:01:42,724
+Shu kunlarda mashina haydashni o‘rganyapman.
+
+36
+00:01:42,844 --> 00:01:44,754
+Bu yerda this week,
+
+37
+00:01:44,684 --> 00:01:48,114
+these days, this month kabi so‘zlar yordam beradi.
+
+38
+00:01:49,184 --> 00:01:53,334
+Uchinchi holat. Asta-sekin o‘zgarib borayotgan vaziyatlar.
+
+39
+00:01:53,454 --> 00:01:55,183
+The days are getting warmer.
+
+40
+00:01:55,633 --> 00:01:57,783
+Kunlar iliqlashib boryapti.
+
+41
+00:01:57,903 --> 00:01:59,771
+The city is changing quickly.
+
+42
+00:02:00,221 --> 00:02:02,451
+Shahar tez o‘zgarib boryapti.
+
+43
+00:02:02,651 --> 00:02:07,361
+Bunda getting, changing, growing kabi fe’llar ko‘p uchraydi.
+
+44
+00:02:08,431 --> 00:02:10,741
+Endi gapni qanday tuzamiz?
+
+45
+00:02:10,671 --> 00:02:12,181
+Formula juda oddiy.
+
+46
+00:02:12,301 --> 00:02:15,971
+Avval ega, ya’ni harakatni kim bajaryapti.
+
+47
+00:02:16,091 --> 00:02:18,521
+Keyin to be fe’li: am,
+
+48
+00:02:18,571 --> 00:02:20,401
+is yoki are.
+
+49
+00:02:20,521 --> 00:02:23,711
+Oxirida fe’l va unga -ing qo‘shimchasi.
+
+50
+00:02:23,831 --> 00:02:25,096
+She is reading.
+
+51
+00:02:25,546 --> 00:02:29,776
+Yodda tuting: -ing qo‘shimchasi o‘zbek tilidagi -yapti,
+
+52
+00:02:29,706 --> 00:02:34,176
+-yapman qo‘shimchasiga o‘xshaydi. Reading, ya’ni o‘qiyapti.
+
+53
+00:02:34,296 --> 00:02:36,486
+Qaysi egaga qaysi to be?
+
+54
+00:02:36,536 --> 00:02:38,406
+I bilan am. He,
+
+55
+00:02:38,296 --> 00:02:40,286
+she, it bilan is.
+
+56
+00:02:40,376 --> 00:02:42,686
+You, we, they bilan are.
+
+57
+00:02:43,756 --> 00:02:45,026
+Darak gap:
+
+58
+00:02:45,226 --> 00:02:46,491
+He is reading.
+
+59
+00:02:46,940 --> 00:02:50,210
+Inkor gapda to be dan keyin not qo‘shamiz:
+
+60
+00:02:50,330 --> 00:02:51,780
+He is not reading.
+
+61
+00:02:52,230 --> 00:02:55,660
+So‘roq gapda esa to be ni ega oldiga chiqaramiz:
+
+62
+00:02:55,780 --> 00:02:56,952
+Is he reading?
+
+63
+00:02:57,402 --> 00:03:00,912
+So‘zlashuvda qisqa shakllar ko‘p ishlatiladi: I’m,
+
+64
+00:03:00,922 --> 00:03:04,272
+she’s, we’re, isn’t, aren’t.
+
+65
+00:03:05,342 --> 00:03:08,212
+-ing qo‘shishning uchta oddiy qoidasi bor.
+
+66
+00:03:08,332 --> 00:03:12,482
+Ko‘p fe’llarga shunchaki qo‘shamiz: work, working.
+
+67
+00:03:12,602 --> 00:03:14,992
+Fe’l jim e harfi bilan tugasa,
+
+68
+00:03:14,922 --> 00:03:18,032
+e tushib qoladi: make, making.
+
+69
+00:03:18,152 --> 00:03:22,062
+Qisqa fe’l bitta unli va bitta undosh bilan tugasa,
+
+70
+00:03:21,992 --> 00:03:24,862
+oxirgi harf ikkilanadi: run,
+
+71
+00:03:24,792 --> 00:03:27,662
+running. Sit, sitting.
+
+72
+00:03:28,732 --> 00:03:32,402
+Endi o‘quvchilar eng ko‘p qiladigan uchta xatoni ko‘ramiz.
+
+73
+00:03:32,522 --> 00:03:35,712
+Birinchisi: to be fe’lini tushirib qoldirish.
+
+74
+00:03:35,832 --> 00:03:37,747
+She is working in the kitchen now.
+
+75
+00:03:38,197 --> 00:03:41,547
+Ikkinchisi: inkorda doesn’t ishlatish.
+
+76
+00:03:41,477 --> 00:03:43,707
+Present Continuous da faqat am,
+
+77
+00:03:43,757 --> 00:03:45,627
+is, are va not.
+
+78
+00:03:45,747 --> 00:03:47,430
+He isn't working this week.
+
+79
+00:03:47,879 --> 00:03:51,629
+Uchinchisi: so‘roq gapda -ing ni unutish.
+
+80
+00:03:51,749 --> 00:03:53,710
+Are you listening to the guide now?
+
+81
+00:03:55,110 --> 00:03:58,540
+Mashq vaqti! Har bir savoldan keyin taymer chiqadi.
+
+82
+00:03:58,470 --> 00:04:02,060
+Javobni ovoz chiqarib ayting yoki daftaringizga yozing.
+
+83
+00:04:01,963 --> 00:04:04,220
+Kerak bo‘lsa, videoni pauza qiling.
+
+84
+00:04:05,290 --> 00:04:07,120
+To‘g‘ri variantni tanlang.
+
+85
+00:04:07,240 --> 00:04:12,240
+⏸ ...
+
+86
+00:04:12,590 --> 00:04:15,294
+Look! The dog is running across the road.
+
+87
+00:04:15,745 --> 00:04:20,695
+Look so‘zi harakat aynan hozir ko‘z oldimizda bo‘layotganini ko‘rsatadi.
+
+88
+00:04:21,765 --> 00:04:22,875
+Keyingisi.
+
+89
+00:04:22,995 --> 00:04:27,995
+⏸ ...
+
+90
+00:04:28,345 --> 00:04:30,678
+I am staying at my aunt's house this week.
+
+91
+00:04:31,127 --> 00:04:34,157
+This week, ya’ni vaqtinchalik holat.
+
+92
+00:04:34,087 --> 00:04:36,077
+Shuning uchun am staying.
+
+93
+00:04:37,147 --> 00:04:38,897
+Inkor shaklini toping.
+
+94
+00:04:39,017 --> 00:04:44,017
+⏸ ...
+
+95
+00:04:44,367 --> 00:04:46,978
+Dilnoza isn't using her phone at the moment.
+
+96
+00:04:47,429 --> 00:04:49,899
+Dilnoza birlik, demak is.
+
+97
+00:04:49,829 --> 00:04:53,019
+Inkorda is not, qisqasi isn’t.
+
+98
+00:04:54,089 --> 00:04:56,959
+Qavs ichidagi fe’lni to‘g‘ri shaklga qo‘ying.
+
+99
+00:04:57,079 --> 00:05:04,079
+⏸ ...
+
+100
+00:05:04,429 --> 00:05:06,808
+Nargiza is writing a message right now.
+
+101
+00:05:07,258 --> 00:05:10,608
+Write so‘zida e tushib qoladi: writing.
+
+102
+00:05:11,678 --> 00:05:12,948
+Yana bittasi.
+
+103
+00:05:13,068 --> 00:05:20,068
+⏸ ...
+
+104
+00:05:20,418 --> 00:05:22,751
+The children are making paper boats now.
+
+105
+00:05:23,200 --> 00:05:26,390
+The children ko‘plik, shuning uchun are.
+
+106
+00:05:26,480 --> 00:05:28,630
+Make esa making bo‘ladi.
+
+107
+00:05:29,700 --> 00:05:32,330
+Gapda bitta xato bor. Toping!
+
+108
+00:05:32,450 --> 00:05:38,450
+⏸ ...
+
+109
+00:05:38,800 --> 00:05:40,854
+He is speaking to the manager now.
+
+110
+00:05:41,304 --> 00:05:44,254
+He bilan are emas, is ishlatiladi.
+
+111
+00:05:45,324 --> 00:05:46,594
+Bu gapda-chi?
+
+112
+00:05:46,714 --> 00:05:52,714
+⏸ ...
+
+113
+00:05:53,064 --> 00:05:54,839
+What are you doing at the moment?
+
+114
+00:05:55,290 --> 00:05:59,520
+So‘roq gapda ham asosiy fe’lga -ing qo‘shiladi: doing.
+
+115
+00:06:00,590 --> 00:06:02,660
+So‘zlardan so‘roq gap tuzing.
+
+116
+00:06:02,590 --> 00:06:04,900
+Diqqat, bitta so‘z ortiqcha!
+
+117
+00:06:05,020 --> 00:06:13,020
+⏸ ...
+
+118
+00:06:13,370 --> 00:06:15,610
+Are the students working on their project?
+
+119
+00:06:16,060 --> 00:06:18,690
+So‘roqda are ega oldiga chiqadi.
+
+120
+00:06:18,620 --> 00:06:20,850
+Do so‘zi bu yerda kerak emas.
+
+121
+00:06:21,920 --> 00:06:25,830
+Ingliz tiliga tarjima qiling: Men hozir choy damlayapman.
+
+122
+00:06:25,950 --> 00:06:33,950
+⏸ ...
+
+123
+00:06:34,300 --> 00:06:35,843
+I am making tea now.
+
+124
+00:06:36,293 --> 00:06:39,643
+Qisqa shakli ham to‘g‘ri: I’m making tea now.
+
+125
+00:06:40,713 --> 00:06:44,223
+Oxirgisi: Ular shu hafta Buxoroda turishyapti.
+
+126
+00:06:44,423 --> 00:06:52,423
+⏸ ...
+
+127
+00:06:52,773 --> 00:06:54,920
+They are staying in Bukhara this week.
+
+128
+00:06:55,370 --> 00:06:59,040
+This week, vaqtinchalik holat. Barakalla!
+
+129
+00:07:00,110 --> 00:07:06,820
+Qisqacha takrorlaymiz. Present Continuous: hozir yoki shu kunlarda davom etayotgan harakat.
+
+130
+00:07:06,940 --> 00:07:09,810
+Formula: ega, keyin am,
+
+131
+00:07:09,820 --> 00:07:13,010
+is yoki are, keyin fe’l va -ing.
+
+132
+00:07:12,940 --> 00:07:16,770
+Inkorda not qo‘shiladi, so‘roqda to be oldinga chiqadi.
+
+133
+00:07:16,890 --> 00:07:19,120
+Bu sahifani skrinshot qilib oling!
+
+134
+00:07:20,270 --> 00:07:23,620
+Uyga vazifa: siz hozir nima qilyapsiz?
+
+135
+00:07:23,550 --> 00:07:27,140
+Present Continuous da uchta gap yozib, izohlarda qoldiring.
+
+136
+00:07:27,260 --> 00:07:30,130
+Keyingi darsda Present Simple ni o‘rganamiz.
+
+137
+00:07:30,060 --> 00:07:32,370
+Kanalga obuna bo‘ling, ko‘rishguncha!

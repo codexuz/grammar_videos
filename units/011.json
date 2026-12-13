@@ -1,0 +1,707 @@
+{
+ "unit": 11,
+ "section": "Present perfect and past",
+ "sectionUz": "Present perfect va o‘tgan zamon",
+ "title": "How long have you (been) … ?",
+ "level": "B1",
+ "summary": "Davom etayotgan va tugagan holatlar haqida How long...? bilan savol berishni o‘rganasiz.",
+ "explanation": "<p>How long...? biror holat yoki faoliyat qancha vaqt davom etganini so‘rash uchun ishlatiladi. Davom etayotgan holat uchun Present perfect, tugagan davr haqida esa Past simple qo‘llanadi.</p>\n<h3>Hozirgacha davom etayotgan holat</h3>\n<p>Holat hozir ham davom etsa, <strong>How long have you been</strong> va sifat, kasb yoki joy ifodasini ishlating. Been bu yerda <strong>be</strong> fe’lining past participle shaklidir.</p>\n<ul><li>How long have you been married?<br><em>Turmush qurganingizga qancha bo‘ldi?</em></li><li>How long has Dilnoza been a teacher?<br><em>Dilnoza o‘qituvchi bo‘lganiga qancha bo‘ldi?</em></li></ul>\n<h3>Hozirgacha davom etayotgan faoliyat</h3>\n<p>Faoliyat hozir ham davom etayotgan bo‘lsa, <strong>How long have you been + fe’l-ing</strong> shaklidan foydalaning. Savolda yordamchi fe’l <strong>have/has</strong> egadan oldin keladi.</p>\n<ul><li>How long have you been learning English?<br><em>Ingliz tilini o‘rganayotganingizga qancha bo‘ldi?</em></li><li>How long has Aziz been waiting outside?<br><em>Aziz tashqarida kutayotganiga qancha bo‘ldi?</em></li></ul>\n<h3>Davom etayotgan holat fe’llari</h3>\n<p>Ba’zi holat fe’llari odatda <strong>-ing</strong> shaklida ishlatilmaydi. Bunday fe’llar bilan <strong>How long have you + past participle</strong> shaklini qo‘llang.</p>\n<ul><li>How long have you known Farida?<br><em>Faridani qancha vaqtdan beri taniysiz?</em></li><li>How long has Kamol had this car?<br><em>Kamolda bu mashina borligiga qancha bo‘ldi?</em></li></ul>\n<h3>Tugagan davr haqida so‘rash</h3>\n<p>Holat yoki faoliyat hozir davom etmayotgan bo‘lsa, <strong>How long did + ega + fe’lning boshlang‘ich shakli</strong> deb so‘rang. <strong>Did</strong> dan keyin fe’lga o‘tgan zamon qo‘shimchasi qo‘shilmaydi.</p>\n<ul><li>How long did you live in Nukus?<br><em>Nukusda qancha vaqt yashadingiz?</em></li><li>How long was Malika a student there?<br><em>Malika u yerda qancha vaqt talaba bo‘ldi?</em></li></ul>\n<h3>How long...? savol shakllari</h3>\n<table><thead><tr><th>Vaziyat</th><th>Shakl</th><th>Namuna</th></tr></thead><tbody><tr><td>Davom etayotgan holat</td><td>How long + have/has + ega + been + sifat/ot/joy?</td><td>How long have you been here?</td></tr><tr><td>Davom etayotgan faoliyat</td><td>How long + have/has + ega + been + fe’l-ing?</td><td>How long has she been studying?</td></tr><tr><td>Davom etayotgan holat fe’li</td><td>How long + have/has + ega + past participle?</td><td>How long have you known him?</td></tr><tr><td>Tugagan davr</td><td>How long + did + ega + fe’lning boshlang‘ich shakli?</td><td>How long did they stay?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Savoldagi ish yoki holat hozir ham davom etsa, Present perfect shaklini tanlang.</li><li>Been dan keyin sifat yoki ot kelsa, uni fe’l-ing shakli bilan adashtirmang.</li><li>Did dan keyin fe’lning boshlang‘ich shaklini ishlating.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>How long are you married?</s><br>✓ <strong>How long have you been married?</strong><br>Hozir ham davom etayotgan oilaviy holat uchun Present perfect ishlatiladi.</li><li>✗ <s>How long have you been know Farida?</s><br>✓ <strong>How long have you known Farida?</strong><br>Know holat fe’li odatda -ing shaklida kelmaydi.</li><li>✗ <s>How long have you been wait here?</s><br>✓ <strong>How long have you been waiting here?</strong><br>Been dan keyin davom etayotgan faoliyat fe’li -ing shaklida bo‘ladi.</li><li>✗ <s>How long did you lived in Tashkent?</s><br>✓ <strong>How long did you live in Tashkent?</strong><br>Did dan keyin fe’lning boshlang‘ich shakli keladi.</li><li>✗ <s>How long has they been here?</s><br>✓ <strong>How long have they been here?</strong><br>They bilan yordamchi fe’l sifatida have ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "How long ___ you been a nurse?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "did"
+       },
+       {
+        "key": "B",
+        "text": "are"
+       },
+       {
+        "key": "C",
+        "text": "have"
+       },
+       {
+        "key": "D",
+        "text": "has"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Hozir ham davom etayotgan holat uchun you bilan have ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "How long has Akmal ___ for the bus?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "wait"
+       },
+       {
+        "key": "B",
+        "text": "been waiting"
+       },
+       {
+        "key": "C",
+        "text": "waiting"
+       },
+       {
+        "key": "D",
+        "text": "waited"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Hozir davom etayotgan faoliyat been + fe’l-ing bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "How long have you ___ your best friend?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "know"
+       },
+       {
+        "key": "B",
+        "text": "knew"
+       },
+       {
+        "key": "C",
+        "text": "been knowing"
+       },
+       {
+        "key": "D",
+        "text": "known"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Know holat fe’li bu shaklda past participle bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "How long did they ___ in Samarkand?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have stayed"
+       },
+       {
+        "key": "B",
+        "text": "staying"
+       },
+       {
+        "key": "C",
+        "text": "stay"
+       },
+       {
+        "key": "D",
+        "text": "stayed"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Did dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "How long ___ your sister been ill?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has"
+       },
+       {
+        "key": "B",
+        "text": "is"
+       },
+       {
+        "key": "C",
+        "text": "have"
+       },
+       {
+        "key": "D",
+        "text": "did"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Birlikdagi sister bilan has ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "How long have the children ___ outside?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "played"
+       },
+       {
+        "key": "B",
+        "text": "are playing"
+       },
+       {
+        "key": "C",
+        "text": "been playing"
+       },
+       {
+        "key": "D",
+        "text": "play"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Hozir ham davom etayotgan faoliyat been playing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "How long ___ you own that shop before it closed?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "are"
+       },
+       {
+        "key": "B",
+        "text": "has"
+       },
+       {
+        "key": "C",
+        "text": "have"
+       },
+       {
+        "key": "D",
+        "text": "did"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Do‘kon yopilgani uchun so‘ralayotgan davr tugagan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "How long has Nodira ___ this apartment?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "having"
+       },
+       {
+        "key": "B",
+        "text": "have"
+       },
+       {
+        "key": "C",
+        "text": "been have"
+       },
+       {
+        "key": "D",
+        "text": "had"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Hozir ham davom etayotgan egalik holati has + had bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "How long ___ (you / work) at this school?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have you been working"
+     ],
+     "explanation": "Ish hozir ham davom etayotgani uchun have been + -ing kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "How long ___ (she / know) your cousin?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has she known"
+     ],
+     "explanation": "Know holat fe’li has bilan past participle shaklida ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "How long ___ (they / be) friends?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have they been"
+     ],
+     "explanation": "Do‘stlik holati davom etayotgani uchun have been ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "How long ___ (Olim / have) that bicycle?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has Olim had"
+     ],
+     "explanation": "Hozir ham davom etayotgan egalik holati has had shaklida bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "How long ___ (you / wait) before the taxi arrived?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "did you wait"
+     ],
+     "explanation": "Taksi kelishidan oldingi kutish davri tugagan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "How long ___ (your aunt / live) in Andijan before she moved?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "did your aunt live"
+     ],
+     "explanation": "U ko‘chib ketgani uchun bu tugagan davr haqida savol."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "How long ___ (the café / be) open today?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "has the café been"
+     ],
+     "explanation": "Kafe bugun ham ochiq bo‘lsa, davom etayotgan holat shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "How long ___ (you / study) French before you stopped?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "did you study"
+     ],
+     "explanation": "O‘qish to‘xtagani uchun Past simple savoli kerak."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "How",
+       "long",
+       "have",
+       "you",
+       "been",
+       "studying",
+       "at",
+       "college"
+      ],
+      "distractors": [
+       "did"
+      ]
+     },
+     "acceptedAnswers": [
+      "How long have you been studying at college?"
+     ],
+     "explanation": "Davom etayotgan faoliyat haqida savolda have egadan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "How",
+       "long",
+       "has",
+       "your",
+       "brother",
+       "been",
+       "a",
+       "doctor"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "How long has your brother been a doctor?"
+     ],
+     "explanation": "Has been dan keyin kasbni bildiruvchi ot keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "How",
+       "long",
+       "have",
+       "they",
+       "known",
+       "each",
+       "other"
+      ],
+      "distractors": [
+       "been"
+      ]
+     },
+     "acceptedAnswers": [
+      "How long have they known each other?"
+     ],
+     "explanation": "Know holat fe’li bilan been ishlatilmaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "How",
+       "long",
+       "did",
+       "you",
+       "work",
+       "at",
+       "that",
+       "café"
+      ],
+      "distractors": [
+       "worked"
+      ]
+     },
+     "acceptedAnswers": [
+      "How long did you work at that café?"
+     ],
+     "explanation": "Did dan keyin work boshlang‘ich shaklida turadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "How",
+       "long",
+       "has",
+       "Madina",
+       "been",
+       "waiting",
+       "for",
+       "us"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "How long has Madina been waiting for us?"
+     ],
+     "explanation": "Has been waiting hozirgacha davom etayotgan faoliyatni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "How",
+       "long",
+       "were",
+       "you",
+       "a",
+       "student",
+       "there"
+      ],
+      "distractors": [
+       "have"
+      ]
+     },
+     "acceptedAnswers": [
+      "How long were you a student there?"
+     ],
+     "explanation": "Bu savol tugagan davr haqida, shuning uchun o‘tgan zamondagi be ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "How long have you been live in Bukhara?",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "living"
+     ],
+     "explanation": "Been dan keyin davom etayotgan faoliyat fe’li -ing shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "How long has your parents been here?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Ko‘plikdagi parents bilan have ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "How long have you knew your neighbor?",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "known"
+     ],
+     "explanation": "Have dan keyin past participle shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "How long did she worked at the clinic?",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "work"
+     ],
+     "explanation": "Did dan keyin fe’lning boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "How long are they been married?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Hozir ham davom etayotgan holat uchun have been kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "How long has he been own this house?",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "Egalik holati has dan keyin had shaklida keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gap va iboralarni mos guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Hozirgacha davom etadi"
+       },
+       {
+        "id": "c2",
+        "label": "Tugagan davr"
+       },
+       {
+        "id": "c3",
+        "label": "Noto‘g‘ri shakl"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "How long have you been here?",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "How long did he stay in Qarshi?",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "How long has she been teaching?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "How long did they lived there?",
+        "category": "c3"
+       },
+       {
+        "id": "i5",
+        "text": "How long have you known Malika?",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "How long was the shop open before it closed?",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "How long has he been wait?",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "How long did you work at the hotel?",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "How long have they been married?",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu yerda ishlayotganingizga qancha bo‘ldi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "How long have you been working here?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bir-birini qancha vaqtdan beri taniydi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "How long have they known each other?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U Buxoroda qancha vaqt yashadi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "How long did she live in Bukhara?",
+      "How long did he live in Bukhara?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Akam haydovchi bo‘lganiga qancha bo‘ldi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "How long has my brother been a driver?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular ko‘chishdan oldin qancha vaqt kutishdi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "How long did they wait before they moved?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

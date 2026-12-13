@@ -1,0 +1,672 @@
+{
+ "unit": 101,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "Adjectives and adverbs 2 (well, fast, late, hard/hardly)",
+ "level": "B1",
+ "summary": "Well, fast, late, hard va hardly so‘zlarini gapda to‘g‘ri ishlatishni o‘rganasiz.",
+ "explanation": "<p>Ba’zi so‘zlar sifat va ravish vazifasida bir xil shaklda keladi, ayrimlari esa ma’nosiga qarab farqlanadi. Bu farqlarni bilish ish-harakat qanday bajarilganini va sifatning nimani bildirayotganini aniq ifodalashga yordam beradi.</p> <h3>Well: ravish va sifat</h3> <p>Well ko‘pincha fe’lni izohlab, ish-harakat qanday bajarilganini bildiradi; u good sifatining ravish shakli emas, alohida so‘zdir. Well sifat bo‘lib kelganda odatda odamning sog‘lig‘i yaxshi ekanini anglatadi.</p>\n<ul><li>Nodira explains the rules well.<br><em>Nodira qoidalarni yaxshi tushuntiradi.</em></li><li>I feel well again.<br><em>O‘zimni yana yaxshi his qilyapman.</em></li></ul>\n<h3>Fast: sifat va ravish</h3>\n<p>Fast sifat ham, ravish ham bo‘la oladi va ikkala holatda ham shakli o‘zgarmaydi. Otni tasvirlasa sifat, fe’lni izohlasa ravish bo‘ladi; fastly shakli ishlatilmaydi.</p>\n<ul><li>That is a fast train.<br><em>Bu tez poyezd.</em></li><li>The train travels fast.<br><em>Poyezd tez yuradi.</em></li></ul>\n<h3>Late: sifat va ravish</h3>\n<p>Late otni tasvirlaganda «kech» yoki «kechikkan», fe’lni izohlaganda esa «kechikib» ma’nosini beradi. Lately boshqa so‘z bo‘lib, «so‘nggi paytlarda» deganidir; u late so‘zining ravish shakli emas.</p>\n<ul><li>The late bus finally arrived.<br><em>Kechikkan avtobus nihoyat yetib keldi.</em></li><li>We arrived late for dinner.<br><em>Biz kechki ovqatga kechikib keldik.</em></li></ul>\n<h3>Hard va hardly</h3>\n<p>Hard fe’l bilan kelganda «qattiq» yoki «astoydil», sifat bo‘lib kelganda esa «qattiq» ma’nosini anglatadi. Hardly «zo‘rg‘a» yoki «deyarli yo‘q» degani, shuning uchun hard bilan bir xil ma’noda ishlatilmaydi.</p>\n<ul><li>They worked hard all week.<br><em>Ular hafta bo‘yi qattiq ishlashdi.</em></li><li>I could hardly see the sign.<br><em>Men belgini zo‘rg‘a ko‘ra oldim.</em></li></ul>\n<h3>Shakl va ma’nolar</h3>\n<table><thead><tr><th>Shakl</th><th>Vazifasi yoki ma’nosi</th><th>Misol</th></tr></thead><tbody><tr><td>well</td><td>Ravish: yaxshi; sifat: sog‘lom</td><td>speak well; feel well</td></tr><tr><td>fast</td><td>Sifat yoki ravish: tez</td><td>a fast car; drive fast</td></tr><tr><td>late</td><td>Sifat: kechikkan; ravish: kechikib</td><td>a late train; arrive late</td></tr><tr><td>hard</td><td>Sifat yoki ravish: qattiq, astoydil</td><td>hard ground; work hard</td></tr><tr><td>hardly</td><td>Ravish: zo‘rg‘a, deyarli yo‘q</td><td>hardly hear</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Fast so‘ziga -ly qo‘shmang: ravish shakli ham fast.</li><li>Hard — astoydil; hardly — zo‘rg‘a yoki deyarli yo‘q.</li><li>Lately «so‘nggi paytlarda», late esa «kech» yoki «kechikib» degani.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She sings good.</s><br>✓ <strong>She sings well.</strong><br>Fe’lni izohlayotganda good emas, well ravishi ishlatiladi.</li><li>✗ <s>My cousin runs fastly.</s><br>✓ <strong>My cousin runs fast.</strong><br>Fast ravish bo‘lganda ham fast shaklida qoladi.</li><li>✗ <s>We arrived lately to class.</s><br>✓ <strong>We arrived late to class.</strong><br>Yetib kelish vaqti kech bo‘lsa late ishlatiladi.</li><li>✗ <s>She works hardly every day.</s><br>✓ <strong>She works hard every day.</strong><br>Ishga astoydil kirishish ma’nosi hard bilan beriladi.</li><li>✗ <s>I can hard understand the speaker.</s><br>✓ <strong>I can hardly understand the speaker.</strong><br>«Zo‘rg‘a tushunmoq» ma’nosida hardly kerak.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children behaved ___ during the visit.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "well"
+       },
+       {
+        "key": "B",
+        "text": "goodly"
+       },
+       {
+        "key": "C",
+        "text": "good"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Behaved fe’lini izohlash uchun well ravishi kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This bicycle can go very ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "fastly"
+       },
+       {
+        "key": "B",
+        "text": "fast"
+       },
+       {
+        "key": "C",
+        "text": "fastlyly"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Fast ravishining shakli o‘zgarmaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Our guests arrived ___ for the show.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "laterly"
+       },
+       {
+        "key": "B",
+        "text": "late"
+       },
+       {
+        "key": "C",
+        "text": "lately"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Kelish vaqti kech bo‘lganini late bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The players trained ___ before the final.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "hard"
+       },
+       {
+        "key": "B",
+        "text": "hardlyly"
+       },
+       {
+        "key": "C",
+        "text": "hardly"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Astoydil mashq qilish hard bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We could ___ hear the music outside.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "hardlyly"
+       },
+       {
+        "key": "B",
+        "text": "hardly"
+       },
+       {
+        "key": "C",
+        "text": "hard"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Hardly bu gapda «zo‘rg‘a» degan ma’noni beradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The ___ bus stopped near the market.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "fast"
+       },
+       {
+        "key": "B",
+        "text": "fastlyer"
+       },
+       {
+        "key": "C",
+        "text": "fastly"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ot oldidan kelib, busni tasvirlayotgani uchun sifat kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "After the rest, I feel ___ again.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "wellly"
+       },
+       {
+        "key": "B",
+        "text": "well"
+       },
+       {
+        "key": "C",
+        "text": "goodly"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Well sifat bo‘lib, bu yerda sog‘liq yaxshi ekanini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There is a ___ stone beside the path.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "hardly"
+       },
+       {
+        "key": "B",
+        "text": "hard"
+       },
+       {
+        "key": "C",
+        "text": "hardlyly"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Stone otini tasvirlaydigan sifat hard bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The students answered every question ___. (well)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "well"
+     ],
+     "explanation": "Answered fe’lini izohlash uchun well ravishi ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This small plane can fly ___. (fast)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "fast"
+     ],
+     "explanation": "Fast ravishi sifat bilan bir xil shaklda qoladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We arrived ___ for the afternoon lesson. (late)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "late"
+     ],
+     "explanation": "Darsga kech kelish late bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The dancers practiced ___ for the show. (hard)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "hard"
+     ],
+     "explanation": "Astoydil mashq qilish ma’nosida hard qo‘llanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I could ___ hear the announcement. (hardly)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "hardly"
+     ],
+     "explanation": "E’lonni zo‘rg‘a eshitishni hardly bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The motorbike moved ___ along the road. (fast)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "fast"
+     ],
+     "explanation": "Moved fe’lini izohlaganda ham fast shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The ground feels ___ after the frost. (hard)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "hard"
+     ],
+     "explanation": "Feels bog‘lovchi fe’lidan keyin groundning holatini bildiruvchi sifat keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The doctor says I am perfectly ___ now. (well)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "well"
+     ],
+     "explanation": "Bu gapda well sifat bo‘lib, sog‘liq yaxshi ekanini anglatadi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Her",
+       "little",
+       "brother",
+       "swims",
+       "very",
+       "fast"
+      ],
+      "distractors": [
+       "fastly"
+      ]
+     },
+     "acceptedAnswers": [
+      "Her little brother swims very fast."
+     ],
+     "explanation": "Swims fe’lini izohlagan fast ravishi o‘zgarmaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Malika",
+       "speaks",
+       "English",
+       "well",
+       "at",
+       "work"
+      ],
+      "distractors": [
+       "good"
+      ]
+     },
+     "acceptedAnswers": [
+      "Malika speaks English well at work."
+     ],
+     "explanation": "Speaks fe’lidan keyin ish-harakatni izohlovchi well keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "arrived",
+       "late",
+       "for",
+       "the",
+       "evening",
+       "train"
+      ],
+      "distractors": [
+       "lately"
+      ]
+     },
+     "acceptedAnswers": [
+      "We arrived late for the evening train."
+     ],
+     "explanation": "Arrived fe’li bilan kechikib kelishni late bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "worked",
+       "hard",
+       "all",
+       "weekend"
+      ],
+      "distractors": [
+       "hardly"
+      ]
+     },
+     "acceptedAnswers": [
+      "They worked hard all weekend."
+     ],
+     "explanation": "Astoydil ishlash ma’nosida hard ravishi qo‘llanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "can",
+       "hardly",
+       "hear",
+       "the",
+       "radio"
+      ],
+      "distractors": [
+       "hard"
+      ]
+     },
+     "acceptedAnswers": [
+      "I can hardly hear the radio."
+     ],
+     "explanation": "Can fe’lidan keyin zo‘rg‘a eshitish ma’nosida hardly keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "father",
+       "drives",
+       "a",
+       "fast",
+       "car"
+      ],
+      "distractors": [
+       "fastly"
+      ]
+     },
+     "acceptedAnswers": [
+      "My father drives a fast car."
+     ],
+     "explanation": "Fast car birikmasida fast otni tasvirlaydi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The students answered the questions good.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "well"
+     ],
+     "explanation": "Answered fe’lini izohlash uchun well ravishi kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Our new car travels fastly.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "fast"
+     ],
+     "explanation": "Fast ravishining to‘g‘ri shakli fast."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We arrived lately for the meeting.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "late"
+     ],
+     "explanation": "Uchrashuvga kech kelishni late bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The team practiced hardly every morning.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "hard"
+     ],
+     "explanation": "Qattiq mashq qilish ma’nosida hard ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I could hard see the road in the fog.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "hardly"
+     ],
+     "explanation": "Tuman sabab yo‘lni zo‘rg‘a ko‘rish hardly bilan aytiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He is a well tennis player.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "good"
+     ],
+     "explanation": "Ot oldidan kelib, o‘yinchini tasvirlash uchun good sifati kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "So‘z yoki birikmalarni tegishli guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Ravish"
+       },
+       {
+        "id": "c2",
+        "label": "Sifat"
+       },
+       {
+        "id": "c3",
+        "label": "Hardly"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "drive fast",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "a fast train",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "play well",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "feel well",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "arrive late",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "a late bus",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "work hard",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "hard ground",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "hardly notice",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U juda tez yuguradi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He runs very fast.",
+      "She runs very fast."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Dilnoza pianinoni yaxshi chaladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Dilnoza plays the piano well."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz bekatga kech yetib keldik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We arrived late at the station.",
+      "We arrived late to the station."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular imtihonga qattiq tayyorlanishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They studied hard for the exam.",
+      "They prepared hard for the exam."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men e’lonni zo‘rg‘a eshitdim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I could hardly hear the announcement.",
+      "I hardly heard the announcement."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,663 @@
+{
+ "unit": 99,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "Adjectives: a nice new house, you look tired",
+ "level": "B1",
+ "summary": "Sifatlarni ot oldida, bog‘lovchi fe’llardan keyin va bir nechta sifat kelganda to‘g‘ri ishlatasiz.",
+ "explanation": "<p>Sifat otning yoki olmoshning qanday ekanini bildiradi. Ingliz tilida sifat odatda ot oldidan keladi, ammo be, look, feel kabi fe’llardan keyin ham ishlatiladi.</p>\n<h3>Sifat ot oldidan keladi</h3>\n<p>Sifat odatda o‘zi ta’riflayotgan otdan oldin keladi. Bu tartib o‘zbek tilidagi tartibga o‘xshaydi: avval sifat, keyin ot. Masalan: <strong>a quiet café</strong> — “tinch kafe”.</p>\n<ul><li>We found a quiet café near the station.<br><em>Bekat yaqinidan tinch bir kafe topdik.</em></li><li>Dilnoza bought a new phone.<br><em>Dilnoza yangi telefon sotib oldi.</em></li></ul>\n<h3>Bir nechta sifatning tartibi</h3>\n<p>Bir otni bir nechta sifat bilan ta’riflaganda, fikr yoki taassurot bildiradigan sifat ko‘pincha o‘lcham, yosh va rangni bildiradigan sifatlardan oldin keladi. Kelib chiqish yoki materialni bildiruvchi sifatlar odatda ulardan keyin keladi. Bu tartib ko‘p uchraydi, lekin har bir holatda barcha turdagi sifatlarni qo‘shish shart emas.</p>\n<ul><li>They live in a lovely new house.<br><em>Ular yoqimli yangi uyda yashaydi.</em></li><li>I bought a small blue bag.<br><em>Men kichkina ko‘k sumka sotib oldim.</em></li></ul>\n<h3>Be va sezgi fe’llaridan keyin</h3>\n<p>Be fe’lidan keyin sifat kelib, odam yoki narsaning holatini bildiradi. <strong>Look</strong>, <strong>feel</strong>, <strong>sound</strong>, <strong>smell</strong> va <strong>taste</strong> kabi fe’llardan keyin ham sifat ishlatiladi. Bu sifat fe’lning o‘zini emas, ega bo‘lgan odam yoki narsani ta’riflaydi.</p>\n<ul><li>The room is bright.<br><em>Xona yorug‘.</em></li><li>Your hands feel cold.<br><em>Qo‘llaringiz sovuq ekan.</em></li></ul>\n<h3>Something va boshqa olmoshlardan keyin</h3>\n<p><strong>Something</strong>, <strong>anything</strong>, <strong>nothing</strong> va <strong>somebody</strong> kabi olmoshlardan keyin sifat keladi. Bu holatda sifat otdan oldin emas, olmoshdan keyin turadi. Sifat olmosh nimani yoki kimni anglatayotganini aniqlashtiradi.</p>\n<ul><li>We need something warm to drink.<br><em>Ichishga iliqroq biror narsa kerak.</em></li><li>I heard nothing unusual.<br><em>Men g‘ayrioddiy hech narsa eshitmadim.</em></li></ul>\n<h3>Sifatning gapdagi o‘rni</h3>\n<table><thead><tr><th>Qo‘llanishi</th><th>Tuzilishi</th><th>Namuna</th></tr></thead><tbody><tr><td>Ot oldidan</td><td>sifat + ot</td><td>a quiet street</td></tr><tr><td>Be yoki sezgi fe’lidan keyin</td><td>ega + fe’l + sifat</td><td>The street looks quiet.</td></tr><tr><td>Olmoshdan keyin</td><td>something / anything / nothing + sifat</td><td>something useful</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Ot oldida sifat odatda birlik yoki ko‘plik shaklini olmaydi: sifat o‘zgarmaydi.</li><li>Be, look, feel, sound, smell va taste fe’llaridan keyin odam yoki narsani tasvirlasangiz, sifat ishlating.</li><li>Bir nechta sifat bo‘lsa, odatda fikr bildiruvchi sifat rang yoki materialni bildiruvchi sifatdan oldin keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>These room looks comfortable.</s><br>✓ <strong>This room looks comfortable.</strong><br>Birlikdagi room oldidan birlik olmosh this ishlatiladi.</li><li>✗ <s>The soup tastes deliciously.</s><br>✓ <strong>The soup tastes delicious.</strong><br>Taste fe’lidan keyin sho‘rvani ta’riflash uchun sifat kerak.</li><li>✗ <s>Her scarf feels warmly.</s><br>✓ <strong>Her scarf feels warm.</strong><br>Feel fe’lidan keyin scarfning holatini bildiruvchi sifat keladi.</li><li>✗ <s>Those apples taste sourly.</s><br>✓ <strong>Those apples taste sour.</strong><br>Olmaning ta’mini ta’riflash uchun sour sifati ishlatiladi.</li><li>✗ <s>The room looks cleanliness.</s><br>✓ <strong>The room looks clean.</strong><br>Look fe’lidan keyin ot emas, sifat kelib roomni ta’riflaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We bought ___ table for the kitchen.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "wooden an old"
+       },
+       {
+        "key": "B",
+        "text": "a wooden old"
+       },
+       {
+        "key": "C",
+        "text": "an old wooden"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Yoshni bildiruvchi old materialni bildiruvchi wooden so‘zidan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The blanket feels ___ to me.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "softness"
+       },
+       {
+        "key": "B",
+        "text": "softly"
+       },
+       {
+        "key": "C",
+        "text": "soft"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Feel fe’lidan keyin blanketni ta’riflovchi sifat ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They moved into a ___ house.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "spaciousness"
+       },
+       {
+        "key": "B",
+        "text": "spacious"
+       },
+       {
+        "key": "C",
+        "text": "spaciously"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ot oldidan uni ta’riflovchi spacious sifati keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The coffee smells ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "wonder"
+       },
+       {
+        "key": "B",
+        "text": "wonderfully"
+       },
+       {
+        "key": "C",
+        "text": "wonderful"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Smell fe’lidan keyin qahvaning hidini ta’riflovchi sifat kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We saw a ___ bird in the garden.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "tiny yellowness"
+       },
+       {
+        "key": "B",
+        "text": "yellow tiny"
+       },
+       {
+        "key": "C",
+        "text": "tiny yellow"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "O‘lchamni bildiruvchi tiny odatda rangni bildiruvchi yellowdan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Your idea sounds ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "practically"
+       },
+       {
+        "key": "B",
+        "text": "practice"
+       },
+       {
+        "key": "C",
+        "text": "practical"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Sounds fe’lidan keyin idea haqida ma’lumot beruvchi sifat ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He bought a ___ vase.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Italian beautiful old"
+       },
+       {
+        "key": "B",
+        "text": "old Italian beautifully"
+       },
+       {
+        "key": "C",
+        "text": "beautiful old Italian"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Fikr bildiruvchi sifat kelib chiqishni bildiruvchi sifatlardan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Is there anything ___ in this box?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "usefully"
+       },
+       {
+        "key": "B",
+        "text": "useful"
+       },
+       {
+        "key": "C",
+        "text": "usefulness"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Anything olmoshidan keyin uni ta’riflovchi sifat keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We moved into a ___ (spacious) apartment.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "spacious"
+     ],
+     "explanation": "Sifat apartment otidan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The tea tastes ___ (sweet).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "sweet"
+     ],
+     "explanation": "Taste fe’lidan keyin choyning ta’mini bildiruvchi sifat keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I found something ___ (useful) online.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "useful"
+     ],
+     "explanation": "Useful sifati something olmoshidan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Aziz bought a ___ (blue) jacket.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "blue"
+     ],
+     "explanation": "Sifat jacket otidan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Your voice sounds ___ (calm).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "calm"
+     ],
+     "explanation": "Sound fe’lidan keyin ovozni ta’riflovchi sifat ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They stayed in a ___ (small, stone) cottage.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "small stone"
+     ],
+     "explanation": "O‘lchamni bildiruvchi small materialni bildiruvchi stone so‘zidan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There was nothing ___ (strange) about the message.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "strange"
+     ],
+     "explanation": "Nothing olmoshidan keyin uni aniqlashtiruvchi sifat keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The flowers smell ___ (fresh).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "fresh"
+     ],
+     "explanation": "Smell fe’lidan keyin gullarning hidini ta’riflovchi sifat ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "bought",
+       "a",
+       "lovely",
+       "old",
+       "wooden",
+       "table"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We bought a lovely old wooden table."
+     ],
+     "explanation": "Fikr bildiruvchi lovely yoshni bildiruvchi old so‘zidan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "That",
+       "small",
+       "Italian",
+       "café",
+       "serves",
+       "excellent",
+       "coffee"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "That small Italian café serves excellent coffee."
+     ],
+     "explanation": "Sifatlar café otidan oldin, odatiy tartibda joylashadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Your",
+       "new",
+       "jacket",
+       "looks",
+       "really",
+       "smart"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Your new jacket looks really smart."
+     ],
+     "explanation": "Look fe’lidan keyin jacketni ta’riflovchi smart sifati keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "soup",
+       "smells",
+       "delicious",
+       "after",
+       "a",
+       "long",
+       "day"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The soup smells delicious after a long day."
+     ],
+     "explanation": "Smell fe’lidan keyin soupning hidini bildiruvchi sifat ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "found",
+       "a",
+       "quiet",
+       "little",
+       "room",
+       "upstairs"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I found a quiet little room upstairs."
+     ],
+     "explanation": "Sifatlar room otidan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "exercise",
+       "seems",
+       "quite",
+       "difficult",
+       "today"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "This exercise seems quite difficult today."
+     ],
+     "explanation": "Seem fe’lidan keyin exercise haqida ma’lumot beruvchi sifat keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This rooms are bright.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "These"
+     ],
+     "explanation": "Ko‘plikdagi rooms bilan these ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My coat feels comfortably.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "comfortable"
+     ],
+     "explanation": "Feel fe’lidan keyin coatni ta’riflovchi sifat keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The bread smells deliciously.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "delicious"
+     ],
+     "explanation": "Smell fe’lidan keyin breadning hidini ta’riflovchi sifat kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Those shoes look expensively.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "expensive"
+     ],
+     "explanation": "Look fe’lidan keyin shoesni ta’riflovchi sifat ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We need something warmly to wear.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "warm"
+     ],
+     "explanation": "Something olmoshidan keyin uni ta’riflovchi sifat keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Her new bag is beautifully.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "beautiful"
+     ],
+     "explanation": "Be fe’lidan keyin bagni ta’riflash uchun sifat kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni sifatning gapdagi o‘rniga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Ot oldidan"
+       },
+       {
+        "id": "c2",
+        "label": "Fe’ldan keyin"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "a quiet street",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "The street looks quiet.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "a delicious meal",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "The meal tastes delicious.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "a bright room",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "The room is bright.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "a warm coat",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "The coat feels warm.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "an Italian restaurant",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "The restaurant seems busy.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz eski yog‘och stol sotib oldik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We bought an old wooden table."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu xona juda yorug‘.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This room is very bright."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qahvaning hidi ajoyib.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The coffee smells wonderful."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U ichishga iliq biror narsa xohladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She wanted something warm to drink.",
+      "He wanted something warm to drink."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ularning yangi uyi chiroyli ko‘rinadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Their new house looks beautiful."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

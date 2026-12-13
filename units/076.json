@@ -1,0 +1,661 @@
+{
+ "unit": 76,
+ "section": "Articles and nouns",
+ "sectionUz": "Artikllar va otlar",
+ "title": "The 4 (the giraffe / the telephone / the old etc.)",
+ "level": "B2",
+ "summary": "Butun tur yoki ixtiro haqida gapirishni va sifat bilan atalgan odamlar guruhini ifodalashni o‘rganasiz.",
+ "explanation": "<p>Ingliz tilida <strong>the</strong> ba’zan bitta aniq narsani emas, butun hayvon turini yoki ixtironi bildiradi. Shuningdek, <strong>the + sifat</strong> shakli shu sifatga ega odamlar guruhini anglatishi mumkin.</p> <h3>Butun hayvon turi haqida</h3> <p>Butun hayvon turini umumiy ma’noda aytish uchun birlikdagi sanaladigan ot oldidan <strong>the</strong> ishlatiladi.</p>\n<ul><li>The giraffe has a long neck.<br><em>Jirafaning bo‘yni uzun.</em></li><li>The blue whale is the largest animal on Earth.<br><em>Ko‘k kit Yerdagi eng katta hayvondir.</em></li></ul>\n<h3>Ixtiro va qurilmalar haqida</h3>\n<p>Ixtironi butun bir tur yoki umumiy tushuncha sifatida tilga olganda ham birlikdagi ot bilan <strong>the</strong> qo‘yiladi. Bu gaplar muayyan telefon yoki g‘ildirakni emas, ixtironing o‘zini nazarda tutadi.</p>\n<ul><li>The telephone changed how people communicate.<br><em>Telefon odamlarning muloqot qilish usulini o‘zgartirdi.</em></li><li>The wheel made travel easier.<br><em>G‘ildirak safar qilishni osonlashtirdi.</em></li></ul>\n<h3>The + sifat: odamlar guruhi</h3>\n<p><strong>The + sifat</strong> shakli shu xususiyatga ega odamlar guruhini bildiradi; undan keyin alohida ot kelmaydi. Bunday birikma ko‘plik ma’nosida bo‘lgani uchun fe’l ham odatda ko‘plik shaklida bo‘ladi.</p>\n<ul><li>The elderly need safer crossings.<br><em>Keksalarga xavfsizroq piyodalar o‘tish joylari kerak.</em></li><li>The unemployed are looking for work.<br><em>Ishsizlar ish qidiryapti.</em></li></ul>\n<h3>Sifatdan keyin ot kelsa</h3>\n<p>Sifatdan keyin ot kelsa, <strong>the</strong> va sifat shu otdan oldin turadi: bu shakl ma’lum bir narsani yoki odamni tasvirlaydi. Ot bo‘lmasa, <strong>the old</strong> kabi birikma odamlar guruhini anglatishi mumkin.</p>\n<ul><li>The old bridge is closed today.<br><em>Eski ko‘prik bugun yopiq.</em></li><li>The young guide showed us the way.<br><em>Yosh yo‘lko‘rsatuvchi bizga yo‘lni ko‘rsatdi.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Shakl</th><th>Ma’nosi</th><th>Misol</th></tr></thead><tbody><tr><td>the + birlikdagi ot</td><td>Butun hayvon turi yoki ixtiro</td><td>The giraffe has a long neck.</td></tr><tr><td>the + sifat</td><td>Shu xususiyatga ega odamlar guruhi</td><td>The elderly need help.</td></tr><tr><td>the + sifat + ot</td><td>Ma’lum bir narsa yoki odam</td><td>The old bridge is closed.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Butun turni aytganda hayvon yoki ixtiro nomi birlikda keladi: <strong>the giraffe</strong>, <strong>the telephone</strong>.</li><li><strong>The + sifat</strong> birikmasidan keyin odamlar guruhi ma’nosidagi otni qo‘shmang: <strong>the elderly</strong>.</li><li><strong>The young</strong> kabi guruh nomlari ko‘plik ma’nosida, shuning uchun ularga ko‘plik fe’l mos keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Giraffe has a long neck.</s><br>✓ <strong>The giraffe has a long neck.</strong><br>Butun hayvon turini umumiy ma’noda aytganda birlikdagi ot oldidan <strong>the</strong> ishlatiladi.</li><li>✗ <s>The telephone are useful.</s><br>✓ <strong>The telephone is useful.</strong><br><strong>The telephone</strong> birlikdagi ot bo‘lgani uchun birlik fe’l oladi.</li><li>✗ <s>The elderly needs safer crossings.</s><br>✓ <strong>The elderly need safer crossings.</strong><br><strong>The elderly</strong> odamlar guruhini bildiradi va ko‘plik fe’l bilan keladi.</li><li>✗ <s>The poors need support.</s><br>✓ <strong>The poor need support.</strong><br>Odamlar guruhini bildiruvchi sifatga ko‘plik qo‘shimchasi qo‘shilmaydi.</li><li>✗ <s>The young needs more parks.</s><br>✓ <strong>The young need more parks.</strong><br><strong>The young</strong> ko‘plik ma’nosida ishlatiladi, shuning uchun fe’lga <strong>-s</strong> qo‘shilmaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ giraffe, as a species, is native to Africa.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "An"
+       },
+       {
+        "key": "B",
+        "text": "The"
+       },
+       {
+        "key": "C",
+        "text": "A"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Gapda alohida jirafa emas, butun hayvon turi nazarda tutilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ elderly need safer bus stops.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "An"
+       },
+       {
+        "key": "C",
+        "text": "The"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "The + sifat shakli keksalar guruhini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "In our office, ___ telephone is beside the door.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "an"
+       },
+       {
+        "key": "B",
+        "text": "the"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Gap aynan ofisimizdagi ma’lum telefon haqida."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ unemployed are getting help with job applications.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "The"
+       },
+       {
+        "key": "C",
+        "text": "An"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "The unemployed ishsizlar guruhini anglatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ old bridge near our school needs repairs.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "The"
+       },
+       {
+        "key": "B",
+        "text": "A"
+       },
+       {
+        "key": "C",
+        "text": "An"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Gap maktabimiz yaqinidagi ma’lum ko‘prik haqida."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ poor deserve access to good healthcare.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "An"
+       },
+       {
+        "key": "B",
+        "text": "A"
+       },
+       {
+        "key": "C",
+        "text": "The"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "The poor kambag‘allar guruhini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ telephone made long-distance calls easier.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "An"
+       },
+       {
+        "key": "B",
+        "text": "The"
+       },
+       {
+        "key": "C",
+        "text": "A"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu yerda telefon ixtiro sifatida umumiy ma’noda ishlatilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ young are learning new skills at the centre.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "The"
+       },
+       {
+        "key": "C",
+        "text": "An"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "The young yoshlar guruhini anglatadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "In this text, ___ (giraffe) means the whole species.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Butun tur haqida gapirganda birlikdagi ot oldidan the qo‘yiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (elderly) often need help using new technology.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The",
+      "The elderly"
+     ],
+     "explanation": "Sifat odamlar guruhini bildirishi uchun oldidan the kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The ___ (telephone) changed communication around the world.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "telephone"
+     ],
+     "explanation": "Ixtiro umumiy ma’noda birlikdagi ot bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (unemployed) are welcome at the job centre.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The",
+      "The unemployed"
+     ],
+     "explanation": "The unemployed ishsizlar guruhini anglatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The ___ (old) need places to sit and rest.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "old"
+     ],
+     "explanation": "Ot tushirib qoldirilganida the old keksalar guruhini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The ___ (poor) deserve equal opportunities.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "poor"
+     ],
+     "explanation": "Odamlar guruhi ma’nosidagi sifat ko‘plik qo‘shimchasini olmaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The ___ (wheel) made moving heavy goods easier.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "wheel"
+     ],
+     "explanation": "Ixtiro turi haqida umumiy ma’noda birlikdagi ot ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (young) are invited to join the sports club.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The",
+      "The young"
+     ],
+     "explanation": "The young yoshlar guruhini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "giraffe",
+       "can",
+       "reach",
+       "leaves",
+       "high",
+       "in",
+       "trees"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The giraffe can reach leaves high in trees."
+     ],
+     "explanation": "Butun hayvon turi haqida gapirganda birlikdagi ot oldidan the keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "telephone",
+       "changed",
+       "how",
+       "people",
+       "share",
+       "news"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The telephone changed how people share news."
+     ],
+     "explanation": "Bu gapda the telephone ixtironing o‘zini anglatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "elderly",
+       "need",
+       "more",
+       "benches",
+       "in",
+       "the",
+       "park"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The elderly need more benches in the park."
+     ],
+     "explanation": "The elderly ko‘plik ma’nosidagi odamlar guruhidir."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "unemployed",
+       "are",
+       "meeting",
+       "a",
+       "career",
+       "adviser",
+       "today"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The unemployed are meeting a career adviser today."
+     ],
+     "explanation": "The unemployed bilan ko‘plik fe’l ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "old",
+       "station",
+       "is",
+       "now",
+       "a",
+       "small",
+       "museum"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The old station is now a small museum."
+     ],
+     "explanation": "The old dan keyin kelgan station qaysi bino ekanini ko‘rsatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "wheel",
+       "helped",
+       "people",
+       "carry",
+       "heavy",
+       "loads"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The wheel helped people carry heavy loads."
+     ],
+     "explanation": "The wheel bu yerda ixtiro turi haqida umumiy fikr bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The giraffe have a long neck.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "has"
+     ],
+     "explanation": "The giraffe birlikdagi ot, shuning uchun birlik fe’l kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The telephone are still useful.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "The telephone birlikdagi ot bo‘lgani uchun is bilan keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The elderly needs more support.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "need"
+     ],
+     "explanation": "The elderly ko‘plik ma’nosidagi guruhdir."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The poors are asking for help.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "poor"
+     ],
+     "explanation": "Bu shaklda sifatga ko‘plik qo‘shimchasi qo‘shilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The young is waiting outside.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "are"
+     ],
+     "explanation": "The young ko‘plik ma’nosida ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The blind needs clear signs.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "need"
+     ],
+     "explanation": "The blind ko‘zi ojiz odamlar guruhini anglatadi va ko‘plik fe’l oladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Iboralarni ma’nosiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Butun tur yoki ixtiro"
+       },
+       {
+        "id": "c2",
+        "label": "Sifat bilan atalgan odamlar guruhi"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "the giraffe",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "the telephone",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "the wheel",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "the tiger",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "the elderly",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "the unemployed",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "the poor",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "the young",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Jirafaning bo‘yni juda uzun.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The giraffe has a very long neck."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Telefon muloqot usulini o‘zgartirdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The telephone changed how people communicate.",
+      "The telephone changed the way people communicate."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Keksalarga ko‘proq yordam kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The elderly need more help."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ishsizlar ish qidiryapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The unemployed are looking for work."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yoshlar yangi ko‘nikmalarni o‘rganmoqda.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The young are learning new skills."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

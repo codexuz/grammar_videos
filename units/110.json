@@ -1,0 +1,712 @@
+{
+ "unit": 110,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "Word order 2: adverbs with the verb",
+ "level": "B2",
+ "summary": "Ravishlarni asosiy fe’l, be yoki yordamchi fe’lga nisbatan to‘g‘ri joylashtira olasiz.",
+ "explanation": "<p>Ingliz tilida ravishning gapdagi o‘rni uning fe’lga qanday bog‘lanishiga qarab belgilanadi. To‘g‘ri o‘rin gapni tabiiy va ravon eshittiradi.</p>\n<h3>Takroriylik ravishlari</h3>\n<p>Usually, often va rarely kabi takroriylik ravishlari odatda asosiy fe’ldan oldin keladi. Be fe’li bilan esa ravish be dan keyin qo‘yiladi.</p>\n<ul><li>Aziz usually walks to work.<br><em>Aziz odatda ishga piyoda boradi.</em></li><li>My parents are often busy on Mondays.<br><em>Ota-onam dushanba kunlari ko‘pincha band bo‘lishadi.</em></li></ul>\n<h3>Yordamchi va modal fe’llar bilan</h3>\n<p>Gapda yordamchi yoki modal fe’l bo‘lsa, ravish odatda birinchi yordamchi yoki modal fe’ldan keyin, asosiy fe’ldan oldin keladi. Bu tartib carefully kabi usul ravishlariga ham, easily kabi ravishlarga ham mos keladi.</p>\n<ul><li>We have carefully packed the boxes.<br><em>Biz qutilarni ehtiyotkorlik bilan joyladik.</em></li><li>You can easily find the station.<br><em>Bekatni bemalol topa olasiz.</em></li></ul>\n<h3>Usul ravishlari</h3>\n<p>Usul ravishlari ish-harakat qanday bajarilganini bildiradi. To‘ldiruvchi bo‘lmasa, ular ko‘pincha fe’ldan keyin keladi; to‘ldiruvchi bo‘lsa, odatda undan keyin qo‘yiladi.</p>\n<ul><li>The baby slept peacefully.<br><em>Chaqaloq tinch uxladi.</em></li><li>Madina answered the question confidently.<br><em>Madina savolga ishonch bilan javob berdi.</em></li></ul>\n<h3>Fe’l ma’nosini kuchaytiruvchi ravishlar</h3>\n<p>Really va completely kabi ravishlar fe’lning ma’nosini kuchaytirishi yoki darajasini ko‘rsatishi mumkin. Bunday ravishlar odatda asosiy fe’ldan oldin keladi.</p>\n<ul><li>I really enjoy cooking with friends.<br><em>Do‘stlar bilan ovqat tayyorlash menga juda yoqadi.</em></li><li>They completely understand the instructions.<br><em>Ular ko‘rsatmalarni to‘liq tushunishadi.</em></li></ul>\n<h3>Ravishlarning odatiy o‘rni</h3>\n<table><thead><tr><th>Holat</th><th>Qolip</th><th>Namuna</th></tr></thead><tbody><tr><td>Oddiy fe’l</td><td>Ega + ravish + asosiy fe’l</td><td>She often calls.</td></tr><tr><td>Be fe’li</td><td>Ega + be + ravish</td><td>He is usually calm.</td></tr><tr><td>Yordamchi yoki modal fe’l</td><td>Ega + birinchi yordamchi/modal fe’l + ravish + asosiy fe’l</td><td>We can easily leave.</td></tr><tr><td>Usul ravishi</td><td>Ega + fe’l + (to‘ldiruvchi) + ravish</td><td>He spoke clearly.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Takroriylik ravishi odatiy fe’ldan oldin, be fe’lidan keyin kelishini yodda tuting.</li><li>Yordamchi fe’llar bo‘lsa, ravishni birinchi yordamchi fe’ldan keyin qo‘ying.</li><li>Usul ravishi ko‘pincha to‘ldiruvchidan keyin keladi: avval nima bajarilganini, so‘ng qanday bajarilganini ayting.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She speaks English fluent.</s><br>✓ <strong>She speaks English fluently.</strong><br>Fe’lning qanday bajarilganini bildiruvchi so‘z ravish shaklida bo‘ladi.</li><li>✗ <s>The baby slept peaceful all night.</s><br>✓ <strong>The baby slept peacefully all night.</strong><br>Slept fe’lini qanday bajarilganini peaceful emas, peacefully ifodalaydi.</li><li>✗ <s>He very enjoys cooking for friends.</s><br>✓ <strong>He really enjoys cooking for friends.</strong><br>Really fe’lni kuchaytiradi, very esa odatda fe’lni bevosita o‘zgartirmaydi.</li><li>✗ <s>Rita does usually takes the train.</s><br>✓ <strong>Rita does usually take the train.</strong><br>Does dan keyin asosiy fe’lning boshlang‘ich shakli ishlatiladi.</li><li>✗ <s>They can easily finding the address.</s><br>✓ <strong>They can easily find the address.</strong><br>Can dan keyin fe’l boshlang‘ich shaklda keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Murod ___ checks his email before breakfast.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "often"
+       },
+       {
+        "key": "B",
+        "text": "often is"
+       },
+       {
+        "key": "C",
+        "text": "is often"
+       },
+       {
+        "key": "D",
+        "text": "often does"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Takroriylik ravishi asosiy fe’ldan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My grandparents ___ at home on Sundays.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "are"
+       },
+       {
+        "key": "B",
+        "text": "are usually"
+       },
+       {
+        "key": "C",
+        "text": "usually are"
+       },
+       {
+        "key": "D",
+        "text": "usually"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Be fe’li bilan usually undan keyin qo‘yiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We have ___ eaten at that café.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "often have"
+       },
+       {
+        "key": "B",
+        "text": "have ate"
+       },
+       {
+        "key": "C",
+        "text": "have often"
+       },
+       {
+        "key": "D",
+        "text": "often"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ravish birinchi yordamchi fe’ldan keyin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The students listened ___ during the talk.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "carefully"
+       },
+       {
+        "key": "B",
+        "text": "careful listened"
+       },
+       {
+        "key": "C",
+        "text": "careful"
+       },
+       {
+        "key": "D",
+        "text": "carefulness"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Listened fe’lini ravish bilan izohlash kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Laylo explained the rule ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "clearly"
+       },
+       {
+        "key": "B",
+        "text": "clearness"
+       },
+       {
+        "key": "C",
+        "text": "clearer"
+       },
+       {
+        "key": "D",
+        "text": "clear"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ravish fe’lni izohlaydi va to‘ldiruvchidan keyin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ understand this kind of joke.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to really"
+       },
+       {
+        "key": "B",
+        "text": "really am"
+       },
+       {
+        "key": "C",
+        "text": "am really"
+       },
+       {
+        "key": "D",
+        "text": "really"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Really asosiy fe’l understand dan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The train arrived ___ because of the storm.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "late"
+       },
+       {
+        "key": "B",
+        "text": "laterly"
+       },
+       {
+        "key": "C",
+        "text": "lately"
+       },
+       {
+        "key": "D",
+        "text": "latest"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Late bu yerda poyezd qachon kelganini emas, kechikib kelganini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "His brother can ___ solve the puzzle.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "be easily"
+       },
+       {
+        "key": "B",
+        "text": "easily can"
+       },
+       {
+        "key": "C",
+        "text": "easily"
+       },
+       {
+        "key": "D",
+        "text": "easy"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Easily modal can dan keyin, asosiy fe’ldan oldin turadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (usually / drink) tea after lunch.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "usually drink"
+     ],
+     "explanation": "Usually asosiy fe’l drink dan oldin qo‘yiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Sardor ___ (be / often) tired after football practice.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is often"
+     ],
+     "explanation": "Be fe’li bilan often undan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The guests have ___ (quiet) left the room.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "quietly"
+     ],
+     "explanation": "Have dan keyin ravish, asosiy fe’ldan oldin joylashadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The nurse spoke ___ (calm) to the patient.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "calmly"
+     ],
+     "explanation": "Spoke fe’lini qanday bajarilganini ravish bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our team can ___ (easily / finish) the project today.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "easily finish"
+     ],
+     "explanation": "Easily modal can dan keyin, finish fe’lidan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Mina ___ (really / enjoy) working with children.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "really enjoys"
+     ],
+     "explanation": "Really fe’l enjoy dan oldin keladi, ega Mina bo‘lgani uchun fe’lga -s qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The keys are ___ (probably) in my backpack.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "probably"
+     ],
+     "explanation": "Probably be fe’li are dan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My uncle drives ___ (careful) in the rain.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "carefully"
+     ],
+     "explanation": "Drives fe’lining qanday bajarilganini carefully ifodalaydi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziz",
+       "usually",
+       "walks",
+       "to",
+       "work",
+       "in",
+       "spring"
+      ],
+      "distractors": [
+       "is"
+      ]
+     },
+     "acceptedAnswers": [
+      "Aziz usually walks to work in spring."
+     ],
+     "explanation": "Usually odatiy fe’l walks dan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Your",
+       "keys",
+       "are",
+       "probably",
+       "in",
+       "the",
+       "kitchen",
+       "drawer"
+      ],
+      "distractors": [
+       "probably"
+      ]
+     },
+     "acceptedAnswers": [
+      "Your keys are probably in the kitchen drawer."
+     ],
+     "explanation": "Probably be fe’li are dan keyin joylashadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "answered",
+       "every",
+       "question",
+       "confidently",
+       "during",
+       "the",
+       "interview"
+      ],
+      "distractors": [
+       "confident"
+      ]
+     },
+     "acceptedAnswers": [
+      "She answered every question confidently during the interview."
+     ],
+     "explanation": "Confidently ish-harakatning qanday bajarilganini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "can",
+       "easily",
+       "reach",
+       "the",
+       "museum",
+       "by",
+       "bus"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "We can easily reach the museum by bus."
+     ],
+     "explanation": "Easily modal can va asosiy reach fe’li orasida turadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "cousins",
+       "rarely",
+       "watch",
+       "television",
+       "after",
+       "dinner"
+      ],
+      "distractors": [
+       "are"
+      ]
+     },
+     "acceptedAnswers": [
+      "My cousins rarely watch television after dinner."
+     ],
+     "explanation": "Rarely takroriylikni bildiradi va watch dan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "dog",
+       "barked",
+       "loudly",
+       "at",
+       "the",
+       "passing",
+       "motorbike"
+      ],
+      "distractors": [
+       "loud"
+      ]
+     },
+     "acceptedAnswers": [
+      "The dog barked loudly at the passing motorbike."
+     ],
+     "explanation": "Loudly barked fe’lini izohlaydi va undan keyin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Nodira speaks English fluent.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "fluently"
+     ],
+     "explanation": "Ravish speaks fe’lining qanday bajarilganini bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The guests have quiet left the room.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "quietly"
+     ],
+     "explanation": "Have dan keyin kelgan ravish fe’lning bajarilish usulini ko‘rsatadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He very likes hiking in the mountains.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "really"
+     ],
+     "explanation": "Really fe’l ma’nosini kuchaytirishi mumkin, very esa odatda bunday ishlatilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Rita does usually takes the train.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "take"
+     ],
+     "explanation": "Does yordamchi fe’lidan keyin asosiy fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The children behaved polite at the museum.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "politely"
+     ],
+     "explanation": "Behaved fe’lini qanday bajarilganini ravish bilan ifodalaymiz."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They can easily finding the right address.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "find"
+     ],
+     "explanation": "Modal fe’l can dan keyin fe’l boshlang‘ich shaklda ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ravishning joylashuviga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Asosiy fe’ldan oldin"
+       },
+       {
+        "id": "c2",
+        "label": "Be yoki yordamchi fe’ldan keyin"
+       },
+       {
+        "id": "c3",
+        "label": "Fe’l yoki to‘ldiruvchidan keyin"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "She rarely visits her aunt.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "We really enjoy the new café.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "They often travel by train.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "He is usually cheerful.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "I can easily carry this bag.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "The team has carefully checked the figures.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "The children laughed loudly.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "She answered the email politely.",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "We walked slowly along the river.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U odatda ertalab yuguradi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He usually runs in the morning.",
+      "She usually runs in the morning."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Akmal bu yerda ko‘pincha ishlaydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Akmal often works here."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular vazifani ehtiyotkorlik bilan bajardilar.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They completed the task carefully.",
+      "They carefully completed the task."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz bu manzilni bemalol topa olamiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We can easily find this address."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Mehmonlar juda xursand ko‘rinishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The guests looked really happy."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,667 @@
+{
+ "unit": 83,
+ "section": "Pronouns and determiners",
+ "sectionUz": "Olmoshlar va aniqlovchilar",
+ "title": "A friend of mine; my own house; on my own / by myself",
+ "level": "B2",
+ "summary": "Do‘stlik va egalikni a friend of mine, my own va on my own qoliplari bilan ifodalashni o‘rganasiz.",
+ "explanation": "<p>Bu qoliplar kimningdir do‘sti yoki narsasi haqida gapirish, shuningdek, biror ishni yolg‘iz yoki yordamsiz bajarishni ifodalash uchun ishlatiladi. Ularning shakli o‘xshash bo‘lsa-da, gapdagi vazifasi va ma’nosi farq qiladi.</p>\n<h3>A friend of mine: do‘stlardan biri</h3>\n<p><strong>A/an + ot + of + mine/yours/his/hers/ours/theirs</strong> qolipi biror kishiga tegishli bo‘lgan odam yoki narsalardan birini bildiradi. Bu yerda <strong>mine</strong> kabi egalik olmoshi keladi, my kabi egalik aniqlovchisi emas.</p>\n<ul><li>She is a friend of mine.<br><em>U mening do‘stlarimdan biri.</em></li><li>He’s a colleague of ours.<br><em>U bizning hamkasblarimizdan biri.</em></li></ul>\n<h3>My own house: o‘ziga tegishli narsa</h3>\n<p><strong>My/your/his/her/its/our/their + own + ot</strong> qolipi egalikni ta’kidlaydi: narsa aynan o‘sha kishiniki yoki unga alohida ajratilgan. <strong>Own</strong> otning oldidan keladi, egalik aniqlovchisi bilan ot orasiga <strong>a</strong> yoki <strong>an</strong> qo‘yilmaydi.</p>\n<ul><li>We finally have our own garden.<br><em>Nihoyat, o‘z bog‘imiz bor.</em></li><li>He wants his own desk.<br><em>U o‘ziga alohida stol xohlaydi.</em></li></ul>\n<h3>On my own: yolg‘iz yoki mustaqil</h3>\n<p><strong>On + egalik aniqlovchisi + own</strong> kishining yolg‘iz yoki mustaqil ish tutganini bildiradi. Bu ibora gapda odatda fe’ldan keyin yoki gap oxirida keladi.</p>\n<ul><li>Madinah travelled to Khiva on her own.<br><em>Madina Xivaga yolg‘iz sayohat qildi.</em></li><li>I learned to cook on my own.<br><em>Men ovqat pishirishni mustaqil o‘rgandim.</em></li></ul>\n<h3>By myself: yordamsiz yoki hamrohsiz</h3>\n<p><strong>By + myself/yourself/himself/herself/ourselves/themselves</strong> ishni yordamsiz bajarish yoki hamrohsiz bo‘lish ma’nosini beradi. <strong>On my own</strong> bilan ma’nosi ko‘p vaziyatda yaqin, lekin <strong>by myself</strong> iborasi yordamsizlikni ham aniq ta’kidlashi mumkin.</p>\n<ul><li>He fixed the shelf by himself.<br><em>U tokchani o‘zi, yordamsiz tuzatdi.</em></li><li>The children got home by themselves.<br><em>Bolalar uyga o‘zlari qaytishdi.</em></li></ul>\n<h3>Asosiy qoliplar</h3>\n<table><thead><tr><th>Vazifa</th><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>Biror kishiga tegishli do‘st yoki narsa</td><td>a/an + ot + of + mine/yours/his/hers/ours/theirs</td><td>a friend of mine</td></tr><tr><td>Egalikni ta’kidlash</td><td>my/your/his/her/our/their + own + ot</td><td>our own house</td></tr><tr><td>Yolg‘iz yoki mustaqil</td><td>on + egalik aniqlovchisi + own</td><td>on her own</td></tr><tr><td>Yordamsiz yoki hamrohsiz</td><td>by + myself/yourself/himself/herself/ourselves/themselves</td><td>by himself</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>A friend of mine qolipida mine kabi egalik olmoshi ishlatiladi; my friend esa boshqa qolip.</li><li>Own so‘zidan oldin egalik aniqlovchisi keladi: their own room.</li><li>On my own va by myself ko‘pincha o‘xshash ma’noda keladi, lekin by myself yordamsizlikni alohida urg‘ulashi mumkin.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>He is a friend of my.</s><br>✓ <strong>He is a friend of mine.</strong><br>Of dan keyin my emas, mine kabi egalik olmoshi ishlatiladi.</li><li>✗ <s>We bought a our own flat.</s><br>✓ <strong>We bought our own flat.</strong><br>Egalik aniqlovchisi va own orasiga a qo‘yilmaydi.</li><li>✗ <s>She wants a own room.</s><br>✓ <strong>She wants her own room.</strong><br>Own oldidan my, her yoki their kabi egalik aniqlovchisi kerak.</li><li>✗ <s>He went by his own.</s><br>✓ <strong>He went on his own.</strong><br>Yolg‘iz yoki mustaqil borishni bildirish uchun on his own deyiladi.</li><li>✗ <s>Is this a neighbor of your?</s><br>✓ <strong>Is this a neighbor of yours?</strong><br>Of dan keyin your emas, yours ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nodira is ___ friend of mine.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "my"
+       },
+       {
+        "key": "B",
+        "text": "a"
+       },
+       {
+        "key": "C",
+        "text": "mine"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu qolipda a/an + ot + of + mine shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We finally bought ___ own house.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "ours"
+       },
+       {
+        "key": "B",
+        "text": "our"
+       },
+       {
+        "key": "C",
+        "text": "us"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Own dan oldin egalik aniqlovchisi our keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "A neighbor of ___ left this note.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "ours"
+       },
+       {
+        "key": "B",
+        "text": "we"
+       },
+       {
+        "key": "C",
+        "text": "our"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Of dan keyin egalik olmoshi ours ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He wants a little garden ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of his own"
+       },
+       {
+        "key": "B",
+        "text": "by his own"
+       },
+       {
+        "key": "C",
+        "text": "on his own"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Garden of his own o‘ziga tegishli bog‘ni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She solved the puzzle ___, without any help from us.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of her own"
+       },
+       {
+        "key": "B",
+        "text": "her own"
+       },
+       {
+        "key": "C",
+        "text": "on her own"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "On her own ishni mustaqil, bu yerda yordamsiz bajarganini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I have ___ room, so I don’t share it.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "my own"
+       },
+       {
+        "key": "B",
+        "text": "mine own"
+       },
+       {
+        "key": "C",
+        "text": "own my"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "To‘g‘ri tartib: egalik aniqlovchisi + own + ot."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They came to the meeting ___; nobody came with them.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on their own"
+       },
+       {
+        "key": "B",
+        "text": "their own"
+       },
+       {
+        "key": "C",
+        "text": "of their own"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "On their own ular hamrohsiz kelganini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Is this ___ umbrella, or is it shared?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "your own"
+       },
+       {
+        "key": "B",
+        "text": "yours own"
+       },
+       {
+        "key": "C",
+        "text": "own your"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Own otdan oldin, your egalik aniqlovchisidan keyin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Rano is ___ (friend) of mine.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "a friend"
+     ],
+     "explanation": "A friend of mine qolipi do‘stlarimdan biri degan ma’noni beradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I need ___ (own) desk, not a shared one.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "my own"
+     ],
+     "explanation": "Own dan oldin egani bildiruvchi my keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "That neighbor of ___ (we) left a message.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "ours"
+     ],
+     "explanation": "Of dan keyin we emas, ours egalik olmoshi ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Farida designed the shelves ___ (own), without any help.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on her own"
+     ],
+     "explanation": "On her own mustaqil yoki yordamsiz bajarilgan ishni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We hope to buy a place ___ (own) near the lake.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "of our own"
+     ],
+     "explanation": "Of our own o‘zimizga tegishli joy ma’nosini beradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He wants to travel ___ (own), not with a group.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on his own"
+     ],
+     "explanation": "On his own uning yolg‘iz sayohat qilishini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They built ___ (own) house outside Tashkent.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "their own"
+     ],
+     "explanation": "Egalik aniqlovchisi their own birikmasini hosil qiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I hope to have a studio ___ (own) one day.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "of my own"
+     ],
+     "explanation": "Of my own o‘zimga tegishli studiya ma’nosini beradi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "A",
+       "cousin",
+       "of",
+       "mine",
+       "works",
+       "in",
+       "Samarkand"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "A cousin of mine works in Samarkand."
+     ],
+     "explanation": "Of dan keyin mine egalik olmoshi ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "have",
+       "our",
+       "own",
+       "table",
+       "near",
+       "the",
+       "window"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We have our own table near the window."
+     ],
+     "explanation": "Our own ot table dan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Dilnoza",
+       "travelled",
+       "to",
+       "Bukhara",
+       "on",
+       "her",
+       "own"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Dilnoza travelled to Bukhara on her own."
+     ],
+     "explanation": "On her own yolg‘iz sayohat qilganini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "fixed",
+       "the",
+       "shelf",
+       "by",
+       "himself",
+       "yesterday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "He fixed the shelf by himself yesterday."
+     ],
+     "explanation": "By himself ishni yordamsiz bajarganini anglatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "want",
+       "a",
+       "garden",
+       "of",
+       "their",
+       "own"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They want a garden of their own."
+     ],
+     "explanation": "Of their own o‘zlariga tegishli bog‘ni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "made",
+       "this",
+       "playlist",
+       "on",
+       "my",
+       "own"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I made this playlist on my own."
+     ],
+     "explanation": "On my own ishni mustaqil bajarganini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "A classmate of my called yesterday.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "mine"
+     ],
+     "explanation": "Of dan keyin my emas, mine keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They bought a own flat.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "their"
+     ],
+     "explanation": "Own dan oldin egalik aniqlovchisi bo‘lishi kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She wants a room of hers own.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "her"
+     ],
+     "explanation": "Own oldidan her kabi egalik aniqlovchisi keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He lives by him own.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "his"
+     ],
+     "explanation": "Own oldidan his ishlatiladi, him emas."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Is this a friend of your?",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "yours"
+     ],
+     "explanation": "Of dan keyin your emas, yours kabi egalik olmoshi keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They went by their own.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Bu ma’noda to‘g‘ri qolip on their own bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni mos guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "of + egalik olmoshi"
+       },
+       {
+        "id": "c2",
+        "label": "egalik + own + ot"
+       },
+       {
+        "id": "c3",
+        "label": "on/by + own yoki reflexive pronoun"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "a colleague of hers",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "a cousin of ours",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "my own laptop",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "their own garden",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "on his own",
+        "category": "c3"
+       },
+       {
+        "id": "i6",
+        "text": "by herself",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "on our own",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "by themselves",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "a neighbor of mine",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U mening yaqin do‘stim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He is a close friend of mine.",
+      "She is a close friend of mine."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bizning o‘z uyimiz bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We have our own house."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U Xivaga yolg‘iz sayohat qildi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She travelled to Khiva on her own.",
+      "He travelled to Khiva on his own."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men buni yordamsiz o‘zim qildim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I did this on my own.",
+      "I did this by myself."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ularning o‘z bog‘i bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They have a garden of their own.",
+      "They have their own garden."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

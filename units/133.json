@@ -1,0 +1,710 @@
+{
+ "unit": 133,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "Verb + preposition 2: about/for/of/after",
+ "level": "B2",
+ "summary": "About, for, of va after bilan keladigan fe’llarni to‘g‘ri ishlata olasiz.",
+ "explanation": "<p>Ingliz tilida ayrim fe’llardan keyin ma’lum bir predlog keladi va bu predlogni ko‘pincha fe’l bilan birga yodlash kerak. Predlog o‘zgarsa, gapning ma’nosi ham o‘zgarishi mumkin.</p>\n<h3>About: mavzu yoki tashvish</h3>\n<p>Biror mavzu haqida gaplashish yoki fikr almashishda <strong>talk about</strong> ishlatiladi. Biror narsa tashvish tug‘dirsa, <strong>worry about</strong> deyiladi. Shikoyat qilish uchun <strong>complain about</strong> birikmasidan foydalaning.</p>\n<ul><li>We talked about our travel plans.<br><em>Sayohat rejamiz haqida gaplashdik.</em></li><li>Lola worries about her final exam.<br><em>Lola yakuniy imtihonidan xavotir olyapti.</em></li></ul>\n<h3>For: so‘rash, kutish va izlash</h3>\n<p><strong>Ask for</strong> biror narsani so‘rash, <strong>wait for</strong> kutish, <strong>look for</strong> esa izlash ma’nosini beradi. Bu fe’llardan keyin so‘ralayotgan, kutilayotgan yoki izlanayotgan narsa keladi. Biror narsa uchun pul to‘lashda <strong>pay for</strong> ishlatiladi.</p>\n<ul><li>He asked for a glass of water.<br><em>U bir stakan suv so‘radi.</em></li><li>We waited for the bus in the rain.<br><em>Yomg‘irda avtobusni kutdik.</em></li></ul>\n<h3>Of: g‘amxo‘rlik va ayblov</h3>\n<p><strong>Take care of</strong> kimdir yoki nimagadir g‘amxo‘rlik qilishni bildiradi. <strong>Accuse someone of</strong> biror kishini nimadadir ayblash uchun ishlatiladi. Ayblovdan keyin ot yoki fe’lning <strong>-ing</strong> shakli kelishi mumkin.</p>\n<ul><li>Diyor takes care of his grandmother.<br><em>Diyor buvisiga g‘amxo‘rlik qiladi.</em></li><li>They accused him of cheating.<br><em>Ular uni aldashda ayblashdi.</em></li></ul>\n<h3>After: qarash yoki o‘xshashlik</h3>\n<p><strong>Look after</strong> odam yoki hayvonga qarab turish, unga g‘amxo‘rlik qilish ma’nosida keladi. <strong>Take after</strong> esa qarindoshiga tashqi ko‘rinishi yoki fe’l-atvori bilan o‘xshashlikni bildiradi. Bu ikki birikmada <strong>after</strong>ni boshqa predlog bilan almashtirmang.</p>\n<ul><li>Could you look after my dog this weekend?<br><em>Shu hafta oxirida itimga qarab tura olasizmi?</em></li><li>Malika takes after her mother.<br><em>Malika onasiga o‘xshaydi.</em></li></ul>\n<h3>Fe’l va undan keyin keladigan predlog</h3>\n<table><thead><tr><th>Ma’no yoki vazifa</th><th>Birikma</th><th>Misol</th></tr></thead><tbody><tr><td>Mavzu haqida gaplashmoq</td><td>talk about + narsa</td><td>talk about the plan</td></tr><tr><td>Narsani so‘ramoq</td><td>ask for + narsa</td><td>ask for help</td></tr><tr><td>G‘amxo‘rlik qilmoq</td><td>take care of + kim/nima</td><td>take care of a child</td></tr><tr><td>Qarab turmoq</td><td>look after + kim/nima</td><td>look after the dog</td></tr><tr><td>O‘xshamoq</td><td>take after + qarindosh</td><td>take after her father</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Fe’lni predlogi bilan birga yodlang: <strong>wait for</strong>, <strong>talk about</strong>.</li><li><strong>Look for</strong> — izlamoq; <strong>look after</strong> — qarab turmoq.</li><li><strong>Take care of</strong> g‘amxo‘rlikni, <strong>take after</strong> o‘xshashlikni bildiradi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>We discussed about the new schedule.</s><br>✓ <strong>We discussed the new schedule.</strong><br><strong>Discuss</strong> fe’lidan keyin bu ma’noda predlog kelmaydi.</li><li>✗ <s>I waited the train for forty minutes.</s><br>✓ <strong>I waited for the train for forty minutes.</strong><br>Transportni kutish uchun <strong>wait for</strong> ishlatiladi.</li><li>✗ <s>She took care for her little brother.</s><br>✓ <strong>She took care of her little brother.</strong><br>To‘g‘ri birikma — <strong>take care of</strong>.</li><li>✗ <s>The children looked for their grandmother while she was ill.</s><br>✓ <strong>The children looked after their grandmother while she was ill.</strong><br>Kasal odamga qarab turish uchun <strong>look after</strong> deyiladi.</li><li>✗ <s>The manager accused him for lying.</s><br>✓ <strong>The manager accused him of lying.</strong><br>Ayblovdan oldin <strong>accuse someone of</strong> ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We talked ___ our plans for the summer.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of"
+       },
+       {
+        "key": "B",
+        "text": "after"
+       },
+       {
+        "key": "C",
+        "text": "about"
+       },
+       {
+        "key": "D",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Mavzu haqida gaplashish uchun talk about ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I waited ___ my friend outside the cinema.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "after"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "of"
+       },
+       {
+        "key": "D",
+        "text": "about"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Kimnidir kutish uchun wait for deyiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Rano applied ___ a job at the local clinic.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "after"
+       },
+       {
+        "key": "B",
+        "text": "of"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       },
+       {
+        "key": "D",
+        "text": "about"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ishga ariza topshirish uchun apply for ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please take care ___ my plants while I’m away.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "after"
+       },
+       {
+        "key": "B",
+        "text": "about"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       },
+       {
+        "key": "D",
+        "text": "of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Biror narsaga qarab turish uchun take care of deyiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They accused the driver ___ speeding.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "after"
+       },
+       {
+        "key": "B",
+        "text": "about"
+       },
+       {
+        "key": "C",
+        "text": "of"
+       },
+       {
+        "key": "D",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ayblovdan keyin accuse someone of birikmasi keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We’re looking ___ a flat near the university.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "about"
+       },
+       {
+        "key": "B",
+        "text": "of"
+       },
+       {
+        "key": "C",
+        "text": "after"
+       },
+       {
+        "key": "D",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Uy izlash uchun look for ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Who will look ___ the children this evening?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "after"
+       },
+       {
+        "key": "D",
+        "text": "about"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Bolalarga qarab turish uchun look after deyiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Several customers complained ___ the slow service.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "after"
+       },
+       {
+        "key": "B",
+        "text": "of"
+       },
+       {
+        "key": "C",
+        "text": "about"
+       },
+       {
+        "key": "D",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Biror narsa ustidan shikoyat qilish uchun complain about ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (talk) the new project after class.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "talked about"
+     ],
+     "explanation": "Loyiha mavzusi haqida gaplashish uchun talk about ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Nodira ___ (wait) her sister outside the library.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "waited for"
+     ],
+     "explanation": "Kimnidir kutish uchun wait for deyiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He ___ (ask) some help with the form.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "asked for"
+     ],
+     "explanation": "Yordam so‘rash birikmasi — ask for."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They ___ (look) a house closer to the station.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are looking for"
+     ],
+     "explanation": "Uy izlayotgan bo‘lish look for bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Can you ___ (take) our dog this weekend?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "take care of"
+     ],
+     "explanation": "Itga qarab turish uchun take care of ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The coach ___ (accuse) the player cheating.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "accused of"
+     ],
+     "explanation": "Ayblovdan keyin fe’lning -ing shakli bilan of keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My aunt ___ (look) the children every Thursday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "looks after"
+     ],
+     "explanation": "Bolalarga muntazam qarab turish ma’nosida look after ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Samira ___ (complain) the noise from the street.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "complained about"
+     ],
+     "explanation": "Shovqin ustidan shikoyat qilish uchun complain about deyiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "talked",
+       "about",
+       "the",
+       "schedule",
+       "after",
+       "lunch"
+      ],
+      "distractors": [
+       "for"
+      ]
+     },
+     "acceptedAnswers": [
+      "We talked about the schedule after lunch."
+     ],
+     "explanation": "Talk fe’lidan keyin mavzu uchun about keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Arman",
+       "is",
+       "looking",
+       "for",
+       "a",
+       "quieter",
+       "apartment"
+      ],
+      "distractors": [
+       "after"
+      ]
+     },
+     "acceptedAnswers": [
+      "Arman is looking for a quieter apartment."
+     ],
+     "explanation": "Kvartira izlash ma’nosida look for ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Could",
+       "you",
+       "take",
+       "care",
+       "of",
+       "my",
+       "plants"
+      ],
+      "distractors": [
+       "after"
+      ]
+     },
+     "acceptedAnswers": [
+      "Could you take care of my plants?"
+     ],
+     "explanation": "Bu gapda g‘amxo‘rlikni take care of ifodalaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "apologized",
+       "for",
+       "missing",
+       "the",
+       "team",
+       "meeting"
+      ],
+      "distractors": [
+       "about"
+      ]
+     },
+     "acceptedAnswers": [
+      "She apologized for missing the team meeting."
+     ],
+     "explanation": "Biror ish uchun uzr so‘rashda apologize for deyiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "accused",
+       "him",
+       "of",
+       "copying",
+       "the",
+       "report"
+      ],
+      "distractors": [
+       "for"
+      ]
+     },
+     "acceptedAnswers": [
+      "They accused him of copying the report."
+     ],
+     "explanation": "Accuse fe’lidan keyin ayblov uchun of keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Who",
+       "will",
+       "look",
+       "after",
+       "the",
+       "twins",
+       "tomorrow"
+      ],
+      "distractors": [
+       "for"
+      ]
+     },
+     "acceptedAnswers": [
+      "Who will look after the twins tomorrow?"
+     ],
+     "explanation": "Egizaklarga qarab turish ma’nosida look after ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They talked for the delay during the meeting.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "about"
+     ],
+     "explanation": "Biror masala haqida gaplashishda talk about deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I paid of the concert tickets online.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Chipta uchun pul to‘lashda pay for ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She takes care for her elderly neighbour.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "To‘g‘ri birikma — take care of."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The children looked for their cousin while he recovered.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "after"
+     ],
+     "explanation": "U sog‘ayayotgan paytda unga qarab turish uchun look after deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The witness accused the man for taking her bag.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Biror kishini ishda ayblash uchun accuse someone of ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Please look at my cat while I’m away.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "after"
+     ],
+     "explanation": "Mushukka qarab turishni look after bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birikmalarni tuzilishiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Fe’l + predlog + narsa"
+       },
+       {
+        "id": "c2",
+        "label": "Fe’l + odam/narsa + predlog + narsa"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "talk about the journey",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "wait for the taxi",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "look for a new job",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "look after the baby",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "pay for the meal",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "accuse him of cheating",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "take care of her plants",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "thank them for their help",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "remind me of the appointment",
+        "category": "c2"
+       },
+       {
+        "id": "i10",
+        "text": "ask the receptionist for directions",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz yangi loyiha haqida gaplashdik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We talked about the new project."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U yordam so‘rash uchun telefon qildi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He called to ask for help.",
+      "She called to ask for help."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men singlimga bugun qarab turaman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’ll look after my younger sister today.",
+      "I will look after my younger sister today."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular uni qoidani buzishda ayblashdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They accused him of breaking the rule.",
+      "They accused her of breaking the rule."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular mehmonxona uchun oldindan pul to‘lashdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They paid for the hotel in advance."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

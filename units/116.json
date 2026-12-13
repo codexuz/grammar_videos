@@ -1,0 +1,680 @@
+{
+ "unit": 116,
+ "section": "Conjunctions and prepositions",
+ "sectionUz": "Bog‘lovchilar va predloglar",
+ "title": "As (as I walked … / as I was … etc.)",
+ "level": "B2",
+ "summary": "As bilan bir vaqtda sodir bo‘ladigan harakatlar va o‘zgarishlarni ifodalaysiz.",
+ "explanation": "<p>Vaqt ma’nosidagi as ikki harakat yoki holatning bir vaqtda sodir bo‘lishini ko‘rsatadi. U ko‘pincha “... paytida” yoki “... sari” deb tarjima qilinadi.</p> <h3>Bir vaqtda sodir bo‘ladigan ishlar</h3> <p>As ikki harakat bir vaqtda sodir bo‘lishini bildirishi mumkin.</p>\n<ul><li>As I walked home, I saw an old friend.<br><em>Uyga ketayotib, eski do‘stimni ko‘rib qoldim.</em></li><li>The children laughed as their father told a story.<br><em>Otasi hikoya aytib berganida, bolalar kulishdi.</em></li></ul>\n<h3>Davom etayotgan harakat paytida</h3>\n<p>As dan keyin davom etayotgan ishni Past continuous bilan berish mumkin; boshqa hodisa ko‘pincha Past simple da keladi.</p>\n<ul><li>As I was waiting for the bus, Malika called.<br><em>Avtobus kutayotganimda, Malika qo‘ng‘iroq qildi.</em></li><li>As we were driving through the valley, it began to rain.<br><em>Vodiy bo‘ylab mashinada ketayotganimizda, yomg‘ir yog‘a boshladi.</em></li></ul>\n<h3>Birga o‘zgarayotgan holatlar</h3>\n<p>As ikki holat yoki o‘zgarish birga kechishini ham ko‘rsatadi.</p>\n<ul><li>As the evening went on, the streets became quieter.<br><em>Kech kirib borgani sari, ko‘chalar tinchroq bo‘ldi.</em></li><li>The days grew shorter as winter approached.<br><em>Qish yaqinlashgani sari, kunlar qisqardi.</em></li></ul>\n<h3>Gapdagi o‘rni va tinish belgisi</h3>\n<p>As qatnashgan qism gap boshida ham, oxirida ham kelishi mumkin. As bilan boshlangan qismdan keyin odatda vergul qo‘yiladi.</p>\n<ul><li>As the train slowed down, we saw the station.<br><em>Poyezd sekinlashganda, bekatni ko‘rdik.</em></li><li>We saw the station as the train slowed down.<br><em>Poyezd sekinlashganda, bekatni ko‘rdik.</em></li></ul>\n<h3>As bilan vaqtni ifodalash</h3>\n<table><thead><tr><th>Qolip</th><th>Misol</th><th>Ma’nosi</th></tr></thead><tbody><tr><td>As + ega + Past simple</td><td>As the sun set, the sky turned red.</td><td>Quyosh botganda, osmon qizardi.</td></tr><tr><td>As + ega + Past continuous</td><td>As I was cooking, the phone rang.</td><td>Ovqat pishirayotganimda, telefon jiringladi.</td></tr><tr><td>Bosh gap + as + ega + fe’l</td><td>The streets got quiet as night fell.</td><td>Tun tushganda, ko‘chalar tinchib qoldi.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>As dan keyin ega va tuslangan fe’l keladi: as + ega + fe’l.</li><li>As gap boshida kelsa, uning qismidan keyin vergul qo‘ying.</li><li>Ikki holat birga o‘zgarishini aytganda, o‘zbekchaga “... sari” deb tarjima qilish ko‘pincha tabiiy.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>As walking to work, I met Aziz.</s><br>✓ <strong>As I was walking to work, I met Aziz.</strong><br>As vaqt bog‘lovchisi bo‘lib ishlatilganda, undan keyin ega va tuslangan fe’l kerak.</li><li>✗ <s>During I was waiting, the shop opened.</s><br>✓ <strong>As I was waiting, the shop opened.</strong><br>During dan keyin odatda ot yoki otli birikma keladi, to‘liq gap emas.</li><li>✗ <s>As I was arrive, the lights went out.</s><br>✓ <strong>As I arrived, the lights went out.</strong><br>Past simple shakli arrive fe’lining arrived shaklidir.</li><li>✗ <s>As the years was passing, he became calmer.</s><br>✓ <strong>As the years were passing, he became calmer.</strong><br>Ega ko‘plikda bo‘lgani uchun Past continuous da were ishlatiladi.</li><li>✗ <s>We heard music, as we entered the café.</s><br>✓ <strong>We heard music as we entered the café.</strong><br>As gap oxiridagi vaqt qismini boshlab kelsa, uning oldidan vergul odatda kerak emas.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ I was carrying the groceries upstairs, the bag tore.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "During"
+       },
+       {
+        "key": "B",
+        "text": "Despite"
+       },
+       {
+        "key": "C",
+        "text": "As"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "As dan keyin ega va fe’lli to‘liq gap kelgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "As the rain ___, the children ran indoors.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "was start"
+       },
+       {
+        "key": "B",
+        "text": "started"
+       },
+       {
+        "key": "C",
+        "text": "starting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Past simple shakli started."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "As we ___ past the old school, we saw our teacher.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "were walked"
+       },
+       {
+        "key": "B",
+        "text": "walking"
+       },
+       {
+        "key": "C",
+        "text": "walked"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Bu gapda ega we dan keyin Past simple fe’li kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "As the evening ___, the streets became quieter.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "progress"
+       },
+       {
+        "key": "B",
+        "text": "progressed"
+       },
+       {
+        "key": "C",
+        "text": "progressing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "As qismida o‘tgan zamon fe’li progressed ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The sky turned pink as the sun ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "set"
+       },
+       {
+        "key": "B",
+        "text": "was set"
+       },
+       {
+        "key": "C",
+        "text": "setting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Sun ega bo‘lgan qismda Past simple shakli set kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "As Nargiza ___ dinner, the lights suddenly went out.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "preparing"
+       },
+       {
+        "key": "B",
+        "text": "was preparing"
+       },
+       {
+        "key": "C",
+        "text": "prepare"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Davom etayotgan ish uchun Past continuous shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "As the plane ___, the passengers looked out.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "descending"
+       },
+       {
+        "key": "B",
+        "text": "was descending"
+       },
+       {
+        "key": "C",
+        "text": "was descend"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Past continuous qolipi was va fe’lning -ing shaklidan tuziladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "As the days ___, the mornings grew colder.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "growing"
+       },
+       {
+        "key": "B",
+        "text": "grew"
+       },
+       {
+        "key": "C",
+        "text": "was grow"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ko‘plikdagi days bilan Past simple shakli grew ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "As the sun ___ (set), the sky turned red.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "set"
+     ],
+     "explanation": "Set fe’lining Past simple shakli ham set bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "As I ___ (cross) the bridge, a cyclist waved.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was crossing",
+      "crossed"
+     ],
+     "explanation": "As bilan davom etayotgan yoki bir vaqtdagi qisqa harakatni ifodalash mumkin."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "As Mum ___ (make) tea, I set the table.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was making",
+      "made"
+     ],
+     "explanation": "Ikki ish bir paytda kechgani uchun Past continuous yoki Past simple mos keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "As the weather ___ (get) colder, we stayed indoors.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "got"
+     ],
+     "explanation": "Get fe’lining Past simple shakli got."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "As autumn ___ (approach), the days became shorter.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "approached"
+     ],
+     "explanation": "Past simple shakli approached."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "As the bus ___ (slow) down, I recognised the street.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "slowed"
+     ],
+     "explanation": "Slow fe’liga o‘tgan zamonda -ed qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "As my brother ___ (drive), I checked the map.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was driving",
+      "drove"
+     ],
+     "explanation": "As bu yerda bir vaqtdagi ikki ishni bog‘laydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "As the years ___ (pass), she became more confident.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "passed"
+     ],
+     "explanation": "Pass fe’lining Past simple shakli passed."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "As",
+       "I",
+       "walked",
+       "home,",
+       "the",
+       "wind",
+       "grew",
+       "colder"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "As I walked home, the wind grew colder.",
+      "The wind grew colder as I walked home."
+     ],
+     "explanation": "As qismi gap boshida yoki asosiy gapdan keyin kelishi mumkin."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "As",
+       "the",
+       "bus",
+       "slowed",
+       "down,",
+       "we",
+       "saw",
+       "the",
+       "lake"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "As the bus slowed down, we saw the lake.",
+      "We saw the lake as the bus slowed down."
+     ],
+     "explanation": "As dan keyin ega va fe’l keladi; gap oxiridagi as qismidan oldin vergul shart emas."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "room",
+       "grew",
+       "warmer",
+       "as",
+       "the",
+       "fire",
+       "burned"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The room grew warmer as the fire burned.",
+      "As the fire burned, the room grew warmer."
+     ],
+     "explanation": "As ikki holat bir vaqtda kechayotganini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "As",
+       "she",
+       "was",
+       "cooking,",
+       "her",
+       "brother",
+       "set",
+       "the",
+       "table"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "As she was cooking, her brother set the table.",
+      "Her brother set the table as she was cooking."
+     ],
+     "explanation": "Davom etayotgan ish Past continuous bilan ifodalangan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "As",
+       "the",
+       "evening",
+       "went",
+       "on,",
+       "the",
+       "music",
+       "got",
+       "louder"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "As the evening went on, the music got louder.",
+      "The music got louder as the evening went on."
+     ],
+     "explanation": "As ikki o‘zgarishning birga kechishini ko‘rsatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "dog",
+       "barked",
+       "as",
+       "the",
+       "delivery",
+       "van",
+       "arrived"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The dog barked as the delivery van arrived.",
+      "As the delivery van arrived, the dog barked."
+     ],
+     "explanation": "Har ikkala fe’l ham o‘tgan zamonda kelib, bir vaqtdagi hodisalarni bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "During I was walking home, I saw a fox.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "As"
+     ],
+     "explanation": "During dan keyin to‘liq gap emas, otli birikma keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Throughout the clouds were clearing, sunlight returned.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "As"
+     ],
+     "explanation": "Bu yerda bog‘lovchi to‘liq gapni boshlashi kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "During the children played outside, their mother made tea.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "As"
+     ],
+     "explanation": "Bolalar o‘ynagan paytni ifodalash uchun As + ega + fe’l ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Throughout the train was crossing the bridge, we watched the river.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "As"
+     ],
+     "explanation": "Throughout dan keyin ega va fe’lli qism emas, otli birikma keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "During the shop was closing, customers hurried out.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "As"
+     ],
+     "explanation": "Shop was closing to‘liq gap bo‘lgani uchun As bilan boshlanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "During I was looking for my keys, I found an old photo.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "As"
+     ],
+     "explanation": "Davom etayotgan ishni vaqt bog‘lovchisi As bilan ifodalash mumkin."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni As dan keyingi fe’l shakliga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "As + Past continuous"
+       },
+       {
+        "id": "c2",
+        "label": "As + Past simple"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "As I was walking home, it started to rain.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "As she was cooking, the phone rang.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "As the bus was turning, we saw the market.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "As we were crossing the bridge, a boat passed.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "As they were packing, their taxi arrived.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "As the sun set, the sky changed colour.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "As the temperature fell, the lake began to freeze.",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "As I opened the gate, the dog ran out.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "As the years passed, he became more patient.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Uyga ketayotganimda, yomg‘ir yog‘a boshladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "As I was walking home, it started to rain.",
+      "As I walked home, it started to rain."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Quyosh botganda, osmon qizg‘ish tus oldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "As the sun set, the sky turned pink."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Avtobus sekinlashganda, biz bekatni ko‘rdik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "As the bus slowed down, we saw the stop.",
+      "We saw the stop as the bus slowed down."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U ovqat tayyorlayotganda, men dasturxon yozdim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "As she was cooking, I set the table.",
+      "As she cooked, I set the table."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yillar o‘tishi bilan, u yanada sabrli bo‘ldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "As the years passed, he became more patient.",
+      "He became more patient as the years passed."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

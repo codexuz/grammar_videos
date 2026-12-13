@@ -1,0 +1,620 @@
+{
+ "unit": 75,
+ "section": "Articles and nouns",
+ "sectionUz": "Artikllar va otlar",
+ "title": "The 3 (children / the children)",
+ "level": "B2",
+ "summary": "Umumiy va aniq guruhlar haqida gapirganda ko‘plikdagi ot oldidan the ishlatishni o‘rganasiz.",
+ "explanation": "<p>Ko‘plikdagi ot oldidan artikl qo‘yish yoki qo‘ymaslik guruh haqida umumiy gapiryapmizmi yoki aniq guruhni nazarda tutyapmizmi — shunga bog‘liq. Bu farq gapda qaysi odamlar yoki narsalar nazarda tutilganini aniq ko‘rsatadi.</p>\n<h3>Umumiy guruh: artikl ishlatilmaydi</h3>\n<p>Odamlar yoki narsalar haqida umuman gapirganda, ko‘plikdagi ot oldidan artikl qo‘ymang. Bu qoida butun tur yoki guruh haqidagi fikrlarga tegishli.</p>\n<ul><li>Children need time to play.<br><em>Bolalarga o‘ynash uchun vaqt kerak.</em></li><li>Books can make long journeys easier.<br><em>Kitoblar uzoq safarlarni maroqliroq qilishi mumkin.</em></li></ul>\n<h3>Aniq guruh: the ishlatiladi</h3>\n<p>Gapiruvchi va tinglovchi qaysi guruh nazarda tutilayotganini bilsa, ot oldidan <strong>the</strong> ishlatiladi. Guruhni vaziyat yoki otga qo‘shilgan aniqlovchi belgilashi mumkin.</p>\n<ul><li>The children are playing in the garden.<br><em>Bolalar bog‘da o‘ynashyapti.</em></li><li>The books on this shelf belong to Malika.<br><em>Bu tokchadagi kitoblar Malikaga tegishli.</em></li></ul>\n<h3>Oldin tilga olingan guruh</h3>\n<p>Guruh birinchi marta tilga olinganda, ko‘pincha artiklsiz ko‘plik ishlatiladi yoki <strong>some</strong> bilan keladi. Keyin ayni guruh haqida davom ettirsangiz, <strong>the</strong> qo‘ying.</p>\n<ul><li>Some guests arrived early. The guests helped us prepare dinner.<br><em>Bir nechta mehmon erta keldi. Mehmonlar kechki ovqat tayyorlashga yordam berishdi.</em></li><li>I bought some peaches. The peaches were very sweet.<br><em>Men bir nechta shaftoli oldim. Shaftolilar juda shirin ekan.</em></li></ul>\n<h3>Aniqlovchi bilan kelgan otlar</h3>\n<p>Ot ortidan kelgan ibora yoki gap qaysi odamlar yoki narsalar nazarda tutilganini aniqlasa, odatda <strong>the</strong> ishlatiladi. Shu aniqlovchisiz aytilganda, ot umumiy ma’noda kelishi mumkin.</p>\n<ul><li>The players wearing blue shirts are from our school.<br><em>Ko‘k ko‘ylak kiygan o‘yinchilar maktabimizdan.</em></li><li>The messages from Aziz arrived this morning.<br><em>Azizdan kelgan xabarlar bugun ertalab yetib keldi.</em></li></ul>\n<h3>Ko‘plikdagi ot: umumiy yoki aniq guruh</h3>\n<table><thead><tr><th>Ma’no</th><th>Shakl</th><th>Misol</th></tr></thead><tbody><tr><td>Umumiy guruh</td><td>artiklsiz + ko‘plikdagi ot</td><td>Children need care.</td></tr><tr><td>Aniq guruh</td><td>the + ko‘plikdagi ot</td><td>The children are outside.</td></tr><tr><td>Birinchi marta tilga olish</td><td>some + ko‘plikdagi ot</td><td>Some guests arrived.</td></tr><tr><td>O‘sha guruhni qayta tilga olish</td><td>the + ko‘plikdagi ot</td><td>The guests stayed for dinner.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>«Umuman» degan ma’no bo‘lsa, ko‘plikdagi ot oldidan odatda artikl qo‘ymang.</li><li>Tinglovchi qaysi guruhni nazarda tutayotganingizni aniqlay olsa, the ishlating.</li><li>Guruhni aniqlovchi ibora bilan toraytirish ham the ishlatishga sabab bo‘lishi mumkin.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>The children need time to play.</s><br>✓ <strong>Children need time to play.</strong><br>Bu gap bolalar haqida umumiy fikr bildiradi, shuning uchun the kerak emas.</li><li>✗ <s>I spoke to students you recommended.</s><br>✓ <strong>I spoke to the students you recommended.</strong><br>Tavsiya qilingan talabalar aniq guruhni bildiradi.</li><li>✗ <s>The books can teach us new things.</s><br>✓ <strong>Books can teach us new things.</strong><br>Bu yerda kitoblar haqida umuman gap ketmoqda.</li><li>✗ <s>The flowers on the table smell lovely.</s><br>✓ <strong>The flowers on the table smell lovely.</strong><br>Bu gapdagi gullarni «stol ustidagi» degan ibora aniqlab turibdi.</li><li>✗ <s>Some guests arrived. Some guests stayed late.</s><br>✓ <strong>Some guests arrived. The guests stayed late.</strong><br>Ikkinchi gapda avval aytilgan ayni mehmonlar nazarda tutilgan.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ students often study together after class.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "—"
+       },
+       {
+        "key": "C",
+        "text": "The"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu yerda talabalar haqida umumiy gap ketmoqda, shuning uchun artikl qo‘yilmaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I called ___ students you met yesterday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the"
+       },
+       {
+        "key": "B",
+        "text": "—"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "«Kecha uchratgan» degan aniqlovchi talabalarni aniq guruhga aylantiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ dogs usually need regular exercise.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "The"
+       },
+       {
+        "key": "C",
+        "text": "—"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Gap itlar haqida umuman aytilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Where are ___ keys I left here?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a"
+       },
+       {
+        "key": "B",
+        "text": "the"
+       },
+       {
+        "key": "C",
+        "text": "—"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Qaysi kalitlar ekani «men shu yerda qoldirgan» degan ma’lumot bilan aniq."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ people in this queue look tired.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Some"
+       },
+       {
+        "key": "B",
+        "text": "The"
+       },
+       {
+        "key": "C",
+        "text": "A"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "«Bu navbatdagi» iborasi aniq odamlarni ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ museums often need public support.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "—"
+       },
+       {
+        "key": "B",
+        "text": "A"
+       },
+       {
+        "key": "C",
+        "text": "The"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Muzeylar haqida umumiy fikr bildirilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Have you read ___ emails I forwarded?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "an"
+       },
+       {
+        "key": "B",
+        "text": "the"
+       },
+       {
+        "key": "C",
+        "text": "—"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Gap jo‘natilgan aniq xatlar haqida."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ neighbours across the hall have a new puppy.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "The"
+       },
+       {
+        "key": "B",
+        "text": "A"
+       },
+       {
+        "key": "C",
+        "text": "—"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "«Yo‘lakning narigi tomonidagi» iborasi qo‘shnilarni aniqlaydi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (children) learn new words through play.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Children"
+     ],
+     "explanation": "Gap bolalar haqida umumiy fikr bildiradi, artikl qo‘yilmaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (children) from our group are already here.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The children"
+     ],
+     "explanation": "«Guruhimizdan» degan ibora aniq bolalarni ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (birds) often travel long distances.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Birds"
+     ],
+     "explanation": "Qushlar haqida umumiy ma’noda gapirilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (birds) on the roof are making a lot of noise.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The birds"
+     ],
+     "explanation": "Tomdagi qushlar aniq guruh bo‘lgani uchun the ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We invited ___ (friends) from our old neighbourhood.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "some friends",
+      "friends"
+     ],
+     "explanation": "Do‘stlar birinchi marta tilga olinmoqda; bu yerda some ham, artiklsiz shakl ham to‘g‘ri."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (friends) brought dessert and stayed for coffee.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The friends"
+     ],
+     "explanation": "Bu gap avval tilga olingan do‘stlar haqida."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (photos) on my phone are backed up online.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The photos"
+     ],
+     "explanation": "«Telefonimdagi» iborasi qaysi suratlar nazarda tutilganini aniqlaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (photos) help us remember important moments.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Photos"
+     ],
+     "explanation": "Suratlar haqida umumiy fikr aytilgani uchun artikl qo‘yilmaydi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Children",
+       "often",
+       "share",
+       "stories",
+       "with",
+       "their",
+       "grandparents"
+      ],
+      "distractors": [
+       "The"
+      ]
+     },
+     "acceptedAnswers": [
+      "Children often share stories with their grandparents."
+     ],
+     "explanation": "Bolalar umumiy ma’noda kelgani uchun ot oldidan artikl qo‘yilmaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "children",
+       "are",
+       "waiting",
+       "near",
+       "the",
+       "main",
+       "entrance"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The children are waiting near the main entrance."
+     ],
+     "explanation": "Bu gapda nazarda tutilgan bolalar aniq."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Some",
+       "visitors",
+       "asked",
+       "for",
+       "directions",
+       "at",
+       "the",
+       "station"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Some visitors asked for directions at the station."
+     ],
+     "explanation": "Mehmonlar birinchi marta tilga olingani uchun some ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "visitors",
+       "thanked",
+       "the",
+       "guide",
+       "before",
+       "leaving"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The visitors thanked the guide before leaving."
+     ],
+     "explanation": "The avval tilga olingan ayni mehmonlarga ishora qiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Birds",
+       "build",
+       "nests",
+       "in",
+       "many",
+       "different",
+       "places"
+      ],
+      "distractors": [
+       "The"
+      ]
+     },
+     "acceptedAnswers": [
+      "Birds build nests in many different places."
+     ],
+     "explanation": "Qushlar haqida umumiy gapirilgani uchun artikl kerak emas."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "birds",
+       "in",
+       "that",
+       "tree",
+       "sing",
+       "every",
+       "morning"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The birds in that tree sing every morning."
+     ],
+     "explanation": "«O‘sha daraxtdagi» iborasi qaysi qushlar nazarda tutilganini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "A children need safe places to play.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Children"
+     ],
+     "explanation": "A birlikdagi ot bilan ishlatiladi, umumiy ma’nodagi ko‘plikda esa artikl bo‘lmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Much people use this path in summer.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Many"
+     ],
+     "explanation": "People sanaladigan ko‘plikdagi ot bo‘lgani uchun many ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir gapni umumiy guruh yoki aniq guruh deb ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Umumiy guruh"
+       },
+       {
+        "id": "c2",
+        "label": "Aniq guruh"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "Children need enough sleep.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "The children in our class are friendly.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "Dogs can learn many commands.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "The dogs near the gate are barking.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Some customers asked for help.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "The customers who called yesterday left a message.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "Vegetables are an important part of many meals.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "The vegetables in this basket are fresh.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "Teachers often share useful ideas.",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "The teachers at my school meet on Fridays.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bolalar ko‘p savol berishadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Children ask a lot of questions."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Eshik oldidagi bolalar bizni kutishyapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The children by the door are waiting for us.",
+      "The children near the door are waiting for us."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ba’zi mehmonlar kechroq yetib kelishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Some guests arrived later."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Mehmonlar bog‘da choy ichishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The guests had tea in the garden."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Mushuklar qorong‘ida yaxshi ko‘rishadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Cats can see well in the dark."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

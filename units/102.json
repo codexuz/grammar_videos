@@ -1,0 +1,673 @@
+{
+ "unit": 102,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "So and such",
+ "level": "B2",
+ "summary": "So va such bilan darajani kuchaytirib, sabab-natijani ifodalashni o‘rganasiz.",
+ "explanation": "<p>So va such sifat, ravish yoki otning ma’nosini kuchaytiradi. Ularni to‘g‘ri tanlash uchun keyin sifat yoki ravish keladimi, yoxud otli birikma keladimi, shunga qarang.</p>\n<h3>So + sifat yoki ravish</h3>\n<p><strong>So</strong> dan keyin odatda sifat yoki ravish keladi va ularning ma’nosini «juda» deb kuchaytiradi. Ravish fe’l qanday bajarilganini bildirsa ham, <strong>so</strong> undan oldin ishlatiladi.</p>\n<ul><li>The water was so cold.<br><em>Suv juda sovuq edi.</em></li><li>Aziza answered so politely.<br><em>Aziza juda muloyim javob berdi.</em></li></ul>\n<h3>Such + otli birikma</h3>\n<p><strong>Such</strong> dan keyin ot yoki sifat bilan kelgan otli birikma ishlatiladi. Birlikdagi sanaladigan otdan oldin <strong>a</strong> yoki <strong>an</strong> qo‘ying; ko‘plikdagi va sanalmaydigan otlarda artikl ishlatmang.</p>\n<ul><li>It was such a peaceful place.<br><em>Bu juda tinch joy edi.</em></li><li>They are such helpful neighbours.<br><em>Ular juda yordamchi qo‘shnilar.</em></li></ul>\n<h3>So + miqdor bildiruvchi so‘zlar</h3>\n<p><strong>So</strong> miqdorni kuchaytirganda, sanalmaydigan ot bilan <strong>much</strong> yoki <strong>little</strong>, ko‘plikdagi sanaladigan ot bilan <strong>many</strong> yoki <strong>few</strong> ishlatiladi. Bu birikmalarda <strong>such</strong> emas, <strong>so</strong> keladi.</p>\n<ul><li>We had so much time.<br><em>Vaqtimiz juda ko‘p edi.</em></li><li>There were so many people.<br><em>Odamlar juda ko‘p edi.</em></li></ul>\n<h3>So / such ... that</h3>\n<p><strong>So ... that</strong> va <strong>such ... that</strong> natijani ko‘rsatadi: birinchi qismdagi kuchli daraja ikkinchi qismdagi hodisaga sabab bo‘ladi. Sifat yoki ravishning o‘zi kelsa <strong>so</strong>, otli birikma kelsa <strong>such</strong> ishlating.</p>\n<ul><li>The road was so icy that we walked slowly.<br><em>Yo‘l shu qadar muzlagan ediki, sekin yurdik.</em></li><li>It was such a funny story that everyone laughed.<br><em>Hikoya shu qadar kulgili ediki, hamma kuldi.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Shakl</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>So + sifat/ravish</td><td>so + adjective/adverb</td><td>so quiet; so carefully</td></tr><tr><td>Such + birlikdagi sanaladigan ot</td><td>such + a/an + adjective + noun</td><td>such a nice day</td></tr><tr><td>Such + ko‘plik yoki sanalmaydigan ot</td><td>such + adjective + plural/uncountable noun</td><td>such lovely flowers; such good news</td></tr><tr><td>So + miqdor</td><td>so + much/little/many/few + noun</td><td>so much work; so few seats</td></tr><tr><td>Natija</td><td>so + adjective/adverb + that; such + noun phrase + that</td><td>so tired that…; such a shock that…</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Sifat yoki ravishdan oldin ko‘pincha <strong>so</strong>, otdan oldin esa <strong>such</strong> keladi.</li><li>Birlikdagi sanaladigan ot bo‘lsa, <strong>such</strong> dan keyin <strong>a/an</strong> ni unutmang.</li><li><strong>Much</strong> va <strong>many</strong> oldidan <strong>so</strong> ishlatiladi: <strong>so much</strong>, <strong>so many</strong>.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>The soup is such hot.</s><br>✓ <strong>The soup is so hot.</strong><br>Bu yerda otdan keyin emas, sifatdan oldin so ishlatiladi.</li><li>✗ <s>It was so a beautiful evening.</s><br>✓ <strong>It was such a beautiful evening.</strong><br>Beautiful evening otli birikmasi oldidan such keladi.</li><li>✗ <s>We had such much homework.</s><br>✓ <strong>We had so much homework.</strong><br>Much oldidan miqdorni kuchaytiruvchi so ishlatiladi.</li><li>✗ <s>They saw so many interesting film.</s><br>✓ <strong>They saw such an interesting film.</strong><br>Bu gapda birlikdagi sanaladigan otli birikma bor, shuning uchun such an kerak.</li><li>✗ <s>It was so noisy that the baby woke up.</s><br>✓ <strong>It was so noisy that the baby woke up.</strong><br>So noisy sifat birikmasini kuchaytiradi va natija that bilan keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The tea is ___ hot to drink.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "so"
+       },
+       {
+        "key": "B",
+        "text": "such"
+       },
+       {
+        "key": "C",
+        "text": "such a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hot sifat bo‘lgani uchun undan oldin so keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It was ___ an exciting match.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "such"
+       },
+       {
+        "key": "B",
+        "text": "so"
+       },
+       {
+        "key": "C",
+        "text": "such as"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "An exciting match otli birikmasi bo‘lgani uchun such ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We made ___ little progress today.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "such"
+       },
+       {
+        "key": "B",
+        "text": "such a"
+       },
+       {
+        "key": "C",
+        "text": "so"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Little bilan miqdorni kuchaytirish uchun so keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They gave us ___ useful information.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "such a"
+       },
+       {
+        "key": "B",
+        "text": "so many"
+       },
+       {
+        "key": "C",
+        "text": "such"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Information sanalmaydigan ot, uning oldidagi otli birikmada such ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The music was ___ loud that we closed the window.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "so many"
+       },
+       {
+        "key": "B",
+        "text": "such"
+       },
+       {
+        "key": "C",
+        "text": "so"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Loud sifat bo‘lib, natijali tuzilmada so bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It was ___ a busy day that I forgot lunch.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "such"
+       },
+       {
+        "key": "B",
+        "text": "so"
+       },
+       {
+        "key": "C",
+        "text": "such as"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "A busy day birlikdagi otli birikma bo‘lgani uchun such ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There were ___ many bikes near the station.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "such"
+       },
+       {
+        "key": "B",
+        "text": "so"
+       },
+       {
+        "key": "C",
+        "text": "such a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Many oldidan so keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Murod spoke ___ quietly that nobody heard him.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "such"
+       },
+       {
+        "key": "B",
+        "text": "such a"
+       },
+       {
+        "key": "C",
+        "text": "so"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Quietly ravish bo‘lgani uchun undan oldin so ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The road was ___ narrow that we turned back. (narrow)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Narrow sifatidan oldin so, natijali gapdan oldin that keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It was ___ a narrow road that we turned back. (narrow)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "such"
+     ],
+     "explanation": "A narrow road otli birikmasi oldidan such ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We had ___ much time before the train. (much)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Much oldidan so keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There were ___ many messages on my phone. (many)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Many oldidan so ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Diyor spoke ___ softly that the baby stayed asleep. (softly)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Softly ravishidan oldin so keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We met ___ friendly people at the market. (friendly)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "such"
+     ],
+     "explanation": "Friendly people ko‘plikdagi otli birikmasi oldidan such keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It was ___ an unusual suggestion that we discussed it for hours. (unusual)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "such"
+     ],
+     "explanation": "An unusual suggestion birlikdagi otli birikma bo‘lgani uchun such ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The news was ___ surprising that everyone called home. (surprising)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Surprising sifatidan oldin so keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "lecture",
+       "was",
+       "so",
+       "clear",
+       "that",
+       "everyone",
+       "understood"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The lecture was so clear that everyone understood."
+     ],
+     "explanation": "Sifat clear oldidan so, natijani bildiruvchi gap oldidan that keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "It",
+       "was",
+       "such",
+       "a",
+       "windy",
+       "afternoon",
+       "that",
+       "we",
+       "stayed",
+       "home"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "It was such a windy afternoon that we stayed home."
+     ],
+     "explanation": "Windy afternoon otli birikmasi oldidan such a ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Nodira",
+       "has",
+       "so",
+       "many",
+       "books",
+       "about",
+       "plants"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Nodira has so many books about plants."
+     ],
+     "explanation": "Ko‘plikdagi sanaladigan books oldidan so many keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "got",
+       "such",
+       "good",
+       "advice",
+       "from",
+       "our",
+       "coach"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We got such good advice from our coach."
+     ],
+     "explanation": "Advice sanalmaydigan ot, undan oldin such good ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "children",
+       "were",
+       "so",
+       "tired",
+       "that",
+       "they",
+       "slept",
+       "early"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The children were so tired that they slept early."
+     ],
+     "explanation": "Tired sifatidan oldin so, natijadan oldin that keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There",
+       "was",
+       "so",
+       "little",
+       "snow",
+       "on",
+       "the",
+       "hills"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "There was so little snow on the hills."
+     ],
+     "explanation": "Snow sanalmaydigan ot bo‘lgani uchun so little ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This room is such warm in winter.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Warm sifat bo‘lgani uchun undan oldin so keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We had such a wonderful time.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "such"
+     ],
+     "explanation": "Bu gap to‘g‘ri tuzilgan: such a wonderful time."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There are such many cafés on this street.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Many oldidan so ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It was so a strange question.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "such"
+     ],
+     "explanation": "A strange question birlikdagi otli birikma bo‘lgani uchun such kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They had so much luggage to carry.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Bu gap to‘g‘ri: sanalmaydigan luggage bilan so much ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The baby cried such loudly that we woke up.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "so"
+     ],
+     "explanation": "Loudly ravishidan oldin so keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni mos guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "So + sifat/ravish"
+       },
+       {
+        "id": "c2",
+        "label": "Such + otli birikma"
+       },
+       {
+        "id": "c3",
+        "label": "So + miqdor"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "so carefully",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "so beautiful",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "such a quiet street",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "such fresh bread",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "such kind neighbours",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "so much coffee",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "so few mistakes",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "so little space",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "so many questions",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu juda sokin bir mahalla edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It was such a quiet neighbourhood.",
+      "It was such a quiet neighborhood."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Havo shu qadar issiq ediki, uyda qoldik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It was so hot that we stayed home.",
+      "The weather was so hot that we stayed home."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bugun juda ko‘p ishimiz bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We have so much work today."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular juda mazali olmalar sotib olishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They bought such delicious apples."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U shu qadar tez yugurdiki, yutdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He ran so fast that he won.",
+      "She ran so fast that she won."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

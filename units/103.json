@@ -1,0 +1,710 @@
+{
+ "unit": 103,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "Enough and too",
+ "level": "B1",
+ "summary": "Enough va too yordamida yetarlilik yoki ortiqcha darajani ifodalashni o‘rganasiz.",
+ "explanation": "<p>Enough «yetarli» degan ma’noni, too esa biror narsa me’yordan ortiq ekanini bildiradi. Ularning gapdagi o‘rni va undan keyin keladigan so‘z turkumi muhim.</p>\n<h3>Sifat va ravishdan keyin enough</h3>\n<p>Enough sifat yoki ravishdan keyin keladi: <strong>adjective/adverb + enough</strong>. Bu shakl biror xususiyat kerakli darajada borligini bildiradi. Masalan, xona iliq, Malikaning nutqi esa tushunish uchun yetarlicha sekin.</p>\n<ul><li>The room is warm enough now.<br><em>Xona hozir yetarlicha iliq.</em></li><li>Malika speaks slowly enough for me to understand.<br><em>Malika men tushunishim uchun yetarlicha sekin gapiradi.</em></li></ul>\n<h3>Enough otdan oldin</h3>\n<p>Ot bilan ishlatilganda <strong>enough</strong> otdan oldin keladi: <strong>enough + noun</strong>. Ot sanaladigan yoki sanalmaydigan bo‘lishi mumkin. Bu shakl miqdor kerakli darajaga yetishini aytadi.</p>\n<ul><li>We have enough chairs for everyone.<br><em>Hammaga yetadigan stullarimiz bor.</em></li><li>Is there enough time for a quick lunch?<br><em>Tez tushlik qilishga vaqt yetadimi?</em></li></ul>\n<h3>Too sifat va ravish bilan</h3>\n<p><strong>Too</strong> sifat yoki ravishdan oldin kelib, daraja me’yordan oshganini bildiradi. Ko‘pincha bu ortiqcha daraja muammo yoki to‘siq tug‘diradi. <strong>Too + adjective/adverb + to + verb</strong> shakli «biror ishni qilish uchun haddan tashqari…» degan ma’noni beradi.</p>\n<ul><li>This coffee is too hot to drink.<br><em>Bu qahva ichish uchun juda issiq.</em></li><li>The driver was going too fast.<br><em>Haydovchi haddan tashqari tez ketayotgan edi.</em></li></ul>\n<h3>Too much va too many</h3>\n<p>Sanalmaydigan otlar bilan <strong>too much</strong>, ko‘plikdagi sanaladigan otlar bilan <strong>too many</strong> ishlatiladi. Ikkalasi ham miqdor me’yordan oshganini anglatadi. <strong>Enough</strong> bilan esa ot oldidan enough, sifat yoki ravishdan keyin enough kelishini eslab qoling.</p>\n<ul><li>There is too much salt in this soup.<br><em>Bu sho‘rvada tuz haddan tashqari ko‘p.</em></li><li>Too many people were waiting outside.<br><em>Tashqarida odamlar haddan tashqari ko‘p kutayotgan edi.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Ma’no</th><th>Shakl</th><th>Misol</th></tr></thead><tbody><tr><td>Sifat yoki ravish yetarli</td><td>adjective/adverb + enough</td><td>The bag is light enough.</td></tr><tr><td>Miqdor yetarli</td><td>enough + noun</td><td>We have enough water.</td></tr><tr><td>Daraja ortiqcha</td><td>too + adjective/adverb</td><td>The tea is too hot.</td></tr><tr><td>Miqdor ortiqcha</td><td>too much + sanalmaydigan ot; too many + ko‘plikdagi sanaladigan ot</td><td>too much noise; too many cars</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Enough sifat va ravishdan keyin, otdan esa oldin keladi.</li><li>Too ortiqcha darajani bildiradi; very esa faqat yuqori darajani bildirishi mumkin.</li><li>Sanalmaydigan ot bilan too much, ko‘plikdagi sanaladigan ot bilan too many ishlating.</li><li>Too yoki enough bilan ish-harakatni ifodalaganda ko‘pincha to + fe’l keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>This box is enough heavy to carry.</s><br>✓ <strong>This box is heavy enough to carry.</strong><br>Enough sifatdan keyin keladi.</li><li>✗ <s>We have chairs enough for everyone.</s><br>✓ <strong>We have enough chairs for everyone.</strong><br>Enough ot oldidan keladi.</li><li>✗ <s>The soup is too salty enough to eat.</s><br>✓ <strong>The soup is too salty to eat.</strong><br>Too bilan ortiqcha daraja ifodalanadi, bu shaklda enough ishlatilmaydi.</li><li>✗ <s>There are too much cars on this street.</s><br>✓ <strong>There are too many cars on this street.</strong><br>Cars sanaladigan otning ko‘plik shakli, shuning uchun too many kerak.</li><li>✗ <s>He is enough old to travel alone.</s><br>✓ <strong>He is old enough to travel alone.</strong><br>Enough sifatdan keyin qo‘yiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The water isn't ___ to swim in.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "too warm"
+       },
+       {
+        "key": "B",
+        "text": "warm too"
+       },
+       {
+        "key": "C",
+        "text": "warm enough"
+       },
+       {
+        "key": "D",
+        "text": "enough warm"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Sifatdan keyin enough keladi va suvning yetarlicha iliq emasligini bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We don't have ___ to finish the project.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "time enough"
+       },
+       {
+        "key": "B",
+        "text": "enough of time"
+       },
+       {
+        "key": "C",
+        "text": "too time"
+       },
+       {
+        "key": "D",
+        "text": "enough time"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Enough sanalmaydigan time otidan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The music is ___ for the baby to sleep.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "loud enough"
+       },
+       {
+        "key": "B",
+        "text": "too loudly"
+       },
+       {
+        "key": "C",
+        "text": "too loud"
+       },
+       {
+        "key": "D",
+        "text": "enough loud"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Musiqa uxlab qolishga xalal beradigan darajada baland, shuning uchun too loud ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Aziz explains things ___ for new students to follow.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "too clearly"
+       },
+       {
+        "key": "B",
+        "text": "clearly enough"
+       },
+       {
+        "key": "C",
+        "text": "enough clearly"
+       },
+       {
+        "key": "D",
+        "text": "clear enough"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ravishdan keyin enough keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There are ___ in the waiting room.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "too much people"
+       },
+       {
+        "key": "B",
+        "text": "people too many"
+       },
+       {
+        "key": "C",
+        "text": "enough many people"
+       },
+       {
+        "key": "D",
+        "text": "too many people"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "People ko‘plikdagi sanaladigan ot bo‘lgani uchun too many kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This jacket is ___ for the winter here.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "enough warm"
+       },
+       {
+        "key": "B",
+        "text": "warm enough"
+       },
+       {
+        "key": "C",
+        "text": "enough warmly"
+       },
+       {
+        "key": "D",
+        "text": "too warm enough"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Jacketning sifati yetarli ekanini warm enough bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We added ___ to the salad.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "too much oil"
+       },
+       {
+        "key": "B",
+        "text": "enough much oil"
+       },
+       {
+        "key": "C",
+        "text": "too many oil"
+       },
+       {
+        "key": "D",
+        "text": "oil too much"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Oil sanalmaydigan ot, shu sababli too much ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The hill is ___ for the children to climb.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "too steep enough"
+       },
+       {
+        "key": "B",
+        "text": "enough steep"
+       },
+       {
+        "key": "C",
+        "text": "steep enough"
+       },
+       {
+        "key": "D",
+        "text": "too steep"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Tepalik ko‘tarilish uchun haddan tashqari tik ekanini too steep bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The hall is ___ for the whole class. (large)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "large enough"
+     ],
+     "explanation": "Enough sifat large dan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We have ___ for all the guests. (food)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "enough food"
+     ],
+     "explanation": "Enough otdan food oldin qo‘yiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The soup is ___ to eat right now. (hot)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "too hot"
+     ],
+     "explanation": "Too hot sho‘rvaning haddan tashqari issiqligini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please speak ___ for the recording. (clearly)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "clearly enough"
+     ],
+     "explanation": "Enough ravish clearly dan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There is ___ in the cupboard. (rice)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "too much rice"
+     ],
+     "explanation": "Rice sanalmaydigan ot bo‘lgani uchun too much ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There are ___ at the bus stop. (passenger)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "too many passengers"
+     ],
+     "explanation": "Passengers ko‘plikdagi sanaladigan ot, shuning uchun too many kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The path isn't ___ for my grandfather to walk on. (wide)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "wide enough"
+     ],
+     "explanation": "Enough sifat wide dan keyin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This suitcase is ___ for me to lift alone. (heavy)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "too heavy"
+     ],
+     "explanation": "Too heavy chamadon ko‘tarish uchun ortiqcha og‘irligini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "soup",
+       "is",
+       "too",
+       "hot",
+       "to",
+       "eat"
+      ],
+      "distractors": [
+       "enough"
+      ]
+     },
+     "acceptedAnswers": [
+      "The soup is too hot to eat."
+     ],
+     "explanation": "Too sifatdan oldin, undan keyin esa to bilan fe’l keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "have",
+       "enough",
+       "space",
+       "for",
+       "two",
+       "desks"
+      ],
+      "distractors": [
+       "too"
+      ]
+     },
+     "acceptedAnswers": [
+      "We have enough space for two desks."
+     ],
+     "explanation": "Enough ot space oldidan keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "chair",
+       "is",
+       "comfortable",
+       "enough",
+       "for",
+       "Grandma"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "This chair is comfortable enough for Grandma."
+     ],
+     "explanation": "Enough comfortable sifatidan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There",
+       "is",
+       "too",
+       "much",
+       "traffic",
+       "near",
+       "school"
+      ],
+      "distractors": [
+       "many"
+      ]
+     },
+     "acceptedAnswers": [
+      "There is too much traffic near school."
+     ],
+     "explanation": "Sanalmaydigan traffic bilan too much ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "children",
+       "are",
+       "old",
+       "enough",
+       "to",
+       "walk",
+       "home"
+      ],
+      "distractors": [
+       "too"
+      ]
+     },
+     "acceptedAnswers": [
+      "The children are old enough to walk home."
+     ],
+     "explanation": "Enough sifatdan keyin kelib, undan keyin to va fe’l ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "phone",
+       "is",
+       "too",
+       "expensive",
+       "for",
+       "me",
+       "to",
+       "buy"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "This phone is too expensive for me to buy."
+     ],
+     "explanation": "Too expensive ortiqcha narxni bildiradi, to buy esa ish-harakatni ko‘rsatadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The test was difficult too for beginners.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "enough"
+     ],
+     "explanation": "Sifatdan keyin enough kelib, qiyinlik darajasi yetarli ekanini bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There are too much buses on this road.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "many"
+     ],
+     "explanation": "Buses sanaladigan ko‘plikdagi ot, shuning uchun too many ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The coffee is enough hot to drink.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "too"
+     ],
+     "explanation": "Haddan tashqari issiqlik too hot bilan ifodalanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I have too much emails to answer.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "many"
+     ],
+     "explanation": "Emails sanaladigan ko‘plikdagi ot."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This suitcase is too light for me to carry.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "heavy"
+     ],
+     "explanation": "Jumla chamadon ko‘tarish uchun haddan tashqari og‘ir ekanini bildirish uchun heavy talab qiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She is tall enough reaching the top shelf.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to reach"
+     ],
+     "explanation": "Enoughdan keyingi maqsad yoki imkoniyat to va fe’lning asosiy shakli bilan keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni tuzilishiga ko‘ra guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Sifat yoki ravish + enough"
+       },
+       {
+        "id": "c2",
+        "label": "Enough + ot"
+       },
+       {
+        "id": "c3",
+        "label": "Too + sifat, ravish yoki miqdor"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "quiet enough",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "quickly enough",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "enough chairs",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "enough information",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "too cold",
+        "category": "c3"
+       },
+       {
+        "id": "i6",
+        "text": "too slowly",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "too much noise",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "too many questions",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "enough patience",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Xona yetarlicha katta emas.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The room isn't large enough.",
+      "The room is not large enough."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bizda vaqt yetarli emas.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We don't have enough time.",
+      "We do not have enough time."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu qahva ichish uchun juda issiq.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This coffee is too hot to drink."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu ko‘chada mashinalar haddan tashqari ko‘p.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There are too many cars on this street."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U yetarlicha baland ovozda gapirmadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He didn't speak loudly enough.",
+      "He did not speak loudly enough.",
+      "She didn't speak loudly enough.",
+      "She did not speak loudly enough."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

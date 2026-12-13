@@ -1,0 +1,710 @@
+{
+ "unit": 46,
+ "section": "Passive",
+ "sectionUz": "Majhul nisbat",
+ "title": "Have something done",
+ "level": "B2",
+ "summary": "Have something done orqali ishni o‘zingiz emas, boshqa birovga bajartirishni ifodalay olasiz.",
+ "explanation": "<p>Have something done biror xizmatni boshqa odamga bajartirganimizni yoki o‘zimiz bilan yuz bergan noxush hodisani ifodalaydi. Bu shakl ishni kim bajarganidan ko‘ra, ish ta’sir qilgan narsa yoki odamni ta’kidlaydi.</p> <h3>Boshqaga ish bajartirish</h3> <p>Biror xizmatni o‘zingiz bajarmay, boshqa odamga qildirganingizda <strong>have + narsa yoki odam + past participle</strong> shaklidan foydalaning. Bunda narsa fe’lning ish-harakatini qabul qiladi.</p>\n<ul><li>I had my watch repaired.<br><em>Soatimni tuzattirdim.</em></li><li>They are having the kitchen painted.<br><em>Ular oshxonani bo‘yatyapti.</em></li></ul>\n<h3>Zamon va gap shakli</h3>\n<p><strong>Have</strong> fe’li gapning zamoniga va egasiga qarab o‘zgaradi, past participle esa o‘zgarmaydi. Inkor va so‘roq gaplarda odatdagi yordamchi fe’llar ishlatiladi.</p>\n<ul><li>Murod has his car washed every Saturday.<br><em>Murod har shanba mashinasini yuvdiradi.</em></li><li>Did you have the documents translated?<br><em>Hujjatlarni tarjima qildirdingizmi?</em></li></ul>\n<h3>Have va get</h3>\n<p>Bu tuzilmada <strong>get</strong> ham <strong>have</strong> o‘rnida ishlatiladi va ko‘pincha kundalik, norasmiy nutqda uchraydi. Zamonni <strong>get</strong> yoki <strong>have</strong> ko‘rsatadi; undan keyin narsa, so‘ng past participle keladi.</p>\n<ul><li>We got our photos printed near the station.<br><em>Suratlarimizni vokzal yaqinida chiqarib oldik.</em></li><li>I am having my eyes tested today.<br><em>Bugun ko‘zlarimni tekshirtiryapman.</em></li></ul>\n<h3>O‘zimiz bilan yuz bergan hodisa</h3>\n<p>Bu shakl faqat ataylab buyurtma qilingan xizmatni emas, odam boshidan kechirgan hodisani ham ifodalaydi. Bunday gaplarda hodisa ko‘pincha kutilmagan yoki noxush bo‘ladi.</p>\n<ul><li>Dilnoza had her bag stolen on the bus.<br><em>Avtobusda Dilnozaning sumkasini o‘g‘irlashdi.</em></li><li>The family had their gate damaged in the storm.<br><em>Bo‘ronda oilaning darvozasi shikastlandi.</em></li></ul>\n<h3>Have something done shakli</h3>\n<table><thead><tr><th>Gap turi</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Darak</td><td>Ega + have/has/had + narsa + past participle</td><td>She has her hair cut.</td></tr><tr><td>Inkor</td><td>Ega + yordamchi fe’l + not + have + narsa + past participle</td><td>We didn’t have the door repaired.</td></tr><tr><td>So‘roq</td><td>Yordamchi fe’l + ega + have + narsa + past participle?</td><td>Did he have his phone fixed?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Ishni bajartirganingizni aytishda ishni kim bajarganini ko‘rsatish shart emas.</li><li>Have yoki get dan keyin avval narsa, keyin past participle keladi.</li><li>O‘tgan zamon uchun had ishlatiladi, lekin undan keyingi past participle o‘zgarmaydi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I got my phone repair yesterday.</s><br>✓ <strong>I got my phone repaired yesterday.</strong><br>Narsa bajarilgan ishni qabul qilgani uchun repair emas, past participle bo‘lgan repaired kerak.</li><li>✗ <s>She had her hair cutted last Friday.</s><br>✓ <strong>She had her hair cut last Friday.</strong><br>Cut fe’lining past participle shakli ham cut bo‘ladi.</li><li>✗ <s>We are having the walls paint this week.</s><br>✓ <strong>We are having the walls painted this week.</strong><br>Have dan keyin bajarilgan ishni bildiruvchi past participle ishlatiladi.</li><li>✗ <s>Did you had your jacket cleaned?</s><br>✓ <strong>Did you have your jacket cleaned?</strong><br>Did dan keyin asosiy fe’lning boshlang‘ich shakli, ya’ni have keladi.</li><li>✗ <s>He has his car service every month.</s><br>✓ <strong>He has his car serviced every month.</strong><br>Car ish-harakatni qabul qilgani uchun service emas, serviced ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ my eyes tested every year.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has"
+       },
+       {
+        "key": "B",
+        "text": "have"
+       },
+       {
+        "key": "C",
+        "text": "am having"
+       },
+       {
+        "key": "D",
+        "text": "had"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Every year muntazam ishni bildiradi, shuning uchun hozirgi oddiy zamonda have ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Maya is ___ a new kitchen fitted this week.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has"
+       },
+       {
+        "key": "B",
+        "text": "having"
+       },
+       {
+        "key": "C",
+        "text": "had"
+       },
+       {
+        "key": "D",
+        "text": "have"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Is dan keyin davomiy shakldagi having keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ our tickets printed yesterday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has"
+       },
+       {
+        "key": "B",
+        "text": "have"
+       },
+       {
+        "key": "C",
+        "text": "had"
+       },
+       {
+        "key": "D",
+        "text": "were having"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Yesterday o‘tgan zamonni talab qiladi, shuning uchun had to‘g‘ri."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He needs to ___ his suit cleaned.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has"
+       },
+       {
+        "key": "B",
+        "text": "had"
+       },
+       {
+        "key": "C",
+        "text": "have"
+       },
+       {
+        "key": "D",
+        "text": "having"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "To dan keyin fe’lning boshlang‘ich shakli have keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you have the parcel delivered yesterday?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Did"
+       },
+       {
+        "key": "B",
+        "text": "Have"
+       },
+       {
+        "key": "C",
+        "text": "Do"
+       },
+       {
+        "key": "D",
+        "text": "Are"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "O‘tgan zamondagi so‘roq gap Did bilan boshlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They haven’t ___ the windows replaced yet.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have"
+       },
+       {
+        "key": "B",
+        "text": "has"
+       },
+       {
+        "key": "C",
+        "text": "had"
+       },
+       {
+        "key": "D",
+        "text": "having"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Present perfect inkorida haven’t dan keyin had ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nodira ___ her phone repaired yesterday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "have"
+       },
+       {
+        "key": "B",
+        "text": "having"
+       },
+       {
+        "key": "C",
+        "text": "had"
+       },
+       {
+        "key": "D",
+        "text": "has"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Yesterday sababli o‘tgan zamondagi had kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You can ___ your photo taken here.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had"
+       },
+       {
+        "key": "B",
+        "text": "having"
+       },
+       {
+        "key": "C",
+        "text": "have"
+       },
+       {
+        "key": "D",
+        "text": "has"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Modal fe’l can dan keyin have ning boshlang‘ich shakli ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "A plumber ___ (have) our kitchen sink fixed last Friday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "Last Friday o‘tgan zamonni bildiradi, shuning uchun had ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (get) my portrait taken at the festival.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "got"
+     ],
+     "explanation": "Gap o‘tgan zamonda, get fe’lining o‘tgan shakli got."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Are you going to ___ (have) your suit cleaned?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Going to dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She has ___ (have) the locks changed already.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "Present perfect tuzilmasida has dan keyin had ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We should ___ (get) our bikes serviced before the trip.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "get"
+     ],
+     "explanation": "Should modal fe’lidan keyin get ning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Did he ___ (have) his laptop repaired last week?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Did dan keyin have ning boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They aren’t ___ (have) the windows replaced this month.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "having"
+     ],
+     "explanation": "Are not dan keyin davomiy shakldagi having keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (have) the documents translated at the moment.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "am having"
+     ],
+     "explanation": "At the moment hozir davom etayotgan ishni bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziza",
+       "had",
+       "her",
+       "phone",
+       "screen",
+       "replaced",
+       "yesterday"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Aziza had her phone screen replaced yesterday."
+     ],
+     "explanation": "Had dan keyin avval narsa, keyin ishni bildiruvchi past participle keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Have",
+       "you",
+       "had",
+       "the",
+       "kitchen",
+       "painted",
+       "yet"
+      ],
+      "distractors": [
+       "did"
+      ]
+     },
+     "acceptedAnswers": [
+      "Have you had the kitchen painted yet?"
+     ],
+     "explanation": "Present perfect so‘rog‘ida have egadan oldin, had esa asosiy tuzilmada keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "are",
+       "getting",
+       "our",
+       "roof",
+       "checked",
+       "this",
+       "week"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "We are getting our roof checked this week."
+     ],
+     "explanation": "Davomiy shaklda are getting ishlatiladi, so‘ng narsa va past participle keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Kamol",
+       "will",
+       "have",
+       "his",
+       "passport",
+       "renewed",
+       "soon"
+      ],
+      "distractors": [
+       "has"
+      ]
+     },
+     "acceptedAnswers": [
+      "Kamol will have his passport renewed soon."
+     ],
+     "explanation": "Will dan keyin have ning boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "got",
+       "their",
+       "photos",
+       "printed",
+       "near",
+       "the",
+       "station"
+      ],
+      "distractors": [
+       "print"
+      ]
+     },
+     "acceptedAnswers": [
+      "They got their photos printed near the station."
+     ],
+     "explanation": "Got dan keyin narsa, undan keyin printed past participle shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "need",
+       "to",
+       "have",
+       "these",
+       "trousers",
+       "shortened"
+      ],
+      "distractors": [
+       "shorten"
+      ]
+     },
+     "acceptedAnswers": [
+      "I need to have these trousers shortened."
+     ],
+     "explanation": "Have dan keyin trousers narsa, shortened esa past participle bo‘lib keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I got my phone repair yesterday.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "repaired"
+     ],
+     "explanation": "Phone bajarilgan ishni qabul qilgani uchun past participle kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She had her hair cutted last Friday.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "cut"
+     ],
+     "explanation": "Cut fe’lining past participle shakli cut bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We are having the walls paint this week.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "painted"
+     ],
+     "explanation": "Have something done tuzilmasida fe’l past participle shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Did you had your jacket cleaned?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Did dan keyin have ning boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He has his car service every month.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "serviced"
+     ],
+     "explanation": "Car ish-harakatni qabul qilgani sababli serviced kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I had my passport renew last month.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "renewed"
+     ],
+     "explanation": "Passport uchun bajarilgan ish past participle bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ma’nosiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Boshqaga xizmat bajartirilgan"
+       },
+       {
+        "id": "c2",
+        "label": "Kutilmagan hodisa yuz bergan"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I had my jacket cleaned before the interview.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "They are having their bathroom renovated.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "We got our family photos printed.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "He has his car serviced every spring.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "Malika had her bag stolen on the train.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "The storm had our fence damaged.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "I had my wallet taken at the market.",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "They had their windows broken during the match.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "We had our front door painted last month.",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men soatimni kecha tuzattirdim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I had my watch repaired yesterday.",
+      "I got my watch repaired yesterday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U ertaga sochini oldirtiradi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She will have her hair cut tomorrow.",
+      "She will get her hair cut tomorrow.",
+      "He will have his hair cut tomorrow.",
+      "He will get his hair cut tomorrow."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz derazalarni almashtirtirdik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We had the windows replaced.",
+      "We got the windows replaced."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Avtobusda Dilnozaning sumkasini o‘g‘irlashdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Dilnoza had her bag stolen on the bus."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men hujjatlarni tarjima qildirdim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I had the documents translated.",
+      "I got the documents translated."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

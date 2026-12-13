@@ -1,0 +1,665 @@
+{
+ "unit": 143,
+ "section": "Phrasal verbs",
+ "sectionUz": "Frazali fe’llar",
+ "title": "Phrasal verbs 7: up (1)",
+ "level": "B2",
+ "summary": "Up bilan keladigan phrasal verb’larning asosiy ma’nolari va gapdagi qo‘llanishini tushunasiz.",
+ "explanation": "<p>Phrasal verb fe’l va undan keyin keladigan zarrachadan tuziladi; up fe’lga yangi ma’no qo‘shishi mumkin. Bu darsda up tugallanish yoki to‘liq sarflashni, ortish yoki kuchayishni, shuningdek, biror masalaning yuzaga chiqishini bildiradigan birikmalarni o‘rganasiz.</p>\n<h3>Biror ishni tugatish yoki hammasini sarflash</h3>\n<p><strong>Use up</strong> biror narsani oxirigacha ishlatib tugatishni, <strong>fill up</strong> esa biror narsani to‘ldirishni anglatadi. <strong>Eat up</strong> ovqatning hammasini yeb tugatish ma’nosida ishlatiladi. Bu birikmalarda to‘ldiruvchi ot fe’ldan keyin yoki up’dan keyin kelishi mumkin; olmosh esa fe’l bilan up orasida turadi.</p>\n<ul><li>We used up all the flour.<br><em>Unning hammasini ishlatib bo‘ldik.</em></li><li>Please fill up the bottle.<br><em>Iltimos, idishni to‘ldiring.</em></li></ul>\n<h3>Ortish yoki kuchayish</h3>\n<p><strong>Build up</strong> asta-sekin to‘planish yoki kuchayishni, <strong>heat up</strong> esa isitishni bildiradi. Birikma gapda zamonga qarab tuslanadi, lekin up o‘zgarmaydi. <strong>Build up</strong> ko‘pincha his-tuyg‘u, bosim yoki ishonch kabi narsalar haqida ishlatiladi.</p>\n<ul><li>The crowd’s excitement built up before the match.<br><em>O‘yin oldidan olomonning hayajoni tobora ortdi.</em></li><li>Heat up the soup before serving it.<br><em>Sho‘rvani tortishdan oldin isitib oling.</em></li></ul>\n<h3>Masala yuzaga chiqishi yoki tilga olinishi</h3>\n<p><strong>Come up</strong> kutilmaganda paydo bo‘lgan masala yoki vaziyat haqida aytiladi. <strong>Bring up</strong> esa mavzuni suhbatga olib kirish, ya’ni uni tilga olish demakdir. <strong>Bring up</strong> bu ma’noda to‘ldiruvchi bilan keladi: olmosh bo‘lsa, u fe’l va up orasida turadi.</p>\n<ul><li>A problem came up during the meeting.<br><em>Yig‘ilish paytida bir muammo yuzaga chiqdi.</em></li><li>Nodira brought up the travel plans at lunch.<br><em>Nodira tushlikda sayohat rejasini tilga oldi.</em></li></ul>\n<h3>Voyaga yetish yoki oxir-oqibat bir holatga kelish</h3>\n<p><strong>Grow up</strong> bolalikdan katta bo‘lish, voyaga yetish ma’nosini beradi. <strong>End up</strong> esa jarayon yoki kutilmagan o‘zgarishdan so‘ng qanday natijaga kelganimizni ko‘rsatadi. Undan keyin ot, sifat yoki fe’lning -ing shakli kelishi mumkin.</p>\n<ul><li>Aziz grew up in Samarkand.<br><em>Aziz Samarqandda ulg‘aygan.</em></li><li>We ended up taking a taxi.<br><em>Oxiri taksida ketishga to‘g‘ri keldi.</em></li></ul>\n<h3>Ushbu darsdagi asosiy qoliplar</h3>\n<table><thead><tr><th>Qolip</th><th>Misol shakli</th></tr></thead><tbody><tr><td>Fe’l + up + ot</td><td>use up the paper</td></tr><tr><td>Fe’l + ot + up</td><td>use the paper up</td></tr><tr><td>Fe’l + olmosh + up</td><td>use it up</td></tr><tr><td>Fe’l + up (to‘ldiruvchisiz)</td><td>A problem came up.</td></tr><tr><td>End up + -ing</td><td>end up waiting</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Use up, fill up va bring up bilan olmoshni fe’l bilan up orasiga qo‘ying: use it up.</li><li>Come up bu darsda “yuzaga chiqmoq”, bring up esa “tilga olmoq” ma’nosida.</li><li>End up’dan keyin harakat kelsa, fe’lga -ing qo‘shing.</li><li>Phrasal verb’dagi up o‘zgarmaydi; zamonga qarab asosiy fe’l tuslanadi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>We used up it yesterday.</s><br>✓ <strong>We used it up yesterday.</strong><br>Olmosh to‘ldiruvchi ajraladigan birikmada fe’l va up orasida keladi.</li><li>✗ <s>A question brought up in class.</s><br>✓ <strong>A question came up in class.</strong><br>Savolning o‘zi yuzaga chiqsa, bu ma’noda come up ishlatiladi.</li><li>✗ <s>She ended up to work late.</s><br>✓ <strong>She ended up working late.</strong><br>End up’dan keyin harakatni bildirish uchun fe’lning -ing shakli keladi.</li><li>✗ <s>He grew up in Bukhara and is a child now.</s><br>✓ <strong>He grew up in Bukhara and is an adult now.</strong><br>Grow up voyaga yetish jarayonini bildiradi.</li><li>✗ <s>They filled the tank up it.</s><br>✓ <strong>They filled the tank up.</strong><br>Fill up’dan keyin shu ma’noda ortiqcha olmosh qo‘shilmaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ all the juice before lunch.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "came up"
+       },
+       {
+        "key": "B",
+        "text": "grew up"
+       },
+       {
+        "key": "C",
+        "text": "used up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Biror narsani oxirigacha sarflash uchun use up ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "A new issue ___ during the call.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "ate up"
+       },
+       {
+        "key": "B",
+        "text": "came up"
+       },
+       {
+        "key": "C",
+        "text": "filled up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Masala yuzaga chiqqanda come up ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Could you ___ the glass with water?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "end up"
+       },
+       {
+        "key": "B",
+        "text": "fill up"
+       },
+       {
+        "key": "C",
+        "text": "bring up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Idishni to‘ldirish ma’nosida fill up mos keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Dilshod ___ in a small village.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "heated up"
+       },
+       {
+        "key": "B",
+        "text": "used up"
+       },
+       {
+        "key": "C",
+        "text": "grew up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Grow up bolalikdan katta bo‘lishni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Mina ___ the budget at the meeting.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "brought up"
+       },
+       {
+        "key": "B",
+        "text": "built up"
+       },
+       {
+        "key": "C",
+        "text": "filled up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Mavzuni suhbatda tilga olish uchun bring up ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ waiting for the next bus.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "grew up"
+       },
+       {
+        "key": "B",
+        "text": "ended up"
+       },
+       {
+        "key": "C",
+        "text": "came up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Oxir-oqibat kutishga majbur bo‘lish end up waiting bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The tension ___ as the deadline got closer.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "ate up"
+       },
+       {
+        "key": "B",
+        "text": "brought up"
+       },
+       {
+        "key": "C",
+        "text": "built up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Asta-sekin kuchaygan taranglik uchun build up ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please ___ the soup before dinner.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "grow up"
+       },
+       {
+        "key": "B",
+        "text": "come up"
+       },
+       {
+        "key": "C",
+        "text": "heat up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Biror narsani isitish uchun heat up ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (use up) the last of the sugar.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "used up"
+     ],
+     "explanation": "O‘tgan zamonda use up fe’li used up bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The meeting ___ (bring up) an important concern.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "brought up"
+     ],
+     "explanation": "Mavzuni ko‘tarish ma’nosidagi bring o‘tgan zamonda brought bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "A repair problem ___ (come up) this morning.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "came up"
+     ],
+     "explanation": "Come up o‘tgan zamonda came up shaklini oladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My cousins ___ (grow up) near the sea.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "grew up"
+     ],
+     "explanation": "Grow up o‘tgan zamonda grew up bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (end up) staying an extra night.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "ended up"
+     ],
+     "explanation": "End up’dan keyin staying kabi -ing shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The team’s confidence ___ (build up) over time.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "built up"
+     ],
+     "explanation": "Build up o‘tgan zamonda built up shaklini oladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please ___ (fill up) the kettle before you switch it on.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "fill up"
+     ],
+     "explanation": "Please’dan keyin fe’lning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (heat up) the leftovers for lunch yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "heated up"
+     ],
+     "explanation": "Heat up o‘tgan zamonda heated up bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "used",
+       "up",
+       "all",
+       "the",
+       "rice"
+      ],
+      "distractors": [
+       "it"
+      ]
+     },
+     "acceptedAnswers": [
+      "We used up all the rice."
+     ],
+     "explanation": "Use up bilan olmosh bo‘lmasa, to‘ldiruvchi ot ham fe’ldan keyin kelishi mumkin."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "brought",
+       "up",
+       "the",
+       "idea",
+       "at",
+       "lunch"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She brought up the idea at lunch."
+     ],
+     "explanation": "Bring up’dan keyin tilga olinayotgan mavzu keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "A",
+       "strange",
+       "question",
+       "came",
+       "up",
+       "yesterday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "A strange question came up yesterday."
+     ],
+     "explanation": "Come up bu gapda yangi savol yuzaga kelganini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "ended",
+       "up",
+       "taking",
+       "the",
+       "train",
+       "home"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They ended up taking the train home."
+     ],
+     "explanation": "End up’dan keyin harakat -ing shaklida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "heat",
+       "up",
+       "the",
+       "soup",
+       "for",
+       "us"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Please heat up the soup for us."
+     ],
+     "explanation": "Heat up’dan keyin isitilayotgan narsa keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "pressure",
+       "built",
+       "up",
+       "over",
+       "several",
+       "weeks"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The pressure built up over several weeks."
+     ],
+     "explanation": "Build up bu yerda bosimning asta-sekin ortishini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We used out all the batteries.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "up"
+     ],
+     "explanation": "Narsani oxirigacha sarflash ma’nosi use up bilan beriladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "A good question came over during class.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "up"
+     ],
+     "explanation": "Savolning yuzaga chiqishi uchun come up ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He ended up to sleep on the sofa.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "sleeping"
+     ],
+     "explanation": "End up’dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She brought on the topic of rent.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "up"
+     ],
+     "explanation": "Mavzuni suhbatga kiritish uchun bring up ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The children grew down in Tashkent.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "up"
+     ],
+     "explanation": "Voyaga yetish ma’nosidagi birikma grow up bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Could you fill over my cup?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "up"
+     ],
+     "explanation": "Idishni to‘ldirish uchun fill up ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni ma’nosiga ko‘ra guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Tugatish yoki to‘ldirish"
+       },
+       {
+        "id": "c2",
+        "label": "Yuzaga chiqish yoki tilga olish"
+       },
+       {
+        "id": "c3",
+        "label": "O‘sish yoki natija"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "use up the paper",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "fill up the bottle",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "eat up your dinner",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "heat up the soup",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "a problem came up",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "bring up a concern",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "grow up in Khiva",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "end up taking a taxi",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "build up confidence",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular barcha qahvani ishlatib bo‘lishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They used up all the coffee.",
+      "They used all the coffee up."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yig‘ilishda yangi masala yuzaga chiqdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "A new issue came up at the meeting."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U bolaligida Andijonda ulg‘aygan.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He grew up in Andijan.",
+      "She grew up in Andijan."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu mavzuni kechki ovqatda tilga oldim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I brought up this topic at dinner.",
+      "I brought this topic up at dinner."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Oxiri biz uyda qolishga qaror qildik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We ended up staying at home."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

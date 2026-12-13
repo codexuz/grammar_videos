@@ -1,0 +1,676 @@
+{
+ "unit": 92,
+ "section": "Relative clauses",
+ "sectionUz": "Nisbiy ergash gaplar",
+ "title": "Relative clauses 1: clauses with who/that/which",
+ "level": "B1",
+ "summary": "Odam va narsalarni who, that yoki which bilan aniqlovchi gaplar tuzishni o‘rganasiz.",
+ "explanation": "<p>Relative clause ot haqida qo‘shimcha ma’lumot berib, qaysi odam yoki narsa nazarda tutilayotganini aniqlaydi. Bu gaplar odamlar va narsalarni aniqroq tasvirlashga yordam beradi.</p>\n<h3>Relative clause nima uchun kerak?</h3>\n<p>Relative clause otni aniqlaydi: <strong>who lives next door</strong> qaysi ayol haqida gap ketayotganini bildiradi. Bu kabi aniqlovchi relative clause odatda vergul bilan ajratilmaydi.</p>\n<ul><li>The woman who lives next door is a doctor.<br><em>Qo‘shni uyda yashaydigan ayol shifokor.</em></li><li>I found the keys that you lost.<br><em>Yo‘qotgan kalitlaringizni topdim.</em></li></ul>\n<h3>Odamlar uchun who yoki that</h3>\n<p>Odamlarni aniqlaganda <strong>who</strong> ishlatish odatiy. <strong>That</strong> ham odamlar uchun ishlatilishi mumkin, ayniqsa kundalik nutqda.</p>\n<ul><li>The chef who made our lunch is from Bukhara.<br><em>Tushligimizni tayyorlagan oshpaz Buxorodan.</em></li><li>I know a student that speaks Korean.<br><em>Men koreyscha gapiradigan bir talabani taniyman.</em></li></ul>\n<h3>Narsalar uchun which yoki that</h3>\n<p>Narsa yoki hayvonni aniqlaganda <strong>which</strong> yoki <strong>that</strong> ishlatish mumkin. <strong>Which</strong> narsalar haqida, <strong>that</strong> esa odamlar va narsalar haqida qo‘llana oladi.</p>\n<ul><li>The phone which has a red case is mine.<br><em>Qizil g‘ilofli telefon meniki.</em></li><li>We watched a film that won an award.<br><em>Biz mukofot olgan filmni ko‘rdik.</em></li></ul>\n<h3>Relative pronoun gapda qanday ishlaydi?</h3>\n<p><strong>Who</strong>, <strong>that</strong> yoki <strong>which</strong> oldingi otga ishora qilib, uni keyingi ma’lumot bilan bog‘laydi. Relative clause ichida bu so‘zlar ega bo‘lishi mumkin yoki fe’lga tegishli obyektni bildirishi mumkin.</p>\n<ul><li>The girl who sits by the window is my cousin.<br><em>Deraza yonida o‘tiradigan qiz mening amakivachcham.</em></li><li>This is the bag that I bought in Tashkent.<br><em>Bu Toshkentda sotib olgan sumkam.</em></li></ul>\n<h3>Odam va narsalar uchun relative pronoun</h3>\n<table><thead><tr><th>Nimani aniqlaydi?</th><th>Ishlatiladigan so‘zlar</th><th>Misol</th></tr></thead><tbody><tr><td>Odam</td><td>who / that</td><td>a teacher who speaks Spanish</td></tr><tr><td>Narsa yoki hayvon</td><td>which / that</td><td>a film that starts at eight</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Odam haqida bo‘lsa, odatda who ni tanlang.</li><li>Narsa haqida bo‘lsa, which yoki that ishlating.</li><li>That odamlar va narsalar uchun ham ishlatilishi mumkin.</li><li>Aniqlovchi relative clause oldidan odatda vergul qo‘yilmaydi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>The woman which lives upstairs is a nurse.</s><br>✓ <strong>The woman who lives upstairs is a nurse.</strong><br>Odamni aniqlash uchun bu yerda who ishlatiladi.</li><li>✗ <s>I bought a chair who was on sale.</s><br>✓ <strong>I bought a chair that was on sale.</strong><br>Chair narsa bo‘lgani uchun who ishlatilmaydi.</li><li>✗ <s>The guide which showed us the city was friendly.</s><br>✓ <strong>The guide who showed us the city was friendly.</strong><br>Guide odamni bildiradi, shuning uchun who mos.</li><li>✗ <s>The café who we visited was crowded.</s><br>✓ <strong>The café which we visited was crowded.</strong><br>Café joy bo‘lsa ham, bu gapda narsa sifatida aniqlanadi.</li><li>✗ <s>The dog which lives with my aunt is very gentle.</s><br>✓ <strong>The dog that lives with my aunt is very gentle.</strong><br>Hayvon uchun which ham, that ham ishlatilishi mumkin; bu yerda that to‘g‘ri variant.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The doctor ___ treated my brother was very kind.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "which"
+       },
+       {
+        "key": "B",
+        "text": "where"
+       },
+       {
+        "key": "C",
+        "text": "who"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Doctor odam, shuning uchun who ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I returned the jacket ___ had a broken zip.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "which"
+       },
+       {
+        "key": "B",
+        "text": "who"
+       },
+       {
+        "key": "C",
+        "text": "where"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Jacket narsa, shuning uchun which mos."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The boy ___ won the chess game is my neighbor.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "who"
+       },
+       {
+        "key": "B",
+        "text": "which"
+       },
+       {
+        "key": "C",
+        "text": "when"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Boy odamni bildiradi va who bilan aniqlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This is the bus ___ goes to the airport.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "who"
+       },
+       {
+        "key": "B",
+        "text": "which"
+       },
+       {
+        "key": "C",
+        "text": "where"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bus narsa, shu sababli which ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We met a woman ___ designs furniture.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "who"
+       },
+       {
+        "key": "B",
+        "text": "which"
+       },
+       {
+        "key": "C",
+        "text": "where"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Woman odam bo‘lgani uchun who tanlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The watch ___ stopped working was a gift.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "which"
+       },
+       {
+        "key": "B",
+        "text": "who"
+       },
+       {
+        "key": "C",
+        "text": "where"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Watch narsa, shuning uchun which kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The musician ___ lives in Samarkand plays the tanbur.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "who"
+       },
+       {
+        "key": "B",
+        "text": "which"
+       },
+       {
+        "key": "C",
+        "text": "when"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Musician odamni bildiradi va who bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I like the song ___ you sent me.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "who"
+       },
+       {
+        "key": "B",
+        "text": "where"
+       },
+       {
+        "key": "C",
+        "text": "which"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Song narsa bo‘lgani uchun which mos keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The mechanic ___ (work) near our home is very helpful.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "who works",
+      "that works"
+     ],
+     "explanation": "Odamni aniqlaydigan who yoki that dan keyin birlikdagi works keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I chose a restaurant ___ (serve) vegetarian food.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "which serves",
+      "that serves"
+     ],
+     "explanation": "Restaurant narsa sifatida aniqlanadi va birlikdagi fe’l bilan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The students ___ (live) in this building are from Korea.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "who live",
+      "that live"
+     ],
+     "explanation": "Ko‘plikdagi students uchun fe’lning live shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She showed me the photos ___ (we / take) in Khiva.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "which we took",
+      "that we took"
+     ],
+     "explanation": "Photos narsalarni bildiradi, shuning uchun which yoki that ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "A man ___ (know) my father works at the bank.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "who knows",
+      "that knows"
+     ],
+     "explanation": "Man odamni bildiradi, birlikdagi fe’l esa knows bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The computer ___ (belong) to the library is very old.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "which belongs",
+      "that belongs"
+     ],
+     "explanation": "Computer narsa bo‘lgani uchun which yoki that keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I thanked the nurses ___ (help) my grandmother.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "who helped",
+      "that helped"
+     ],
+     "explanation": "Nurses odamlarni bildiradi va o‘tgan zamondagi helped bilan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He repaired the bike ___ (his cousin / give) him.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "which his cousin gave",
+      "that his cousin gave"
+     ],
+     "explanation": "Bike narsa, undan keyin ega va fe’l kelgan clause ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "woman",
+       "who",
+       "teaches",
+       "us",
+       "lives",
+       "nearby"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The woman who teaches us lives nearby."
+     ],
+     "explanation": "Who odamni aniqlaydi va undan keyin fe’l keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "found",
+       "the",
+       "keys",
+       "that",
+       "you",
+       "lost"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I found the keys that you lost."
+     ],
+     "explanation": "That kalitlarni aniqlovchi qo‘shimcha ma’lumotni boshlaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "met",
+       "a",
+       "guide",
+       "who",
+       "knows",
+       "Samarkand"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We met a guide who knows Samarkand."
+     ],
+     "explanation": "Odamni bildirgan guide so‘zidan keyin who keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "is",
+       "the",
+       "café",
+       "which",
+       "serves",
+       "fresh",
+       "bread"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "This is the café which serves fresh bread."
+     ],
+     "explanation": "Which narsa yoki joyni aniqlovchi clause ni boshlaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "bus",
+       "that",
+       "stops",
+       "here",
+       "goes",
+       "downtown"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The bus that stops here goes downtown."
+     ],
+     "explanation": "That bus haqida qo‘shimcha ma’lumotni beradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "adopted",
+       "a",
+       "dog",
+       "that",
+       "loves",
+       "children"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They adopted a dog that loves children."
+     ],
+     "explanation": "That hayvonni aniqlab, clause ichidagi egani bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The actor which won the prize thanked everyone.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "who"
+     ],
+     "explanation": "Actor odam bo‘lgani uchun who ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The table who stands by the door is new.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Table narsa, shuning uchun which mos."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I spoke to a teacher which knows my sister.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "who"
+     ],
+     "explanation": "Teacher odamni bildiradi, shu sababli who ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The coat who I bought is too large.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "that"
+     ],
+     "explanation": "Coat narsa bo‘lgani uchun that ishlatish mumkin."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The child which found the kitten called us.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "who"
+     ],
+     "explanation": "Child odamni bildirgani uchun who kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We stayed in a hotel who had a small pool.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "which"
+     ],
+     "explanation": "Hotel narsa sifatida aniqlanadi, shu bois which ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir birikmani berilgan guruhlardan biriga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Odam: who"
+       },
+       {
+        "id": "c2",
+        "label": "Narsa: which"
+       },
+       {
+        "id": "c3",
+        "label": "Odam yoki narsa: that"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "the nurse who works nights",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "a film which won an award",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "the book that I borrowed",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "a driver who knows the route",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "the soup which tastes spicy",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "a person that speaks four languages",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "the artist who painted this picture",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "a machine which makes coffee",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "the dog that follows me home",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Deraza yonida o‘tiradigan qiz mening amakivachcham.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The girl who sits by the window is my cousin.",
+      "The girl that sits by the window is my cousin."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men yo‘qotgan kalitlarni topdim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I found the keys that I lost.",
+      "I found the keys which I lost."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bizga yo‘l ko‘rsatgan yigit Toshkentdan edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The boy who showed us the way was from Tashkent.",
+      "The boy that showed us the way was from Tashkent."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U menga yomg‘irda kiyadigan kurtkasini berdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She gave me the jacket that she wears in the rain.",
+      "She gave me the jacket which she wears in the rain."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men yordam bergan ayol hamshira ekan.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The woman who I helped was a nurse.",
+      "The woman that I helped was a nurse."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

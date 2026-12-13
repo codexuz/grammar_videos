@@ -1,0 +1,687 @@
+{
+ "unit": 88,
+ "section": "Pronouns and determiners",
+ "sectionUz": "Olmoshlar va aniqlovchilar",
+ "title": "All / all of; most / most of; no / none of etc.",
+ "level": "B2",
+ "summary": "All, most, no va none so‘zlarini otlar hamda olmoshlar bilan to‘g‘ri ishlata olasiz.",
+ "explanation": "<p>All, most, no va none miqdorni bildiradi, lekin ulardan keyin ot yoki olmosh kelishiga qarab shakl o‘zgaradi. Ayniqsa, qachon of ishlatishni bilish gapni aniq va tabiiy tuzishga yordam beradi.</p> <h3>All va most + ot</h3> <p>Umumiy ma’noda <strong>all</strong> va <strong>most</strong> so‘zlaridan keyin otni bevosita ishlatish mumkin. Bu yerda <strong>all</strong> «barcha», <strong>most</strong> esa «ko‘pchilik» degan ma’noni beradi.</p>\n<ul><li>All guests must show their tickets.<br><em>Barcha mehmonlar chiptalarini ko‘rsatishi kerak.</em></li><li>Most children enjoy this game.<br><em>Ko‘pchilik bolalar bu o‘yinni yoqtiradi.</em></li></ul>\n<h3>Aniq guruh haqida: all of va most of</h3>\n<p>Aniq bir guruh yoki narsalar haqida gapirganda <strong>all of</strong> va <strong>most of</strong> dan keyin the, my, these kabi aniqlovchi keladi. Ot oldidan <strong>of</strong> ni tushirib ham aytish mumkin: <strong>all the windows</strong> yoki <strong>most my neighbours</strong> emas, balki <strong>most of my neighbours</strong>.</p>\n<ul><li>All of the windows were open.<br><em>Derazalarning hammasi ochiq edi.</em></li><li>Most of my neighbours work nearby.<br><em>Qo‘shnilarimning ko‘pchiligi yaqin atrofda ishlaydi.</em></li></ul>\n<h3>Olmoshlar bilan of</h3>\n<p>Kishilik olmoshi oldidan <strong>all</strong> yoki <strong>most</strong> kelsa, odatda <strong>of</strong> ishlatiladi. Masalan, <strong>all of us</strong> va <strong>most of them</strong> deb aytiladi, <strong>all us</strong> yoki <strong>most them</strong> emas.</p>\n<ul><li>All of us enjoyed the concert.<br><em>Barchamiz konsertdan zavq oldik.</em></li><li>Most of them arrived early.<br><em>Ularning ko‘pchiligi erta yetib keldi.</em></li></ul>\n<h3>No va none of</h3>\n<p><strong>No</strong> otning oldidan kelib, «yo‘q» ma’nosini beradi; undan keyin <strong>of</strong> ishlatilmaydi. <strong>None of</strong> esa «hech biri» ma’nosida kelib, undan keyin aniqlovchili ot yoki olmosh ishlatiladi.</p>\n<ul><li>There are no clean cups.<br><em>Toza piyolalar yo‘q.</em></li><li>None of the cups are clean.<br><em>Piyolalarning hech biri toza emas.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Vazifa</th><th>Shakl</th><th>Misol</th></tr></thead><tbody><tr><td>Umumiy guruh</td><td>all / most / no + ot</td><td>Most visitors take photos.</td></tr><tr><td>Aniq guruh</td><td>all / most + of + aniqlovchi + ot</td><td>All of the seats are taken.</td></tr><tr><td>Olmosh bilan</td><td>all / most / none + of + olmosh</td><td>None of them called.</td></tr><tr><td>Ot bilan «hech qanday»</td><td>no + ot</td><td>There is no milk.</td></tr><tr><td>Aniq guruhdan «hech biri»</td><td>none of + aniqlovchi + ot</td><td>None of the milk was wasted.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Umumiy guruh: <strong>most people</strong>; aniq guruh: <strong>most of the people</strong>.</li><li>Olmoshdan oldin <strong>of</strong> qo‘ying: <strong>all of us</strong>, <strong>most of them</strong>, <strong>none of it</strong>.</li><li><strong>No</strong> dan keyin ot keladi; <strong>none of</strong> dan keyin odatda aniqlovchili ot yoki olmosh keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Most of people use this app.</s><br>✓ <strong>Most people use this app.</strong><br>Umumiy guruh nazarda tutilganda <strong>most</strong> dan keyin <strong>of</strong> kerak emas.</li><li>✗ <s>All them were waiting outside.</s><br>✓ <strong>All of them were waiting outside.</strong><br>Kishilik olmoshidan oldin <strong>of</strong> ishlatiladi.</li><li>✗ <s>No of the rooms has a balcony.</s><br>✓ <strong>None of the rooms has a balcony.</strong><br>«Hech biri» ma’nosida <strong>none of</strong> ishlatiladi, <strong>no of</strong> emas.</li><li>✗ <s>None students asked for help.</s><br>✓ <strong>No students asked for help.</strong><br>Otdan oldin «birorta ham yo‘q» ma’nosida <strong>no</strong> keladi.</li><li>✗ <s>Most the people arrived early.</s><br>✓ <strong>Most of the people arrived early.</strong><br>Aniqlovchili ot bilan <strong>most</strong> dan keyin <strong>of</strong> kerak.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ students bring lunch, but not everyone does.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "All of the"
+       },
+       {
+        "key": "B",
+        "text": "No"
+       },
+       {
+        "key": "C",
+        "text": "Most"
+       },
+       {
+        "key": "D",
+        "text": "None of the"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Hamma emas, ko‘pchilik haqida gap ketgani uchun most mos."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ the guests have arrived; the others are still travelling.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Most"
+       },
+       {
+        "key": "B",
+        "text": "No"
+       },
+       {
+        "key": "C",
+        "text": "Most of"
+       },
+       {
+        "key": "D",
+        "text": "None"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Aniq guruh — the guests — haqida gapirilgani uchun most of kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There is ___ coffee left; the pot is completely empty.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "all"
+       },
+       {
+        "key": "B",
+        "text": "no"
+       },
+       {
+        "key": "C",
+        "text": "none of"
+       },
+       {
+        "key": "D",
+        "text": "most"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "No bevosita coffee otining oldidan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I checked the boxes, but ___ them contained the cable.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "all"
+       },
+       {
+        "key": "B",
+        "text": "most"
+       },
+       {
+        "key": "C",
+        "text": "no"
+       },
+       {
+        "key": "D",
+        "text": "none of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Olmosh oldidan none of ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ my colleagues live near the station; nobody lives elsewhere.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Most of"
+       },
+       {
+        "key": "B",
+        "text": "None of"
+       },
+       {
+        "key": "C",
+        "text": "All"
+       },
+       {
+        "key": "D",
+        "text": "No"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ikkinchi qismda hech kim boshqa joyda yashamasligi aytilgani uchun all mos."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ the information was easy to understand, but a few details were confusing.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "All"
+       },
+       {
+        "key": "B",
+        "text": "None of"
+       },
+       {
+        "key": "C",
+        "text": "Most of"
+       },
+       {
+        "key": "D",
+        "text": "No"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Aniq ma’lumotning katta qismi nazarda tutilgan, shuning uchun most of ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We have ___ clean plates, so we need to wash some.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "all"
+       },
+       {
+        "key": "B",
+        "text": "no"
+       },
+       {
+        "key": "C",
+        "text": "none of"
+       },
+       {
+        "key": "D",
+        "text": "most"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu gapda toza tarelkalar umuman yo‘qligi aytilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ us had met before; every person was new to the group.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "No"
+       },
+       {
+        "key": "B",
+        "text": "All of"
+       },
+       {
+        "key": "C",
+        "text": "Most of"
+       },
+       {
+        "key": "D",
+        "text": "None of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Guruhdagi hech kim avval uchrashmagan, shuning uchun none of to‘g‘ri."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (all) the photos are backed up.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "All"
+     ],
+     "explanation": "All aniq guruhni bildiruvchi the photos dan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (most) people in our office cycle to work.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Most"
+     ],
+     "explanation": "Umumiy guruh haqida gap ketgani uchun most dan keyin of kelmaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (most) of the seats are already taken.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Most"
+     ],
+     "explanation": "Aniq guruhni bildiruvchi the seats bilan most of ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There is ___ (no) milk left.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "no"
+     ],
+     "explanation": "No sanalmaydigan milk otining oldidan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (none) of my friends drive to work.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "None"
+     ],
+     "explanation": "Aniqlovchili ot oldidan «hech biri» ma’nosida none of ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (all) of us enjoyed the show.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "All"
+     ],
+     "explanation": "Olmosh us bilan all of ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (no) trains run after midnight.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "No"
+     ],
+     "explanation": "No ko‘plikdagi ot bilan ham ishlatilib, hech qanday poyezd yo‘qligini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (none) of the information was useful.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "None"
+     ],
+     "explanation": "Aniq ma’lumotning hech biri haqida none of bilan gapiriladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "All",
+       "the",
+       "windows",
+       "were",
+       "open",
+       "this",
+       "morning"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "All the windows were open this morning."
+     ],
+     "explanation": "Aniq narsalar haqida all dan keyin the va ot keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Most",
+       "of",
+       "our",
+       "neighbours",
+       "work",
+       "nearby"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Most of our neighbours work nearby."
+     ],
+     "explanation": "Aniqlovchili ot oldidan most of ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "None",
+       "of",
+       "the",
+       "soup",
+       "was",
+       "left"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "None of the soup was left."
+     ],
+     "explanation": "Aniq miqdordagi narsaning hech biri qolmaganini none of bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "No",
+       "buses",
+       "stop",
+       "here",
+       "after",
+       "midnight"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "No buses stop here after midnight."
+     ],
+     "explanation": "No otning bevosita oldidan keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "All",
+       "of",
+       "them",
+       "enjoyed",
+       "the",
+       "museum",
+       "tour"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "All of them enjoyed the museum tour."
+     ],
+     "explanation": "Olmosh them oldidan of keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Most",
+       "people",
+       "prefer",
+       "a",
+       "quiet",
+       "table"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Most people prefer a quiet table."
+     ],
+     "explanation": "Umumiy ma’nodagi ot oldidan most bevosita keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "All of my friend live in Tashkent.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "friends"
+     ],
+     "explanation": "All of bu gapda bir nechta odamni bildiradi, shuning uchun ot ko‘plikda bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Most of the visitors was tired.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "were"
+     ],
+     "explanation": "Bu gapda visitors ko‘plikda, shu sababli fe’l ham ko‘plik shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "No of the rooms has a balcony.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "None"
+     ],
+     "explanation": "Aniq guruhdan «hech biri» deyish uchun none of ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "None students asked for help.",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "No"
+     ],
+     "explanation": "Otning oldida no students deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Most the people arrived early.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of the"
+     ],
+     "explanation": "Aniqlovchili ot oldidan most of the keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "All them were waiting outside.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of them"
+     ],
+     "explanation": "Olmosh bilan ishlatilganda all dan keyin of kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Iboralarni of kerak bo‘lmagan yoki of ishlatiladigan guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Of kerak emas"
+       },
+       {
+        "id": "c2",
+        "label": "Of ishlatiladi"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "most guests",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "no sugar",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "all our files",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "no rooms",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "most of the guests",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "none of it",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "all of us",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "all of these messages",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "none of the sugar",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Mehmonlarning ko‘pchiligi allaqachon kelgan.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Most of the guests have already arrived."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu xonada umuman stul yo‘q.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There are no chairs in this room."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ularning hech biri javob bermadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "None of them answered."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ko‘pchilik bolalar maktabga piyoda boradi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Most children walk to school."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bizga barcha hujjatlar kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We need all the documents.",
+      "We need all of the documents."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,683 @@
+{
+ "unit": 97,
+ "section": "Relative clauses",
+ "sectionUz": "Nisbiy ergash gaplar",
+ "title": "-ing and -ed clauses (the woman talking to Tom, the boy injured in the accident)",
+ "level": "C1",
+ "summary": "Noun ortidan -ing va -ed clause ishlatib, qisqa va tabiiy relative clause tuza olasiz.",
+ "explanation": "<p>Noun ortidan keladigan -ing va -ed clause odam yoki narsa haqida qo‘shimcha ma’lumot beradi. Ular ko‘pincha who, which yoki that va be fe’li bilan tuzilgan relative clause’ni ixchamlashtiradi.</p> <h3>-ing clause: ish-harakatni bajarayotgan noun</h3> <p>-ing clause noun ish-harakatni bajarayotganini bildiradi. U odatda faol ma’nodagi who/which/that + fe’l tuzilmasining qisqa shaklidir.</p>\n<ul><li>The woman talking to Tom is our new manager.<br><em>Tom bilan gaplashayotgan ayol bizning yangi menejerimiz.</em></li><li>Students waiting outside can come in now.<br><em>Tashqarida kutayotgan talabalar hozir kirishlari mumkin.</em></li></ul>\n<h3>-ed clause: ish-harakat ta’sir qilgan noun</h3>\n<p>-ed clause noun ish-harakatni o‘zi bajarmay, uning ta’sirini olganini bildiradi. Bu odatda majhul nisbatdagi who/which/that + be + past participle tuzilmasining qisqa shaklidir.</p>\n<ul><li>The files saved on this computer are backed up.<br><em>Bu kompyuterda saqlangan fayllarning zaxira nusxasi bor.</em></li><li>The boy injured in the accident is recovering.<br><em>Baxtsiz hodisada jarohat olgan bola tuzalib boryapti.</em></li></ul>\n<h3>Clause’ni noun’dan keyin qo‘ying</h3>\n<p>Bu qisqa clause doim o‘zi izohlayotgan noun’dan keyin keladi. U noun’ni ajratib ko‘rsatishi yoki u haqidagi ma’lumotni aniqlashtirishi mumkin.</p>\n<ul><li>We followed a path leading to the lake.<br><em>Biz ko‘lga olib boradigan so‘qmoqdan yurdik.</em></li><li>The paintings created by local artists are for sale.<br><em>Mahalliy rassomlar yaratgan rasmlar sotuvga qo‘yilgan.</em></li></ul>\n<h3>Qisqa shaklni to‘liq relative clause bilan bog‘lang</h3>\n<p>Qisqa shaklni to‘liq relative clause bilan almashtirib, ma’nosini tekshiring: <strong>The people invited to the meeting</strong> — <strong>the people who were invited to the meeting</strong>. Faol ma’noda esa <strong>the man sitting by the window</strong> — <strong>the man who is sitting by the window</strong>.</p>\n<ul><li>The people invited to the meeting have arrived.<br><em>Yig‘ilishga taklif qilingan odamlar yetib kelishdi.</em></li><li>The man sitting by the window is my uncle.<br><em>Deraza yonida o‘tirgan erkak mening amakim.</em></li></ul>\n<h3>Relative clause’ning qisqa shakli</h3>\n<table><thead><tr><th>Ma’no</th><th>Qisqa shakl</th><th>To‘liq shakl</th></tr></thead><tbody><tr><td>Noun ish-harakatni bajaradi</td><td>noun + verb-ing</td><td>noun + who/which/that + fe’l</td></tr><tr><td>Noun ish-harakat ta’sirini oladi</td><td>noun + past participle</td><td>noun + who/which/that + be + past participle</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>-ing shakli odatda faol ma’noni beradi: noun ish-harakatni bajaryapti.</li><li>-ed shakli odatda majhul ma’noni beradi: ish-harakat noun’ga qilingan.</li><li>Qisqartirishdan oldin noun’ning ish-harakatni bajarayotganini yoki uning ta’sirini olayotganini aniqlang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>The woman who talking to Tom is my aunt.</s><br>✓ <strong>The woman talking to Tom is my aunt.</strong><br>Qisqa shaklda who ishlatilmaydi; -ing shakli bevosita noun’dan keyin keladi.</li><li>✗ <s>The files saving on this computer are backed up.</s><br>✓ <strong>The files saved on this computer are backed up.</strong><br>Fayllar saqlash ishini bajarmaydi, ularda bu ish bajariladi.</li><li>✗ <s>The man sits by the window is my father.</s><br>✓ <strong>The man sitting by the window is my father.</strong><br>Noun’ni qisqa faol clause bilan izohlaganda fe’lga -ing qo‘shiladi.</li><li>✗ <s>The laptop stole from the office was found.</s><br>✓ <strong>The laptop stolen from the office was found.</strong><br>Noutbuk o‘g‘irlamaydi, uni o‘g‘irlashgan; shuning uchun past participle kerak.</li><li>✗ <s>The meals serving at this café are delicious.</s><br>✓ <strong>The meals served at this café are delicious.</strong><br>Taomlar xizmat ko‘rsatmaydi, ularga xizmat ko‘rsatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The woman ___ to Tom is my aunt.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "talking"
+       },
+       {
+        "key": "B",
+        "text": "talked"
+       },
+       {
+        "key": "C",
+        "text": "talks"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ayol suhbatni o‘zi olib boryapti, shuning uchun faol -ing shakli kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The documents ___ on the desk need signing.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "leaving"
+       },
+       {
+        "key": "B",
+        "text": "leave"
+       },
+       {
+        "key": "C",
+        "text": "left"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Hujjatlarni kimdir stol ustida qoldirgan, shu sababli past participle ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We spoke to a student ___ at Oxford.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "studies"
+       },
+       {
+        "key": "B",
+        "text": "studied"
+       },
+       {
+        "key": "C",
+        "text": "studying"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Talaba o‘qish ishini bajaryapti, shuning uchun -ing shakli mos."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The bridge ___ last year is already busy.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "building"
+       },
+       {
+        "key": "B",
+        "text": "builds"
+       },
+       {
+        "key": "C",
+        "text": "built"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ko‘prikni qurishgan, u qurilish ishini bajarmagan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I found a wallet ___ under the seat.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "hidden"
+       },
+       {
+        "key": "B",
+        "text": "hiding"
+       },
+       {
+        "key": "C",
+        "text": "hid"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hamyonni kimdir yashirgan, shuning uchun past participle ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "People ___ for the bus should stand here.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "waited"
+       },
+       {
+        "key": "B",
+        "text": "waiting"
+       },
+       {
+        "key": "C",
+        "text": "wait"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Odamlar avtobusni o‘zlari kutishyapti, demak faol -ing shakli kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The paintings ___ by local artists look wonderful.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "creating"
+       },
+       {
+        "key": "B",
+        "text": "created"
+       },
+       {
+        "key": "C",
+        "text": "create"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Rasmlarni rassomlar yaratgan, rasmlarning o‘zi yaratmagan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Anyone ___ the form must use black ink.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "completed"
+       },
+       {
+        "key": "B",
+        "text": "completes"
+       },
+       {
+        "key": "C",
+        "text": "completing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Formani to‘ldiradigan odam ish-harakatni o‘zi bajaradi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children ___ (play) in the yard belong to my neighbor.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "playing"
+     ],
+     "explanation": "Bolalar o‘ynash ish-harakatini o‘zlari bajaryapti."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Those ___ (invite) to the interview should arrive early.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "invited"
+     ],
+     "explanation": "Odamlarni suhbatga taklif qilishgan, demak majhul ma’no kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Do you know the woman ___ (stand) by the entrance?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "standing"
+     ],
+     "explanation": "Ayol kirish joyida o‘zi turibdi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The painting ___ (display) in the hall is by a local artist.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "displayed"
+     ],
+     "explanation": "Rasmni zalda namoyish qilishyapti, u ish-harakatni bajarmaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Workers ___ (repair) the road have closed this lane.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "repairing"
+     ],
+     "explanation": "Yo‘lni ta’mirlayotganlar — ish-harakatni bajarayotgan ishchilar."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The letters ___ (send) this morning should arrive tomorrow.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "sent"
+     ],
+     "explanation": "Xatlarni kimdir yuborgan, shu sababli past participle ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We followed a path ___ (lead) to the lake.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "leading"
+     ],
+     "explanation": "So‘qmoq ko‘l tomonga olib boradi, bu yerda faol -ing shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The man ___ (arrest) yesterday has been released.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "arrested"
+     ],
+     "explanation": "Erkakni hibsga olishgan, shuning uchun past participle ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "girl",
+       "speaking",
+       "to",
+       "our",
+       "teacher",
+       "is",
+       "Maya"
+      ],
+      "distractors": [
+       "who"
+      ]
+     },
+     "acceptedAnswers": [
+      "The girl speaking to our teacher is Maya."
+     ],
+     "explanation": "Faol qisqa clause noun’dan keyin keladi va -ing bilan tugaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "bike",
+       "parked",
+       "beside",
+       "the",
+       "café",
+       "belongs",
+       "to",
+       "Aziz"
+      ],
+      "distractors": [
+       "parking"
+      ]
+     },
+     "acceptedAnswers": [
+      "The bike parked beside the café belongs to Aziz."
+     ],
+     "explanation": "Velosipedni kimdir qo‘ygan, shu sababli past participle ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Anyone",
+       "living",
+       "near",
+       "the",
+       "station",
+       "can",
+       "walk"
+      ],
+      "distractors": [
+       "lived"
+      ]
+     },
+     "acceptedAnswers": [
+      "Anyone living near the station can walk."
+     ],
+     "explanation": "Yashash ish-harakatini odamlarning o‘zi bajaradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "food",
+       "prepared",
+       "by",
+       "my",
+       "mother",
+       "smells",
+       "wonderful"
+      ],
+      "distractors": [
+       "preparing"
+      ]
+     },
+     "acceptedAnswers": [
+      "The food prepared by my mother smells wonderful."
+     ],
+     "explanation": "Ovqatni onam tayyorlagan, demak noun majhul ma’noda keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "man",
+       "carrying",
+       "two",
+       "heavy",
+       "bags",
+       "is",
+       "my",
+       "neighbor"
+      ],
+      "distractors": [
+       "carried"
+      ]
+     },
+     "acceptedAnswers": [
+      "The man carrying two heavy bags is my neighbor."
+     ],
+     "explanation": "Erkak sumkalarni o‘zi ko‘tarib ketyapti."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "photos",
+       "taken",
+       "during",
+       "our",
+       "trip",
+       "look",
+       "beautiful"
+      ],
+      "distractors": [
+       "taking"
+      ]
+     },
+     "acceptedAnswers": [
+      "The photos taken during our trip look beautiful."
+     ],
+     "explanation": "Suratlarni kimdir olgan, shuning uchun past participle kerak."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The woman talked to Tom is my aunt.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "talking"
+     ],
+     "explanation": "Ayol suhbatlashayotgan bo‘lsa, faol qisqa clause’da -ing shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The boy injuring in the accident is recovering.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "injured"
+     ],
+     "explanation": "Bola jarohat yetkazmaydi, jarohat oladi; shu bois past participle kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The man sits by the window is my father.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "sitting"
+     ],
+     "explanation": "Noun’dan keyingi faol qisqa clause fe’lning -ing shaklini oladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The laptop stole from the office was found.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "stolen"
+     ],
+     "explanation": "Noutbuk o‘g‘irlangan, shuning uchun past participle ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Anyone looked for the manager can wait here.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "looking"
+     ],
+     "explanation": "Menejerni izlayotgan odam ish-harakatni o‘zi bajaryapti."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The meals serving at this café are delicious.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "served"
+     ],
+     "explanation": "Taomlarga xizmat ko‘rsatiladi, shuning uchun past participle kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir qisqa clause’ni ma’nosiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "-ing: faol"
+       },
+       {
+        "id": "c2",
+        "label": "-ed: majhul"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "the woman talking to Tom",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "the files saved on the computer",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "students waiting outside",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "the bridge built last year",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "a path leading to the lake",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "people invited to the meeting",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "workers repairing the road",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "the photos taken during the trip",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "anyone looking for the manager",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "the meals served at the café",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Tom bilan gaplashayotgan ayol bizning o‘qituvchimiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The woman talking to Tom is our teacher."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kecha topilgan kalitlar meniki.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The keys found yesterday are mine."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Navbatda kutayotgan odamlar charchagan ko‘rinadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The people waiting in line look tired.",
+      "The people waiting in the queue look tired."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yaqinda qurilgan ko‘prik juda keng.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The bridge built recently is very wide."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bizga yordam berayotgan yigit Aziz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The young man helping us is Aziz."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

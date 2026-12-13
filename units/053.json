@@ -1,0 +1,666 @@
+{
+ "unit": 53,
+ "section": "-ing and to …",
+ "sectionUz": "-ing va to …",
+ "title": "Verb + -ing (enjoy doing / stop doing etc.)",
+ "level": "B1",
+ "summary": "Enjoy, finish va boshqa fe’llar hamda predloglardan keyin -ing shaklini to‘g‘ri ishlatasiz.",
+ "explanation": "<p>Ba’zi fe’llardan keyin ikkinchi fe’l -ing shaklida keladi: masalan, enjoy doing. Bu qolipni fe’l va predloglardan keyin ishlatishni bilish ravon, tabiiy gap tuzishga yordam beradi.</p>\n<h3>Ayrim fe’llardan keyin -ing</h3>\n<p>Enjoy, avoid, mind, suggest va finish kabi fe’llardan keyin boshqa fe’l kelsa, u -ing shaklida bo‘ladi. Bu fe’llardan so‘ng odatda to qo‘shilmaydi. Fe’lga -ing qo‘shishning imlo qoidalariga rioya qiling.</p>\n<ul><li>I enjoy cooking with my sister.<br><em>Opam bilan ovqat pishirish menga yoqadi.</em></li><li>Daler avoids driving in the city centre.<br><em>Daler shahar markazida mashina haydashdan qochadi.</em></li></ul>\n<h3>Inkor va so‘roq gaplar</h3>\n<p>Inkor yoki so‘roq gap tuzganda, yordamchi fe’l asosiy fe’lni o‘zgartiradi, lekin undan keyingi -ing shakli o‘zgarishsiz qoladi. Masalan, mind fe’li inkor gapda don’t mind bo‘lishi mumkin; undan keyin sharing keladi. So‘roq gapda ham enjoy dan keyin working ishlatiladi.</p>\n<ul><li>I don’t mind sharing my notes.<br><em>Konspektimni bo‘lishishga qarshi emasman.</em></li><li>Does he enjoy working here?<br><em>U bu yerda ishlashni yoqtiradimi?</em></li></ul>\n<h3>Finish, keep va give up kabi fe’llar</h3>\n<p>Finish, keep, give up, practise va stop kabi fe’llardan keyin ham fe’l -ing shaklida keladi. Keep doing bir ishni davom ettirishni, give up doing esa uni tashlashni anglatadi. Stop doing bir faoliyatni to‘xtatish ma’nosida ishlatiladi.</p>\n<ul><li>We finished painting the kitchen yesterday.<br><em>Kecha oshxonani bo‘yashni tugatdik.</em></li><li>Aziz gave up eating sweets.<br><em>Aziz shirinlik yeyishni tashladi.</em></li></ul>\n<h3>Predlogdan keyin -ing</h3>\n<p>Predlogdan keyin fe’l kelsa, u -ing shaklida bo‘ladi: masalan, at dan keyin solving. Look forward to birikmasida to predlog hisoblanadi, shuning uchun undan keyin ham -ing ishlatiladi. Bu yerdagi to ni infinitive bilan keladigan to bilan adashtirmang.</p>\n<ul><li>Mina is good at solving puzzles.<br><em>Mina boshqotirmalarni yechishga usta.</em></li><li>I look forward to seeing you.<br><em>Siz bilan ko‘rishishni intiqlik bilan kutyapman.</em></li></ul>\n<h3>Enjoy fe’li bilan qolip</h3>\n<table><thead><tr><th>Gap turi</th><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>Ijobiy</td><td>Ega + enjoy + fe’l-ing</td><td>They enjoy dancing.</td></tr><tr><td>Inkor</td><td>Ega + don’t/doesn’t enjoy + fe’l-ing</td><td>She doesn’t enjoy waiting.</td></tr><tr><td>So‘roq</td><td>Do/Does + ega + enjoy + fe’l-ing?</td><td>Do you enjoy swimming?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Enjoy, avoid, mind va finish dan keyin keladigan fe’lga -ing qo‘shing.</li><li>Keep doing — ishni davom ettirish; give up doing — uni tashlash.</li><li>Predlogdan keyin fe’l ishlatilsa, odatda -ing shaklini tanlang.</li><li>Look forward to birikmasidagi to dan keyin ham -ing keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I enjoy to read novels.</s><br>✓ <strong>I enjoy reading novels.</strong><br>Enjoy dan keyingi fe’l to bilan emas, -ing shaklida keladi.</li><li>✗ <s>She suggested to take a taxi.</s><br>✓ <strong>She suggested taking a taxi.</strong><br>Suggest dan keyin keyingi fe’l -ing shaklida ishlatiladi.</li><li>✗ <s>We finished clean the kitchen.</s><br>✓ <strong>We finished cleaning the kitchen.</strong><br>Finish dan keyin fe’lga -ing qo‘shiladi.</li><li>✗ <s>He avoids drive at night.</s><br>✓ <strong>He avoids driving at night.</strong><br>Avoid dan keyin kelgan fe’l -ing shaklida bo‘ladi.</li><li>✗ <s>Mina is good at solve puzzles.</s><br>✓ <strong>Mina is good at solving puzzles.</strong><br>At predlogidan keyingi fe’l -ing shaklida keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Omar enjoys ___ before bed.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "read"
+       },
+       {
+        "key": "B",
+        "text": "to read"
+       },
+       {
+        "key": "C",
+        "text": "reading"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Enjoy dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Have you finished ___ your report?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "writing"
+       },
+       {
+        "key": "B",
+        "text": "write"
+       },
+       {
+        "key": "C",
+        "text": "to write"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Finish dan keyin writing ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We avoid ___ through the old market at rush hour.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to driving"
+       },
+       {
+        "key": "B",
+        "text": "driving"
+       },
+       {
+        "key": "C",
+        "text": "drive"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Avoid dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She suggested ___ a short break.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to take"
+       },
+       {
+        "key": "B",
+        "text": "taking"
+       },
+       {
+        "key": "C",
+        "text": "take"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Suggest dan keyin taking shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I don’t mind ___ for a few minutes.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "wait"
+       },
+       {
+        "key": "B",
+        "text": "waiting"
+       },
+       {
+        "key": "C",
+        "text": "to wait"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Mind dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He stopped ___ coffee because it affected his sleep.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to drinking"
+       },
+       {
+        "key": "B",
+        "text": "drinking"
+       },
+       {
+        "key": "C",
+        "text": "drink"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Stop dan keyin faoliyatni to‘xtatish ma’nosida drinking ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My brother keeps ___ his keys.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "lose"
+       },
+       {
+        "key": "B",
+        "text": "losing"
+       },
+       {
+        "key": "C",
+        "text": "to lose"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Keep dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It isn’t worth ___ the bus for one stop.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "take"
+       },
+       {
+        "key": "B",
+        "text": "to take"
+       },
+       {
+        "key": "C",
+        "text": "taking"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Worth dan keyin fe’l -ing shaklida ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Ravshan enjoys ___ (cook) for his family.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "cooking"
+     ],
+     "explanation": "Enjoy dan keyin cooking shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We have finished ___ (paint) the hallway.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "painting"
+     ],
+     "explanation": "Finish dan keyingi fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She suggested ___ (meet) after class.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "meeting"
+     ],
+     "explanation": "Suggest dan keyin meeting ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Do you mind ___ (close) the door?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "closing"
+     ],
+     "explanation": "Mind dan keyingi fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "After ___ (eat), we went for a walk.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "eating"
+     ],
+     "explanation": "After predlogidan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He’s interested in ___ (learn) Korean.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "learning"
+     ],
+     "explanation": "In predlogidan keyin learning ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I look forward to ___ (see) you soon.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "seeing"
+     ],
+     "explanation": "Look forward to birikmasida to dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They gave up ___ (use) disposable cups.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "using"
+     ],
+     "explanation": "Give up dan keyingi fe’l -ing shaklida bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "really",
+       "enjoy",
+       "cooking",
+       "for",
+       "my",
+       "friends"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "I really enjoy cooking for my friends."
+     ],
+     "explanation": "Enjoy dan keyin cooking keladi, to ishlatilmaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Does",
+       "Laylo",
+       "mind",
+       "waiting",
+       "outside"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Does Laylo mind waiting outside?"
+     ],
+     "explanation": "Mind fe’lidan keyin waiting shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "finished",
+       "painting",
+       "the",
+       "kitchen",
+       "yesterday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They finished painting the kitchen yesterday."
+     ],
+     "explanation": "Finish dan keyin painting keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziz",
+       "gave",
+       "up",
+       "eating",
+       "sweets",
+       "last",
+       "month"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Aziz gave up eating sweets last month."
+     ],
+     "explanation": "Give up dan keyingi fe’l eating shaklida bo‘ladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Are",
+       "you",
+       "interested",
+       "in",
+       "learning",
+       "Spanish"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Are you interested in learning Spanish?"
+     ],
+     "explanation": "In predlogidan keyin learning ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "is",
+       "good",
+       "at",
+       "explaining",
+       "difficult",
+       "ideas"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She is good at explaining difficult ideas."
+     ],
+     "explanation": "At predlogidan keyingi fe’l explaining shaklida keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I enjoy read historical novels.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "reading"
+     ],
+     "explanation": "Enjoy dan keyin fe’lga -ing qo‘shiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Sara suggested take a short walk.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "taking"
+     ],
+     "explanation": "Suggest dan keyingi fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We finished paint the fence.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "painting"
+     ],
+     "explanation": "Finish dan keyin painting ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Tom avoids drive in heavy rain.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "driving"
+     ],
+     "explanation": "Avoid dan keyingi fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They keep ask the same question.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "asking"
+     ],
+     "explanation": "Keep dan keyin fe’lga -ing qo‘shiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I look forward to meet your family.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "meeting"
+     ],
+     "explanation": "Look forward to birikmasidagi to predlog, undan keyin -ing keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni fe’ldan keyin -ing kelishiga yoki predlogdan keyin -ing kelishiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Fe’ldan keyin -ing"
+       },
+       {
+        "id": "c2",
+        "label": "Predlogdan keyin -ing"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "enjoy reading",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "good at drawing",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "avoid driving",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "after eating",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "finish cooking",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "interested in learning",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "keep asking",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "look forward to travelling",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "mind waiting",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "before leaving",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men yangi taomlar sinab ko‘rishni yoqtiraman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I enjoy trying new dishes.",
+      "I enjoy trying new foods."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U avtobusda o‘qishga qarshi emas.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She doesn’t mind reading on the bus.",
+      "He doesn’t mind reading on the bus."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular qisqa tanaffus qilishni taklif qilishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They suggested taking a short break."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Akmal shirinlik yeyishni tashladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Akmal gave up eating sweets."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu masalani muhokama qilishga arziydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It’s worth discussing this issue.",
+      "It is worth discussing this issue."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

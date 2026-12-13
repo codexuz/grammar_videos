@@ -1,0 +1,670 @@
+{
+ "unit": 71,
+ "section": "Articles and nouns",
+ "sectionUz": "Artikllar va otlar",
+ "title": "Countable nouns with a/an and some",
+ "level": "B1",
+ "summary": "Sanaladigan otlar bilan a/an va some shakllarini to‘g‘ri ishlatishni o‘rganasiz.",
+ "explanation": "<p>Sanaladigan otlarni birlikda yoki ko‘plikda ishlatish mumkin. Birlikdagi ot oldidan odatda a/an, ko‘plikdagi ot oldidan esa some ishlatiladi.</p>\n<h3>Birlikdagi ot bilan a/an</h3>\n<p>Birlikdagi sanaladigan ot oldidan a yoki an keladi. A yoki an tanlovi keyingi so‘zning yozilishiga emas, talaffuzdagi birinchi tovushiga bog‘liq.</p>\n<ul><li>I need a notebook for class.<br><em>Dars uchun menga bitta daftar kerak.</em></li><li>She ate an orange after lunch.<br><em>U tushlikdan keyin bitta apelsin yedi.</em></li></ul>\n<h3>Ko‘plikdagi ot bilan some</h3>\n<p>Some ko‘plikdagi sanaladigan ot bilan, odatda, tasdiq gaplarda ishlatiladi. U miqdor aniq ko‘rsatilmaganda “bir nechta” yoki “ba’zi” ma’nosini beradi.</p>\n<ul><li>We bought some tomatoes at the market.<br><em>Bozordan bir nechta pomidor sotib oldik.</em></li><li>There are some clean cups on the table.<br><em>Stol ustida bir nechta toza piyola bor.</em></li></ul>\n<h3>A yoki an: talaffuzga qarang</h3>\n<p>Undosh tovush bilan boshlanadigan talaffuzdan oldin a, unli tovush bilan boshlanadigan talaffuzdan oldin an ishlatiladi. University so‘zi “yu” tovushi bilan, unusual esa unli tovush bilan boshlanadi.</p>\n<ul><li>He has a university friend in Tashkent.<br><em>Uning Toshkentda universitetdan bir do‘sti bor.</em></li><li>We saw an unusual bird near the lake.<br><em>Ko‘l yaqinida g‘alati bir qushni ko‘rdik.</em></li></ul>\n<h3>Savollarda some</h3>\n<p>Some taklif yoki iltimos bildiradigan ayrim savollarda ham ishlatiladi. Bunday savollarda gapiruvchi ijobiy javobni kutadi yoki biror narsani muloyim so‘raydi.</p>\n<ul><li>Would you like some biscuits?<br><em>Bir nechta pechenye xohlaysizmi?</em></li><li>Could you bring some chairs?<br><em>Bir nechta stul olib kela olasizmi?</em></li></ul>\n<h3>Sanaladigan otlar bilan shakllar</h3>\n<table><thead><tr><th>Ot</th><th>Shakl</th><th>Misol</th></tr></thead><tbody><tr><td>Birlik</td><td>a/an + birlikdagi ot</td><td>a lamp; an egg</td></tr><tr><td>Ko‘plik</td><td>some + ko‘plikdagi ot</td><td>some lamps; some eggs</td></tr><tr><td>Taklif yoki iltimos savoli</td><td>some + ko‘plikdagi ot</td><td>Would you like some eggs?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>A/an tanlashda so‘zning imlosini emas, birinchi tovushini tekshiring.</li><li>Some dan keyin sanaladigan ot ko‘plikda keladi.</li><li>Taklif yoki iltimos savolida some ishlatilishi mumkin.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I bought an new bag.</s><br>✓ <strong>I bought a new bag.</strong><br>New undosh tovush bilan boshlangani uchun a ishlatiladi.</li><li>✗ <s>She has a apples in her basket.</s><br>✓ <strong>She has some apples in her basket.</strong><br>Apples ko‘plikda, shuning uchun oldidan some keladi.</li><li>✗ <s>We saw a elephant near the road.</s><br>✓ <strong>We saw an elephant near the road.</strong><br>Elephant unli tovush bilan boshlanadi.</li><li>✗ <s>He bought some sandwich for lunch.</s><br>✓ <strong>He bought a sandwich for lunch.</strong><br>Sandwich birlikdagi sanaladigan ot, shuning uchun a kerak.</li><li>✗ <s>Could you bring an plates?</s><br>✓ <strong>Could you bring some plates?</strong><br>Plates ko‘plikda va iltimosda some ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I need ___ envelope for these papers.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "some"
+       },
+       {
+        "key": "B",
+        "text": "an"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Envelope unli tovush bilan boshlanadi, shuning uchun an kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Amina bought ___ pears at the bazaar.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a"
+       },
+       {
+        "key": "B",
+        "text": "some"
+       },
+       {
+        "key": "C",
+        "text": "an"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Pears ko‘plikdagi ot, tasdiq gapda some ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We found ___ old map in the drawer.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "some"
+       },
+       {
+        "key": "B",
+        "text": "an"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Old unli tovush bilan boshlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Could you bring ___ clean plates?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "an"
+       },
+       {
+        "key": "B",
+        "text": "some"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Plates ko‘plikda va bu iltimos savoli."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He wants ___ sandwich before class.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a"
+       },
+       {
+        "key": "B",
+        "text": "some"
+       },
+       {
+        "key": "C",
+        "text": "an"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Sandwich birlikdagi sanaladigan ot va undosh tovush bilan boshlanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Would you like ___ cherries?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "some"
+       },
+       {
+        "key": "B",
+        "text": "an"
+       },
+       {
+        "key": "C",
+        "text": "a"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Cherries ko‘plikda, taklif savolida some ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There is ___ useful app on my phone.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a"
+       },
+       {
+        "key": "B",
+        "text": "an"
+       },
+       {
+        "key": "C",
+        "text": "some"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Useful “yu” tovushi bilan boshlanadi, shuning uchun a kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She saw ___ elephant at the zoo.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a"
+       },
+       {
+        "key": "B",
+        "text": "an"
+       },
+       {
+        "key": "C",
+        "text": "some"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Elephant unli tovush bilan boshlanadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I saw ___ (owl) in the old tree.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "an"
+     ],
+     "explanation": "Owl unli tovush bilan boshlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Murod has ___ (cousin) in Bukhara.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "Cousin birlikda va undosh tovush bilan boshlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They bought ___ (tomatoes) for lunch.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Tomatoes ko‘plikdagi sanaladigan ot."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She has ___ (idea) for the project.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "an"
+     ],
+     "explanation": "Idea unli tovush bilan boshlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We saw ___ (flowers) beside the path.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Flowers ko‘plikda va gap tasdiq shaklida."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Can I borrow ___ (pen) for a minute?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "Pen birlikdagi sanaladigan ot va undosh tovush bilan boshlanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There are ___ (windows) in this room.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Windows ko‘plikdagi sanaladigan ot."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Would you like ___ (cookies) with your tea?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Taklif savolida ko‘plikdagi ot bilan some ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Sam",
+       "bought",
+       "an",
+       "orange",
+       "umbrella",
+       "yesterday"
+      ],
+      "distractors": [
+       "a"
+      ]
+     },
+     "acceptedAnswers": [
+      "Sam bought an orange umbrella yesterday."
+     ],
+     "explanation": "Orange unli tovush bilan boshlangani uchun undan oldin an keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "found",
+       "some",
+       "quiet",
+       "cafés",
+       "near",
+       "the",
+       "station"
+      ],
+      "distractors": [
+       "a"
+      ]
+     },
+     "acceptedAnswers": [
+      "We found some quiet cafés near the station."
+     ],
+     "explanation": "Cafés ko‘plikda, shuning uchun some ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Could",
+       "I",
+       "borrow",
+       "a",
+       "charger",
+       "for",
+       "my",
+       "phone"
+      ],
+      "distractors": [
+       "some"
+      ]
+     },
+     "acceptedAnswers": [
+      "Could I borrow a charger for my phone?"
+     ],
+     "explanation": "Charger birlikdagi sanaladigan ot va undosh tovush bilan boshlanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Would",
+       "you",
+       "like",
+       "some",
+       "warm",
+       "cookies"
+      ],
+      "distractors": [
+       "an"
+      ]
+     },
+     "acceptedAnswers": [
+      "Would you like some warm cookies?"
+     ],
+     "explanation": "Taklif savolidagi cookies ko‘plikda, shuning uchun some kerak."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziza",
+       "ordered",
+       "a",
+       "bowl",
+       "of",
+       "soup"
+      ],
+      "distractors": [
+       "some"
+      ]
+     },
+     "acceptedAnswers": [
+      "Aziza ordered a bowl of soup."
+     ],
+     "explanation": "Bowl birlikdagi sanaladigan ot bo‘lgani uchun a ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "planted",
+       "some",
+       "roses",
+       "beside",
+       "the",
+       "gate"
+      ],
+      "distractors": [
+       "an"
+      ]
+     },
+     "acceptedAnswers": [
+      "They planted some roses beside the gate."
+     ],
+     "explanation": "Roses ko‘plikdagi sanaladigan ot, shuning uchun some keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He picked an blue folder.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "Blue undosh tovush bilan boshlanadi, shu sabab a ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We need some ticket for the bus.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "Ticket birlikdagi sanaladigan ot."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She bought a oranges at the market.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Oranges ko‘plikdagi ot, shuning uchun some kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Can I borrow an pencil, please?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "a"
+     ],
+     "explanation": "Pencil undosh tovush bilan boshlanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There are some apple in the bag.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "apples"
+     ],
+     "explanation": "Some dan keyin sanaladigan ot ko‘plikda bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Would you like a biscuits?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Biscuits ko‘plikda, taklif savolida some ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birlik va ko‘plik otlarga mos shakllarni guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "a/an + birlik ot"
+       },
+       {
+        "id": "c2",
+        "label": "some + ko‘plik ot"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "a ticket",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "an egg",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "some chairs",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "a museum",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "some oranges",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "an umbrella",
+        "category": "c1"
+       },
+       {
+        "id": "i7",
+        "text": "some notebooks",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "a useful app",
+        "category": "c1"
+       },
+       {
+        "id": "i9",
+        "text": "some sandwiches",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Dilnoza bitta yangi sumka oldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Dilnoza bought a new bag."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bog‘dan bir nechta olma terdik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We picked some apples in the garden.",
+      "We picked some apples from the garden."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Menga bitta konvert kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I need an envelope."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Mehmonlarga bir nechta stul olib keling.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Bring some chairs for the guests."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Choy bilan bir nechta pechenye xohlaysizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Would you like some biscuits with your tea?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

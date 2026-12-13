@@ -1,0 +1,701 @@
+{
+ "unit": 62,
+ "section": "-ing and to …",
+ "sectionUz": "-ing va to …",
+ "title": "Verb + preposition + -ing (succeed in -ing / insist on -ing etc.)",
+ "level": "B2",
+ "summary": "Fe’ldan keyin keladigan predlogni tanlab, undan so‘ng fe’lning -ing shaklini ishlata olasiz.",
+ "explanation": "<p>Ba’zi ingliz fe’llari ma’lum bir predlog bilan qo‘llanadi va predlogdan keyin fe’l kelsa, u -ing shaklida bo‘ladi. Predlogni to‘g‘ri tanlash va -ing shaklini ishlatish gapni tabiiy tuzishga yordam beradi.</p> <h3>Fe’l va predlog birikmasi</h3> <p>Ayrim fe’llar odatda muayyan predlog bilan keladi: masalan, <strong>succeed in</strong> va <strong>insist on</strong>. Shu birikmalardan keyin fe’l kelsa, uning oxiriga <strong>-ing</strong> qo‘shiladi.</p>\n<ul><li>We succeeded in finding a cheaper flat.<br><em>Biz arzonroq kvartira topishga muvaffaq bo‘ldik.</em></li><li>Nodira insisted on taking the earlier train.<br><em>Nodira ertaroq poyezdda ketishni qat’iy talab qildi.</em></li></ul>\n<h3>Predlogdan oldin to‘ldiruvchi kelishi</h3>\n<p>Ba’zi birikmalarda predlogdan oldin kimga yoki kimga nisbatan ish qilinayotgani ko‘rsatiladi: <strong>prevent someone from</strong> yoki <strong>thank someone for</strong>. Bu to‘ldiruvchidan keyin predlog, undan keyin esa <strong>-ing</strong> shaklidagi fe’l keladi.</p>\n<ul><li>The rain prevented us from playing outside.<br><em>Yomg‘ir tashqarida o‘ynashimizga to‘sqinlik qildi.</em></li><li>I thanked Kamola for carrying the boxes.<br><em>Qutilarni ko‘targani uchun Kamolaga rahmat aytdim.</em></li></ul>\n<h3>Turli predlogli fe’llar</h3>\n<p><strong>Apologize for</strong> va <strong>accuse someone of</strong> kabi birikmalarda ham fe’ldan so‘ng predlog, keyin esa <strong>-ing</strong> keladi. Har bir fe’l bilan ishlatiladigan predlogni birikma sifatida eslab qoling.</p>\n<ul><li>He apologized for arriving late.<br><em>U kech kelgani uchun uzr so‘radi.</em></li><li>The police accused him of taking the money.<br><em>Politsiya uni pulni olganlikda aybladi.</em></li></ul>\n<h3>Predlog savol va inkor gaplarda ham saqlanadi</h3>\n<p>Gap savol yoki inkor shaklida bo‘lsa ham, fe’l bilan birikkan predlog tushib qolmaydi. Predlogdan keyingi fe’l baribir <strong>-ing</strong> shaklida qoladi.</p>\n<ul><li>What are you thinking about changing?<br><em>Nimani o‘zgartirish haqida o‘ylayapsiz?</em></li><li>She isn’t thinking about moving this year.<br><em>U bu yil ko‘chishni o‘ylamayapti.</em></li></ul>\n<h3>Fe’l + predlog + -ing qolipi</h3>\n<table><thead><tr><th>Qism</th><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>Oddiy birikma</td><td>fe’l + predlog + fe’l-ing</td><td>succeed in finding</td></tr><tr><td>To‘ldiruvchili birikma</td><td>fe’l + to‘ldiruvchi + predlog + fe’l-ing</td><td>thank her for helping</td></tr><tr><td>Inkor gap</td><td>ega + yordamchi fe’l + not + fe’l + predlog + fe’l-ing</td><td>isn’t thinking about moving</td></tr><tr><td>Savol</td><td>so‘roq so‘zi + yordamchi fe’l + ega + fe’l + predlog + fe’l-ing</td><td>What are you thinking about changing?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Fe’lni predlogi bilan birga yodlang: <strong>succeed in</strong>, <strong>insist on</strong>, <strong>apologize for</strong>.</li><li>Predlogdan keyin harakatni bildiruvchi fe’l kelsa, <strong>-ing</strong> shaklini ishlating.</li><li><strong>Prevent someone from doing</strong> birikmasida predlogni tashlab ketmang.</li><li>Birikmani savol yoki inkor gapda ishlatganda ham predlogni o‘zgartirmang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She insisted to speak to the manager.</s><br>✓ <strong>She insisted on speaking to the manager.</strong><br><strong>Insist</strong> fe’li bu ma’noda <strong>on</strong> predlogi bilan keladi va undan keyin -ing ishlatiladi.</li><li>✗ <s>He succeeded to repair the old radio.</s><br>✓ <strong>He succeeded in repairing the old radio.</strong><br><strong>Succeed</strong> fe’lidan keyin <strong>in</strong> keladi.</li><li>✗ <s>We apologized to being late.</s><br>✓ <strong>We apologized for being late.</strong><br>Kechirim so‘rash sababini aytganda <strong>apologize for</strong> ishlatiladi.</li><li>✗ <s>Thanks for to help me.</s><br>✓ <strong>Thanks for helping me.</strong><br>Predlog <strong>for</strong> dan keyin fe’l -ing shaklida keladi.</li><li>✗ <s>His parents prevented him to travel alone.</s><br>✓ <strong>His parents prevented him from travelling alone.</strong><br><strong>Prevent someone</strong> birikmasidan keyin harakatni bildirish uchun <strong>from + -ing</strong> ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Diyor succeeded ___ fixing his bike.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       },
+       {
+        "key": "D",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Succeed fe’li bu qolipda in bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The manager insisted ___ speaking to us.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "from"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       },
+       {
+        "key": "D",
+        "text": "at"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Insist fe’lidan keyin on ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The team apologized ___ arriving late.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "about"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       },
+       {
+        "key": "D",
+        "text": "of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Kechikkanlik uchun uzr so‘rashda apologize for deyiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The police accused him ___ taking the wallet.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "of"
+       },
+       {
+        "key": "D",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Accuse someone of birikmasidan keyin -ing shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The guard prevented visitors ___ entering the hall.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "from"
+       },
+       {
+        "key": "D",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Prevent someone from doing qolipi ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I thanked my neighbor ___ watering the plants.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to"
+       },
+       {
+        "key": "B",
+        "text": "of"
+       },
+       {
+        "key": "C",
+        "text": "about"
+       },
+       {
+        "key": "D",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Biror ish uchun rahmat aytganda thank someone for doing deyiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The customers complained ___ waiting so long.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in"
+       },
+       {
+        "key": "B",
+        "text": "from"
+       },
+       {
+        "key": "C",
+        "text": "about"
+       },
+       {
+        "key": "D",
+        "text": "to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Complain about birikmasidan keyin -ing shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Murod is thinking ___ applying for that course.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "from"
+       },
+       {
+        "key": "D",
+        "text": "about"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Think about birikmasidan so‘ng fe’l -ing shaklida ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We succeeded in ___ (find) the right address.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "finding"
+     ],
+     "explanation": "Succeed in dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Kamola insisted on ___ (pay) for the meal.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "paying"
+     ],
+     "explanation": "Insist on birikmasida on dan keyin -ing ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Rashid apologized for ___ (interrupt) the call.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "interrupting"
+     ],
+     "explanation": "For predlogidan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please thank her for ___ (help) us.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "helping"
+     ],
+     "explanation": "Thank someone for dan keyin -ing shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The wall stopped them from ___ (see) the stage.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "seeing"
+     ],
+     "explanation": "Stop someone from doing qolipida fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Are you thinking about ___ (move) abroad?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "moving"
+     ],
+     "explanation": "Think about dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They accused him of ___ (copy) the report.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "copying"
+     ],
+     "explanation": "Accuse someone of birikmasidan keyin -ing ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I complained about ___ (wait) for an hour.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "waiting"
+     ],
+     "explanation": "Complain about dan keyin fe’l -ing shaklida keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Ali",
+       "succeeded",
+       "in",
+       "fixing",
+       "the",
+       "office",
+       "printer"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Ali succeeded in fixing the office printer."
+     ],
+     "explanation": "Succeed in birikmasidan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "insisted",
+       "on",
+       "paying",
+       "for",
+       "everyone's",
+       "lunch"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "She insisted on paying for everyone's lunch."
+     ],
+     "explanation": "Insist on birikmasida on dan keyin -ing ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "apologized",
+       "for",
+       "arriving",
+       "after",
+       "the",
+       "meeting",
+       "started"
+      ],
+      "distractors": [
+       "about"
+      ]
+     },
+     "acceptedAnswers": [
+      "They apologized for arriving after the meeting started."
+     ],
+     "explanation": "Sabab uchun uzr so‘rashda apologize for qo‘llanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Can",
+       "you",
+       "thank",
+       "Dilnoza",
+       "for",
+       "checking",
+       "the",
+       "figures"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Can you thank Dilnoza for checking the figures?"
+     ],
+     "explanation": "Thank someone for doing qolipida for dan keyin -ing keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "His",
+       "coach",
+       "prevented",
+       "him",
+       "from",
+       "training",
+       "alone"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "His coach prevented him from training alone."
+     ],
+     "explanation": "Prevent someone from doing qolipida to‘ldiruvchidan keyin from keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "are",
+       "thinking",
+       "about",
+       "moving",
+       "closer",
+       "to",
+       "Samarkand"
+      ],
+      "distractors": [
+       "for"
+      ]
+     },
+     "acceptedAnswers": [
+      "We are thinking about moving closer to Samarkand."
+     ],
+     "explanation": "Think about birikmasidan keyingi fe’l -ing shaklida bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He succeeded to solving the puzzle.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Succeed fe’li in predlogi bilan keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She insisted in paying by card.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Insist fe’lidan keyin on ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Rano apologized about arriving late.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Apologize fe’li sababni bildirish uchun for bilan keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The fence stopped us to entering the field.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "from"
+     ],
+     "explanation": "Stop someone from doing qolipida from kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They accused him for taking the wallet.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Accuse someone birikmasidan keyin of ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birikmalarni to‘g‘ri yoki noto‘g‘ri guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "To‘g‘ri birikma"
+       },
+       {
+        "id": "c2",
+        "label": "Noto‘g‘ri birikma"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "succeed in solving",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "insist on leaving",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "apologize for interrupting",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "thank her for waiting",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "prevent him from entering",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "accuse them of cheating",
+        "category": "c1"
+       },
+       {
+        "id": "i7",
+        "text": "insist in leaving",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "apologize to arriving",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "thank him about waiting",
+        "category": "c2"
+       },
+       {
+        "id": "i10",
+        "text": "prevent her to entering",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U muammoni hal qilishga muvaffaq bo‘ldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He succeeded in solving the problem.",
+      "She succeeded in solving the problem."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bizning qarorimizga qarshi chiqishni talab qilishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They insisted on opposing our decision."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kechikkanim uchun undan uzr so‘radim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I apologized to him for being late.",
+      "I apologized to her for being late."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Murabbiy uni yolg‘iz mashq qilishdan qaytardi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The coach prevented him from training alone.",
+      "The coach prevented her from training alone."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U qo‘shnisiga gullarni sug‘organi uchun rahmat aytdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She thanked her neighbor for watering the flowers.",
+      "He thanked his neighbor for watering the flowers."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

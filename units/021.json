@@ -1,0 +1,665 @@
+{
+ "unit": 21,
+ "section": "Future",
+ "sectionUz": "Kelasi zamon",
+ "title": "Will and shall 1",
+ "level": "B1",
+ "summary": "Will va shall yordamida kelajak haqidagi fikrlarni, hozirgi qarorlarni va va’dalarni ifodalaysiz.",
+ "explanation": "<p>Will kelajak haqida fikr bildirish, gapirayotgan paytda qaror qilish va va’da berish uchun ishlatiladi. Shall ham kelajak ma’nosini bera oladi, ammo hozirgi ingliz tilida kamroq qo‘llanadi.</p> <h3>Gapirayotgan paytda qabul qilingan qaror</h3> <p>Biror ishni ayni gapirayotgan paytingizda bajarishga qaror qilsangiz, <strong>will</strong> ishlating. Undan keyin fe’lning asosiy shakli keladi.</p>\n<ul><li>I’ll open the window.<br><em>Derazani ochaman.</em></li><li>We’ll take a taxi.<br><em>Taksida boramiz.</em></li></ul>\n<h3>Va’da va taklif</h3>\n<p><strong>Will</strong> yordamida va’da berish yoki biror ishni bajarishni taklif qilish mumkin. Bu shakl gapiruvchining tayyorligini bildiradi.</p>\n<ul><li>I’ll help you with those bags.<br><em>Ana u sumkalaringizni ko‘tarishga yordam beraman.</em></li><li>I won’t tell anyone your secret.<br><em>Siringizni hech kimga aytmayman.</em></li></ul>\n<h3>Kelajak haqida fikr yoki taxmin</h3>\n<p>Kelajakda nima bo‘lishi haqida fikr yoki taxmin aytganda <strong>will</strong> ishlatiladi. <strong>I think</strong>, <strong>probably</strong> va <strong>I'm sure</strong> kabi iboralar bilan tez-tez keladi.</p>\n<ul><li>I think the match will be exciting.<br><em>Menimcha, o‘yin qiziqarli bo‘ladi.</em></li><li>The bus will probably arrive soon.<br><em>Avtobus tez orada keladi, deb o‘ylayman.</em></li></ul>\n<h3>Shall shakli</h3>\n<p><strong>Shall</strong> kelajak ma’nosida asosan <strong>I</strong> va <strong>we</strong> bilan, rasmiyroq uslubda ishlatilishi mumkin. Kundalik ingliz tilida bu ma’noda odatda <strong>will</strong> tanlanadi.</p>\n<ul><li>I shall remember this day.<br><em>Bu kunni eslab qolaman.</em></li><li>We shall return before sunset.<br><em>Quyosh botishidan oldin qaytamiz.</em></li></ul>\n<h3>Will va shall shakllari</h3>\n<table><thead><tr><th>Turi</th><th>Shakli</th><th>Misol</th></tr></thead><tbody><tr><td>Bo‘lishli</td><td>Ega + will + fe’lning asosiy shakli</td><td>She will call.</td></tr><tr><td>Bo‘lishsiz</td><td>Ega + will not (won’t) + fe’lning asosiy shakli</td><td>She won’t call.</td></tr><tr><td>So‘roq</td><td>Will + ega + fe’lning asosiy shakli?</td><td>Will she call?</td></tr><tr><td>Rasmiyroq bo‘lishli</td><td>I/we + shall + fe’lning asosiy shakli</td><td>We shall return.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Will dan keyin fe’lga -s yoki -ed qo‘shmang.</li><li>Will not qisqa shaklda won’t bo‘ladi.</li><li>Kundalik nutqda I’ll va we’ll shakllari ko‘p ishlatiladi.</li><li>Kelajak haqidagi fikringizni aytishda I think iborasidan foydalanishingiz mumkin.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She will helps us tomorrow.</s><br>✓ <strong>She will help us tomorrow.</strong><br>Will dan keyin fe’lning asosiy shakli ishlatiladi, unga -s qo‘shilmaydi.</li><li>✗ <s>I will to call you tonight.</s><br>✓ <strong>I will call you tonight.</strong><br>Will dan keyin to ishlatilmaydi.</li><li>✗ <s>They won’t arrives before noon.</s><br>✓ <strong>They won’t arrive before noon.</strong><br>Won’t dan keyin ham fe’lning asosiy shakli keladi.</li><li>✗ <s>Will he comes with us?</s><br>✓ <strong>Will he come with us?</strong><br>So‘roq gapda will dan keyingi fe’lga -s qo‘shilmaydi.</li><li>✗ <s>I shall forget your kindness.</s><br>✓ <strong>I shall remember your kindness.</strong><br>Bu va’daning ma’nosiga mos fe’l remember bo‘ladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The phone is ringing. I ___ it.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "answer will"
+       },
+       {
+        "key": "B",
+        "text": "will answer"
+       },
+       {
+        "key": "C",
+        "text": "will answers"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ayni paytdagi qaror will va fe’lning asosiy shakli bilan beriladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I promise I ___ your book carefully.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "look after will"
+       },
+       {
+        "key": "B",
+        "text": "will looks after"
+       },
+       {
+        "key": "C",
+        "text": "will look after"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Va’da uchun will dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I think Kamola ___ the exam.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "pass will"
+       },
+       {
+        "key": "B",
+        "text": "will passes"
+       },
+       {
+        "key": "C",
+        "text": "will pass"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Kelajak haqidagi fikr will bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Don’t worry. We ___ you.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "won’t forgets"
+       },
+       {
+        "key": "B",
+        "text": "won’t forget"
+       },
+       {
+        "key": "C",
+        "text": "not will forget"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bo‘lishsiz shakl won’t + asosiy fe’l bilan tuziladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ your parents ___ the news?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Will / hears"
+       },
+       {
+        "key": "B",
+        "text": "Do / will hear"
+       },
+       {
+        "key": "C",
+        "text": "Will / hear"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Will so‘roq gap boshiga chiqadi, undan keyin asosiy shakl keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This bag looks heavy. I ___ it for you.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will carries"
+       },
+       {
+        "key": "B",
+        "text": "carry will"
+       },
+       {
+        "key": "C",
+        "text": "will carry"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Yordam taklif qilganda will + asosiy fe’l ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The weather ___ better tomorrow, I think.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "be will"
+       },
+       {
+        "key": "B",
+        "text": "will be"
+       },
+       {
+        "key": "C",
+        "text": "will is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Taxminda will dan keyin be shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "In formal writing, we ___ again soon.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "meet shall"
+       },
+       {
+        "key": "B",
+        "text": "shall meets"
+       },
+       {
+        "key": "C",
+        "text": "shall meet"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Rasmiyroq uslubda we bilan shall va asosiy fe’l kelishi mumkin."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The kettle is boiling. I ___ (turn) it off.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will turn",
+      "’ll turn",
+      "'ll turn"
+     ],
+     "explanation": "Bu ayni paytda qabul qilingan qaror."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Don’t worry; I ___ (not / mention) your name.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will not mention",
+      "won’t mention"
+     ],
+     "explanation": "Bo‘lishsiz shaklda will not yoki won’t ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I think the team ___ (win) the final.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will win",
+      "’ll win",
+      "'ll win"
+     ],
+     "explanation": "Bu kelajak haqidagi fikr."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (you / help) me with this box?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Will you help"
+     ],
+     "explanation": "So‘roq gapda will egadan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children ___ (be) excited about the trip.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will be",
+      "’ll be",
+      "'ll be"
+     ],
+     "explanation": "Will dan keyin be ning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I promise we ___ (keep) your room tidy.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "will keep",
+      "’ll keep",
+      "'ll keep"
+     ],
+     "explanation": "Va’da will + asosiy fe’l bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (the parcel / arrive) before Friday?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Will the parcel arrive"
+     ],
+     "explanation": "Will so‘roq gap boshida keladi, fe’l esa asosiy shaklda bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "In this formal speech, I ___ (remember) everyone’s kindness.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "shall remember"
+     ],
+     "explanation": "I bilan shall rasmiyroq uslubda kelajak ma’nosini beradi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I’ll",
+       "send",
+       "you",
+       "the",
+       "address",
+       "tonight"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "I’ll send you the address tonight."
+     ],
+     "explanation": "Will dan keyin asosiy fe’l send, so‘ng to‘ldiruvchi keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We’ll",
+       "probably",
+       "arrive",
+       "before",
+       "the",
+       "shops",
+       "close"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We’ll probably arrive before the shops close."
+     ],
+     "explanation": "Probably odatda will va asosiy fe’l orasida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "won’t",
+       "leave",
+       "without",
+       "saying",
+       "goodbye"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I won’t leave without saying goodbye."
+     ],
+     "explanation": "Bo‘lishsiz kelajak shakli won’t + leave tarzida tuziladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She’ll",
+       "bring",
+       "some",
+       "fresh",
+       "bread",
+       "tomorrow"
+      ],
+      "distractors": [
+       "brings"
+      ]
+     },
+     "acceptedAnswers": [
+      "She’ll bring some fresh bread tomorrow."
+     ],
+     "explanation": "She bilan ham will dan keyin fe’lning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Will",
+       "they",
+       "call",
+       "us",
+       "after",
+       "the",
+       "meeting"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Will they call us after the meeting?"
+     ],
+     "explanation": "So‘roq gap will bilan boshlanib, undan keyin ega keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "think",
+       "the",
+       "new",
+       "café",
+       "will",
+       "be",
+       "popular"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I think the new café will be popular."
+     ],
+     "explanation": "Fikr bildirishda I think dan keyin will + fe’l ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My brother will drives us to Bukhara.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "drive"
+     ],
+     "explanation": "Will dan keyin fe’l asosiy shaklda keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Will your friends joins us for dinner?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "join"
+     ],
+     "explanation": "Will bilan tuzilgan so‘roqda asosiy fe’lga -s qo‘shilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I think the concert will starts at eight.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "start"
+     ],
+     "explanation": "Will dan keyin start asosiy shaklida bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We shall returns before the roads get busy.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "return"
+     ],
+     "explanation": "Shall dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I promise I won't loses your keys.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "lose"
+     ],
+     "explanation": "Won’t dan keyin fe’lning asosiy shakli ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir gapni asosiy vazifasiga ko‘ra guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Ayni paytdagi qaror"
+       },
+       {
+        "id": "c2",
+        "label": "Va’da yoki taklif"
+       },
+       {
+        "id": "c3",
+        "label": "Taxmin yoki fikr"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "The doorbell is ringing. I’ll get it.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "I’ll carry that suitcase for you.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "I think the film will be funny.",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "I’ll check the train times now.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "We won’t share your personal details.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "The road will probably be quieter later.",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "I’ll ask the waiter for some water.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "I promise I’ll return your charger tomorrow.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "I’m sure Malika will enjoy the concert.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Hozir chiroqni yoqaman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’ll turn on the light now.",
+      "I will turn on the light now."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men sizga ertaga qo‘ng‘iroq qilaman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’ll call you tomorrow.",
+      "I will call you tomorrow."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Menimcha, ular kechikishmaydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I think they won’t be late.",
+      "I think they will not be late."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu sumkani ko‘tarishga yordam beraman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’ll help you carry this bag.",
+      "I will help you carry this bag."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bu xabarni tez orada eshitishadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They’ll hear this news soon.",
+      "They will hear this news soon."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

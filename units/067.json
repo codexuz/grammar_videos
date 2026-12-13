@@ -1,0 +1,671 @@
+{
+ "unit": 67,
+ "section": "-ing and to …",
+ "sectionUz": "-ing va to …",
+ "title": "See somebody do and see somebody doing",
+ "level": "B2",
+ "summary": "See + object + fe’l yoki -ing orqali harakatni to‘liq ko‘rganingizni va jarayonni kuzatganingizni farqlaysiz.",
+ "explanation": "<p>See dan keyin kimnidir yoki nimanidir ko‘rganimizni aytganda, objectdan so‘ng fe’lning ikki shaklidan foydalanamiz. Bare infinitive harakatni to‘liq ko‘rishga, -ing esa uning davom etayotgan jarayonini ko‘rishga urg‘u beradi.</p>\n<h3>To‘liq harakat: see + object + fe’l</h3>\n<p>Butun harakatni, masalan, boshidan oxirigacha ko‘rganingizni aytmoqchi bo‘lsangiz, <strong>see + object + fe’lning boshlang‘ich shakli</strong> ishlatiladi. Bu shaklda ikkinchi fe’lga -s yoki -ed qo‘shilmaydi.</p>\n<ul><li>I saw Dilshod cross the busy road.<br><em>Men Dilshodning gavjum yo‘ldan o‘tganini ko‘rdim.</em></li><li>We saw the goalkeeper catch the ball.<br><em>Biz darvozabonning to‘pni ushlab olganini ko‘rdik.</em></li></ul>\n<h3>Davom etayotgan harakat: see + object + -ing</h3>\n<p>Harakatni ko‘rgan paytingizda u davom etayotgan bo‘lsa, <strong>see + object + -ing</strong> shaklini tanlang. Bu shakl harakatning boshlanishi yoki tugashini ham ko‘rganingizni bildirmaydi.</p>\n<ul><li>I saw Malika waiting outside the library.<br><em>Men Malikaning kutubxona tashqarisida kutib turganini ko‘rdim.</em></li><li>We saw two children playing in the fountain.<br><em>Biz favvorada o‘ynayotgan ikki bolani ko‘rdik.</em></li></ul>\n<h3>Bir xil harakat, boshqa urg‘u</h3>\n<p>Ikkala shakl ham grammatik jihatdan to‘g‘ri, lekin diqqat qaratiladigan jihat boshqacha. Bare infinitive harakatning to‘liq voqea ekaniga, -ing esa ko‘rish paytidagi jarayonga urg‘u beradi.</p>\n<ul><li>I saw Aziza open the window.<br><em>Men Azizaning derazani ochganini ko‘rdim.</em></li><li>I saw Aziza opening the window.<br><em>Men Azizaning derazani ochayotganini ko‘rdim.</em></li></ul>\n<h3>Fe’l tartibi va zamon</h3>\n<p>Zamonni <strong>see</strong> fe’li ko‘rsatadi: masalan, hozirgi zamonda see yoki sees, o‘tgan zamonda saw ishlatiladi. Objectdan keyingi fe’l esa tanlangan shaklda qoladi: boshlang‘ich shakl yoki -ing.</p>\n<ul><li>Did you see Nargiza put the keys away?<br><em>Nargizaning kalitlarni joyiga qo‘yganini ko‘rdingizmi?</em></li><li>Did you see Nargiza putting the keys away?<br><em>Nargizaning kalitlarni joyiga qo‘yayotganini ko‘rdingizmi?</em></li></ul>\n<h3>See bilan ikki shakl</h3>\n<table><thead><tr><th>Ma’no</th><th>Tuzilishi</th><th>Keyingi fe’l</th></tr></thead><tbody><tr><td>Harakatni to‘liq ko‘rish</td><td>see + object + fe’l</td><td>cross, open, catch</td></tr><tr><td>Davom etayotgan jarayonni ko‘rish</td><td>see + object + -ing</td><td>crossing, opening, catching</td></tr><tr><td>O‘tgan zamon</td><td>saw + object + fe’l yoki -ing</td><td>Ikkala shakl ham mumkin</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Harakatni boshidan oxirigacha kuzatgan bo‘lsangiz, odatda boshlang‘ich shaklni tanlang.</li><li>Harakatni davom etayotgan paytida ko‘rgan bo‘lsangiz, -ing shakli mos keladi.</li><li>Bare infinitive — to qo‘shilmagan fe’l: saw him leave, saw her dance.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I saw Bekzod carried the heavy box.</s><br>✓ <strong>I saw Bekzod carry the heavy box.</strong><br>See dan keyin to‘liq harakat ma’nosida fe’lning boshlang‘ich shakli keladi.</li><li>✗ <s>Did you see Malika wrote the address?</s><br>✓ <strong>Did you see Malika write the address?</strong><br>O‘tgan zamon saw da ifodalangan, undan keyingi fe’lga -ed qo‘shilmaydi.</li><li>✗ <s>I saw my neighbor paints the fence.</s><br>✓ <strong>I saw my neighbor painting the fence.</strong><br>Ko‘rish paytida ish davom etayotganini aytish uchun -ing shakli ishlatiladi.</li><li>✗ <s>I saw the whole dance from start to finish: Laylo dancing.</s><br>✓ <strong>I saw the whole dance from start to finish: Laylo dance.</strong><br>Butun harakatga urg‘u berilganda -ing emas, fe’lning boshlang‘ich shakli tanlanadi.</li><li>✗ <s>We saw the children to cross the road.</s><br>✓ <strong>We saw the children cross the road.</strong><br>See dan keyin object bilan fe’l orasiga to qo‘yilmaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I saw the whole performance, from the first note to the last: the singer ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "sang"
+       },
+       {
+        "key": "B",
+        "text": "sing"
+       },
+       {
+        "key": "C",
+        "text": "to sing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Butun chiqishni ko‘rganimiz uchun fe’lning boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "When I looked in, I saw the children ___; their game was already underway.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "playing"
+       },
+       {
+        "key": "B",
+        "text": "to play"
+       },
+       {
+        "key": "C",
+        "text": "played"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bolalar o‘yin boshlanganidan keyin ko‘ringani uchun jarayon davom etayotgan edi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I watched the entire trip and saw the cyclist ___ the bridge from end to end.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to cross"
+       },
+       {
+        "key": "B",
+        "text": "cross"
+       },
+       {
+        "key": "C",
+        "text": "crossed"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ko‘prikdan o‘tish harakati to‘liq kuzatilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "At that moment, we saw Anvar ___ into the taxi; the driver was waiting.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to get"
+       },
+       {
+        "key": "B",
+        "text": "got"
+       },
+       {
+        "key": "C",
+        "text": "getting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "U mashinaga chiqayotgan paytida ko‘rildi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "From the first page to the last, I saw Mohira ___ the whole report.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "check"
+       },
+       {
+        "key": "B",
+        "text": "to check"
+       },
+       {
+        "key": "C",
+        "text": "checked"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hisobotni boshidan oxirigacha tekshirganini ko‘rish to‘liq harakatni anglatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I turned around and saw the boys ___ toward the school; they were halfway there.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "ran"
+       },
+       {
+        "key": "B",
+        "text": "running"
+       },
+       {
+        "key": "C",
+        "text": "to run"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Yugurish harakati ularni ko‘rgan paytda davom etayotgan edi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We saw the whole short film and watched the dog ___ the gate.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to jump"
+       },
+       {
+        "key": "B",
+        "text": "jump"
+       },
+       {
+        "key": "C",
+        "text": "jumped"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu yerda itning sakrashi to‘liq harakat sifatida berilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "As I entered the room, I saw Nodira ___ the table; she had only just begun.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "setting"
+       },
+       {
+        "key": "B",
+        "text": "set"
+       },
+       {
+        "key": "C",
+        "text": "to set"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Nodira dasturxon tuzashni endigina boshlagani uchun jarayon davom etayotgan edi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I saw Farida ___ (cross) the bridge from one end to the other.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "cross"
+     ],
+     "explanation": "Ko‘prikdan o‘tish to‘liq harakat sifatida kuzatilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "When I entered, I saw the cook ___ (chop) onions; he had already started.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "chopping"
+     ],
+     "explanation": "Oshpaz ishni boshlab bo‘lgan va u davom etayotgan edi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We watched the whole match and saw our team ___ (score) the final goal.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "score"
+     ],
+     "explanation": "Jamoaning gol urishi to‘liq voqea sifatida ko‘rilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "At that moment, I saw a boy ___ (run) toward the bus.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "running"
+     ],
+     "explanation": "Bola yugurayotgan paytida ko‘rildi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "In the video, we saw the plane ___ (fly) from take-off to landing.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "fly"
+     ],
+     "explanation": "Videoda samolyotning parvozi to‘liq ko‘rsatilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "From the first stitch to the last, I saw Nargiza ___ (sew) the whole bag.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "sew"
+     ],
+     "explanation": "Tikish jarayoni boshidan oxirigacha kuzatilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "When I turned around, I saw Jamshid ___ (wait) by the entrance; he had been there for ten minutes.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "waiting"
+     ],
+     "explanation": "Jamshid kutib turgan jarayonni ko‘rish paytida ham davom ettirayotgan edi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I saw my little brother ___ (put) all the toys back, one by one, until none were left.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "put"
+     ],
+     "explanation": "O‘yinchoqlarni joyiga qo‘yish harakati to‘liq kuzatilgan."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "saw",
+       "Dilshod",
+       "cross",
+       "the",
+       "road",
+       "safely"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "I saw Dilshod cross the road safely."
+     ],
+     "explanation": "To‘liq kuzatilgan harakatdan oldin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "saw",
+       "the",
+       "boys",
+       "playing",
+       "near",
+       "the",
+       "fountain"
+      ],
+      "distractors": [
+       "played"
+      ]
+     },
+     "acceptedAnswers": [
+      "We saw the boys playing near the fountain."
+     ],
+     "explanation": "Bolalar o‘ynayotgan jarayonni ko‘rganimiz uchun -ing ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "saw",
+       "her",
+       "brother",
+       "lock",
+       "the",
+       "front",
+       "door"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "She saw her brother lock the front door."
+     ],
+     "explanation": "See dan keyin objectdan so‘ng to siz boshlang‘ich shakl keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "saw",
+       "the",
+       "cat",
+       "chasing",
+       "a",
+       "small",
+       "bird"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I saw the cat chasing a small bird."
+     ],
+     "explanation": "Bu gapda quvish harakati davom etayotgan paytda ko‘rilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "saw",
+       "several",
+       "people",
+       "waiting",
+       "outside",
+       "the",
+       "clinic"
+      ],
+      "distractors": [
+       "waited"
+      ]
+     },
+     "acceptedAnswers": [
+      "They saw several people waiting outside the clinic."
+     ],
+     "explanation": "Odamlarning kutib turish jarayoni -ing bilan ifodalanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Did",
+       "you",
+       "see",
+       "Nargiza",
+       "put",
+       "the",
+       "keys",
+       "away"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Did you see Nargiza put the keys away?"
+     ],
+     "explanation": "Savolda did zamonni bildiradi, saw dan keyingi fe’l boshlang‘ich shaklda bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I saw Bekzod carries the box upstairs.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "carry"
+     ],
+     "explanation": "Saw dan keyin fe’lga -s qo‘shilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Did you see Malika wrote the address?",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "write"
+     ],
+     "explanation": "Did va see dan keyin objectdan so‘ng boshlang‘ich shakl ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We saw the goalkeeper kicked the ball into the net.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "kick"
+     ],
+     "explanation": "O‘tgan zamon saw bilan ifodalangan, shuning uchun keyingi fe’l boshlang‘ich shaklda qoladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I saw the girls to dance at the festival.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "olib tashlang"
+     ],
+     "explanation": "See dan keyingi bare infinitive oldidan to qo‘yilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He saw his sister to leave the building.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "olib tashlang"
+     ],
+     "explanation": "See + object + fe’l tuzilishida to ishlatilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I saw the mechanic repaired our car.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "repair"
+     ],
+     "explanation": "Objectdan keyin fe’lning o‘tgan zamon shakli emas, boshlang‘ich shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ko‘rsatilgan ma’noga mos guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "To‘liq harakat: bare infinitive"
+       },
+       {
+        "id": "c2",
+        "label": "Davom etayotgan jarayon: -ing"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I saw Laylo cross the finish line from start to finish.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "I saw Laylo crossing the finish line as I turned around.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "We saw the chef prepare the meal, from chopping to serving.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "We saw the chef preparing the meal when we arrived.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "I saw Akmal close the shop and lock the door.",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "I saw Akmal locking the shop door when I passed.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "They saw the players leave the field one by one.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "They saw the players leaving the field when the rain began.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men uning ko‘prikdan o‘tganini ko‘rdim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I saw him cross the bridge.",
+      "I saw her cross the bridge."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz bolalarni hovlida o‘ynayotganini ko‘rdik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We saw the children playing in the yard.",
+      "We saw the kids playing in the yard."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular Nodiraning eshikni yopganini ko‘rishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They saw Nodira close the door."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men Anvarning avtobusga chiqayotganini ko‘rdim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I saw Anvar getting on the bus."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Siz uning qo‘shiq aytganini ko‘rdingizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Did you see him sing the song?",
+      "Did you see her sing the song?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,673 @@
+{
+ "unit": 86,
+ "section": "Pronouns and determiners",
+ "sectionUz": "Olmoshlar va aniqlovchilar",
+ "title": "No/none/any; nothing/nobody etc.",
+ "level": "B1",
+ "summary": "Yo‘qlikni no, none, any va nothing, nobody kabi shakllar bilan ifodalashni o‘rganasiz.",
+ "explanation": "<p>No, none, any va nobody kabi shakllar biror narsa yoki odam yo‘qligini bildirishga yordam beradi. Ularning qaysi biri ishlatilishi yonida ot bor-yo‘qligiga va gapning tuzilishiga bog‘liq.</p> <h3>No + ot</h3> <p>No otning oldidan kelib, uning yo‘qligini bildiradi. Undan keyin birlikdagi sanaladigan ot, ko‘plikdagi ot yoki sanalmaydigan ot kelishi mumkin.</p>\n<ul><li>No buses stop here after 10 p.m.<br><em>Soat 10 dan keyin bu yerda avtobus to‘xtamaydi.</em></li><li>There is no signal in the tunnel.<br><em>Tunnelda aloqa signali yo‘q.</em></li></ul>\n<h3>None va none of</h3>\n<p>None ot o‘rnida keladi, shuning uchun undan keyin ot bevosita kelmaydi. Otni aytish kerak bo‘lsa, none of va undan keyin the, my kabi aniqlovchi bilan kelgan ot ishlatiladi.</p>\n<ul><li>How many tickets are left? None.<br><em>Nechta chipta qoldi? Hech biri.</em></li><li>None of the soup is left.<br><em>Sho‘rvadan hech narsa qolmadi.</em></li></ul>\n<h3>Any savol va inkor gaplarda</h3>\n<p>Any ot bilan kelib, ko‘pincha savol va inkor gaplarda ishlatiladi. Inkor gapda any bilan kelgan birikma no + ot birikmasiga yaqin ma’no beradi.</p>\n<ul><li>Do we have any clean plates?<br><em>Toza likopchalarimiz bormi?</em></li><li>There isn't any soap in the bathroom.<br><em>Hammomda sovun yo‘q.</em></li></ul>\n<h3>Nobody, nothing va boshqa o‘xshash shakllar</h3>\n<p>Nobody, no one, nothing va nowhere mos ravishda hech kim, hech narsa va hech qayer ma’nolarini beradi. Bu shakllar gapning o‘zida inkor ma’nosini bildiradi, shuning uchun ular bilan fe’lni yana inkor shakliga qo‘ymang.</p>\n<ul><li>Nobody knows the new code.<br><em>Yangi kodni hech kim bilmaydi.</em></li><li>We found nothing under the sofa.<br><em>Divan tagidan hech narsa topmadik.</em></li></ul>\n<h3>Yo‘qlikni bildiruvchi shakllar</h3>\n<table><thead><tr><th>Shakl</th><th>Ishlatilishi</th><th>Misol</th></tr></thead><tbody><tr><td>no + ot</td><td>Ot bilan birga</td><td>There are no seats.</td></tr><tr><td>none</td><td>Ot o‘rnida, ot takrorlanmaganda</td><td>How many are left? None.</td></tr><tr><td>none of + aniqlovchi + ot</td><td>Ma’lum guruh yoki miqdordan hech biri</td><td>None of the soup is left.</td></tr><tr><td>any + ot</td><td>Ko‘pincha savol va inkor gaplarda</td><td>Is there any milk?</td></tr><tr><td>nobody / no one / nothing / nowhere</td><td>Hech kim / hech narsa / hech qayer</td><td>Nobody called.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>No dan keyin ot keladi; none esa otning o‘rnini egallaydi.</li><li>Savol va inkor gaplarda any bilan ot ishlatish mumkin.</li><li>Nobody va nothing o‘zlari inkor ma’nosiga ega: ularni don’t yoki didn’t bilan birga qo‘ymang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>There are no milk in the fridge.</s><br>✓ <strong>There is no milk in the fridge.</strong><br>Milk sanalmaydigan ot bo‘lgani uchun birlikdagi is ishlatiladi.</li><li>✗ <s>None tickets are left.</s><br>✓ <strong>No tickets are left. / None of the tickets are left.</strong><br>Ot oldidan no ishlatiladi, none esa ot o‘rnida yoki none of birikmasida keladi.</li><li>✗ <s>I didn't see nobody at the clinic.</s><br>✓ <strong>I didn't see anybody at the clinic. / I saw nobody at the clinic.</strong><br>Ingliz tilida bitta gapda ikki inkor odatda ishlatilmaydi.</li><li>✗ <s>Nobody know the answer.</s><br>✓ <strong>Nobody knows the answer.</strong><br>Nobody birlikdagi ega kabi ishlatiladi, shuning uchun fe’lga -s qo‘shiladi.</li><li>✗ <s>She couldn't find nothing in the drawer.</s><br>✓ <strong>She couldn't find anything in the drawer. / She found nothing in the drawer.</strong><br>Couldn't bilan inkor ma’nosidagi nothing emas, any- shakli ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There is ___ milk in the fridge.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "no"
+       },
+       {
+        "key": "B",
+        "text": "none"
+       },
+       {
+        "key": "C",
+        "text": "nobody"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "No sanalmaydigan milk otining oldidan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ of the three keys fits this lock.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "None"
+       },
+       {
+        "key": "B",
+        "text": "Nobody"
+       },
+       {
+        "key": "C",
+        "text": "No"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "None of ma’lum guruhdan hech birini bildirish uchun ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We couldn't hear ___ during the storm.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "nothing"
+       },
+       {
+        "key": "B",
+        "text": "anything"
+       },
+       {
+        "key": "C",
+        "text": "no"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Couldn't inkoridan keyin any- shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ knows where Akmal put the charger.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Nobody"
+       },
+       {
+        "key": "B",
+        "text": "None"
+       },
+       {
+        "key": "C",
+        "text": "No"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Nobody “hech kim” ma’nosida ega bo‘lib keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Are there ___ seats near the window?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "none"
+       },
+       {
+        "key": "B",
+        "text": "no"
+       },
+       {
+        "key": "C",
+        "text": "any"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Savol gapda ot bilan any ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I have ___ idea why the printer stopped.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "nothing"
+       },
+       {
+        "key": "B",
+        "text": "no"
+       },
+       {
+        "key": "C",
+        "text": "none"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Idea otining oldidan no keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ of the information was useful.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "None"
+       },
+       {
+        "key": "B",
+        "text": "No"
+       },
+       {
+        "key": "C",
+        "text": "Nobody"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "None of dan keyin the information kabi birikma keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I searched the box but found ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "nobody"
+       },
+       {
+        "key": "B",
+        "text": "no"
+       },
+       {
+        "key": "C",
+        "text": "nothing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Nothing “hech narsa” ma’nosida fe’lning to‘ldiruvchisi bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We have ___ clean cups left. (no)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "no"
+     ],
+     "explanation": "No sanaladigan cups otining oldidan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ of the guests knew the address. (none)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "None"
+     ],
+     "explanation": "None of ma’lum guruhdagi odamlarning hech birini bildirmaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There isn't ___ coffee in the pot. (any)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "any"
+     ],
+     "explanation": "Inkor gapda sanalmaydigan ot bilan any ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ answered the intercom. (nobody)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Nobody"
+     ],
+     "explanation": "Nobody “hech kim” ma’nosida ega bo‘lib keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I searched the desk but found ___. (nothing)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "nothing"
+     ],
+     "explanation": "Nothing “hech narsa” ma’nosini beradi va bu gapda qo‘shimcha inkor yo‘q."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Did ___ call while I was out? (anybody)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "anybody",
+      "anyone"
+     ],
+     "explanation": "Savol gapda “biror kishi” ma’nosida anybody yoki anyone ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There are ___ buses after midnight. (no)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "no"
+     ],
+     "explanation": "No ko‘plikdagi buses otining oldidan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "None of the equipment ___ ready. (be)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Equipment sanalmaydigan ot, shuning uchun birlikdagi is kerak."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There",
+       "are",
+       "no",
+       "clean",
+       "towels",
+       "in",
+       "the",
+       "bathroom"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "There are no clean towels in the bathroom."
+     ],
+     "explanation": "No ko‘plikdagi clean towels ot birikmasining oldidan keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Nobody",
+       "at",
+       "the",
+       "station",
+       "knew",
+       "the",
+       "new",
+       "schedule"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Nobody at the station knew the new schedule."
+     ],
+     "explanation": "Nobody ega bo‘lib, undan keyin knew fe’li keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "found",
+       "nothing",
+       "useful",
+       "in",
+       "the",
+       "old",
+       "folder"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We found nothing useful in the old folder."
+     ],
+     "explanation": "Nothing fe’ldan keyin kelib, topilgan narsa yo‘qligini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "None",
+       "of",
+       "the",
+       "soup",
+       "was",
+       "left",
+       "after",
+       "lunch"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "None of the soup was left after lunch."
+     ],
+     "explanation": "None of the soup birikmasi gapning egasi bo‘lib keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Is",
+       "there",
+       "any",
+       "space",
+       "in",
+       "your",
+       "backpack"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Is there any space in your backpack?"
+     ],
+     "explanation": "Savol gapda any space birikmasi ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "receptionist",
+       "didn't",
+       "give",
+       "us",
+       "any",
+       "details",
+       "yesterday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The receptionist didn't give us any details yesterday."
+     ],
+     "explanation": "Didn't inkoridan keyin any details birikmasi keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There are no parking near the entrance.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Parking bu yerda sanalmaydigan ot, shuning uchun is kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Nobody know the answer.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "knows"
+     ],
+     "explanation": "Nobody birlikdagi ega kabi ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I didn't see nobody at the clinic.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "anybody"
+     ],
+     "explanation": "Didn't bilan ikki karra inkor qilmaslik uchun anybody ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "None of the bread are fresh.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Bread sanalmaydigan ot bo‘lgani uchun birlikdagi is ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She couldn't find nothing in the drawer.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "anything"
+     ],
+     "explanation": "Couldn't bilan anything ishlatiladi, chunki inkor allaqachon fe’lda bor."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "No one were at home when I called.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "was"
+     ],
+     "explanation": "No one birlikdagi ega kabi ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni qo‘llanishiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "no + ot"
+       },
+       {
+        "id": "c2",
+        "label": "none va no- olmoshlari"
+       },
+       {
+        "id": "c3",
+        "label": "any shakllari"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "No seats are available.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "There is no electricity.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "We have no clean towels.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "None of the files opened.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Nobody called this morning.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "Nothing is under the chair.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "They didn't invite anyone.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "Is there any bread left?",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "Did anybody see my keys?",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu yerda bo‘sh xona yo‘q.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There is no empty room here.",
+      "There isn't any empty room here."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Hech kim eshikni ochmadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Nobody opened the door.",
+      "No one opened the door."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Choydan hech narsa qolmadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "None of the tea is left.",
+      "There is none of the tea left."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Menda savollar yo‘q.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I have no questions.",
+      "I don't have any questions."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U hech narsa demadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She said nothing.",
+      "She didn't say anything."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

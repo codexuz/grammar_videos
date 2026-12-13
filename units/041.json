@@ -1,0 +1,671 @@
+{
+ "unit": 41,
+ "section": "if and wish",
+ "sectionUz": "if va wish",
+ "title": "Wish",
+ "level": "B2",
+ "summary": "Hozirgi vaziyatdan norozilik va o‘zgarish istagini wish bilan ifodalaysiz.",
+ "explanation": "<p>Wish hozirgi vaziyat boshqacha bo‘lishini yoki nimadir o‘zgarishini istaganimizda ishlatiladi. Undan keyin keladigan fe’l shakli istakning mazmuniga bog‘liq.</p> <h3>Hozirgi vaziyat boshqacha bo‘lishini istash</h3> <p>Hozirgi vaziyat siz xohlagandek bo‘lmasa, wish dan keyin Past Simple ishlatiladi. Bu shakl o‘tgan vaqtni emas, hozirgi paytdagi noreal istakni bildiradi.</p>\n<ul><li>I wish I lived closer to the office.<br><em>Qaniydi, ofisga yaqinroq yashasam.</em></li><li>Dilnoza wishes she were more confident.<br><em>Dilnoza o‘ziga ishonganroq bo‘lishni istaydi.</em></li></ul>\n<h3>Qobiliyat yoki imkoniyatni istash</h3>\n<p>Hozir qila olmayotgan ishni qilish imkonini istasangiz, wish + could + fe’lning asosiy shaklidan foydalaning. Bu qolip qobiliyat yoki imkoniyat yetishmasligini ko‘rsatadi.</p>\n<ul><li>I wish I could speak Korean.<br><em>Qaniydi, koreys tilida gaplasha olsam.</em></li><li>We wish we could stay another night.<br><em>Yana bir kecha qola olsak edi.</em></li></ul>\n<h3>Biror narsa o‘zgarishini istash</h3>\n<p>Odam yoki vaziyatdagi o‘zgarishni, ayniqsa sizni bezovta qilayotgan holat tugashini istasangiz, wish + would + fe’lning asosiy shaklini ishlating. Odatda wish dan keyingi ega o‘zgarish qilishi kutilayotgan odam yoki narsani bildiradi.</p>\n<ul><li>I wish the bus would come soon.<br><em>Qaniydi, avtobus tezroq kelsa.</em></li><li>Kamol wishes his neighbours would turn down the music.<br><em>Kamol qo‘shnilari musiqaning ovozini pasaytirishini istaydi.</em></li></ul>\n<h3>Inkor shakli</h3>\n<p>Inkor yasashda Past Simple bilan don't yoki doesn't ning o‘tgan zamon shakli didn't ishlatiladi. Would bilan inkor shakli wouldn't bo‘ladi.</p>\n<ul><li>I wish I didn't have so much work.<br><em>Qaniydi, ishim bunchalik ko‘p bo‘lmasa.</em></li><li>She wishes her phone wouldn't ring during meetings.<br><em>U yig‘ilish paytida telefoni jiringlamasligini istaydi.</em></li></ul>\n<h3>Wish bilan ishlatiladigan asosiy qoliplar</h3>\n<table><thead><tr><th>Qolip</th><th>Ma’nosi</th></tr></thead><tbody><tr><td>wish + ega + Past Simple</td><td>Hozirgi vaziyat boshqacha bo‘lishini istash</td></tr><tr><td>wish + ega + could + fe’lning asosiy shakli</td><td>Qobiliyat yoki imkoniyatni istash</td></tr><tr><td>wish + ega + would + fe’lning asosiy shakli</td><td>Odam yoki vaziyat o‘zgarishini istash</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Hozirgi vaziyat haqidagi istakda Past Simple ishlatilsa ham, ma’no hozirgi vaqtga tegishli.</li><li>Could dan keyin fe’lning asosiy shakli keladi: could go, could help.</li><li>Would bilan o‘zgarish qilishi kutilayotgan odam yoki narsani ega sifatida ko‘rsating.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I wish I am taller.</s><br>✓ <strong>I wish I were taller.</strong><br>Hozirgi noreal istakda be fe’lining o‘tgan shakli ishlatiladi.</li><li>✗ <s>She wishes she can drive.</s><br>✓ <strong>She wishes she could drive.</strong><br>Hozir yetishmayotgan qobiliyat uchun could ishlatiladi.</li><li>✗ <s>I wish my neighbours will be quieter.</s><br>✓ <strong>I wish my neighbours would be quieter.</strong><br>O‘zgarishni istash qolipida would ishlatiladi.</li><li>✗ <s>He wishes he has more free time.</s><br>✓ <strong>He wishes he had more free time.</strong><br>Hozirgi vaziyat boshqacha bo‘lishini istaganda Past Simple kerak.</li><li>✗ <s>I wish you will stop interrupting me.</s><br>✓ <strong>I wish you would stop interrupting me.</strong><br>Boshqa odam xatti-harakatini o‘zgartirishini istaganda would ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I wish I ___ closer to my parents.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "lived"
+       },
+       {
+        "key": "B",
+        "text": "live"
+       },
+       {
+        "key": "C",
+        "text": "would live"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hozirgi yashash joyi boshqacha bo‘lishini istayapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Madina wishes she ___ play the piano.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "could"
+       },
+       {
+        "key": "B",
+        "text": "can"
+       },
+       {
+        "key": "C",
+        "text": "would"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu yerda yetishmayotgan qobiliyat nazarda tutilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I wish the neighbours ___ make so much noise.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "couldn't to"
+       },
+       {
+        "key": "B",
+        "text": "didn't to"
+       },
+       {
+        "key": "C",
+        "text": "wouldn't"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Qo‘shnilarning xatti-harakati o‘zgarishini istayapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We wish this room ___ a window.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "has"
+       },
+       {
+        "key": "B",
+        "text": "had"
+       },
+       {
+        "key": "C",
+        "text": "would have"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Xona haqidagi hozirgi vaziyat boshqacha bo‘lishi istalmoqda."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I wish my laptop ___ so slowly.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "doesn't run"
+       },
+       {
+        "key": "B",
+        "text": "wouldn't run"
+       },
+       {
+        "key": "C",
+        "text": "won't running"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Qurilma ishlashidagi o‘zgarish istalgani uchun would ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Sardor wishes he ___ join us tonight.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "could"
+       },
+       {
+        "key": "B",
+        "text": "would"
+       },
+       {
+        "key": "C",
+        "text": "did"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "U bugun kechqurun qo‘shilish imkoniga ega bo‘lishni istayapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I wish my sister ___ me before borrowing my car.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "could asks"
+       },
+       {
+        "key": "B",
+        "text": "asks"
+       },
+       {
+        "key": "C",
+        "text": "would ask"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Singlisining odati o‘zgarishini istayapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They wish they ___ more free time.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had"
+       },
+       {
+        "key": "B",
+        "text": "would had"
+       },
+       {
+        "key": "C",
+        "text": "have"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hozirgi sharoit boshqacha bo‘lishi istalmoqda."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I wish I ___ (know) more people in this city.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "knew"
+     ],
+     "explanation": "Hozirgi holat boshqacha bo‘lishi istalgani uchun Past Simple ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Murod wishes he ___ (can) take a longer holiday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "could"
+     ],
+     "explanation": "Imkoniyatni istash uchun could ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I wish the café ___ (stay) open until midnight.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "would stay"
+     ],
+     "explanation": "Café ish vaqtini o‘zgartirish istagi would bilan beriladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We wish we ___ (live) nearer to the mountains.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "lived"
+     ],
+     "explanation": "Hozirgi yashash joyi haqidagi istak Past Simple bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I wish you ___ (not / interrupt) me when I’m speaking.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "wouldn't interrupt",
+      "would not interrupt"
+     ],
+     "explanation": "Boshqa odamning xatti-harakati o‘zgarishi istalmoqda."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Laylo wishes she ___ (be) better at maths.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "were"
+     ],
+     "explanation": "Hozirgi xususiyat haqidagi istakda be fe’li were bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I wish my phone ___ (not / ring) during lessons.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "wouldn't ring",
+      "would not ring"
+     ],
+     "explanation": "Telefonning xatti-harakati o‘zgarishini istash uchun would ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They wish they ___ (have) a bigger kitchen.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "Hozirgi sharoit boshqacha bo‘lishi istalmoqda."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "wish",
+       "I",
+       "lived",
+       "closer",
+       "to",
+       "work"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I wish I lived closer to work."
+     ],
+     "explanation": "Hozirgi vaziyat istagini wish dan keyin Past Simple bilan tuzing."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziza",
+       "wishes",
+       "she",
+       "could",
+       "join",
+       "our",
+       "trip"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Aziza wishes she could join our trip."
+     ],
+     "explanation": "Could dan keyin join fe’lining asosiy shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "wish",
+       "the",
+       "cafe",
+       "would",
+       "stay",
+       "open",
+       "later"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I wish the cafe would stay open later."
+     ],
+     "explanation": "O‘zgarish istagida would dan keyin stay ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "wish",
+       "our",
+       "neighbours",
+       "would",
+       "turn",
+       "down",
+       "the",
+       "music"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We wish our neighbours would turn down the music."
+     ],
+     "explanation": "O‘zgarishi kutilayotgan odamlar wish dan keyin ega bo‘ladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "wishes",
+       "he",
+       "were",
+       "more",
+       "confident",
+       "at",
+       "meetings"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "He wishes he were more confident at meetings."
+     ],
+     "explanation": "Hozirgi xususiyatni boshqacha istash uchun were ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "wish",
+       "I",
+       "didn't",
+       "have",
+       "so",
+       "many",
+       "emails"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I wish I didn't have so many emails."
+     ],
+     "explanation": "Inkor shaklida didn't dan keyin fe’lning asosiy shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I wish I am more patient.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "were"
+     ],
+     "explanation": "Hozirgi noreal istakda be fe’li o‘tgan shaklda keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She wishes she can cook better.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "could"
+     ],
+     "explanation": "Yetishmayotgan qobiliyat uchun could ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I wish the train will arrive on time.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "would"
+     ],
+     "explanation": "Vaziyat o‘zgarishini istashda would ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They wish their flat has a balcony.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "had"
+     ],
+     "explanation": "Hozirgi vaziyat haqidagi istakda Past Simple kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I wish my boss would gives clearer instructions.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "give"
+     ],
+     "explanation": "Would dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I wish I didn't knew the answer.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "know"
+     ],
+     "explanation": "Didn't dan keyin fe’lning asosiy shakli ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ishlatilgan qolipiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Wish + Past Simple"
+       },
+       {
+        "id": "c2",
+        "label": "Wish + could"
+       },
+       {
+        "id": "c3",
+        "label": "Wish + would"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I wish I had a quieter room.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Nodira wishes she could sing well.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "I wish the rain would stop.",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "We wish our flat were larger.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "He wishes he could drive.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "I wish my computer would start.",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "They wish they lived near the sea.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "I wish I could stay longer.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "She wishes her brother would call more often.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qaniydi, ishga yaqinroq yashasam.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I wish I lived closer to work."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qaniydi, gitarada chala olsam.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I wish I could play the guitar."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qaniydi, avtobus tezroq kelsa.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I wish the bus would come sooner.",
+      "I wish the bus would come faster."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular uy kattaroq bo‘lishini istashadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They wish their house were bigger.",
+      "They wish their house was bigger."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qaniydi, singlim eshikni taqillatsa.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I wish my sister would knock on the door."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

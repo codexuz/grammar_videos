@@ -1,0 +1,682 @@
+{
+ "unit": 1,
+ "section": "Present and past",
+ "sectionUz": "Hozirgi va o‘tgan zamon",
+ "title": "Present continuous (I am doing)",
+ "level": "B1",
+ "summary": "Present continuous yordamida hozir davom etayotgan va vaqtinchalik ish-harakatlarni ifodalaysiz.",
+ "explanation": "<p>Present continuous ayni paytda davom etayotgan yoki hozirgi davr uchun vaqtinchalik bo‘lgan ish-harakatlarni ifodalaydi. U <strong>am/is/are + fe’l-ing</strong> shaklida tuziladi.</p>\n<h3>Hozir davom etayotgan ish-harakat</h3>\n<p>Ish-harakat ayni gapirilayotgan paytda davom etayotganini ko‘rsatish uchun <strong>Present continuous</strong> ishlatiladi. Ko‘pincha <strong>now</strong>, <strong>right now</strong> yoki <strong>at the moment</strong> kabi iboralar keladi. Masalan: <strong>Madina is talking to her teacher right now.</strong> — Madina hozir o‘qituvchisi bilan gaplashyapti.</p>\n<ul><li>The children are playing in the garden now.<br><em>Bolalar hozir bog‘da o‘ynashyapti.</em></li><li>I am waiting for the bus at the moment.<br><em>Men ayni paytda avtobus kutyapman.</em></li></ul>\n<h3>Hozirgi davrdagi vaqtinchalik holat</h3>\n<p>Ish-harakat aynan shu soniyada bo‘lmasligi mumkin, ammo hozirgi davrda vaqtincha davom etayotgan bo‘ladi. Bunday gaplarda <strong>this week</strong>, <strong>these days</strong> yoki <strong>for a few days</strong> kabi vaqt iboralari yordam beradi. Masalan: <strong>Aziz is staying with his cousin this week.</strong> — Aziz bu hafta amakivachchasinikida turibdi.</p>\n<ul><li>We are using a small classroom this month.<br><em>Bu oy biz kichik sinfxonadan foydalanyapmiz.</em></li><li>I am learning to drive these days.<br><em>Shu kunlarda mashina haydashni o‘rganyapman.</em></li></ul>\n<h3>O‘zgarib borayotgan holatlar</h3>\n<p>Asta-sekin o‘zgarayotgan yoki rivojlanayotgan vaziyatlarni tasvirlashda ham <strong>Present continuous</strong> ishlatiladi. Bunda <strong>getting</strong>, <strong>becoming</strong> yoki <strong>growing</strong> kabi fe’llar ko‘p uchraydi. Masalan: <strong>The days are getting warmer.</strong> — Kunlar iliqlashib boryapti.</p>\n<ul><li>More people are working from home.<br><em>Ko‘proq odam uyidan ishlab yuribdi.</em></li><li>The city is changing quickly.<br><em>Shahar tez o‘zgarib boryapti.</em></li></ul>\n<h3>Tuzilishi va -ing shakli</h3>\n<p>Darak gapda egadan keyin <strong>am</strong>, <strong>is</strong> yoki <strong>are</strong>, so‘ng fe’lning <strong>-ing</strong> shakli keladi. Inkor gapda <strong>not</strong> yordamchi fe’ldan keyin, so‘roq gapda esa <strong>am/is/are</strong> egadan oldin keladi. Masalan: <strong>Are they making dinner?</strong> — Ular kechki ovqat tayyorlashyaptimi?</p>\n<ul><li>She isn't wearing her glasses today.<br><em>U bugun ko‘zoynagini taqmayapti.</em></li><li>Are you studying in the library now?<br><em>Hozir kutubxonada o‘qiyapsanmi?</em></li></ul>\n<h3>Present continuous tuzilishi</h3>\n<table><thead><tr><th>Gap turi</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Darak</td><td>Ega + am/is/are + fe’l-ing</td><td>He is reading.</td></tr><tr><td>Inkor</td><td>Ega + am/is/are + not + fe’l-ing</td><td>He is not reading.</td></tr><tr><td>So‘roq</td><td>Am/Is/Are + ega + fe’l-ing?</td><td>Is he reading?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>I bilan <strong>am</strong>, he/she/it bilan <strong>is</strong>, you/we/they bilan <strong>are</strong> ishlating.</li><li>Fe’lning asosiy shakliga odatda <strong>-ing</strong> qo‘shiladi: <strong>work → working</strong>.</li><li>Fe’l oxiridagi jim <strong>e</strong> odatda tushadi: <strong>make → making</strong>.</li><li>Qisqartmalarni tanib oling: <strong>I'm</strong>, <strong>she's</strong>, <strong>we're</strong>, <strong>isn't</strong>, <strong>aren't</strong>.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She working in the kitchen now.</s><br>✓ <strong>She is working in the kitchen now.</strong><br>Present continuous uchun asosiy fe’ldan oldin <strong>is</strong> yordamchi fe’li kerak.</li><li>✗ <s>I am write an email at the moment.</s><br>✓ <strong>I am writing an email at the moment.</strong><br><strong>Am</strong> dan keyin fe’lning <strong>-ing</strong> shakli keladi.</li><li>✗ <s>They is waiting outside.</s><br>✓ <strong>They are waiting outside.</strong><br><strong>They</strong> egasi bilan <strong>are</strong> ishlatiladi.</li><li>✗ <s>Are you listen to the guide now?</s><br>✓ <strong>Are you listening to the guide now?</strong><br>So‘roq gapda ham asosiy fe’l <strong>-ing</strong> shaklida bo‘ladi.</li><li>✗ <s>He doesn't working this week.</s><br>✓ <strong>He isn't working this week.</strong><br>Present continuous inkorida <strong>do/does</strong> emas, <strong>am/is/are + not</strong> ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Look! The dog ___ across the road.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "runs"
+       },
+       {
+        "key": "B",
+        "text": "is running"
+       },
+       {
+        "key": "C",
+        "text": "run"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Look! harakat hozir davom etayotganini ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ at my aunt's house this week.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "stay"
+       },
+       {
+        "key": "B",
+        "text": "staying"
+       },
+       {
+        "key": "C",
+        "text": "am staying"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Bu hafta davom etayotgan vaqtinchalik holat uchun am staying kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ your friends waiting for you now?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Do"
+       },
+       {
+        "key": "B",
+        "text": "Are"
+       },
+       {
+        "key": "C",
+        "text": "Is"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Your friends bilan so‘roq gapda are ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Dilnoza ___ her phone at the moment.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "doesn't using"
+       },
+       {
+        "key": "B",
+        "text": "isn't using"
+       },
+       {
+        "key": "C",
+        "text": "not is using"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Inkor shakli isn't + fe’l-ing tartibida tuziladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The weather ___ warmer these days.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "gets"
+       },
+       {
+        "key": "B",
+        "text": "getting"
+       },
+       {
+        "key": "C",
+        "text": "is getting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "O‘zgarib borayotgan holat uchun is getting ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "What ___ you ___ right now?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "do / doing"
+       },
+       {
+        "key": "B",
+        "text": "are / doing"
+       },
+       {
+        "key": "C",
+        "text": "are / do"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "So‘roq tartibi are + ega + fe’l-ing bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ a new project this month.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "are developing"
+       },
+       {
+        "key": "B",
+        "text": "is developing"
+       },
+       {
+        "key": "C",
+        "text": "developing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "We bilan are ishlatiladi va asosiy fe’lga -ing qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My brother ___ his room right now.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "isn't cleaning"
+       },
+       {
+        "key": "B",
+        "text": "doesn't cleaning"
+       },
+       {
+        "key": "C",
+        "text": "aren't cleaning"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "My brother birlik egasi, shuning uchun isn't cleaning to‘g‘ri."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Nargiza ___ (write) a message right now.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is writing"
+     ],
+     "explanation": "Nargiza birlik egasi, hozir davom etayotgan harakat uchun is writing ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (not / use) the big meeting room this week.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are not using",
+      "aren't using"
+     ],
+     "explanation": "We bilan inkor shakli are not + fe’l-ing bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ your parents ___ (travel) in Samarkand at the moment?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Are / travelling",
+      "Are / traveling"
+     ],
+     "explanation": "Ko‘plikdagi ega bilan so‘roq Are orqali tuziladi; travel imlosining ikki varianti qabul qilinadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children ___ (make) paper boats now.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are making"
+     ],
+     "explanation": "The children ko‘plik, make esa making bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Why ___ Kamol ___ (wear) a coat indoors today?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is / wearing"
+     ],
+     "explanation": "Birlikdagi ega bilan savolda is egadan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My English ___ (get) better these days.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is getting"
+     ],
+     "explanation": "O‘zgarib borayotgan holat is getting bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (not / sleep) well this week.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "am not sleeping",
+      "I'm not sleeping"
+     ],
+     "explanation": "I bilan inkor shakli am not + fe’l-ing bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "What ___ the workers ___ (build) near the station?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are / building"
+     ],
+     "explanation": "The workers ko‘plik bo‘lgani uchun so‘roqda are ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "is",
+       "preparing",
+       "lunch",
+       "in",
+       "the",
+       "kitchen"
+      ],
+      "distractors": [
+       "does"
+      ]
+     },
+     "acceptedAnswers": [
+      "She is preparing lunch in the kitchen."
+     ],
+     "explanation": "She dan keyin is, so‘ng preparing keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Are",
+       "the",
+       "students",
+       "working",
+       "on",
+       "their",
+       "project"
+      ],
+      "distractors": [
+       "do"
+      ]
+     },
+     "acceptedAnswers": [
+      "Are the students working on their project?"
+     ],
+     "explanation": "So‘roq gap Are bilan boshlanib, ega va -ing fe’l bilan davom etadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "are",
+       "not",
+       "staying",
+       "at",
+       "the",
+       "hotel",
+       "tonight"
+      ],
+      "distractors": [
+       "doesn't"
+      ]
+     },
+     "acceptedAnswers": [
+      "We are not staying at the hotel tonight."
+     ],
+     "explanation": "Inkor gapda not yordamchi fe’ldan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "neighbours",
+       "are",
+       "building",
+       "a",
+       "new",
+       "fence"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "My neighbours are building a new fence."
+     ],
+     "explanation": "My neighbours ko‘plik bo‘lgani uchun are building ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Is",
+       "your",
+       "sister",
+       "studying",
+       "for",
+       "her",
+       "exam"
+      ],
+      "distractors": [
+       "does"
+      ]
+     },
+     "acceptedAnswers": [
+      "Is your sister studying for her exam?"
+     ],
+     "explanation": "Birlikdagi egaga oid so‘roq gap Is bilan boshlanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "prices",
+       "are",
+       "rising",
+       "very",
+       "quickly",
+       "this",
+       "year"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The prices are rising very quickly this year."
+     ],
+     "explanation": "O‘zgarish davom etayotganini are rising ifodalaydi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He are speaking to the manager now.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "He bilan is yordamchi fe’li ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I am make breakfast at the moment.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "making"
+     ],
+     "explanation": "Am dan keyin fe’lning -ing shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Are she working from home today?",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Is"
+     ],
+     "explanation": "She bilan so‘roq gapda Is ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They isn't watching the match right now.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "aren't"
+     ],
+     "explanation": "They bilan inkor shaklida aren't kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The baby is cry in her cot.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "crying"
+     ],
+     "explanation": "Asosiy fe’l is dan keyin -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "What are you do at the moment?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "doing"
+     ],
+     "explanation": "Present continuous so‘rog‘ida asosiy fe’lga -ing qo‘shiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni darak, inkor va so‘roq shakllariga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Darak"
+       },
+       {
+        "id": "c2",
+        "label": "Inkor"
+       },
+       {
+        "id": "c3",
+        "label": "So‘roq"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "She is washing the dishes.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "They are moving to a new flat.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "I am learning Korean this year.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "He isn't answering his phone.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "We aren't having lunch at home today.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "The bus isn't coming yet.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "Are you looking for your keys?",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "Is Malika working late tonight?",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "What are they discussing now?",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men hozir choy damlayapman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I am making tea now.",
+      "I'm making tea now."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular shu hafta Buxoroda turishyapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They are staying in Bukhara this week.",
+      "They're staying in Bukhara this week."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Akangiz hozir ishlayaptimi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Is your older brother working now?",
+      "Is your brother working now?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz bugun mashq qilmayapmiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We are not practising today.",
+      "We aren't practising today.",
+      "We are not practicing today.",
+      "We aren't practicing today."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Shahar tez o‘zgarib boryapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The city is changing quickly.",
+      "The city is changing fast."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

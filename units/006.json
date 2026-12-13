@@ -1,0 +1,669 @@
+{
+ "unit": 6,
+ "section": "Present and past",
+ "sectionUz": "Hozirgi va o‘tgan zamon",
+ "title": "Past continuous (I was doing)",
+ "level": "B1",
+ "summary": "O‘tmishda ma’lum paytda davom etayotgan ishni Past continuous bilan ifodalay olasiz.",
+ "explanation": "<p>Past continuous o‘tmishdagi muayyan vaqtda davom etayotgan ish-harakatni ko‘rsatadi. Bu zamon voqea fonini tasvirlash yoki bir paytda davom etgan ishlarni aytish uchun foydali.</p> <h3>Yasalishi</h3> <p>Past continuous <strong>was/were + fe’l-ing</strong> shaklida yasaladi: <strong>I/he/she/it</strong> bilan <strong>was</strong>, <strong>you/we/they</strong> bilan <strong>were</strong> ishlatiladi.</p>\n<ul><li>I was making dinner at eight yesterday.<br><em>Kecha soat sakkizda men ovqat tayyorlayotgan edim.</em></li><li>The children were sleeping at ten.<br><em>Bolalar soat o‘nda uxlayotgan edi.</em></li></ul>\n<h3>Inkor va savol shakli</h3>\n<p>Inkor gapda <strong>was/were</strong> dan keyin <strong>not</strong> keladi; qisqa shakllari <strong>wasn’t</strong> va <strong>weren’t</strong>. Savolda <strong>was/were</strong> egadan oldinga chiqadi, so‘roq so‘zi bo‘lsa undan keyin keladi.</p>\n<ul><li>He wasn’t listening to the guide.<br><em>U yo‘lboshchini tinglamayotgan edi.</em></li><li>Were they waiting for the bus?<br><em>Ular avtobusni kutayotgan edimi?</em></li></ul>\n<h3>O‘tmishdagi muayyan payt</h3>\n<p>Ish-harakat o‘tmishdagi aniq bir paytda davom etayotgan bo‘lsa, Past continuous ishlatiladi. Paytni <strong>at 8 o’clock</strong>, <strong>at noon</strong> yoki <strong>at that moment</strong> kabi iboralar ko‘rsatishi mumkin.</p>\n<ul><li>We were working at home at noon yesterday.<br><em>Kecha tush payti biz uyda ishlayotgan edik.</em></li><li>Kamola was reading a book at that moment.<br><em>O‘sha paytda Kamola kitob o‘qiyotgan edi.</em></li></ul>\n<h3>Davom etayotgan ish va uning fonida yuz bergan voqea</h3>\n<p>Uzoqroq davom etayotgan ishni Past continuous, uning orasida sodir bo‘lgan qisqa voqeani esa ko‘pincha Past simple bilan beramiz. Davom etayotgan ishni ko‘rsatadigan qismda <strong>while</strong> ko‘p uchraydi.</p>\n<ul><li>It was raining while I was walking home.<br><em>Men uyga ketayotganda yomg‘ir yog‘ayotgan edi.</em></li><li>Akmal called while we were eating.<br><em>Biz ovqatlanayotganimizda Akmal qo‘ng‘iroq qildi.</em></li></ul>\n<h3>Past continuous shakllari</h3>\n<table><thead><tr><th>Gap turi</th><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>Darak</td><td>Ega + was/were + fe’l-ing</td><td>She was studying.</td></tr><tr><td>Inkor</td><td>Ega + wasn’t/weren’t + fe’l-ing</td><td>They weren’t waiting.</td></tr><tr><td>Savol</td><td>Was/Were + ega + fe’l-ing?</td><td>Were you listening?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>O‘tmishdagi aniq paytda ish davom etgan bo‘lsa, Past continuousni tanlang.</li><li>Ega birlikdagi I/he/she/it bo‘lsa was, you/we/they bo‘lsa were ishlating.</li><li>Was yoki were dan keyin fe’lga -ing qo‘shing.</li><li>Davom etayotgan ishning orasida qisqa voqea yuz bersa, davomiy ish Past continuous bilan keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She were cooking at six.</s><br>✓ <strong>She was cooking at six.</strong><br>She bilan was ishlatiladi, were emas.</li><li>✗ <s>I was study at home.</s><br>✓ <strong>I was studying at home.</strong><br>Was dan keyingi asosiy fe’l -ing shaklida bo‘lishi kerak.</li><li>✗ <s>They wasn’t waiting outside.</s><br>✓ <strong>They weren’t waiting outside.</strong><br>They bilan inkor shaklida weren’t ishlatiladi.</li><li>✗ <s>Were he driving to Bukhara?</s><br>✓ <strong>Was he driving to Bukhara?</strong><br>He bilan savol boshida was keladi.</li><li>✗ <s>What did you doing at noon?</s><br>✓ <strong>What were you doing at noon?</strong><br>Past continuous savolida egadan oldin did emas, was yoki were keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "At eight last night, I ___ dinner.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "was making"
+       },
+       {
+        "key": "B",
+        "text": "were making"
+       },
+       {
+        "key": "C",
+        "text": "was make"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "I bilan was ishlatiladi, fe’l esa -ing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children ___ in the garden at noon.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "was playing"
+       },
+       {
+        "key": "B",
+        "text": "were playing"
+       },
+       {
+        "key": "C",
+        "text": "were play"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "The children ko‘plik bo‘lgani uchun were playing kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ Ali waiting near the station?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Did"
+       },
+       {
+        "key": "B",
+        "text": "Were"
+       },
+       {
+        "key": "C",
+        "text": "Was"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ali birlikdagi ega, shuning uchun savolda was ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ TV when the lights went out.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "were watching"
+       },
+       {
+        "key": "B",
+        "text": "was watching"
+       },
+       {
+        "key": "C",
+        "text": "were watched"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "We bilan were va fe’lning -ing shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Madina ___ during the meeting.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "weren’t listening"
+       },
+       {
+        "key": "B",
+        "text": "wasn’t listening"
+       },
+       {
+        "key": "C",
+        "text": "didn’t listening"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Madina bilan wasn’t ishlatiladi va undan keyin listening keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "What ___ you doing at 9 p.m.?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "were"
+       },
+       {
+        "key": "B",
+        "text": "did"
+       },
+       {
+        "key": "C",
+        "text": "was"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "You bilan Past continuous savolida were ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "At that moment, my parents ___ home.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "were drive"
+       },
+       {
+        "key": "B",
+        "text": "was driving"
+       },
+       {
+        "key": "C",
+        "text": "were driving"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "My parents ko‘plik, shuning uchun were driving kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He ___ his bike when I saw him.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "was fixing"
+       },
+       {
+        "key": "B",
+        "text": "was fixed"
+       },
+       {
+        "key": "C",
+        "text": "were fixing"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "He bilan was ishlatiladi, davom etayotgan ish esa fixing shaklida keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "At 9 p.m., I ___ (write) an email.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was writing"
+     ],
+     "explanation": "I bilan was ishlatiladi va write fe’li writing shakliga o‘tadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The students ___ (work) in the library at noon.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "were working"
+     ],
+     "explanation": "The students ko‘plik bo‘lgani uchun were working kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Dilshod ___ (not / sleep) when I called.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was not sleeping",
+      "wasn't sleeping"
+     ],
+     "explanation": "Dilshod birlikdagi ega, shuning uchun inkorda was not ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ you ___ (wait) for the train at six?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Were waiting"
+     ],
+     "explanation": "You bilan savol boshida were keladi, fe’l esa waiting bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "While I ___ (walk) home, it started to rain.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was walking"
+     ],
+     "explanation": "Uyga yurish davom etayotgan ish bo‘lgani uchun was walking ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My cousins ___ (play) chess at that moment.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "were playing"
+     ],
+     "explanation": "My cousins ko‘plik, shuning uchun were playing kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "What ___ your sister ___ (do) at 8 o’clock?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was doing"
+     ],
+     "explanation": "Your sister bilan was ishlatiladi va savolning asosiy fe’li doing bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (not / watch) TV at midnight.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "were not watching",
+      "weren't watching"
+     ],
+     "explanation": "We bilan inkor shaklida were not watching ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "was",
+       "waiting",
+       "for",
+       "the",
+       "bus",
+       "outside"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I was waiting for the bus outside."
+     ],
+     "explanation": "I dan keyin was, asosiy fe’ldan keyin esa -ing shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Madina",
+       "was",
+       "reading",
+       "quietly",
+       "in",
+       "her",
+       "room"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Madina was reading quietly in her room."
+     ],
+     "explanation": "Madina birlikdagi ega bo‘lgani uchun was ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "were",
+       "watching",
+       "a",
+       "match",
+       "at",
+       "home"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We were watching a match at home."
+     ],
+     "explanation": "We bilan were ishlatiladi va watching davomiy shaklda keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "wasn’t",
+       "listening",
+       "to",
+       "the",
+       "guide",
+       "carefully"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "He wasn’t listening to the guide carefully."
+     ],
+     "explanation": "Inkor gapda he dan keyin wasn’t, undan keyin listening keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Were",
+       "they",
+       "driving",
+       "toward",
+       "Samarkand",
+       "at",
+       "midnight"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Were they driving toward Samarkand at midnight?"
+     ],
+     "explanation": "Savolda were egadan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "What",
+       "was",
+       "your",
+       "brother",
+       "doing",
+       "after",
+       "dinner"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "What was your brother doing after dinner?"
+     ],
+     "explanation": "So‘roq so‘zidan keyin was va ega, so‘ng doing keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She were cooking at six.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "was"
+     ],
+     "explanation": "She bilan was ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I was study at home.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "studying"
+     ],
+     "explanation": "Past continuousda asosiy fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They wasn’t waiting outside.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "weren’t"
+     ],
+     "explanation": "They ko‘plikdagi ega bo‘lgani uchun weren’t kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Were he driving to Bukhara?",
+     "config": {
+      "errorIndex": 0,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "Was"
+     ],
+     "explanation": "He bilan savol boshida was ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We was walking near the river.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "were"
+     ],
+     "explanation": "We bilan were ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "What did you doing at noon?",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "were"
+     ],
+     "explanation": "You bilan Past continuous savolida were ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni shakliga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Darak"
+       },
+       {
+        "id": "c2",
+        "label": "Inkor"
+       },
+       {
+        "id": "c3",
+        "label": "Savol"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "I was carrying two bags.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "They were talking quietly.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "She wasn’t feeling well.",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "We weren’t waiting long.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Was he fixing the gate?",
+        "category": "c3"
+       },
+       {
+        "id": "i6",
+        "text": "Were you studying at home?",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "The dog was sleeping outside.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "I wasn’t using my phone.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "What were they discussing?",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Soat sakkizda men ovqat tayyorlayotgan edim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I was making dinner at eight.",
+      "At eight, I was making dinner."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular bekatda avtobus kutayotgan edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They were waiting for the bus at the stop.",
+      "They were waiting for the bus at the bus stop."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men qo‘ng‘iroq qilganimda, Zilola kitob o‘qiyotgan edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Zilola was reading a book when I called.",
+      "When I called, Zilola was reading a book."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kecha tush payti biz ishlamayotgan edik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We weren’t working at noon yesterday.",
+      "We were not working at noon yesterday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "O‘sha paytda sen nima qilayotgan eding?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "What were you doing at that moment?",
+      "What were you doing then?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

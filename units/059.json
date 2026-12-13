@@ -1,0 +1,672 @@
+{
+ "unit": 59,
+ "section": "-ing and to …",
+ "sectionUz": "-ing va to …",
+ "title": "Prefer and would rather",
+ "level": "B2",
+ "summary": "Prefer va would rather bilan afzallik hamda xohishni to‘g‘ri ifodalashni o‘rganasiz.",
+ "explanation": "<p>Prefer va would rather ikkalasi ham nimanidir afzal ko‘rish haqida gapirishga yordam beradi. Ulardan keyin keladigan fe’l shakli va taqqoslash uchun ishlatiladigan so‘zlar farq qiladi.</p>\n<h3>Prefer + -ing yoki to + fe’l</h3>\n<p>Prefer dan keyin ish-harakatni -ing shaklida ham, to + fe’l bilan ham aytish mumkin. Bu ikki shakl ko‘pincha bir xil ma’noni beradi.</p>\n<ul><li>I prefer walking to work.<br><em>Ishga piyoda borishni afzal ko‘raman.</em></li><li>I prefer to walk to work.<br><em>Ishga piyoda borishni afzal ko‘raman.</em></li></ul>\n<h3>Ikki narsani taqqoslash</h3>\n<p>Ikki narsa yoki faoliyatni taqqoslaganda prefer A to B qolipi ishlatiladi. Bu qolipda to predlog bo‘lgani uchun undan keyin ot yoki fe’lning -ing shakli keladi.</p>\n<ul><li>Madina prefers tea to coffee.<br><em>Madina qahvadan ko‘ra choyni afzal ko‘radi.</em></li><li>We prefer cooking at home to eating out.<br><em>Biz tashqarida ovqatlanishdan ko‘ra uyda ovqat tayyorlashni afzal ko‘ramiz.</em></li></ul>\n<h3>Prefer to … rather than …</h3>\n<p>Prefer to + fe’l bilan kelganda, ikki harakatni rather than orqali taqqoslash mumkin. Rather than dan keyin fe’lning asosiy shaklini ishlating.</p>\n<ul><li>I prefer to take the train rather than drive.<br><em>Mashina haydashdan ko‘ra poyezdda borishni afzal ko‘raman.</em></li><li>They prefer to eat early rather than wait.<br><em>Kutib o‘tirishdan ko‘ra ertaroq ovqatlanishni afzal ko‘rishadi.</em></li></ul>\n<h3>Would rather + fe’l</h3>\n<p>Would rather dan keyin fe’lning asosiy shakli keladi; taqqoslashda than dan keyin ham shu shakl ishlatiladi. Boshqa odamning ish-harakatini ma’qul ko‘rishni aytganda, would rather + ega + o‘tgan zamon shaklidan foydalaniladi.</p>\n<ul><li>I’d rather stay here tonight.<br><em>Bugun kechasi shu yerda qolganim ma’qul.</em></li><li>We’d rather walk than take a taxi.<br><em>Taksiga chiqishdan ko‘ra piyoda yurganimiz ma’qul.</em></li><li>I’d rather you came a little earlier.<br><em>Biroz ertaroq kelganingiz ma’qul bo‘lardi.</em></li></ul>\n<h3>Asosiy qoliplar</h3>\n<table><thead><tr><th>Ma’no</th><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>Bir ishni afzal ko‘rish</td><td>prefer + -ing / to + fe’l</td><td>I prefer reading. / I prefer to read.</td></tr><tr><td>Ikki narsa yoki ishni taqqoslash</td><td>prefer + A + to + B</td><td>prefer tea to coffee; prefer walking to driving</td></tr><tr><td>Ikki harakatni taqqoslash</td><td>prefer + to + fe’l + rather than + fe’l</td><td>prefer to walk rather than drive</td></tr><tr><td>Bir ishni ma’qul ko‘rish</td><td>would rather + fe’l</td><td>would rather stay</td></tr><tr><td>Boshqa odamdan istalgan ish</td><td>would rather + ega + o‘tgan zamon</td><td>would rather you stayed</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Prefer A to B qolipida to dan keyin ot yoki -ing shaklini qo‘ying.</li><li>Would rather dan keyin to qo‘shmang: would rather go.</li><li>Would rather … than … qolipida than dan keyingi fe’lni ham asosiy shaklda ishlating.</li><li>Would rather + boshqa ega dan keyin fe’l o‘tgan zamon shaklida keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I prefer coffee than tea.</s><br>✓ <strong>I prefer coffee to tea.</strong><br>Prefer bilan ikki narsani taqqoslaganda than emas, to ishlatiladi.</li><li>✗ <s>I prefer to walk than drive.</s><br>✓ <strong>I prefer to walk rather than drive.</strong><br>Prefer to + fe’l qolipidagi taqqoslashda rather than ishlatiladi.</li><li>✗ <s>She would rather to stay home.</s><br>✓ <strong>She would rather stay home.</strong><br>Would rather dan keyin to siz fe’lning asosiy shakli keladi.</li><li>✗ <s>He’d rather stay than to leave.</s><br>✓ <strong>He’d rather stay than leave.</strong><br>Than dan keyingi fe’l ham asosiy shaklda, to siz keladi.</li><li>✗ <s>I’d rather you come earlier.</s><br>✓ <strong>I’d rather you came earlier.</strong><br>Would rather dan keyin boshqa ega kelsa, fe’l o‘tgan zamon shaklida bo‘ladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I prefer ___ at home to eating out.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to cooking"
+       },
+       {
+        "key": "B",
+        "text": "cooking"
+       },
+       {
+        "key": "C",
+        "text": "cook"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Prefer A to B qolipida har ikki faoliyat -ing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Would you rather ___ now or later?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to leave"
+       },
+       {
+        "key": "B",
+        "text": "leaving"
+       },
+       {
+        "key": "C",
+        "text": "leave"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Would rather dan keyin fe’lning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nodira prefers tea ___ coffee.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "than"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "from"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Prefer bilan narsalarni taqqoslashda to ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We’d rather walk ___ take a taxi.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to"
+       },
+       {
+        "key": "B",
+        "text": "that"
+       },
+       {
+        "key": "C",
+        "text": "than"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Would rather bilan ikki harakatni taqqoslashda than keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I prefer ___ early rather than wait.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "arrive"
+       },
+       {
+        "key": "B",
+        "text": "to arrive"
+       },
+       {
+        "key": "C",
+        "text": "arriving"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu qolipda prefer dan keyin to + fe’l keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I’d rather you ___ me before visiting.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "call"
+       },
+       {
+        "key": "B",
+        "text": "to call"
+       },
+       {
+        "key": "C",
+        "text": "called"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Boshqa ega bilan would rather dan keyin o‘tgan zamon shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Do you prefer ___ or taking the bus?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to driving"
+       },
+       {
+        "key": "B",
+        "text": "to drive"
+       },
+       {
+        "key": "C",
+        "text": "drive"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Prefer dan keyin to + fe’l shakli ishlatilishi mumkin."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They prefer studying ___ watching television.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to"
+       },
+       {
+        "key": "B",
+        "text": "than"
+       },
+       {
+        "key": "C",
+        "text": "from"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Prefer + -ing dan keyingi taqqoslash to bilan tuziladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I prefer ___ (read) at home to watching TV.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "reading"
+     ],
+     "explanation": "Prefer A to B qolipida taqqoslangan faoliyatlar -ing shaklida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Would you rather ___ (wait) here?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "wait"
+     ],
+     "explanation": "Would rather dan keyin fe’lning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They prefer ___ (travel) by train rather than drive.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to travel"
+     ],
+     "explanation": "Bu gapda prefer to + fe’l qolipi ishlatilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We’d rather ___ (eat) outside than cook at home.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "eat"
+     ],
+     "explanation": "Would rather dan keyin ham, than dan keyin ham asosiy shakl keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Malika prefers coffee ___ (to) tea.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Prefer bilan ikki narsani taqqoslashda to ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I’d rather you ___ (bring) your own lunch.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "brought"
+     ],
+     "explanation": "Boshqa ega bilan would rather dan keyin o‘tgan zamon shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He prefers ___ (walk) to work rather than take the bus.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to walk"
+     ],
+     "explanation": "Prefer to + fe’l qolipida birinchi harakat to bilan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My parents prefer ___ (cook) at home to ordering food.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "cooking"
+     ],
+     "explanation": "To bu yerda predlog, shuning uchun undan keyin -ing shakli ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "prefer",
+       "reading",
+       "to",
+       "watching",
+       "television"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I prefer reading to watching television."
+     ],
+     "explanation": "Prefer A to B qolipida ikkala faoliyat ham -ing shaklida."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "would",
+       "rather",
+       "cook",
+       "dinner",
+       "than",
+       "order",
+       "food"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She would rather cook dinner than order food."
+     ],
+     "explanation": "Would rather va than dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "prefer",
+       "to",
+       "travel",
+       "by",
+       "train",
+       "rather",
+       "than",
+       "drive"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We prefer to travel by train rather than drive."
+     ],
+     "explanation": "Prefer to + fe’l qolipida ikkinchi harakat rather than bilan keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Would",
+       "you",
+       "rather",
+       "sit",
+       "near",
+       "the",
+       "window"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Would you rather sit near the window?"
+     ],
+     "explanation": "Savolda would rather egadan oldin, fe’l esa asosiy shaklda keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I’d",
+       "rather",
+       "you",
+       "waited",
+       "outside",
+       "for",
+       "a",
+       "moment"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I’d rather you waited outside for a moment."
+     ],
+     "explanation": "Boshqa ega you dan keyin waited o‘tgan zamon shaklida kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziz",
+       "prefers",
+       "walking",
+       "to",
+       "taking",
+       "the",
+       "crowded",
+       "bus"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Aziz prefers walking to taking the crowded bus."
+     ],
+     "explanation": "Ikki faoliyat prefer A to B qolipida -ing shaklida ishlatilgan."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I prefer apples than oranges.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Prefer bilan taqqoslash uchun to ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She would rather stays at home.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "stay"
+     ],
+     "explanation": "Would rather dan keyin fe’lning asosiy shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Would you rather going by bus?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "go"
+     ],
+     "explanation": "Would rather dan keyin -ing emas, asosiy shakl ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I prefer cooking at home to eat out.",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "eating"
+     ],
+     "explanation": "Prefer A to B qolipida taqqoslangan faoliyatlar bir xil -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I’d rather calling you tomorrow.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "call"
+     ],
+     "explanation": "Would rather dan keyin fe’lning asosiy shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I’d rather you leave now.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "left"
+     ],
+     "explanation": "Would rather dan keyin boshqa ega kelganda fe’l o‘tgan zamon shaklida bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Iboralarni qolipiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "prefer + -ing"
+       },
+       {
+        "id": "c2",
+        "label": "prefer + to + fe’l"
+       },
+       {
+        "id": "c3",
+        "label": "would rather"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "prefer working from home",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "prefer to study in the library",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "would rather leave now",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "prefer cycling to driving",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "prefer to call after lunch",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "would rather take the train",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "prefer listening to reading",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "prefer to cook rather than order food",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "would rather you waited outside",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men choyni qahvadan afzal ko‘raman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I prefer tea to coffee."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Uyda ovqatlanishni afzal ko‘ramiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We prefer eating at home.",
+      "We prefer to eat at home."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U piyoda borishni afzal ko‘radi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She prefers walking.",
+      "She prefers to walk.",
+      "He prefers walking.",
+      "He prefers to walk."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bugun kechasi uyda qolganim ma’qul.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’d rather stay home tonight.",
+      "I would rather stay home tonight."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biroz ertaroq kelganingiz ma’qul bo‘lardi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’d rather you came a little earlier.",
+      "I would rather you came a little earlier."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

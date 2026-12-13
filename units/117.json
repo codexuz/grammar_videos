@@ -1,0 +1,662 @@
+{
+ "unit": 117,
+ "section": "Conjunctions and prepositions",
+ "sectionUz": "Bog‘lovchilar va predloglar",
+ "title": "Like and as",
+ "level": "B2",
+ "summary": "Like va as yordamida o‘xshashlik, vazifa va usulni ifodalashni o‘rganasiz.",
+ "explanation": "<p>Like va as o‘xshashlik yoki biror narsaning qanday vazifada ishlatilishini ifodalashi mumkin. Ulardan keyin keladigan so‘z yoki gap shakliga qarab to‘g‘ri variantni tanlang.</p>\n<h3>Like: o‘xshashlik</h3>\n<p><strong>Like</strong> dan keyin odatda ot yoki olmosh keladi; u «…ga o‘xshab» degan ma’noni beradi. Bu shakl tashqi ko‘rinish, ta’m yoki harakatdagi o‘xshashlikni ifodalashi mumkin.</p>\n<ul><li>Your new phone looks like mine.<br><em>Yangi telefoning menikiga o‘xshaydi.</em></li><li>He runs like a professional athlete.<br><em>U professional sportchidek yuguradi.</em></li></ul>\n<h3>As: vazifa yoki lavozim</h3>\n<p><strong>As</strong> dan keyin ot kelib, kimningdir lavozimi yoki nimaningdir vazifasini bildirishi mumkin. Bu holatda gap o‘xshashlik haqida emas, balki haqiqiy ish yoki foydalanish maqsadi haqida bo‘ladi.</p>\n<ul><li>Malika works as a software developer.<br><em>Malika dasturiy ta’minot ishlab chiquvchi bo‘lib ishlaydi.</em></li><li>We used the empty box as a table.<br><em>Bo‘sh qutini stol sifatida ishlatdik.</em></li></ul>\n<h3>As + ega va fe’l: ko‘rsatilgan usul</h3>\n<p><strong>As</strong> dan keyin ega va fe’l qatnashgan gap kelishi mumkin. Bunda u ishning qanday bajarilishini, ya’ni «… deganidek» ma’nosini anglatadi.</p>\n<ul><li>Please arrange the books as I showed you.<br><em>Iltimos, kitoblarni men ko‘rsatganimdek joylashtiring.</em></li><li>Do as the instructions say.<br><em>Ko‘rsatmalarda aytilganidek qiling.</em></li></ul>\n<h3>Like va as farqi</h3>\n<p><strong>Like a teacher</strong> deganda u o‘qituvchiga o‘xshab gapirgani nazarda tutiladi; uning o‘qituvchi ekani shart emas. <strong>As the team leader</strong> esa uning jamoa rahbari vazifasida gapirganini bildiradi.</p>\n<ul><li>She spoke like a teacher.<br><em>U o‘qituvchidek gapirdi.</em></li><li>She spoke as the team leader.<br><em>U jamoa rahbari sifatida gapirdi.</em></li></ul>\n<h3>Like va as dan keyingi shakllar</h3>\n<table><thead><tr><th>Shakl</th><th>Ma’nosi</th><th>Misol qolipi</th></tr></thead><tbody><tr><td>like + ot yoki olmosh</td><td>…ga o‘xshab</td><td>like my sister</td></tr><tr><td>as + ot</td><td>… sifatida</td><td>as a driver</td></tr><tr><td>as + ega + fe’l</td><td>… deganidek</td><td>as they suggested</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>O‘xshashlik bo‘lsa, odatda like tanlanadi.</li><li>Haqiqiy lavozim yoki vazifani aytishda as ishlatiladi.</li><li>As dan keyin ega va fe’l kelsa, u ko‘pincha «… deganidek» ma’nosini beradi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>He works like a chef at the hotel.</s><br>✓ <strong>He works as a chef at the hotel.</strong><br>Bu gapda uning haqiqiy kasbi aytilgani uchun as kerak.</li><li>✗ <s>Your jacket is as mine.</s><br>✓ <strong>Your jacket is like mine.</strong><br>Ot yoki olmosh bilan o‘xshashlikni ifodalashda like ishlatiladi.</li><li>✗ <s>She was chosen like team captain.</s><br>✓ <strong>She was chosen as team captain.</strong><br>Team captain bu yerda uning vazifasi yoki lavozimini bildiradi.</li><li>✗ <s>Arrange the chairs as the picture.</s><br>✓ <strong>Arrange the chairs like the picture.</strong><br>The picture dan keyin ega va fe’l yo‘q, shu sababli o‘xshashlik bildiruvchi like kerak.</li><li>✗ <s>Do it like I explained.</s><br>✓ <strong>Do it as I explained.</strong><br>I explained ega va fe’lli gap bo‘lgani uchun as ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Your new bag looks ___ mine.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "like"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "as"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Mine olmoshi bilan o‘xshashlik bildirish uchun like ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Dilshod works ___ a flight attendant.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "than"
+       },
+       {
+        "key": "B",
+        "text": "as"
+       },
+       {
+        "key": "C",
+        "text": "like"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Kasb yoki lavozimni aytishda as ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please follow the steps ___ I explained them.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "as"
+       },
+       {
+        "key": "B",
+        "text": "than"
+       },
+       {
+        "key": "C",
+        "text": "like"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "I explained them ega va fe’lli gap bo‘lgani uchun as kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This tea tastes ___ honey.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "from"
+       },
+       {
+        "key": "B",
+        "text": "like"
+       },
+       {
+        "key": "C",
+        "text": "as"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ta’mdagi o‘xshashlikni ifodalash uchun like ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They used the blanket ___ a picnic mat.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "like"
+       },
+       {
+        "key": "B",
+        "text": "than"
+       },
+       {
+        "key": "C",
+        "text": "as"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Blanket qanday vazifada ishlatilganini aytish uchun as kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The child sings ___ her favorite pop star.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "from"
+       },
+       {
+        "key": "B",
+        "text": "as"
+       },
+       {
+        "key": "C",
+        "text": "like"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Bola qo‘shiqchiga o‘xshab kuylayapti, shu sababli like ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Write the address ___ it appears on the screen.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "as"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "like"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "It appears on the screen ega va fe’lli gap, undan oldin as keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Farida joined the project ___ a translator.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "than"
+       },
+       {
+        "key": "B",
+        "text": "like"
+       },
+       {
+        "key": "C",
+        "text": "as"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Faridaning loyihadagi vazifasi tarjimon ekanini as bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My brother looks ___ (like/as) our father.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "like"
+     ],
+     "explanation": "Our father bilan o‘xshashlik bildirilmoqda."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Aziza is working ___ (like/as) a project manager.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "as"
+     ],
+     "explanation": "Project manager bu yerda uning ish vazifasini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please arrange the chairs ___ (like/as) the photo.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "like"
+     ],
+     "explanation": "The photo dan keyin ega va fe’l qatnashgan gap yo‘q."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please arrange the chairs ___ (like/as) I showed you.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "as"
+     ],
+     "explanation": "I showed you ega va fe’lli gap bo‘lgani uchun as kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They used an old suitcase ___ (like/as) a coffee table.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "as"
+     ],
+     "explanation": "Suitcase stol vazifasida ishlatilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The twins laugh ___ (like/as) their mother.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "like"
+     ],
+     "explanation": "Ularning kulgisi onasinikiga o‘xshatilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He followed the recipe ___ (like/as) it was written.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "as"
+     ],
+     "explanation": "It was written ega va fe’lli gap bo‘lgani uchun as ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Murod served ___ (like/as) the team captain.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "as"
+     ],
+     "explanation": "Team captain uning jamoada bajargan vazifasini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "cousin",
+       "sings",
+       "like",
+       "a",
+       "professional"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "My cousin sings like a professional."
+     ],
+     "explanation": "O‘xshashlik professional bilan taqqoslangan, shuning uchun like ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Nodira",
+       "works",
+       "as",
+       "a",
+       "nurse",
+       "in",
+       "Bukhara"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Nodira works as a nurse in Bukhara."
+     ],
+     "explanation": "As a nurse uning haqiqiy kasbini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "do",
+       "as",
+       "the",
+       "guide",
+       "explained"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Please do as the guide explained."
+     ],
+     "explanation": "As dan keyin ega va fe’l qatnashgan gap kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "small",
+       "room",
+       "serves",
+       "as",
+       "our",
+       "office"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "This small room serves as our office."
+     ],
+     "explanation": "As our office xonaning qanday vazifada ishlatilishini ko‘rsatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "soup",
+       "smells",
+       "like",
+       "fresh",
+       "basil"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The soup smells like fresh basil."
+     ],
+     "explanation": "Hiddagi o‘xshashlikni ifodalash uchun like ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Use",
+       "the",
+       "blue",
+       "folder",
+       "as",
+       "a",
+       "notebook"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Use the blue folder as a notebook."
+     ],
+     "explanation": "As a notebook papkaning vazifasini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She looks as her older sister.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "like"
+     ],
+     "explanation": "Opa-singilga o‘xshashlikni ifodalash uchun like kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He works like a pilot for SkyAir.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "as"
+     ],
+     "explanation": "SkyAir dagi haqiqiy kasbi nazarda tutilgan, shuning uchun as ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They elected him like chairperson.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "as"
+     ],
+     "explanation": "Chairperson uning saylangan lavozimini bildiradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This sauce tastes as lemon.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "like"
+     ],
+     "explanation": "Ta’mga o‘xshashlikni aytishda like ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Arrange the chairs as the diagram.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "like"
+     ],
+     "explanation": "The diagram dan keyin ega va fe’l kelmagani uchun like kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Do it like the manager instructed.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "as"
+     ],
+     "explanation": "The manager instructed ega va fe’lli gap bo‘lgani uchun as ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir misolni like yoki as ning vazifasiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "O‘xshashlik: like"
+       },
+       {
+        "id": "c2",
+        "label": "Vazifa: as + ot"
+       },
+       {
+        "id": "c3",
+        "label": "Usul: as + gap"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "like my uncle",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "as a tour guide",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "as the chef suggested",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "like fresh bread",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "as a safety measure",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "as we planned",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "like her classmates",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "as the team captain",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "as the label says",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U akasiga o‘xshab kuladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He laughs like his brother.",
+      "She laughs like her brother."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Zarina oshpaz bo‘lib ishlaydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Zarina works as a chef."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ko‘rsatmadagidek eshikni yoping.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Close the door as the instructions say.",
+      "Close the door as the instructions tell you."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu savatni kir savati sifatida ishlating.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Use this basket as a laundry basket."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu mato ipakdek yumshoq.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This fabric feels soft like silk.",
+      "This fabric is soft like silk."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

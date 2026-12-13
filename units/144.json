@@ -1,0 +1,702 @@
+{
+ "unit": 144,
+ "section": "Phrasal verbs",
+ "sectionUz": "Frazali fe’llar",
+ "title": "Phrasal verbs 8: up (2)",
+ "level": "B2",
+ "summary": "Up bilan keladigan phrasal verb’larning ma’nosi va gapdagi so‘z tartibini to‘g‘ri qo‘llaysiz.",
+ "explanation": "<p>Phrasal verb — fe’l va undan keyin keladigan zarracha birikib, alohida ma’no beradigan birlik. Up bilan kelgan phrasal verb’lar biror narsani tilga olish, tashkil qilish yoki kutilmaganda kelib qolish kabi kundalik ma’nolarni ifodalaydi.</p> <h3>Tilga olish va o‘ylab topish</h3> <p>Bring up biror mavzuni suhbatda tilga olish yoki ko‘tarish ma’nosida ishlatiladi. Come up with esa fikr, reja yoki yechim o‘ylab topishni bildiradi.</p>\n<ul><li>Aziz brought up the cost at the meeting.<br><em>Aziz yig‘ilishda narx masalasini ko‘tardi.</em></li><li>We came up with a better plan.<br><em>Biz yaxshiroq reja o‘ylab topdik.</em></li></ul>\n<h3>Bahona va yangi mashg‘ulot</h3>\n<p>Make up hikoya yoki bahonani o‘ylab topishni anglatishi mumkin. Take up esa yangi mashg‘ulot yoki qiziqishni boshlashni bildiradi.</p>\n<ul><li>Malika made up an excuse for being late.<br><em>Malika kechikkaniga bahona to‘qib chiqardi.</em></li><li>My brother took up swimming last year.<br><em>Akam o‘tgan yili suzishni boshladi.</em></li></ul>\n<h3>Olib ketish, o‘rganish va tashkil qilish</h3>\n<p>Pick up odam yoki narsani olib ketish, shuningdek, biror narsani tabiiy ravishda o‘rganib olish ma’nosida keladi. Set up esa tadbir, xizmat yoki tashkilotni yo‘lga qo‘yish va tashkil qilish uchun ishlatiladi.</p>\n<ul><li>I picked up the parcel after work.<br><em>Ishdan keyin posilkani olib ketdim.</em></li><li>They set up a small language club.<br><em>Ular kichik til klubini tashkil qilishdi.</em></li></ul>\n<h3>Kelish va so‘z tartibi</h3>\n<p>Turn up kimdir kutilgan joyga kelib qolganini anglatishi mumkin. Ba’zi up bilan kelgan fe’llarda to‘ldiruvchi fe’l bilan up orasiga qo‘yilishi mumkin; olmosh esa odatda o‘rtada turadi.</p>\n<ul><li>The guests turned up after dinner.<br><em>Mehmonlar kechki ovqatdan keyin kelib qolishdi.</em></li><li>She picked the children up at six.<br><em>U bolalarni soat oltida olib ketdi.</em></li></ul>\n<h3>Ayrim phrasal verb’larning gapdagi shakli</h3>\n<table><thead><tr><th>Turi</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Ajraladigan</td><td>fe’l + up + ot yoki fe’l + ot + up</td><td>pick up the parcel / pick the parcel up</td></tr><tr><td>Olmosh bilan ajraladigan</td><td>fe’l + olmosh + up</td><td>pick it up</td></tr><tr><td>Ajralmaydigan</td><td>fe’l + up + with + ot</td><td>come up with an idea</td></tr><tr><td>Ajralmaydigan</td><td>fe’l + up</td><td>The guests turned up.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Odam yoki narsani bildirgan olmoshni pick up kabi fe’llarda up’dan oldin qo‘ying: pick it up.</li><li>Come up with birikmasidagi with qismini tushirib qoldirmang.</li><li>Take up ko‘pincha yangi mashg‘ulot boshlashni, set up esa biror narsani tashkil qilishni bildiradi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She brought up about the problem.</s><br>✓ <strong>She brought up the problem.</strong><br>Bring up dan keyin tilga olingan mavzu bevosita keladi, about ishlatilmaydi.</li><li>✗ <s>We came up a new idea.</s><br>✓ <strong>We came up with a new idea.</strong><br>Fikrni o‘ylab topish ma’nosida come up dan keyin with kerak.</li><li>✗ <s>He took up to tennis last year.</s><br>✓ <strong>He took up tennis last year.</strong><br>Take up dan keyin mashg‘ulot nomi to siz keladi.</li><li>✗ <s>Please pick up it from the floor.</s><br>✓ <strong>Please pick it up from the floor.</strong><br>Ajraladigan phrasal verb olmosh bilan ishlatilganda olmosh up dan oldin turadi.</li><li>✗ <s>The guests turned on at nine.</s><br>✓ <strong>The guests turned up at nine.</strong><br>Kelib qolmoq ma’nosida turn up ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ a new idea during lunch.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "set up"
+       },
+       {
+        "key": "B",
+        "text": "came up with"
+       },
+       {
+        "key": "C",
+        "text": "brought up"
+       },
+       {
+        "key": "D",
+        "text": "came up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Come up with fikr yoki g‘oyani o‘ylab topishni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please ___ this topic at tomorrow’s meeting.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "turn up"
+       },
+       {
+        "key": "B",
+        "text": "take up"
+       },
+       {
+        "key": "C",
+        "text": "make up"
+       },
+       {
+        "key": "D",
+        "text": "bring up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Bring up suhbatda mavzuni ko‘tarish ma’nosida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nargiza ___ her cousin from school.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "set up"
+       },
+       {
+        "key": "B",
+        "text": "took up"
+       },
+       {
+        "key": "C",
+        "text": "picked up"
+       },
+       {
+        "key": "D",
+        "text": "came up with"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Pick someone up kimnidir bir joydan olib ketmoq degani."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My uncle ___ photography in his forties.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "took up"
+       },
+       {
+        "key": "B",
+        "text": "brought up"
+       },
+       {
+        "key": "C",
+        "text": "turned up"
+       },
+       {
+        "key": "D",
+        "text": "picked up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Take up yangi mashg‘ulotni boshlashni anglatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The guests didn’t ___ until nine.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "turn up"
+       },
+       {
+        "key": "B",
+        "text": "set up"
+       },
+       {
+        "key": "C",
+        "text": "take up"
+       },
+       {
+        "key": "D",
+        "text": "make up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Turn up bu gapda kelib qolmoq ma’nosida."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We need to ___ a study group.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "pick up"
+       },
+       {
+        "key": "B",
+        "text": "come up with"
+       },
+       {
+        "key": "C",
+        "text": "turn up"
+       },
+       {
+        "key": "D",
+        "text": "set up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Set up guruhni tashkil qilish ma’nosini beradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She ___ a believable excuse for being late.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "picked up"
+       },
+       {
+        "key": "B",
+        "text": "took up"
+       },
+       {
+        "key": "C",
+        "text": "made up"
+       },
+       {
+        "key": "D",
+        "text": "turned up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Make up bu yerda bahona to‘qib chiqarmoq degani."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ a few Korean phrases while I lived in Seoul.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "turned up"
+       },
+       {
+        "key": "B",
+        "text": "set up"
+       },
+       {
+        "key": "C",
+        "text": "picked up"
+       },
+       {
+        "key": "D",
+        "text": "brought up"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Pick up til yoki iboralarni norasmiy ravishda o‘rganib olishni bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They ___ a clever solution during the meeting. (come up with)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "came up with"
+     ],
+     "explanation": "O‘tgan zamonda come up with shakli came up with bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please ___ this question at the end. (bring up)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "bring up"
+     ],
+     "explanation": "Please dan keyin fe’lning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He ___ a story to entertain the children. (make up)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "made up"
+     ],
+     "explanation": "O‘tgan zamondagi make up shakli made up."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Leyla ___ her son from daycare at five. (pick up)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "picked up"
+     ],
+     "explanation": "O‘tgan zamonda pick up shakli picked up bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My dad ___ cycling last year. (take up)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "took up"
+     ],
+     "explanation": "Take fe’lining o‘tgan zamon shakli took."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The visitors ___ at about eight. (turn up)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "turned up"
+     ],
+     "explanation": "O‘tgan zamonda turn up shakli turned up bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our team ___ a free language club. (set up)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "set up"
+     ],
+     "explanation": "Set up ning o‘tgan zamon shakli ham set up."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ a few useful phrases in Bukhara. (pick up)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "picked up"
+     ],
+     "explanation": "Bu gapda pick up iboralarni o‘rganib olish ma’nosida."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Ali",
+       "came",
+       "up",
+       "with",
+       "a",
+       "practical",
+       "solution",
+       "yesterday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Ali came up with a practical solution yesterday."
+     ],
+     "explanation": "Come up with birikmasi to‘ldiruvchidan oldin birga keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "picked",
+       "up",
+       "the",
+       "groceries",
+       "after",
+       "work"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We picked up the groceries after work.",
+      "We picked the groceries up after work."
+     ],
+     "explanation": "Ot bilan to‘ldiruvchi up’dan oldin ham, keyin ham kelishi mumkin."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Madina",
+       "took",
+       "up",
+       "swimming",
+       "last",
+       "spring"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Madina took up swimming last spring."
+     ],
+     "explanation": "Take up dan keyin boshlanayotgan mashg‘ulot keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "guests",
+       "turned",
+       "up",
+       "just",
+       "before",
+       "dinner"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The guests turned up just before dinner."
+     ],
+     "explanation": "Turn up bu gapda kelib qolmoq ma’nosida va to‘ldiruvchisiz ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "bring",
+       "up",
+       "this",
+       "question",
+       "at",
+       "the",
+       "meeting"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Please bring up this question at the meeting.",
+      "Please bring this question up at the meeting."
+     ],
+     "explanation": "Bring up bilan otli to‘ldiruvchining o‘rni ikki xil bo‘lishi mumkin."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "set",
+       "up",
+       "a",
+       "small",
+       "café",
+       "near",
+       "campus"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They set up a small café near campus.",
+      "They set a small café up near campus."
+     ],
+     "explanation": "Set up tashkil qilmoq ma’nosida keladi; otli to‘ldiruvchi up’dan oldin yoki keyin turishi mumkin."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We came up a clever idea.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "up with"
+     ],
+     "explanation": "Come up with fikr o‘ylab topish ma’nosini to‘liq beradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He took on painting last year.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "up"
+     ],
+     "explanation": "Yangi mashg‘ulot boshlash uchun take up ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Please bring out this issue at the meeting.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "up"
+     ],
+     "explanation": "Mavzuni yig‘ilishda ko‘tarish bring up bilan ifodalanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The guests turned out after midnight.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "up"
+     ],
+     "explanation": "Kelib qolmoq ma’nosida turn up kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She picked up it from the floor.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "it up"
+     ],
+     "explanation": "Olmosh ajraladigan fe’l va up orasida turishi kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Let’s set out the room for the workshop.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "up"
+     ],
+     "explanation": "Xonani tadbirga tayyorlash uchun set up ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni phrasal verb ma’nosiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Gapirish yoki o‘ylab topish"
+       },
+       {
+        "id": "c2",
+        "label": "Olish, boshlash yoki tashkil qilish"
+       },
+       {
+        "id": "c3",
+        "label": "Kelish yoki paydo bo‘lish"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "Nodira brought up the travel costs.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "They came up with a clever name.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "He made up a story about a dragon.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "I picked up my parcel at the post office.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "We took up dancing in January.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "They set up a small online shop.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "The taxi turned up ten minutes late.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "A problem came up during the trip.",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "Her name came up in our conversation.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U yig‘ilishda muhim masalani ko‘tardi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He brought up an important issue at the meeting.",
+      "She brought up an important issue at the meeting."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz yangi yechim o‘ylab topdik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We came up with a new solution."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular kichik do‘kon tashkil qilishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They set up a small shop."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men uni bekatdan olib ketdim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I picked him up at the station.",
+      "I picked her up at the station."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U o‘tgan yili tennisni boshladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He took up tennis last year.",
+      "She took up tennis last year."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

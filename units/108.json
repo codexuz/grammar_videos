@@ -1,0 +1,714 @@
+{
+ "unit": 108,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "Superlative (the longest, the most enjoyable etc.)",
+ "level": "B1",
+ "summary": "Bir nechta narsa orasida eng yuqori yoki eng past darajani superlative bilan ifodalaysiz.",
+ "explanation": "<p>Superlative bir guruh ichidagi narsa yoki odamning eng yuqori yoxud eng past darajadagi xususiyatini bildiradi. Uni tuzishda sifatning shakli o‘zgaradi va odatda uning oldidan the keladi.</p> <h3>Qisqa sifatlarga -est qo‘shiladi</h3> <p>Bir bo‘g‘inli sifatlarga odatda -est qo‘shib superlative yasaladi. Masalan, small so‘ziga -est qo‘shilganda the smallest hosil bo‘ladi.</p>\n<ul><li>This is the smallest room in the house.<br><em>Bu uydagi eng kichik xona.</em></li><li>Today is the hottest day of the week.<br><em>Bugun haftaning eng issiq kuni.</em></li></ul>\n<h3>Imlo o‘zgarishlariga e’tibor bering</h3>\n<p>Sifat oxiri -e bilan tugasa, faqat -st qo‘shiladi; undosh + y bilan tugasa, y harfi i ga o‘zgarib, -est qo‘shiladi. Qisqa unli + bitta undosh bilan tugagan ayrim sifatlardagi oxirgi undosh ikki marta yoziladi.</p>\n<ul><li>That was the funniest story in the book.<br><em>Bu kitobdagi eng kulgili hikoya edi.</em></li><li>This is the largest lake in the country.<br><em>Bu mamlakatdagi eng katta ko‘l.</em></li></ul>\n<h3>Uzun sifatlardan most bilan foydalaning</h3>\n<p>Ko‘p bo‘g‘inli sifatlardan oldin the most qo‘yib, eng yuqori darajani bildirasiz. Eng past daraja uchun the least ishlatiladi.</p>\n<ul><li>It was the most enjoyable part of the trip.<br><em>Bu sayohatning eng maroqli qismi edi.</em></li><li>This is the least crowded bus in the morning.<br><em>Bu ertalab yuradigan avtobuslarning eng kam gavjumi.</em></li></ul>\n<h3>Superlative odatda the bilan keladi</h3>\n<p>Superlative odatda ot oldidan the bilan keladi; ot gapda tushib qolsa ham the saqlanadi. good, bad va far kabi ayrim sifatlardagi shakl qoidaga ko‘ra yasalmasdan o‘zgaradi: mos ravishda the best, the worst va the farthest yoki the furthest.</p>\n<ul><li>Which is the safest route to the village?<br><em>Qishloqqa boradigan eng xavfsiz yo‘l qaysi?</em></li><li>This is the best café in Samarkand.<br><em>Bu Samarqanddagi eng yaxshi kafe.</em></li></ul>\n<h3>Superlative shakllari</h3>\n<table><thead><tr><th>Sifat turi</th><th>Yasalishi</th><th>Misol</th></tr></thead><tbody><tr><td>Qisqa sifat</td><td>the + sifat + -est</td><td>the tallest building</td></tr><tr><td>Oxiri -e bilan tugagan sifat</td><td>the + sifat + -st</td><td>the largest lake</td></tr><tr><td>Undosh + y bilan tugagan sifat</td><td>y → i + -est</td><td>the happiest child</td></tr><tr><td>Ko‘p bo‘g‘inli sifat</td><td>the most + sifat</td><td>the most comfortable seat</td></tr><tr><td>Eng past daraja</td><td>the least + sifat</td><td>the least expensive option</td></tr><tr><td>Istisno shakllar</td><td>good → best; bad → worst</td><td>the best choice; the worst day</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Odatda superlative oldidan the qo‘ying: the fastest, the most useful.</li><li>Sifat -y bilan tugasa, y harfini i ga almashtiring: happy → happiest.</li><li>good, bad va far shakllarini yodlab oling: best, worst, farthest yoki furthest.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>This is the more comfortable seat in the room.</s><br>✓ <strong>This is the most comfortable seat in the room.</strong><br>Ko‘p bo‘g‘inli sifatning eng yuqori darajasi more bilan emas, most bilan yasaladi.</li><li>✗ <s>That was the goodest meal of the trip.</s><br>✓ <strong>That was the best meal of the trip.</strong><br>Good sifatining superlative shakli goodest emas, best bo‘ladi.</li><li>✗ <s>This is most beautiful beach in the country.</s><br>✓ <strong>This is the most beautiful beach in the country.</strong><br>Superlative odatda most oldidan the talab qiladi.</li><li>✗ <s>Of all the routes, this one is the shorter.</s><br>✓ <strong>Of all the routes, this one is the shortest.</strong><br>Guruh ichidagi eng yuqori daraja uchun short emas, shortest ishlatiladi.</li><li>✗ <s>Today was the happyest day of my life.</s><br>✓ <strong>Today was the happiest day of my life.</strong><br>Undosh + y bilan tugagan sifatda y harfi i ga o‘zgaradi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This is ___ building in our town.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "tallest"
+       },
+       {
+        "key": "B",
+        "text": "the tallest"
+       },
+       {
+        "key": "C",
+        "text": "the most tall"
+       },
+       {
+        "key": "D",
+        "text": "taller"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Tall qisqa sifat bo‘lgani uchun -est oladi va odatda oldidan the keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "That was ___ film I watched this year.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the enjoyablest"
+       },
+       {
+        "key": "B",
+        "text": "more enjoyable"
+       },
+       {
+        "key": "C",
+        "text": "most enjoyable"
+       },
+       {
+        "key": "D",
+        "text": "the most enjoyable"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Enjoyable uzun sifat, shuning uchun the most bilan ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Which is ___ route to the lake?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "safer"
+       },
+       {
+        "key": "B",
+        "text": "the most safe"
+       },
+       {
+        "key": "C",
+        "text": "the safest"
+       },
+       {
+        "key": "D",
+        "text": "safest"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Safe oxiri -e bilan tugaydi, shuning uchun -st qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nargiza is ___ student in our group.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "best"
+       },
+       {
+        "key": "B",
+        "text": "the goodest"
+       },
+       {
+        "key": "C",
+        "text": "the best"
+       },
+       {
+        "key": "D",
+        "text": "better"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Good sifatining superlative shakli the best."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This is ___ expensive option on the list.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the little"
+       },
+       {
+        "key": "B",
+        "text": "the least"
+       },
+       {
+        "key": "C",
+        "text": "least"
+       },
+       {
+        "key": "D",
+        "text": "the less"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Eng past darajani bildirish uchun the least ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It was ___ night of our holiday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "coldest"
+       },
+       {
+        "key": "B",
+        "text": "colder"
+       },
+       {
+        "key": "C",
+        "text": "the coldest"
+       },
+       {
+        "key": "D",
+        "text": "the most cold"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Cold qisqa sifat bo‘lib, superlative shakli the coldest."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This is ___ part of the hike.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the most difficult"
+       },
+       {
+        "key": "B",
+        "text": "more difficult"
+       },
+       {
+        "key": "C",
+        "text": "the difficultest"
+       },
+       {
+        "key": "D",
+        "text": "most difficult"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Difficult ko‘p bo‘g‘inli sifat bo‘lgani uchun the most bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Of all the dishes, this one is ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the baddest"
+       },
+       {
+        "key": "B",
+        "text": "the worst"
+       },
+       {
+        "key": "C",
+        "text": "the most bad"
+       },
+       {
+        "key": "D",
+        "text": "worse"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bad sifatining superlative shakli the worst."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Of the three rooms, ours is ___ (large).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the largest"
+     ],
+     "explanation": "Large oxiri -e bilan tugaydi, shuning uchun -st qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "That was ___ (funny) story in the book.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the funniest"
+     ],
+     "explanation": "Funny so‘zida y harfi i ga o‘zgarib, -est qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "February is ___ (short) month of the year.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the shortest"
+     ],
+     "explanation": "Short qisqa sifatining superlative shakli shortest."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Which is ___ (good) bakery in your neighbourhood?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the best"
+     ],
+     "explanation": "Good sifatining istisno shakli best."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Her latest album is ___ (enjoyable) one yet.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the most enjoyable"
+     ],
+     "explanation": "Enjoyable ko‘p bo‘g‘inli sifat bo‘lgani uchun most bilan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This is ___ (little) expensive option.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the least"
+     ],
+     "explanation": "Eng kam darajani bildirish uchun the least ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "That was ___ (bad) traffic I have seen.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the worst"
+     ],
+     "explanation": "Bad sifatining superlative shakli worst."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Ali is ___ (careful) driver in his family.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the most careful"
+     ],
+     "explanation": "Careful ko‘p bo‘g‘inli sifat, shu sababli the most ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "That",
+       "is",
+       "the",
+       "quietest",
+       "café",
+       "near",
+       "the",
+       "station"
+      ],
+      "distractors": [
+       "most"
+      ]
+     },
+     "acceptedAnswers": [
+      "That is the quietest café near the station."
+     ],
+     "explanation": "Quiet qisqa sifatining superlative shakli quietest; undan oldin the keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Today",
+       "was",
+       "the",
+       "hottest",
+       "day",
+       "of",
+       "the",
+       "week"
+      ],
+      "distractors": [
+       "most"
+      ]
+     },
+     "acceptedAnswers": [
+      "Today was the hottest day of the week."
+     ],
+     "explanation": "Hot oxiridagi undosh ikki marta yozilib, -est qo‘shiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "chose",
+       "the",
+       "most",
+       "practical",
+       "bag",
+       "in",
+       "the",
+       "shop"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She chose the most practical bag in the shop."
+     ],
+     "explanation": "Practical sifatining superlative shakli the most practical."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Which",
+       "is",
+       "the",
+       "safest",
+       "way",
+       "to",
+       "the",
+       "village"
+      ],
+      "distractors": [
+       "most"
+      ]
+     },
+     "acceptedAnswers": [
+      "Which is the safest way to the village?"
+     ],
+     "explanation": "Safe oxiridagi e tushib, -st qo‘shiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "is",
+       "the",
+       "least",
+       "crowded",
+       "bus",
+       "in",
+       "the",
+       "morning"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "This is the least crowded bus in the morning."
+     ],
+     "explanation": "Eng past daraja the least + sifat shaklida tuziladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Of",
+       "all",
+       "our",
+       "meals,",
+       "dinner",
+       "was",
+       "the",
+       "best"
+      ],
+      "distractors": [
+       "good"
+      ]
+     },
+     "acceptedAnswers": [
+      "Of all our meals, dinner was the best."
+     ],
+     "explanation": "Good sifatining istisno superlative shakli best."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The blue whale is the large animal on Earth.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "largest"
+     ],
+     "explanation": "Bir guruhdagi eng yuqori daraja uchun large emas, largest ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "That was the boringest lecture of the course.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "most boring"
+     ],
+     "explanation": "Boring bilan superlative odatda the most boring shaklida yasaladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Who is the taller player in the team?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "tallest"
+     ],
+     "explanation": "Jamoa ichidagi eng baland o‘yinchi so‘ralyapti, shu bois tallest kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "That was the happyest day of my life.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "happiest"
+     ],
+     "explanation": "Undosh + y bilan tugagan sifatda y harfi i ga o‘zgaradi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Of all the options, this is the badest.",
+     "config": {
+      "errorIndex": 7,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "worst"
+     ],
+     "explanation": "Bad sifatining istisno superlative shakli worst."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This is the more useful tool in the kit.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "most"
+     ],
+     "explanation": "Useful sifatining superlative shakli the most useful."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Superlative shakllarni yasalishiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "-est qo‘shimchasi"
+       },
+       {
+        "id": "c2",
+        "label": "most yoki least + sifat"
+       },
+       {
+        "id": "c3",
+        "label": "Istisno shakl"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "the brightest",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "the happiest",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "the narrowest",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "the most reliable",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "the least crowded",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "the most useful",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "the best",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "the worst",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "the farthest",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu shahardagi eng gavjum bozor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This is the busiest market in the city.",
+      "It is the busiest market in the city."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu men ko‘rgan eng qiziqarli hujjatli film.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This is the most interesting documentary I have seen.",
+      "This is the most interesting documentary I've seen."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Qaysi fasl eng sovuq?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Which season is the coldest?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu uyimizdagi eng kichik xona.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This is the smallest room in our house.",
+      "It is the smallest room in our house."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu safar uchun eng arzon chipta shu.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This is the cheapest ticket for this trip.",
+      "This is the least expensive ticket for this trip."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

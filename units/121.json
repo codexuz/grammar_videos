@@ -1,0 +1,680 @@
+{
+ "unit": 121,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "At/on/in (time)",
+ "level": "B1",
+ "summary": "Vaqtni bildirganda at, on va in predloglarini to‘g‘ri tanlay olasiz.",
+ "explanation": "<p>Ingliz tilida vaqtga oid predlog vaqtning aniq nuqta, kun yoki kattaroq davr ekaniga qarab tanlanadi. At, on va in qo‘llanishini bilish sana va vaqtlarni tabiiy ifodalashga yordam beradi.</p>\n<h3>Aniq vaqt: at</h3>\n<p><strong>At</strong> aniq soat bilan, shuningdek noon, midnight va night kabi ayrim vaqt nuqtalari bilan ishlatiladi. Soat yoki qisqa vaqt nuqtasini aytganda bu predlogni tanlang.</p>\n<ul><li>The train leaves at 6:40.<br><em>Poyezd 6:40 da jo‘naydi.</em></li><li>We usually have lunch at noon.<br><em>Biz odatda tush payti ovqatlanamiz.</em></li><li>I read for a while at night.<br><em>Men kechasi biroz kitob o‘qiyman.</em></li></ul>\n<h3>Kunlar va sanalar: on</h3>\n<p><strong>On</strong> hafta kunlari va aniq sanalardan oldin keladi. Kun bilan birga ertalab, tushdan keyin yoki kechqurun kabi qism aytilsa ham <strong>on</strong> ishlatiladi.</p>\n<ul><li>Our class is on Tuesday.<br><em>Darsimiz seshanba kuni.</em></li><li>Her birthday is on 18 August.<br><em>Uning tug‘ilgan kuni 18-avgustda.</em></li><li>The café is open on Sunday morning.<br><em>Kafe yakshanba kuni ertalab ochiq.</em></li></ul>\n<h3>Oylar, yillar va kunning qismlari: in</h3>\n<p><strong>In</strong> oy, yil, fasl va uzoqroq davrlar bilan ishlatiladi. Kunning umumiy qismi haqida gapirganda ham <strong>in the morning</strong>, <strong>in the afternoon</strong> va <strong>in the evening</strong> deyiladi.</p>\n<ul><li>We moved here in 2020.<br><em>Biz bu yerga 2020-yilda ko‘chib kelganmiz.</em></li><li>The flowers bloom in spring.<br><em>Gullar bahorda ochiladi.</em></li><li>I do my best work in the morning.<br><em>Men eng yaxshi ishlarimni ertalab qilaman.</em></li></ul>\n<h3>This, next, last va every bilan</h3>\n<p><strong>This</strong>, <strong>next</strong>, <strong>last</strong> yoki <strong>every</strong> bilan kelgan vaqt birikmasi oldidan odatda predlog qo‘yilmaydi. Bu so‘zlar vaqtni o‘zi belgilab turadi, shuning uchun ulardan oldin <strong>at</strong>, <strong>on</strong> yoki <strong>in</strong> ishlatmang.</p>\n<ul><li>I have an appointment next Friday.<br><em>Keyingi juma kuni uchrashuvim bor.</em></li><li>We go swimming every Saturday.<br><em>Biz har shanba kuni suzishga boramiz.</em></li></ul>\n<h3>Vaqtga qarab predlogni tanlang</h3>\n<table><thead><tr><th>Predlog</th><th>Qaysi vaqt bilan?</th><th>Misol</th></tr></thead><tbody><tr><td>at</td><td>Aniq soat; noon, midnight, night</td><td>at 8:15; at midnight</td></tr><tr><td>on</td><td>Hafta kuni; aniq sana; kun vaqti bilan</td><td>on Monday; on 4 May; on Monday evening</td></tr><tr><td>in</td><td>Oy, yil, fasl; kunning umumiy qismi</td><td>in April; in 2021; in the evening</td></tr><tr><td>—</td><td>this, next, last, every + vaqt</td><td>next week; every morning</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Soatni ko‘rsangiz, ko‘pincha at ishlatiladi.</li><li>Hafta kuni yoki aniq sana bo‘lsa, on ni tanlang.</li><li>Oy, yil, fasl yoki kunning umumiy qismi bilan in ishlatiladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>The meeting starts in 9:00.</s><br>✓ <strong>The meeting starts at 9:00.</strong><br>Aniq soat oldidan at ishlatiladi.</li><li>✗ <s>We have a test at Thursday.</s><br>✓ <strong>We have a test on Thursday.</strong><br>Hafta kunlari oldidan on keladi.</li><li>✗ <s>They moved here on 2019.</s><br>✓ <strong>They moved here in 2019.</strong><br>Yil oldidan in ishlatiladi.</li><li>✗ <s>I like walking at the evening.</s><br>✓ <strong>I like walking in the evening.</strong><br>Kunning umumiy qismi uchun in the evening deyiladi.</li><li>✗ <s>She is visiting us on next week.</s><br>✓ <strong>She is visiting us next week.</strong><br>Next bilan kelgan vaqt oldidan predlog kerak emas.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The film starts ___ 7:30.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "at"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Aniq soat oldidan at ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My dentist appointment is ___ 12 June.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Aniq sana oldidan on keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He started university ___ 2023.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "at"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Yil oldidan in ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We often go for a walk ___ the evening.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Kunning umumiy qismi bilan in ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The shop is busiest ___ Saturday morning.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "at"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hafta kuni bilan aytilgan vaqt oldidan on keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I woke up ___ midnight.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in"
+       },
+       {
+        "key": "B",
+        "text": "at"
+       },
+       {
+        "key": "C",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Midnight bilan odatda at ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The leaves turn red ___ autumn.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Fasl nomi oldidan in keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We are meeting ___ next Tuesday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "at"
+       },
+       {
+        "key": "D",
+        "text": "no preposition"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Next bilan kelgan vaqt oldidan predlog qo‘yilmaydi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The interview starts ___ (9:20).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Aniq soat oldidan at qo‘yiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We visited Samarkand ___ (September).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Oy nomi oldidan in ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "His birthday is ___ (2 June).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Aniq sana oldidan on keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I feel sleepy ___ (the afternoon).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Kunning umumiy qismi bilan in ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our shop is busy ___ (Saturday mornings).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Hafta kuniga bog‘langan vaqt oldidan on ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It gets very cold ___ (winter).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Fasl nomi oldidan in keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The plane lands ___ (midnight).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Midnight bilan at ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We have a meeting ___ (Friday evening).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Hafta kuni bilan aytilgan kun qismi oldidan on qo‘yiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Our",
+       "bus",
+       "arrives",
+       "at",
+       "the",
+       "station",
+       "at",
+       "noon"
+      ],
+      "distractors": [
+       "on"
+      ]
+     },
+     "acceptedAnswers": [
+      "Our bus arrives at the station at noon."
+     ],
+     "explanation": "Noon bilan at ishlatiladi; boshqa at esa bu gapdagi joyni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Malika",
+       "has",
+       "an",
+       "exam",
+       "on",
+       "Friday",
+       "morning"
+      ],
+      "distractors": [
+       "in"
+      ]
+     },
+     "acceptedAnswers": [
+      "Malika has an exam on Friday morning."
+     ],
+     "explanation": "Hafta kuni bilan aytilgan vaqt oldidan on keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "museum",
+       "is",
+       "closed",
+       "in",
+       "January"
+      ],
+      "distractors": [
+       "at"
+      ]
+     },
+     "acceptedAnswers": [
+      "The museum is closed in January."
+     ],
+     "explanation": "Oy nomi oldidan in ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "usually",
+       "eat",
+       "dinner",
+       "at",
+       "seven"
+      ],
+      "distractors": [
+       "on"
+      ]
+     },
+     "acceptedAnswers": [
+      "We usually eat dinner at seven."
+     ],
+     "explanation": "Aniq soat oldidan at qo‘yiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "parents",
+       "moved",
+       "here",
+       "in",
+       "2018"
+      ],
+      "distractors": [
+       "on"
+      ]
+     },
+     "acceptedAnswers": [
+      "My parents moved here in 2018."
+     ],
+     "explanation": "Yil bilan in ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "often",
+       "reads",
+       "in",
+       "bed",
+       "at",
+       "night"
+      ],
+      "distractors": [
+       "on"
+      ]
+     },
+     "acceptedAnswers": [
+      "She often reads in bed at night."
+     ],
+     "explanation": "Night bilan at ishlatiladi; in bed esa o‘rin birikmasi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Classes begin in 8:00.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Aniq soat oldidan at kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We arrived at Tuesday.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Hafta kuni oldidan on ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "His birthday is in 9 April.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Aniq sana oldidan on keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She likes walking at the evening.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Kunning umumiy qismi oldidan in ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They moved to Bukhara on 2019.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Yil oldidan in qo‘yiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I saw him in midnight.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Midnight bilan at ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Vaqt birikmalarini mos predlog guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "at"
+       },
+       {
+        "id": "c2",
+        "label": "on"
+       },
+       {
+        "id": "c3",
+        "label": "in"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "6:45",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "midnight",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "night",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Wednesday",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "14 February",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "Tuesday afternoon",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "the evening",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "2024",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "summer",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Uchrashuv soat o‘nda boshlanadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The meeting starts at ten.",
+      "The meeting begins at ten."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz 5-may kuni Toshkentga uchamiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We are flying to Tashkent on 5 May.",
+      "We are flying to Tashkent on May 5."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular kuzda ko‘chib kelishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They moved here in autumn.",
+      "They moved here in the fall."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men odatda ertalab qahva ichaman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I usually drink coffee in the morning."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U har juma kechqurun onasiga qo‘ng‘iroq qiladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She calls her mother on Friday evening.",
+      "He calls his mother on Friday evening."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

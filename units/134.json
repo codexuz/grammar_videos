@@ -1,0 +1,676 @@
+{
+ "unit": 134,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "Verb + preposition 3: about and of",
+ "level": "B2",
+ "summary": "About va of bilan keladigan fe’llarni farqlab, gaplarda to‘g‘ri ishlata olasiz.",
+ "explanation": "<p>Ayrim ingliz fe’llari ma’lum bir predlog bilan birga ishlatiladi. Fe’lni predlogi bilan yodlash gaplarni tabiiy tuzishga yordam beradi.</p>\n<h3>About: mavzu yoki tashvish</h3>\n<p><strong>Talk about</strong>, <strong>ask about</strong> va <strong>worry about</strong> kabi birikmalarda <strong>about</strong> suhbat mavzusi yoki tashvish sababini bildiradi. Predlogdan keyin ot yoki fe’lning <strong>-ing</strong> shakli kelishi mumkin.</p>\n<ul><li>We talked about the new library.<br><em>Biz yangi kutubxona haqida gaplashdik.</em></li><li>Aziza worries about her driving test.<br><em>Aziza haydovchilik imtihonidan xavotirda.</em></li></ul>\n<h3>Of: tarkib, munosabat va eslatish</h3>\n<p><strong>Consist of</strong> tarkibni, <strong>approve of</strong> ma’qullashni, <strong>remind someone of</strong> esa kimningdir yodiga biror narsani solishni anglatadi. Bu birikmalarda predlogni almashtirmang: fe’l bilan birga yodlab oling.</p>\n<ul><li>The course consists of ten short lessons.<br><em>Kurs o‘nta qisqa darsdan iborat.</em></li><li>This photo reminds me of my first school.<br><em>Bu surat menga birinchi maktabimni eslatadi.</em></li></ul>\n<h3>Think va hear: ma’noga qarab tanlang</h3>\n<p><strong>Hear about</strong> biror voqea yoki mavzu haqida xabar eshitishni, <strong>hear of</strong> esa kimdir yoki nimadir borligini bilishni bildiradi. <strong>Think about</strong> biror masalani o‘ylab ko‘rish, <strong>think of</strong> esa ko‘pincha fikr yoki g‘oyani aytish uchun ishlatiladi.</p>\n<ul><li>I’ve heard about the new café near the station.<br><em>Bekat yaqinidagi yangi kafe haqida eshitdim.</em></li><li>Have you heard of the writer Saida Zunnunova?<br><em>Yozuvchi Saida Zunnunovani taniysizmi?</em></li></ul>\n<h3>Fe’l + odam + about/of</h3>\n<p>Ba’zi birikmalarda fe’l va predlog orasida odam keladi: <strong>tell someone about something</strong>, <strong>accuse someone of something</strong>. <strong>Accuse</strong>dan keyin fe’l kelsa, u <strong>-ing</strong> shaklida bo‘ladi.</p>\n<ul><li>The guide told us about the old city walls.<br><em>Gid bizga eski shahar devorlari haqida gapirib berdi.</em></li><li>The police accused him of taking the phone.<br><em>Politsiya uni telefonni olganlikda aybladi.</em></li></ul>\n<h3>About va of bilan fe’l birikmalari</h3>\n<table><thead><tr><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>fe’l + about + ot yoki -ing</td><td>talk about the trip; worry about waiting</td></tr><tr><td>fe’l + of + ot yoki -ing</td><td>approve of the plan; accuse him of lying</td></tr><tr><td>fe’l + odam + about/of + ot yoki -ing</td><td>tell us about the city; remind me of home</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Fe’lni predlogi bilan birga yodlang: <strong>consist of</strong>, <strong>worry about</strong>.</li><li><strong>Hear about</strong> — xabarni eshitish; <strong>hear of</strong> — borligini bilish.</li><li><strong>Accuse someone of</strong>dan keyin fe’l kelsa, <strong>-ing</strong> qo‘shing.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She complained for the loud music.</s><br>✓ <strong>She complained about the loud music.</strong><br><strong>Complain</strong> mavzu yoki muammo bilan kelganda <strong>about</strong> ishlatiladi.</li><li>✗ <s>I don’t approve about his choice.</s><br>✓ <strong>I don’t approve of his choice.</strong><br><strong>Approve</strong> fe’li bu ma’noda <strong>of</strong> bilan keladi.</li><li>✗ <s>Our team consists from six players.</s><br>✓ <strong>Our team consists of six players.</strong><br><strong>Consist</strong> fe’lidan keyin tarkibni aytish uchun <strong>of</strong> ishlatiladi.</li><li>✗ <s>That melody reminded me about home.</s><br>✓ <strong>That melody reminded me of home.</strong><br><strong>Remind someone</strong> biror narsani eslatganda <strong>of</strong> bilan keladi.</li><li>✗ <s>They accused Maya for hiding the file.</s><br>✓ <strong>They accused Maya of hiding the file.</strong><br><strong>Accuse someone</strong>dan keyin ayblov sababini <strong>of</strong> bilan ko‘rsatamiz.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We talked ___ the schedule after class.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of"
+       },
+       {
+        "key": "B",
+        "text": "about"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Talk suhbat mavzusi bilan about ishlatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The course consists ___ ten lessons.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of"
+       },
+       {
+        "key": "B",
+        "text": "from"
+       },
+       {
+        "key": "C",
+        "text": "about"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Consist fe’li tarkibni bildirish uchun of bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I don’t approve ___ copying homework.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "about"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Approve of biror ishni ma’qullamoq degani."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The smell reminded us ___ our old house.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "about"
+       },
+       {
+        "key": "C",
+        "text": "of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Remind someone of kimningdir yodiga biror narsani solmoq degani."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Have you heard ___ the power cut last night?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "about"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu yerda gap kechagi voqea haqidagi xabarni eshitish haqida."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "What do you think ___ this design?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "about"
+       },
+       {
+        "key": "B",
+        "text": "from"
+       },
+       {
+        "key": "C",
+        "text": "of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Birovning fikrini so‘rashda think of ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The police accused him ___ taking the keys.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "about"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Accuse someone ofdan keyin ish-harakat -ing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Murod asked ___ the train times.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "about"
+       },
+       {
+        "key": "B",
+        "text": "of"
+       },
+       {
+        "key": "C",
+        "text": "from"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ma’lumot yoki mavzu haqida so‘raganda ask about ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Murod is worried ___ (worry) the interview tomorrow.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "about"
+     ],
+     "explanation": "Worried about biror narsa haqida xavotirda bo‘lishni anglatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The committee consists ___ (consist) five members.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Consist of guruh tarkibini ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The song reminds me ___ (remind) my childhood.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Remind someone of xotirani eslatishni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She asked ___ (ask) the train times.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "about"
+     ],
+     "explanation": "Jadval haqida ma’lumot so‘rashda ask about deyiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They accused Ali ___ (accuse) stealing the wallet.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Accuse someone ofdan keyin -ing shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Do you approve ___ (approve) this plan?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Approve of biror narsani ma’qullashni anglatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We heard ___ (hear) the storm on the radio.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "about"
+     ],
+     "explanation": "Bu gapda bo‘ron haqidagi xabarni eshitish nazarda tutilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I can’t think ___ (think) a good title.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Think of bu yerda g‘oya yoki nom topmoq degani."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "talked",
+       "about",
+       "the",
+       "plan",
+       "after",
+       "lunch"
+      ],
+      "distractors": [
+       "of"
+      ]
+     },
+     "acceptedAnswers": [
+      "We talked about the plan after lunch."
+     ],
+     "explanation": "Talkdan keyin mavzuni ko‘rsatish uchun about keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Dilnoza",
+       "worries",
+       "about",
+       "her",
+       "final",
+       "exam"
+      ],
+      "distractors": [
+       "of"
+      ]
+     },
+     "acceptedAnswers": [
+      "Dilnoza worries about her final exam."
+     ],
+     "explanation": "Worry about biror narsadan xavotirlanmoq degani."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "box",
+       "consists",
+       "of",
+       "three",
+       "small",
+       "parts"
+      ],
+      "distractors": [
+       "about"
+      ]
+     },
+     "acceptedAnswers": [
+      "The box consists of three small parts."
+     ],
+     "explanation": "Consists of qutining nimadan iboratligini bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "That",
+       "song",
+       "reminds",
+       "me",
+       "of",
+       "summer",
+       "holidays"
+      ],
+      "distractors": [
+       "about"
+      ]
+     },
+     "acceptedAnswers": [
+      "That song reminds me of summer holidays."
+     ],
+     "explanation": "Remind me of menga eslatadi degani."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "reporter",
+       "asked",
+       "about",
+       "the",
+       "missing",
+       "documents"
+      ],
+      "distractors": [
+       "of"
+      ]
+     },
+     "acceptedAnswers": [
+      "The reporter asked about the missing documents."
+     ],
+     "explanation": "Ask about ma’lumot yoki mavzu haqida so‘rashni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "have",
+       "heard",
+       "of",
+       "that",
+       "local",
+       "artist"
+      ],
+      "distractors": [
+       "about"
+      ]
+     },
+     "acceptedAnswers": [
+      "I have heard of that local artist."
+     ],
+     "explanation": "Hear of bu san’atkor borligini bilmoq ma’nosida ishlatilgan."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She complained for the loud music.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "about"
+     ],
+     "explanation": "Complain about biror muammo ustidan shikoyat qilmoq degani."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I don’t approve about his choice.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Approve fe’li bu ma’noda of bilan ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Our team consists from six players.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Consist of tarkibni bildiruvchi birikmadir."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "That melody reminded me about home.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Remind someone of shaklida of ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He asked of the room number.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "about"
+     ],
+     "explanation": "Xona raqami haqida so‘rash uchun ask about deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They accused Maya for hiding the file.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Accuse someone ofdan keyin ayblov sababi keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birikmalarni ularga mos predlog guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "about"
+       },
+       {
+        "id": "c2",
+        "label": "of"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "complain about a delay",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "consist of five parts",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "worry about the exam",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "approve of the decision",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "ask about the price",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "remind me of home",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "talk about the project",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "accuse him of cheating",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "hear about the accident",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "think of a solution",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular yangi loyiha haqida gaplashishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They talked about the new project."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu qo‘shiq menga yozni eslatadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This song reminds me of summer."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Jamoa sakkiz kishidan iborat.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The team consists of eight people.",
+      "The team consists of eight members."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu qarorni ma’qullaysizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Do you approve of this decision?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu yozuvchi haqida eshitganman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I have heard of this writer.",
+      "I've heard of this writer."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

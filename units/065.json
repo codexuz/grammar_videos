@@ -1,0 +1,661 @@
+{
+ "unit": 65,
+ "section": "-ing and to …",
+ "sectionUz": "-ing va to …",
+ "title": "Adjective + to …",
+ "level": "B2",
+ "summary": "Sifatdan keyin to + fe’lning boshlang‘ich shaklini to‘g‘ri ishlatasiz.",
+ "explanation": "<p>Ingliz tilida ayrim sifatlar ortidan to + fe’lning boshlang‘ich shakli keladi. Bu qolip his-tuyg‘u, fikr va biror ishning qanchalik oson yoki qiyinligini ifodalashda kerak bo‘ladi.</p>\n<h3>His-tuyg‘uni bildirish</h3>\n<p>Xursandlik, afsus yoki hayratni bildiradigan sifatlar ortidan ko‘pincha to + fe’l keladi. <strong>glad</strong>, <strong>pleased</strong>, <strong>sorry</strong> va <strong>surprised</strong> kabi sifatlar bilan shu qolipdan foydalaning.</p>\n<ul><li>I’m glad to see you.<br><em>Sizni ko‘rganimdan xursandman.</em></li><li>They were surprised to hear the news.<br><em>Ular bu xabarni eshitib hayron qolishdi.</em></li></ul>\n<h3>Ishning oson yoki qiyinligini aytish</h3>\n<p><strong>easy</strong>, <strong>difficult</strong> va <strong>hard</strong> kabi sifatlar ishning bajarilishi qanchalik oson yoki qiyinligini ko‘rsatadi. Bu qolipda fe’l to dan keyin boshlang‘ich shaklda keladi; o‘sha fe’lga tegishli to‘ldiruvchi sifatdan keyin kelishi mumkin.</p>\n<ul><li>This box is easy to carry.<br><em>Bu qutini ko‘tarib yurish oson.</em></li><li>The form was difficult to complete.<br><em>Shaklni to‘ldirish qiyin edi.</em></li></ul>\n<h3>Ishni kim bajarishini ko‘rsatish</h3>\n<p>Ishni bajaruvchi shaxsni ko‘rsatish uchun sifatdan keyin <strong>for + shaxs + to + fe’l</strong> ishlatiladi. Bu qolip <strong>important</strong>, <strong>safe</strong> va <strong>too</strong> bilan tuzilgan sifatli iboralarda ham uchraydi.</p>\n<ul><li>It’s important for everyone to listen.<br><em>Hamma tinglashi muhim.</em></li><li>The chair is too small for me to sit on.<br><em>Bu stul men o‘tirishim uchun juda kichik.</em></li></ul>\n<h3>Biror kishining xatti-harakatiga baho berish</h3>\n<p>Biror kishining ishini mehribon, qo‘pol yoki e’tiborsiz deb baholaganda <strong>of + shaxs + to + fe’l</strong> qolipi ishlatiladi. Bu yerda sifat shaxsning xatti-harakatiga baho beradi, ishning o‘ziga emas.</p>\n<ul><li>It was kind of you to call.<br><em>Qo‘ng‘iroq qilganingiz mehribonlik bo‘ldi.</em></li><li>It was careless of me to forget the key.<br><em>Kalitni unutganim mening e’tiborsizligim bo‘ldi.</em></li></ul>\n<h3>Asosiy qoliplar</h3>\n<table><thead><tr><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>sifat + to + fe’l</td><td>glad to help</td></tr><tr><td>sifat + for + shaxs + to + fe’l</td><td>important for us to know</td></tr><tr><td>sifat + of + shaxs + to + fe’l</td><td>kind of you to ask</td></tr><tr><td>too + sifat + for + shaxs + to + fe’l</td><td>too late for him to come</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>To dan keyin fe’lning boshlang‘ich shaklini qo‘ying: to go, to ask, to understand.</li><li>Ishni bajaruvchi shaxs aniq aytilsa, ko‘pincha for + shaxs ishlatiladi.</li><li>Shaxsning xatti-harakatiga baho berishda of ishlating: kind of her, careless of me.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>This machine is easy using.</s><br>✓ <strong>This machine is easy to use.</strong><br>Easy sifatidan keyin bu ma’noda to + fe’l keladi.</li><li>✗ <s>It was generous for them to help.</s><br>✓ <strong>It was generous of them to help.</strong><br>Generous odamning xatti-harakatiga baho beradi, shuning uchun of ishlatiladi.</li><li>✗ <s>We were happy hear your news.</s><br>✓ <strong>We were happy to hear your news.</strong><br>Happy sifatidan keyin fe’l oldidan to kerak.</li><li>✗ <s>The instructions are simple to follow them.</s><br>✓ <strong>The instructions are simple to follow.</strong><br>Follow fe’lining to‘ldiruvchisi instructions bo‘lgani uchun them takrorlanmaydi.</li><li>✗ <s>It is important of children to get enough sleep.</s><br>✓ <strong>It is important for children to get enough sleep.</strong><br>Important ishning ahamiyatini bildiradi, shuning uchun ishni bajaruvchidan oldin for keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I’m ___ to hear that you’re feeling better.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "gladly"
+       },
+       {
+        "key": "B",
+        "text": "glad"
+       },
+       {
+        "key": "C",
+        "text": "gladness"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "To hear dan oldin glad kabi sifat keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This suitcase is too heavy ___ alone.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "lifting"
+       },
+       {
+        "key": "B",
+        "text": "to lift it"
+       },
+       {
+        "key": "C",
+        "text": "to lift"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Heavy sifatidan keyin to + fe’l ishlatiladi; it ortiqcha."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It was thoughtful ___ you to bring tea.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Thoughtful odamning ishiga baho beradi, shu sabab of ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Is the team ready ___ the match?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to start"
+       },
+       {
+        "key": "B",
+        "text": "start"
+       },
+       {
+        "key": "C",
+        "text": "starting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ready sifatidan keyin to + fe’l keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It’s safer ___ the road here.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "children crossing"
+       },
+       {
+        "key": "B",
+        "text": "for children to cross"
+       },
+       {
+        "key": "C",
+        "text": "of children to cross"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ishni bajaruvchini ko‘rsatish uchun for + shaxs + to + fe’l ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Mina was relieved ___ her passport.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to find"
+       },
+       {
+        "key": "B",
+        "text": "find"
+       },
+       {
+        "key": "C",
+        "text": "finding"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Relieved sifatidan keyin to + fe’l keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It’s not easy ___ a quiet café nearby.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to find"
+       },
+       {
+        "key": "B",
+        "text": "find"
+       },
+       {
+        "key": "C",
+        "text": "finding"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Easy sifatidan keyin to + fe’l ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It was rude ___ him to interrupt.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of"
+       },
+       {
+        "key": "B",
+        "text": "with"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Rude odamning xatti-harakatiga baho beradi, shuning uchun of kerak."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The new website is easy ___ (use).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to use"
+     ],
+     "explanation": "Easy sifatidan keyin to va use fe’lining boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I was delighted ___ (meet) your sister.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to meet"
+     ],
+     "explanation": "Delighted sifatidan keyin to meet ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It was kind of Aziz ___ (carry) my bag.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to carry"
+     ],
+     "explanation": "Kind of Aziz dan keyin to va fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The instructions are clear enough for us ___ (follow).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to follow"
+     ],
+     "explanation": "For us dan keyin to va fe’lning boshlang‘ich shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They were relieved ___ (find) a taxi.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to find"
+     ],
+     "explanation": "Relieved sifatidan keyin to find keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It was careless of me ___ (leave) the door open.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to leave"
+     ],
+     "explanation": "Careless of me dan keyin to + fe’l ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This room is too small for six people ___ (sleep) in.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to sleep"
+     ],
+     "explanation": "For six people dan keyin to sleep keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Are you ready ___ (order) your food?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to order"
+     ],
+     "explanation": "Ready sifatidan keyin to order ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "were",
+       "pleased",
+       "to",
+       "hear",
+       "about",
+       "your",
+       "new",
+       "job"
+      ],
+      "distractors": [
+       "hearing"
+      ]
+     },
+     "acceptedAnswers": [
+      "We were pleased to hear about your new job."
+     ],
+     "explanation": "Pleased sifatidan keyin to va fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "It",
+       "is",
+       "hard",
+       "for",
+       "me",
+       "to",
+       "concentrate",
+       "here"
+      ],
+      "distractors": [
+       "of"
+      ]
+     },
+     "acceptedAnswers": [
+      "It is hard for me to concentrate here."
+     ],
+     "explanation": "Ishni kim bajarishini ko‘rsatishda for me ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "online",
+       "map",
+       "is",
+       "simple",
+       "to",
+       "use"
+      ],
+      "distractors": [
+       "using"
+      ]
+     },
+     "acceptedAnswers": [
+      "The online map is simple to use."
+     ],
+     "explanation": "Simple sifatidan keyin to use qolipi keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "It",
+       "was",
+       "kind",
+       "of",
+       "Samira",
+       "to",
+       "wait"
+      ],
+      "distractors": [
+       "for"
+      ]
+     },
+     "acceptedAnswers": [
+      "It was kind of Samira to wait."
+     ],
+     "explanation": "Kind odamning xatti-harakatini baholagani uchun of ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "soup",
+       "is",
+       "too",
+       "hot",
+       "for",
+       "us",
+       "to",
+       "eat"
+      ],
+      "distractors": [
+       "eating"
+      ]
+     },
+     "acceptedAnswers": [
+      "The soup is too hot for us to eat."
+     ],
+     "explanation": "Too + sifat qolipidan keyin for us to eat keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I’m",
+       "sorry",
+       "to",
+       "bother",
+       "you",
+       "this",
+       "late"
+      ],
+      "distractors": [
+       "bothering"
+      ]
+     },
+     "acceptedAnswers": [
+      "I’m sorry to bother you this late."
+     ],
+     "explanation": "Sorry sifatidan keyin bu ma’noda to bother ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "That was generous for you to offer.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Generous odamning xatti-harakatiga baho bergani uchun of kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This app is convenient using on the bus.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to use"
+     ],
+     "explanation": "Convenient sifatidan keyin to + fe’l keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We’re excited meet your family.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to meet"
+     ],
+     "explanation": "Excited sifatidan keyin fe’l oldidan to qo‘yiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It was difficult understanding the address.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to understand"
+     ],
+     "explanation": "Difficult sifatidan keyin bu qolipda to understand ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It is useful of students to take notes.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Useful ishning foydasini bildiradi, shuning uchun for students kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni to‘g‘ri yoki noto‘g‘ri qolipga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "To‘g‘ri qolip"
+       },
+       {
+        "id": "c2",
+        "label": "Noto‘g‘ri qolip"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "pleased to hear",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "easy to carry",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "kind of you to ask",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "ready to leave",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "pleased hearing",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "easy carrying",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "kind for you to ask",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "ready leave",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Sizga yordam berishdan xursandman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’m happy to help you.",
+      "I am happy to help you."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu savolga javob berish qiyin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This question is difficult to answer.",
+      "This question is hard to answer."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kamola bizni kutgani mehribonlik bo‘ldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It was kind of Kamola to wait for us."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Hamma uchun bu qoidani tushunish muhim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It is important for everyone to understand this rule.",
+      "It's important for everyone to understand this rule."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular poyezdni topib, yengil tortishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They were relieved to find the train.",
+      "They were relieved to find the train station."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

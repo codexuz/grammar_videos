@@ -1,0 +1,682 @@
+{
+ "unit": 130,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "Adjective + preposition 1",
+ "level": "B2",
+ "summary": "Ko‘p ishlatiladigan sifatlarni mos predloglar bilan to‘g‘ri qo‘llashni o‘rganasiz.",
+ "explanation": "<p>Ingliz tilida ayrim sifatlar ma’lum predloglar bilan birga ishlatiladi. Predlogni ko‘pincha o‘zbekchaga so‘zma-so‘z tarjima qilib topib bo‘lmaydi, shuning uchun bu birikmalarni yaxlit holda yodlash foydali.</p> <h3>About bilan keladigan sifatlar</h3> <p>Biror vaziyat yoki mavzu haqidagi his-tuyg‘uni aytganda <strong>worried about</strong>, <strong>excited about</strong> va <strong>angry about</strong> kabi birikmalar ishlatiladi. Bu birikmalardan keyin nimadan xavotir yoki xursand ekaningizni bildiring.</p>\n<ul><li>Aziza is worried about her exam.<br><em>Aziza imtihonidan xavotirda.</em></li><li>We’re excited about the trip to Bukhara.<br><em>Buxoroga qiladigan sayohatimizdan juda xursandmiz.</em></li></ul>\n<h3>At bilan keladigan sifatlar</h3>\n<p>Biror ishni qanchalik yaxshi yoki yomon bajara olishni ifodalash uchun <strong>good at</strong> va <strong>bad at</strong> ishlatiladi. <strong>At</strong> dan keyin mashg‘ulot yoki ko‘nikma nomi keladi.</p>\n<ul><li>Kamol is good at chess.<br><em>Kamol shaxmatni yaxshi o‘ynaydi.</em></li><li>I’m not very good at remembering names.<br><em>Ismlarni eslab qolishga unchalik usta emasman.</em></li></ul>\n<h3>Of bilan keladigan sifatlar</h3>\n<p><strong>Afraid of</strong> qo‘rquvni, <strong>proud of</strong> esa faxr tuyg‘usini bildiradi. Shuningdek, <strong>ashamed of</strong> biror ish yoki holatdan uyalishni anglatadi.</p>\n<ul><li>My little brother is afraid of dogs.<br><em>Ukam itlardan qo‘rqadi.</em></li><li>Her parents are proud of her.<br><em>Uning ota-onasi u bilan faxrlanadi.</em></li></ul>\n<h3>For, in, with va to bilan keladigan sifatlar</h3>\n<p>Ba’zi keng tarqalgan birikmalarni predlogi bilan birga eslab qoling: <strong>famous for</strong>, <strong>interested in</strong>, <strong>pleased with</strong> va <strong>married to</strong>. Har bir sifat o‘ziga xos predlog bilan qo‘llanadi; boshqa sifatga o‘xshatib predlogni almashtirmang.</p>\n<ul><li>Khiva is famous for its old buildings.<br><em>Xiva qadimiy binolari bilan mashhur.</em></li><li>I’m interested in Uzbek history.<br><em>Men o‘zbek tarixiga qiziqaman.</em></li><li>They’re pleased with the result.<br><em>Ular natijadan mamnun.</em></li></ul>\n<h3>Sifat va unga mos predlog</h3>\n<table><thead><tr><th>Sifat + predlog</th><th>Ma’nosi</th></tr></thead><tbody><tr><td>worried / excited / angry about</td><td>biror narsadan xavotirda / xursand / jahli chiqqan</td></tr><tr><td>good / bad at</td><td>biror ishni yaxshi / yomon bajaradigan</td></tr><tr><td>afraid / proud / ashamed of</td><td>biror narsadan qo‘rqadigan / faxrlanadigan / uyaladigan</td></tr><tr><td>famous for</td><td>biror narsa bilan mashhur</td></tr><tr><td>interested in</td><td>biror narsaga qiziqqan</td></tr><tr><td>pleased with</td><td>biror narsadan mamnun</td></tr><tr><td>married to</td><td>bilan turmush qurgan</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Sifatni predlogi bilan birga yodlang: <strong>interested in</strong>, alohida <strong>interested</strong> deb emas.</li><li><strong>Good at</strong> va <strong>bad at</strong> ko‘nikma yoki mashg‘ulot bilan ishlatiladi.</li><li>Predlogni o‘zbekchadagi qo‘shimchaga qarab emas, ingliz tilidagi birikmaga qarab tanlang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I’m interested on modern architecture.</s><br>✓ <strong>I’m interested in modern architecture.</strong><br><strong>Interested</strong> sifatidan keyin <strong>in</strong> ishlatiladi.</li><li>✗ <s>Nodira is good in mathematics.</s><br>✓ <strong>Nodira is good at mathematics.</strong><br>Biror fanga yoki ko‘nikmaga usta bo‘lish <strong>good at</strong> bilan ifodalanadi.</li><li>✗ <s>The children are afraid from the dark.</s><br>✓ <strong>The children are afraid of the dark.</strong><br><strong>Afraid</strong> sifatining predlogi <strong>of</strong>.</li><li>✗ <s>We’re proud for our team.</s><br>✓ <strong>We’re proud of our team.</strong><br><strong>Proud</strong> dan keyin <strong>of</strong> ishlatiladi.</li><li>✗ <s>This village is famous of its pottery.</s><br>✓ <strong>This village is famous for its pottery.</strong><br>Nima bilan mashhurligini aytganda <strong>famous for</strong> deyiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I’m ___ the interview tomorrow.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "worried about"
+       },
+       {
+        "key": "B",
+        "text": "worried of"
+       },
+       {
+        "key": "C",
+        "text": "worried for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Worried dan keyin tashvish sababi about bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Is your cousin good ___ drawing?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ko‘nikmani aytishda good at ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They are afraid ___ flying.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of"
+       },
+       {
+        "key": "B",
+        "text": "about"
+       },
+       {
+        "key": "C",
+        "text": "from"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Qo‘rquvni ifodalovchi birikma afraid of."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Samarkand is famous ___ its architecture.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "at"
+       },
+       {
+        "key": "C",
+        "text": "with"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Mashhurlik sababini famous for bilan aytamiz."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My aunt is interested ___ gardening.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in"
+       },
+       {
+        "key": "B",
+        "text": "about"
+       },
+       {
+        "key": "C",
+        "text": "of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Interested sifatidan keyin in keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We’re pleased ___ our new flat.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "with"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Biror narsadan mamnun bo‘lish pleased with bilan aytiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Are you excited ___ the concert?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "of"
+       },
+       {
+        "key": "C",
+        "text": "about"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Biror voqeadan xursand bo‘lish excited about bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My neighbour is married ___ a doctor.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to"
+       },
+       {
+        "key": "B",
+        "text": "of"
+       },
+       {
+        "key": "C",
+        "text": "with"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Married sifatidan keyin to ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Dilshod is ___ (worried) his driving test.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "worried about"
+     ],
+     "explanation": "Imtihon haqidagi tashvish worried about bilan beriladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My sister is ___ (good) making traditional bread.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "good at"
+     ],
+     "explanation": "Mahoratni ifodalash uchun good at ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Are you ___ (afraid) snakes?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "afraid of"
+     ],
+     "explanation": "Afraid sifatidan keyin of keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They’re ___ (excited) their visit to Tashkent.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "excited about"
+     ],
+     "explanation": "Safardan xursand bo‘lish excited about bilan aytiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our city is ___ (famous) its summer festival.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "famous for"
+     ],
+     "explanation": "Festival shahar mashhur bo‘lgan xususiyatni ko‘rsatadi, shuning uchun for kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Malika is ___ (interested) photography.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "interested in"
+     ],
+     "explanation": "Qiziqish interested in birikmasi bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I’m ___ (pleased) the progress we’ve made.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "pleased with"
+     ],
+     "explanation": "Biror natija yoki holatdan mamnun bo‘lish uchun with ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My uncle is ___ (married) an engineer.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "married to"
+     ],
+     "explanation": "Married sifatidan keyin to keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Madin",
+       "is",
+       "proud",
+       "of",
+       "her",
+       "little",
+       "brother"
+      ],
+      "distractors": [
+       "for"
+      ]
+     },
+     "acceptedAnswers": [
+      "Madin is proud of her little brother."
+     ],
+     "explanation": "Proud dan keyin of keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Our",
+       "teacher",
+       "is",
+       "very",
+       "good",
+       "at",
+       "explaining",
+       "grammar"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Our teacher is very good at explaining grammar."
+     ],
+     "explanation": "Ko‘nikma good at birikmasidan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I’m",
+       "worried",
+       "about",
+       "the",
+       "weather",
+       "this",
+       "weekend"
+      ],
+      "distractors": [
+       "of"
+      ]
+     },
+     "acceptedAnswers": [
+      "I’m worried about the weather this weekend."
+     ],
+     "explanation": "Tashvish mavzusi worried about dan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "café",
+       "is",
+       "famous",
+       "for",
+       "its",
+       "fresh",
+       "bread"
+      ],
+      "distractors": [
+       "of"
+      ]
+     },
+     "acceptedAnswers": [
+      "This café is famous for its fresh bread."
+     ],
+     "explanation": "Mashhurlik sababi famous for bilan beriladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Are",
+       "the",
+       "students",
+       "interested",
+       "in",
+       "the",
+       "science",
+       "project"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Are the students interested in the science project?"
+     ],
+     "explanation": "Interested sifatidan keyin in keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "parents",
+       "are",
+       "pleased",
+       "with",
+       "my",
+       "exam",
+       "results"
+      ],
+      "distractors": [
+       "about"
+      ]
+     },
+     "acceptedAnswers": [
+      "My parents are pleased with my exam results."
+     ],
+     "explanation": "Natijadan mamnunlik pleased with bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Laylo is excited for her new job.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "about"
+     ],
+     "explanation": "Biror yangilikdan xursand bo‘lish uchun excited about ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I’m bad in remembering phone numbers.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Biror ishni yaxshi yoki yomon bajara olish at bilan keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The dog is afraid from loud noises.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Qo‘rquvni anglatuvchi sifat of bilan ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We’re proud for our school’s new library.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Proud sifatidan keyin of keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This region is famous with its fruit.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "for"
+     ],
+     "explanation": "Biror xususiyati bilan mashhurlik famous for deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He’s interested on learning Korean.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Interested sifatidan keyin in ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir sifatni u bilan ishlatiladigan predlog guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "about"
+       },
+       {
+        "id": "c2",
+        "label": "of"
+       },
+       {
+        "id": "c3",
+        "label": "for"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "worried",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "excited",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "angry",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "afraid",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "proud",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "ashamed",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "famous",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "responsible",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "grateful",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men tarixga juda qiziqaman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’m very interested in history.",
+      "I am very interested in history."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U ukasidan faxrlanadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She is proud of her younger brother.",
+      "He is proud of his younger brother.",
+      "She’s proud of her younger brother.",
+      "He’s proud of his younger brother."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu do‘kon noni bilan mashhur.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This shop is famous for its bread."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz safardan juda xursandmiz.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We’re very excited about the trip.",
+      "We are very excited about the trip."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U yangi ishidan mamnun.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She is pleased with her new job.",
+      "He is pleased with his new job.",
+      "She’s pleased with her new job.",
+      "He’s pleased with his new job."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,677 @@
+{
+ "unit": 22,
+ "section": "Future",
+ "sectionUz": "Kelasi zamon",
+ "title": "Will and shall 2",
+ "level": "B1",
+ "summary": "Will va shall yordamida iltimos qilish, taklif berish va xohish yoki rad etishni ifodalashni o‘rganasiz.",
+ "explanation": "<p>Bu mavzuda will va shall kelajak haqidagi gaplardan tashqari, suhbatda iltimos, taklif va taklifni ifodalash uchun qanday ishlatilishini ko‘rasiz. Bu vazifalarda ulardan keyin fe’lning boshlang‘ich shakli keladi.</p>\n<h3>Shall I...? — taklif berish</h3>\n<p><strong>Shall I...?</strong> bilan biror ishni o‘zingiz bajarishni taklif qilasiz. Undan keyin fe’lning boshlang‘ich shakli keladi. <strong>Shall I carry your bag?</strong> — Sumkangizni ko‘tarib beraymi? <strong>Shall I turn on the light?</strong> — Chiroqni yoqaymi?</p>\n<ul><li>Shall I get you a glass of water?<br><em>Sizga bir stakan suv olib beraymi?</em></li><li>Shall I call a taxi?<br><em>Taksi chaqiraymi?</em></li></ul>\n<h3>Shall we...? — birgalikda nimadir qilishni taklif etish</h3>\n<p><strong>Shall we...?</strong> bilan suhbatdoshga birgalikda biror ish qilishni taklif etasiz. Bu shakl odatda fikr so‘rash yoki birgalikdagi rejani taklif qilish uchun ishlatiladi. <strong>Shall we take a break?</strong> — Tanaffus qilamizmi? <strong>Shall we sit outside?</strong> — Tashqarida o‘tiramizmi?</p>\n<ul><li>Shall we meet after work?<br><em>Ishdan keyin uchrashamizmi?</em></li><li>Shall we ask Malika to join us?<br><em>Malikani bizga qo‘shilishga taklif qilamizmi?</em></li></ul>\n<h3>Will you...? — iltimos qilish</h3>\n<p><strong>Will you...?</strong> bilan kimdandir biror ishni bajarishni so‘rashingiz mumkin. Iltimosni muloyimroq qilish uchun <strong>please</strong> qo‘shiladi. <strong>Will you open the window?</strong> — Derazani ochib yuborasizmi? <strong>Will you please wait here?</strong> — Iltimos, shu yerda kutib turasizmi?</p>\n<ul><li>Will you send me the address?<br><em>Manzilni menga yuborasizmi?</em></li><li>Will you please check this number?<br><em>Iltimos, shu raqamni tekshirib berasizmi?</em></li></ul>\n<h3>Will va won’t — xohish yoki rad etish</h3>\n<p><strong>Will</strong> biror ishni qilishga tayyorlik yoki xohishni ham bildiradi; <strong>won’t</strong> esa ba’zan ishni qilishni istamaslikni ko‘rsatadi. Bu ma’noda gap odatda odamning munosabatini bildiradi. <strong>I’ll help you with the boxes.</strong> — Qutilarni ko‘tarishga yordam beraman. <strong>He won’t talk about it.</strong> — U bu haqda gapirishni istamayapti.</p>\n<ul><li>I’ll carry the bags for you.<br><em>Sumkalarni siz uchun ko‘tarib beraman.</em></li><li>She won’t listen to my advice.<br><em>U maslahatimga quloq solishni istamayapti.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Vazifa</th><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>Taklif: o‘zim</td><td>Shall I + fe’lning boshlang‘ich shakli?</td><td>Shall I help?</td></tr><tr><td>Taklif: birgalikda</td><td>Shall we + fe’lning boshlang‘ich shakli?</td><td>Shall we go?</td></tr><tr><td>Iltimos</td><td>Will you (+ please) + fe’lning boshlang‘ich shakli?</td><td>Will you wait, please?</td></tr><tr><td>Xohish yoki rad etish</td><td>I’ll / He won’t + fe’lning boshlang‘ich shakli</td><td>I’ll help. / He won’t come.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Shall I...? — «Men ... qilaymi?», Shall we...? — «... qilamizmi?» deb eslab qoling.</li><li>Will you...? dan keyin fe’lga -s yoki -ing qo‘shmang.</li><li>Qisqartmalarni tanib oling: I’ll = I will, won’t = will not.</li><li>Iltimosni yumshatish uchun Will you...? shaklida please ishlatish mumkin.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Shall I to carry your bag?</s><br>✓ <strong>Shall I carry your bag?</strong><br>Shall dan keyin fe’lning boshlang‘ich shakli bevosita keladi, to ishlatilmaydi.</li><li>✗ <s>Will you sends me the photo?</s><br>✓ <strong>Will you send me the photo?</strong><br>Will you dan keyin fe’lga -s qo‘shilmaydi.</li><li>✗ <s>Shall we to take a break?</s><br>✓ <strong>Shall we take a break?</strong><br>Shall we dan keyin fe’lning boshlang‘ich shakli keladi.</li><li>✗ <s>Will you please waiting here?</s><br>✓ <strong>Will you please wait here?</strong><br>Will yordamchi fe’lidan keyin fe’lning boshlang‘ich shakli ishlatiladi.</li><li>✗ <s>I won't to talk about it.</s><br>✓ <strong>I won't talk about it.</strong><br>Won’t dan keyin to siz fe’lning boshlang‘ich shakli keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ I carry these boxes for you?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Shall"
+       },
+       {
+        "key": "B",
+        "text": "Do"
+       },
+       {
+        "key": "C",
+        "text": "Will"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "O‘zingiz yordam berishni taklif qilish uchun Shall I...? ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ we take a short break?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Shall"
+       },
+       {
+        "key": "B",
+        "text": "Will"
+       },
+       {
+        "key": "C",
+        "text": "Are"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Birgalikda nimadir qilishni taklif etishda Shall we...? ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Will you ___ me with this table?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "help"
+       },
+       {
+        "key": "B",
+        "text": "helping"
+       },
+       {
+        "key": "C",
+        "text": "helps"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Will you dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ I close the window? The room feels cold.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Do"
+       },
+       {
+        "key": "B",
+        "text": "Am"
+       },
+       {
+        "key": "C",
+        "text": "Shall"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Derazani o‘zingiz yopishni taklif qilayotganingiz uchun Shall I...? mos."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ you please send me the address?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Are"
+       },
+       {
+        "key": "B",
+        "text": "Will"
+       },
+       {
+        "key": "C",
+        "text": "Shall"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Boshqa kishidan ishni bajarishni so‘rash uchun Will you...? ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ we invite Dilnoza to join us?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Have"
+       },
+       {
+        "key": "B",
+        "text": "Shall"
+       },
+       {
+        "key": "C",
+        "text": "Will"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Birgalikda taklif berish uchun Shall we...? ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Shall I ___ you some tea?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "makes"
+       },
+       {
+        "key": "B",
+        "text": "make"
+       },
+       {
+        "key": "C",
+        "text": "making"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Shall I dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The box is heavy. ___ you hold it for a moment?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Shall"
+       },
+       {
+        "key": "B",
+        "text": "Will"
+       },
+       {
+        "key": "C",
+        "text": "Do"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu gapda Will you...? yordam so‘rash uchun ishlatilgan."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ I ___ your bag? (carry)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Shall I carry"
+     ],
+     "explanation": "O‘zingiz yordam berishni taklif qilayotganingiz uchun Shall I...? ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Will you ___ for a minute? (wait)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "wait"
+     ],
+     "explanation": "Will you dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ we ___ near the entrance? (meet)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Shall we meet"
+     ],
+     "explanation": "Birgalikda reja taklif qilish uchun Shall we...? ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Will you please ___ this email? (check)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "check"
+     ],
+     "explanation": "Please dan keyin ham fe’lning boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Shall I ___ some tea? (make)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "make"
+     ],
+     "explanation": "Shall I dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Will you ___ the music down? (turn)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "turn"
+     ],
+     "explanation": "Will you dan keyin turn fe’lining boshlang‘ich shakli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ we ___ Sardor to the meeting? (invite)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Shall we invite"
+     ],
+     "explanation": "Birgalikda taklif berish uchun Shall we...? ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Shall I ___ a table for us? (book)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "book"
+     ],
+     "explanation": "Taklif ifodalovchi Shall I dan keyin fe’lning boshlang‘ich shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Shall",
+       "I",
+       "carry",
+       "these",
+       "bags",
+       "upstairs"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Shall I carry these bags upstairs?"
+     ],
+     "explanation": "Shall I dan keyin carry fe’li to siz keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Will",
+       "you",
+       "please",
+       "close",
+       "the",
+       "back",
+       "door"
+      ],
+      "distractors": [
+       "closing"
+      ]
+     },
+     "acceptedAnswers": [
+      "Will you please close the back door?"
+     ],
+     "explanation": "Iltimos ifodalovchi Will you please dan keyin fe’lning boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Shall",
+       "we",
+       "meet",
+       "outside",
+       "the",
+       "library"
+      ],
+      "distractors": [
+       "meets"
+      ]
+     },
+     "acceptedAnswers": [
+      "Shall we meet outside the library?"
+     ],
+     "explanation": "Birgalikdagi taklifda Shall we dan so‘ng meet shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Will",
+       "you",
+       "send",
+       "me",
+       "the",
+       "photo",
+       "tonight"
+      ],
+      "distractors": [
+       "sends"
+      ]
+     },
+     "acceptedAnswers": [
+      "Will you send me the photo tonight?"
+     ],
+     "explanation": "Will you dan keyin send fe’liga -s qo‘shilmaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Shall",
+       "I",
+       "call",
+       "a",
+       "taxi",
+       "for",
+       "you"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Shall I call a taxi for you?"
+     ],
+     "explanation": "Shall I call...? kimningdir nomidan taklif berish uchun ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Will",
+       "you",
+       "help",
+       "Aziza",
+       "move",
+       "this",
+       "table"
+      ],
+      "distractors": [
+       "helps"
+      ]
+     },
+     "acceptedAnswers": [
+      "Will you help Aziza move this table?"
+     ],
+     "explanation": "Will you dan keyin help fe’lining boshlang‘ich shakli turadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Will you helps me with this form?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "help"
+     ],
+     "explanation": "Will you dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Shall we sitting near the window?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "sit"
+     ],
+     "explanation": "Shall we dan keyin fe’lning boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Shall I brings you some water?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "bring"
+     ],
+     "explanation": "Shall I dan keyin fe’lga -s qo‘shilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Will you please waiting here?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "wait"
+     ],
+     "explanation": "Will yordamchi fe’lidan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Shall we meets at six?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "meet"
+     ],
+     "explanation": "Shall we bilan fe’lning boshlang‘ich shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Will you checking the total?",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "check"
+     ],
+     "explanation": "Will you dan keyin checking emas, check shakli kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni vazifasiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Taklif: o‘zim"
+       },
+       {
+        "id": "c2",
+        "label": "Taklif: birgalikda"
+       },
+       {
+        "id": "c3",
+        "label": "Iltimos"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "Shall I get you a chair?",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Shall I carry your bag?",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "Shall I call a taxi?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Shall we start now?",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Shall we eat outside?",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "Shall we ask Malika?",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "Will you pass the salt?",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "Will you check this number?",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "Will you wait here?",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Sumkangizni ko‘tarib beraymi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Shall I carry your bag?",
+      "Shall I carry the bag for you?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Derazani yopib yuborasizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Will you close the window?",
+      "Will you please close the window?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Tanaffus qilamizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Shall we take a break?",
+      "Shall we have a break?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Manzilni menga yuborasizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Will you send me the address?",
+      "Will you please send me the address?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Sizga choy damlab beraymi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Shall I make you some tea?",
+      "Shall I make some tea for you?"
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

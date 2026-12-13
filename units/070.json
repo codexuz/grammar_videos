@@ -1,0 +1,681 @@
+{
+ "unit": 70,
+ "section": "Articles and nouns",
+ "sectionUz": "Artikllar va otlar",
+ "title": "Countable and uncountable 2",
+ "level": "B1",
+ "summary": "Sanalmaydigan otlarni va ma’noga qarab o‘zgaradigan otlarni to‘g‘ri ishlata olasiz.",
+ "explanation": "<p>Ingliz tilida ayrim otlar odatda sanalmaydi, ayrimlari esa ma’nosiga qarab sanaladigan yoki sanalmaydigan bo‘ladi. Bu farq so‘zning shakli va u bilan ishlatiladigan fe’lga ta’sir qiladi.</p>\n<h3>Odatda sanalmaydigan otlar</h3>\n<p>Advice, information, furniture, luggage va equipment kabi otlar odatda sanalmaydi. Ular bilan a/an ishlatilmaydi va otga ko‘plikdagi -s qo‘shilmaydi. Bunday otlar birlik fe’l bilan keladi: <strong>The furniture is</strong>, <strong>the information was</strong>.</p>\n<ul><li>The furniture is quite old.<br><em>Mebellar ancha eski.</em></li><li>I need some information about the train.<br><em>Poyezd haqida biroz ma’lumot kerak.</em></li></ul>\n<h3>Ma’noga qarab sanaladigan va sanalmaydigan otlar</h3>\n<p>Ba’zi otlar modda yoki umumiy tushunchani anglatsa sanalmaydi, alohida narsa yoki birlikni anglatsa sanaladi. Masalan, <strong>chicken</strong> go‘sht ma’nosida sanalmaydi, hayvon ma’nosida esa sanaladi. <strong>Paper</strong> material ma’nosida sanalmaydi, gazeta yoki hujjat ma’nosida sanaladi.</p>\n<ul><li>We ate chicken for lunch.<br><em>Tushlikda tovuq go‘shti yedik.</em></li><li>A chicken is walking in the garden.<br><em>Bog‘da bir tovuq yuribdi.</em></li></ul>\n<h3>Miqdorni bo‘lak yoki idish bilan ko‘rsatish</h3>\n<p>Sanalmaydigan otning miqdorini ko‘rsatish uchun uning oldiga <strong>a piece of</strong>, <strong>a bottle of</strong> yoki <strong>a slice of</strong> kabi birlik qo‘shiladi. Ko‘plik qo‘shimchasi sanalmaydigan otga emas, miqdor birligini bildirgan so‘zga qo‘shiladi. Masalan, <strong>two pieces of information</strong> deyiladi, <strong>two informations</strong> emas.</p>\n<ul><li>Could you give me a piece of advice?<br><em>Menga bir maslahat bera olasizmi?</em></li><li>They bought two bottles of water.<br><em>Ular ikki shisha suv sotib olishdi.</em></li></ul>\n<h3>So‘zning ma’nosini gapdan aniqlash</h3>\n<p>Ba’zi otlar sanaladigan ma’noda aniq bir dona yoki turini, sanalmaydigan ma’noda esa umumiy modda yoki butun tushunchani bildiradi. <strong>A hair</strong> bitta soch tolasi, <strong>hair</strong> esa sochni umumiy holda anglatadi. Shuning uchun otning sanalishini uning o‘zidan tashqari gapdagi ma’no ham belgilaydi.</p>\n<ul><li>There is a hair in my soup.<br><em>Sho‘rvamda bitta soch tolasi bor.</em></li><li>Her hair is very curly.<br><em>Uning sochi juda jingalak.</em></li></ul>\n<h3>Sanaladigan shakl va sanalmaydigan shakl</h3>\n<table><thead><tr><th>Ma’no</th><th>Shakl</th><th>Misol</th></tr></thead><tbody><tr><td>Umumiy modda yoki tushuncha</td><td>Sanalmaydi; birlik fe’l bilan keladi</td><td>The news is surprising.</td></tr><tr><td>Alohida narsa yoki dona</td><td>Sanaladi; birlik yoki ko‘plikda keladi</td><td>There are two newspapers.</td></tr><tr><td>Sanalmaydigan narsaning miqdori</td><td>Miqdor birligi ko‘plikka o‘zgaradi</td><td>three pieces of advice</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Advice, information va furniture so‘zlariga odatda -s qo‘shmang.</li><li>Sanalmaydigan ot bilan fe’lning birlik shaklini ishlating: <strong>The equipment is</strong>.</li><li>Miqdor kerak bo‘lsa, <strong>a piece of</strong> yoki <strong>a bottle of</strong> kabi birlikdan foydalaning.</li><li>Bir otning sanalishi uning gapdagi ma’nosiga bog‘liq bo‘lishi mumkin.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She gave me an advice.</s><br>✓ <strong>She gave me some advice.</strong><br>Advice odatda sanalmaydi, shuning uchun uning oldidan an ishlatilmaydi.</li><li>✗ <s>The furnitures are new.</s><br>✓ <strong>The furniture is new.</strong><br>Furniture odatda ko‘plik shaklini olmaydi va birlik fe’l bilan keladi.</li><li>✗ <s>I found two hairs on his head.</s><br>✓ <strong>I found two hair strands on his head.</strong><br>Sochni tolalab sanaganda hair strands kabi sanaladigan birikma ishlatiladi.</li><li>✗ <s>We need three informations.</s><br>✓ <strong>We need three pieces of information.</strong><br>Information sanalmaydi, shu sabab miqdor piece so‘zi bilan ko‘rsatiladi.</li><li>✗ <s>The chicken is in the oven, so we need a chicken.</s><br>✓ <strong>The chicken is in the oven, so we need some chicken.</strong><br>Bu gapda chicken go‘shtni anglatadi, shuning uchun sanalmaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The ___ in this office is quite comfortable.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "furniture"
+       },
+       {
+        "key": "B",
+        "text": "a furniture"
+       },
+       {
+        "key": "C",
+        "text": "furnitures"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Furniture odatda sanalmaydi va birlik fe’l bilan ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I found ___ useful information online.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a"
+       },
+       {
+        "key": "B",
+        "text": "many"
+       },
+       {
+        "key": "C",
+        "text": "some"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Information sanalmaydigan ot, shuning uchun some mos keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ordered two ___ of water.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "bottle"
+       },
+       {
+        "key": "B",
+        "text": "bottles"
+       },
+       {
+        "key": "C",
+        "text": "waters"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ko‘plik qo‘shimchasi sanalmaydigan water so‘ziga emas, bottle so‘ziga qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There is a ___ in my tea.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "hair"
+       },
+       {
+        "key": "B",
+        "text": "hairs"
+       },
+       {
+        "key": "C",
+        "text": "some hair"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "A hair bitta soch tolasini anglatib, sanaladigan shaklda ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The ___ are feeding the chickens.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "furniture"
+       },
+       {
+        "key": "B",
+        "text": "farmers"
+       },
+       {
+        "key": "C",
+        "text": "farmer"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Gapda are fe’li ko‘plikdagi sanaladigan farmers bilan mos."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Could you give me a ___ of advice?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "pieces"
+       },
+       {
+        "key": "B",
+        "text": "advice"
+       },
+       {
+        "key": "C",
+        "text": "piece"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Advice sanalmaydi; bitta miqdor piece bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We bought a ___ to read on the bus.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "piece of paper"
+       },
+       {
+        "key": "B",
+        "text": "paper"
+       },
+       {
+        "key": "C",
+        "text": "papers"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu yerda paper o‘qiladigan gazeta ma’nosida sanaladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The ___ is ready for the meeting.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "equipment"
+       },
+       {
+        "key": "B",
+        "text": "equipments"
+       },
+       {
+        "key": "C",
+        "text": "many equipment"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Equipment sanalmaydigan ot bo‘lib, bu gapda birlik fe’l bilan keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The new furniture ___ (be) in the living room.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Furniture sanalmaydigan birlik ot bo‘lgani uchun is ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There ___ (be) two pieces of advice in her message.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "are"
+     ],
+     "explanation": "Bu gapda fe’l ikki dona piece bilan moslashadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We bought three ___ (bottle) of juice.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "bottles"
+     ],
+     "explanation": "Sanalmaydigan juice miqdorini bildirgan bottle ko‘plikda keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The ___ (chicken) in this soup tastes delicious.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "chicken"
+     ],
+     "explanation": "Chicken go‘sht ma’nosida sanalmaydi va birlik fe’l bilan ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I saw two ___ (chicken) near the farm.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "chickens"
+     ],
+     "explanation": "Bu gapda chicken hayvonlarni anglatadi, shuning uchun sanaladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There ___ (be) some useful information on the website.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Information sanalmaydigan birlik ot bo‘lgani uchun is kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Maya found a ___ (hair) on her jacket.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "hair"
+     ],
+     "explanation": "A hair bitta soch tolasini anglatadigan sanaladigan shakldir."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My ___ (hair) ___ (look) darker in this photo.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "hair looks"
+     ],
+     "explanation": "Hair umumiy ma’noda sanalmaydi, shu sabab fe’lga birlik qo‘shimchasi qo‘shiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "new",
+       "furniture",
+       "is",
+       "already",
+       "in",
+       "the",
+       "flat"
+      ],
+      "distractors": [
+       "a",
+       "furnitures"
+      ]
+     },
+     "acceptedAnswers": [
+      "The new furniture is already in the flat."
+     ],
+     "explanation": "Furniture sanalmaydi, shuning uchun birlik fe’l is ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "need",
+       "two",
+       "bottles",
+       "of",
+       "water",
+       "for",
+       "the",
+       "trip"
+      ],
+      "distractors": [
+       "waters"
+      ]
+     },
+     "acceptedAnswers": [
+      "We need two bottles of water for the trip."
+     ],
+     "explanation": "Ko‘plik shakli bottle so‘zida, water esa birlik shaklida qoladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "gave",
+       "me",
+       "a",
+       "useful",
+       "piece",
+       "of",
+       "advice"
+      ],
+      "distractors": [
+       "an"
+      ]
+     },
+     "acceptedAnswers": [
+      "He gave me a useful piece of advice."
+     ],
+     "explanation": "Miqdor piece orqali sanaladi, advice esa sanalmaydigan shaklda qoladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There",
+       "is",
+       "some",
+       "chicken",
+       "left",
+       "in",
+       "the",
+       "fridge"
+      ],
+      "distractors": [
+       "are",
+       "chickens"
+      ]
+     },
+     "acceptedAnswers": [
+      "There is some chicken left in the fridge."
+     ],
+     "explanation": "Chicken go‘sht ma’nosida sanalmaydi va birlik fe’l bilan keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Three",
+       "newspapers",
+       "were",
+       "lying",
+       "on",
+       "the",
+       "kitchen",
+       "table"
+      ],
+      "distractors": [
+       "newspaper"
+      ]
+     },
+     "acceptedAnswers": [
+      "Three newspapers were lying on the kitchen table."
+     ],
+     "explanation": "Alohida gazetalar sanaladi, shu sabab newspaper ko‘plikda keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Her",
+       "long",
+       "hair",
+       "looks",
+       "beautiful",
+       "in",
+       "the",
+       "sunlight"
+      ],
+      "distractors": [
+       "hairs",
+       "look"
+      ]
+     },
+     "acceptedAnswers": [
+      "Her long hair looks beautiful in the sunlight."
+     ],
+     "explanation": "Hair umumiy soch ma’nosida sanalmaydi va birlik fe’l bilan ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There are many information about the museum.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "much"
+     ],
+     "explanation": "Information sanalmaydi, shuning uchun many emas, much ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The furniture are from Samarkand.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Furniture sanalmaydigan ot bo‘lgani uchun birlik fe’l oladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "How many rice should I cook?",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "much"
+     ],
+     "explanation": "Rice sanalmaydigan ot, shuning uchun miqdor so‘rashda much ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "His hair are wet from the rain.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Hair umumiy soch ma’nosida birlik fe’l bilan keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We bought two breads at the bakery.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "loaves"
+     ],
+     "explanation": "Non miqdori dona bilan aytilganda two loaves of bread deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She gave me an information about the bus.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "some"
+     ],
+     "explanation": "Information sanalmaydi, shuning uchun an information deyilmaydi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni sanalmaydigan yoki sanaladigan otli birikmalarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Sanalmaydigan otli birikma"
+       },
+       {
+        "id": "c2",
+        "label": "Sanaladigan otli birikma"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "some useful advice",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "three travel bags",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "a little time",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "two newspapers",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "some paper for drawing",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "a piece of furniture",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "some fresh chicken",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "three chickens",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "a glass of water",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U menga foydali maslahat berdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She gave me useful advice.",
+      "He gave me useful advice."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Stolda ikkita gazeta bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There are two newspapers on the table."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu jihozlar juda qimmat.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This equipment is very expensive."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Menga bir shisha suv kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I need a bottle of water."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Sho‘rvada bitta soch tolasi bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There is a hair in the soup."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

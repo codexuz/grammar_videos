@@ -1,0 +1,669 @@
+{
+ "unit": 114,
+ "section": "Conjunctions and prepositions",
+ "sectionUz": "Bog‘lovchilar va predloglar",
+ "title": "In case",
+ "level": "B2",
+ "summary": "In case va in case of yordamida ehtimoliy vaziyatlarga oldindan tayyorlanishni ifodalay olasiz.",
+ "explanation": "<p>In case ehtimoliy vaziyatni hisobga olib, oldindan qilinadigan ishni ifodalaydi. In case va if ma’nodosh emas: in case bilan ehtiyot chorasi ko‘riladi, if esa ishning o‘zi shartga bog‘liqligini bildiradi.</p>\n<h3>In case + gap</h3>\n<p>Biror ehtimoliy vaziyat uchun oldindan chora ko‘rganimizda <strong>in case + gap</strong> ishlatamiz. In case dan keyin ega va fe’l keladi. Gap kelajak haqida bo‘lsa ham, ko‘pincha in case dan keyin Present Simple ishlatiladi.</p>\n<ul><li>Take a jacket in case it gets cold.<br><em>Sovib qolishi mumkin deb, kurtka ol.</em></li><li>I saved the address in case I needed it later.<br><em>Keyin kerak bo‘lib qolishi mumkin deb, manzilni saqlab qo‘ydim.</em></li></ul>\n<h3>In case va if farqi</h3>\n<p>In case bilan ehtimoliy muammo yuz berishidan oldin tayyorgarlik ko‘riladi. If bilan esa shart bajarilgandagina keyingi ish qilinadi. Birinchi gapda naqd pul oldindan olinadi, ikkinchisida esa naqd pul bilan to‘lash terminal ishlamasligiga bog‘liq.</p>\n<ul><li>Take some cash in case the card machine is broken.<br><em>Terminal ishlamay qolishi mumkin deb, naqd pul ol.</em></li><li>If the card machine is broken, we’ll pay in cash.<br><em>Terminal ishlamasa, naqd pul bilan to‘laymiz.</em></li></ul>\n<h3>O‘tgan zamonda in case</h3>\n<p>Oldindan qilingan ish ham, ehtimoliy vaziyat ham o‘tgan zamonga tegishli bo‘lsa, in case dan keyingi fe’l odatda Past Simple bo‘ladi. Bu shakl asosiy gapdagi o‘tgan zamon bilan moslashadi. O‘tgan zamonda qilingan ehtiyot chorasi ham in case bilan ifodalanadi.</p>\n<ul><li>We took a map in case our phones lost signal.<br><em>Telefonlarimiz tarmoqdan uzilib qolishi mumkin deb, xarita oldik.</em></li><li>Maya brought snacks in case the children got hungry.<br><em>Bolalar och qolib ketishi mumkin deb, Maya yegulik olib keldi.</em></li></ul>\n<h3>In case of + ot</h3>\n<p><strong>In case of</strong> dan keyin odatda ot yoki otli birikma keladi; undan keyin ega va tuslangan fe’l kelmaydi. Bu shakl ko‘pincha ko‘rsatmalar, ogohlantirishlar va qisqa yozuvlarda ishlatiladi. Gap bilan <strong>in case</strong>, ot bilan esa <strong>in case of</strong> qo‘llang.</p>\n<ul><li>In case of fire, use the stairs.<br><em>Yong‘in chiqqan taqdirda, zinadan foydalaning.</em></li><li>Keep this number for use in case of an emergency.<br><em>Favqulodda vaziyat yuz bersa foydalanish uchun shu raqamni saqlab qo‘ying.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Shakl</th><th>Tuzilishi</th><th>Namuna qolipi</th></tr></thead><tbody><tr><td>In case + gap</td><td>in case + ega + fe’l</td><td>… in case it rains.</td></tr><tr><td>O‘tgan zamondagi in case</td><td>in case + ega + Past Simple</td><td>… in case it rained.</td></tr><tr><td>In case of + ot</td><td>in case of + otli birikma</td><td>in case of rain</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Kelajak haqida gapirganda, in case dan keyin odatda will emas, Present Simple ishlating.</li><li>In case dan keyin ega va fe’l kelsa, of qo‘ymang.</li><li>In case of dan keyin otli birikma kelsin: in case of rain, in case of an emergency.</li><li>Oldindan chora ko‘rish in case bilan, shart bajarilgandagina ish qilish esa if bilan ifodalanadi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Bring a coat in case it will get cold.</s><br>✓ <strong>Bring a coat in case it gets cold.</strong><br>Kelajakni anglatsa ham, in case dan keyingi gapda odatda Present Simple ishlatiladi.</li><li>✗ <s>In case of it rains, take an umbrella.</s><br>✓ <strong>In case it rains, take an umbrella.</strong><br>Ega va fe’lli gapdan oldin of ishlatilmaydi.</li><li>✗ <s>We took snacks in case we get hungry.</s><br>✓ <strong>We took snacks in case we got hungry.</strong><br>O‘tgan zamondagi vaziyatga mos ravishda bu yerda Past Simple kerak.</li><li>✗ <s>In case for a power cut, keep a torch nearby.</s><br>✓ <strong>In case of a power cut, keep a torch nearby.</strong><br>Otli birikma oldidan in case of ishlatiladi.</li><li>✗ <s>I’ll save the map in case I will need it later.</s><br>✓ <strong>I’ll save the map in case I need it later.</strong><br>In case dan keyingi kelajak mazmunidagi gapda will odatda qo‘yilmaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Take a charger in case your phone ___ out.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "ran"
+       },
+       {
+        "key": "B",
+        "text": "will run"
+       },
+       {
+        "key": "C",
+        "text": "runs"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Kelajakdagi ehtimoliy vaziyat in case dan keyin Present Simple bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "In case of ___, use the nearest exit.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "an emergency happens"
+       },
+       {
+        "key": "B",
+        "text": "emergency happens"
+       },
+       {
+        "key": "C",
+        "text": "an emergency"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "In case of dan keyin otli birikma keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We brought snacks in case the café ___ closed.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is"
+       },
+       {
+        "key": "B",
+        "text": "was"
+       },
+       {
+        "key": "C",
+        "text": "will be"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Asosiy gap o‘tgan zamonda bo‘lgani uchun bu yerda was mos."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Save this file in case your computer ___ unexpectedly.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "crashed"
+       },
+       {
+        "key": "B",
+        "text": "will crash"
+       },
+       {
+        "key": "C",
+        "text": "crashes"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Kelajakdagi ehtimoliy holat uchun Present Simple ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ case of heavy snow, trains may be delayed.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "If"
+       },
+       {
+        "key": "B",
+        "text": "On"
+       },
+       {
+        "key": "C",
+        "text": "In"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Otli birikma bilan in case of ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Keep some cash in case the card machine ___ working.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "stops"
+       },
+       {
+        "key": "B",
+        "text": "stopped"
+       },
+       {
+        "key": "C",
+        "text": "will stop"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu ehtimoliy kelajak vaziyatida in case dan keyin Present Simple keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We checked the map in case we ___ lost.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "get"
+       },
+       {
+        "key": "B",
+        "text": "will get"
+       },
+       {
+        "key": "C",
+        "text": "got"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "O‘tgan zamondagi ehtimoliy vaziyat Past Simple bilan ifodalangan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Carry a spare key in case you ___ yourself out.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "will lock"
+       },
+       {
+        "key": "B",
+        "text": "locked"
+       },
+       {
+        "key": "C",
+        "text": "lock"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Kelajakdagi ehtimol uchun in case dan keyin Present Simple ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Take an umbrella in case it ___ (rain).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "rains"
+     ],
+     "explanation": "Kelajakdagi ehtimoliy vaziyat in case dan keyin Present Simple bilan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Last night, we packed food in case the shop ___ (be) closed.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "was"
+     ],
+     "explanation": "Last night o‘tgan zamonni bildiradi, shuning uchun Past Simple kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Keep a copy in case your laptop ___ (break).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "breaks"
+     ],
+     "explanation": "Your laptop birlikdagi ega, shuning uchun fe’lga -s qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "In case of ___ (fire), use the stairs.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "fire"
+     ],
+     "explanation": "In case of dan keyin ot keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Maya saved the receipt in case she ___ (need) to return the item.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "needed"
+     ],
+     "explanation": "O‘tgan zamondagi ehtimoliy holat Past Simple bilan ifodalangan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Call the clinic in case your symptoms ___ (get) worse.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "get"
+     ],
+     "explanation": "Symptoms ko‘plikdagi ega, shuning uchun fe’lning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "In case of ___ (emergency), press the red button.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "an emergency"
+     ],
+     "explanation": "Emergency sanaladigan birlik ot bo‘lgani uchun an artikli kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Yesterday I took a power bank in case my phone ___ (run) out of charge.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "ran"
+     ],
+     "explanation": "Yesterday bilan bog‘langan o‘tgan zamondagi vaziyat uchun ran ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Pack",
+       "a",
+       "light",
+       "jacket",
+       "in",
+       "case",
+       "evenings",
+       "get",
+       "chilly"
+      ],
+      "distractors": [
+       "will"
+      ]
+     },
+     "acceptedAnswers": [
+      "Pack a light jacket in case evenings get chilly."
+     ],
+     "explanation": "In case dan keyingi ehtimoliy kelajak gapida Present Simple ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Save",
+       "the",
+       "hotel",
+       "address",
+       "in",
+       "case",
+       "your",
+       "phone",
+       "dies"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Save the hotel address in case your phone dies."
+     ],
+     "explanation": "In case dan keyin ega your phone va fe’l dies keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Nodira",
+       "carried",
+       "cash",
+       "in",
+       "case",
+       "the",
+       "card",
+       "reader",
+       "failed"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Nodira carried cash in case the card reader failed."
+     ],
+     "explanation": "O‘tgan zamondagi ehtimoliy holat failed bilan ifodalangan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "keep",
+       "this",
+       "number",
+       "in",
+       "case",
+       "you",
+       "need",
+       "help"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Please keep this number in case you need help."
+     ],
+     "explanation": "In case dan keyin ega va Present Simple fe’li keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "In",
+       "case",
+       "of",
+       "heavy",
+       "traffic,",
+       "leave",
+       "before",
+       "seven"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "In case of heavy traffic, leave before seven."
+     ],
+     "explanation": "In case of dan keyin heavy traffic otli birikmasi kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "stored",
+       "extra",
+       "water",
+       "in",
+       "case",
+       "the",
+       "pipes",
+       "froze"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We stored extra water in case the pipes froze."
+     ],
+     "explanation": "O‘tgan zamondagi ehtimoliy vaziyat uchun froze shakli ishlatilgan."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Bring a coat in case it will get cold.",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "olib tashlang"
+     ],
+     "explanation": "In case dan keyin kelajak mazmunida odatda Present Simple ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "In case of it rains, take an umbrella.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "olib tashlang"
+     ],
+     "explanation": "Ega va fe’lli gap oldidan of kerak emas."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We took snacks in case we get hungry.",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "got"
+     ],
+     "explanation": "Asosiy gap o‘tgan zamonda bo‘lgani uchun bu yerda Past Simple kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "In case for a power cut, keep a torch nearby.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "of"
+     ],
+     "explanation": "Otli birikmadan oldin in case of ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I’ll save the map in case I will need it later.",
+     "config": {
+      "errorIndex": 7,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "olib tashlang"
+     ],
+     "explanation": "In case dan keyingi kelajak mazmunidagi gapda will odatda ishlatilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "In case of the road gets icy, drive slowly.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "olib tashlang"
+     ],
+     "explanation": "The road gets icy ega va fe’lli gap bo‘lgani uchun in case ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni mos guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "In case + gap"
+       },
+       {
+        "id": "c2",
+        "label": "In case of + otli birikma"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "in case it rains",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "in case of fire",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "in case you need help",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "in case of an emergency",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "in case the train is late",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "in case of heavy traffic",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "in case we lose signal",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "in case of bad weather",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yomg‘ir yog‘ib qolsa deb soyabon oldim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I took an umbrella in case it rained."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Telefoning o‘chib qolsa deb raqamni yozib ol.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Write down the number in case your phone dies."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Favqulodda vaziyat bo‘lsa, chiqish eshigidan foydalaning.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "In case of an emergency, use the exit.",
+      "In case of emergency, use the exit."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yo‘l yopilib qolishi mumkin deb erta chiqdik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We left early in case the road was closed.",
+      "We left early in case the road might be closed."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Terminal ishlamasligi mumkin deb naqd pul oldim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I took cash in case the card machine didn't work.",
+      "I took cash in case the card machine did not work."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

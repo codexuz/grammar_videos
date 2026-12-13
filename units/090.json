@@ -1,0 +1,675 @@
+{
+ "unit": 90,
+ "section": "Pronouns and determiners",
+ "sectionUz": "Olmoshlar va aniqlovchilar",
+ "title": "All, every and whole",
+ "level": "B2",
+ "summary": "All, every va whole yordamida odamlar, narsalar va vaqt miqdorini aniq ifodalaysiz.",
+ "explanation": "<p>All, every va whole miqdor yoki to‘liqlikni bildiradi, lekin ular turli otlar bilan ishlatiladi. To‘g‘ri shaklni tanlash uchun otning birlik-ko‘pligi va sanalishiga e’tibor bering.</p>\n<h3>All: ko‘plikdagi va sanalmaydigan otlar</h3>\n<p>All ko‘plikdagi sanaladigan otlar yoki sanalmaydigan otlar bilan keladi. Undan keyin ot oldidan the, my kabi so‘zlarni ishlatish mumkin, ammo ular har doim ham shart emas. Masalan, All my friends live nearby — Barcha do‘stlarim yaqin joyda yashaydi.</p>\n<ul><li>All the windows were open.<br><em>Derazalarning hammasi ochiq edi.</em></li><li>All the rice is in that container.<br><em>Guruchning hammasi o‘sha idishda.</em></li></ul>\n<h3>All of: olmoshlar va aniqlovchilar bilan</h3>\n<p>Olmoshlar oldidan all of ishlatiladi: all of them, all of us. The, my yoki these kabi aniqlovchidan oldin of qo‘shish ham mumkin, lekin odatda uni tashlab ketish ham to‘g‘ri. Masalan, All the guests received a map — Barcha mehmonlarga xarita berildi.</p>\n<ul><li>All of us arrived before noon.<br><em>Hammamiz tushgacha yetib keldik.</em></li><li>All of the guests received a map.<br><em>Mehmonlarning barchasiga xarita berildi.</em></li></ul>\n<h3>Every: alohida sanaladigan narsalar</h3>\n<p>Every sanaladigan birlikdagi ot bilan keladi va butun guruhdagi a’zolarni bittalab nazarda tutadi. Undan keyin fe’l ham birlikda bo‘ladi. Masalan, Every seat is taken — Har bir o‘rindiq band.</p>\n<ul><li>Every visitor needs a badge.<br><em>Har bir tashrif buyuruvchiga nishon kerak.</em></li><li>Every room has a large window.<br><em>Har bir xonada katta deraza bor.</em></li></ul>\n<h3>Whole: bir narsaning to‘liq qismi</h3>\n<p>Whole odatda birlikdagi sanaladigan ot oldidan keladi; uning oldida the, my yoki her kabi so‘z bo‘ladi. U narsaning bir qismi emas, to‘liq o‘zi nazarda tutilayotganini bildiradi. Vaqt bilan all day va the whole day shakllari ko‘pincha bir xil ma’noni beradi: She worked all day — U kun bo‘yi ishladi.</p>\n<ul><li>We watched the whole film.<br><em>Biz filmni boshidan oxirigacha tomosha qildik.</em></li><li>Her whole family came to the party.<br><em>Uning butun oilasi bazmga keldi.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>So‘z</th><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>all</td><td>all (+ aniqlovchi) + ko‘plikdagi yoki sanalmaydigan ot</td><td>all the books; all the water</td></tr><tr><td>all of</td><td>all of + olmosh yoki aniqlovchi + ot</td><td>all of them; all of my books</td></tr><tr><td>every</td><td>every + birlikdagi sanaladigan ot + birlik fe’l</td><td>every student knows</td></tr><tr><td>whole</td><td>the/my/her + whole + birlikdagi sanaladigan ot</td><td>the whole day; my whole family</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Every dan keyingi ot birlikda bo‘ladi: every day, every person.</li><li>All dan keyin ko‘plikdagi yoki sanalmaydigan ot keladi: all the chairs, all the milk.</li><li>Olmosh bilan all of ishlating: all of us, all of them.</li><li>Whole oldidan the yoki egalik olmoshi qo‘ying: the whole book, our whole class.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Every student are ready.</s><br>✓ <strong>Every student is ready.</strong><br>Every dan keyingi birlikdagi ot bilan fe’l ham birlikda keladi.</li><li>✗ <s>All of the milk are cold.</s><br>✓ <strong>All of the milk is cold.</strong><br>Milk sanalmaydigan ot, shu sababli birlik fe’l ishlatiladi.</li><li>✗ <s>She read the whole chapters.</s><br>✓ <strong>She read the whole chapter.</strong><br>Whole bu ma’noda birlikdagi sanaladigan ot bilan ishlatiladi.</li><li>✗ <s>We invited every of our neighbors.</s><br>✓ <strong>We invited all of our neighbors.</strong><br>Every of shakli ishlatilmaydi; guruhning barchasi uchun all of deyiladi.</li><li>✗ <s>They spent all the evening outside.</s><br>✓ <strong>They spent the whole evening outside.</strong><br>Bitta vaqt oralig‘ining to‘liqligini ifodalash uchun the whole evening deyiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ the workers got lunch.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "All"
+       },
+       {
+        "key": "B",
+        "text": "Every"
+       },
+       {
+        "key": "C",
+        "text": "Whole"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Workers ko‘plikda, shuning uchun all ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ passenger must show ID.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Every"
+       },
+       {
+        "key": "B",
+        "text": "Whole"
+       },
+       {
+        "key": "C",
+        "text": "All"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Passenger birlikdagi sanaladigan ot, unga every mos keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I read ___ report in one sitting.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the whole"
+       },
+       {
+        "key": "B",
+        "text": "all"
+       },
+       {
+        "key": "C",
+        "text": "every"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bitta hisobotning to‘liqligini the whole report bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ of the water has evaporated.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Every"
+       },
+       {
+        "key": "B",
+        "text": "All"
+       },
+       {
+        "key": "C",
+        "text": "Whole"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Water sanalmaydigan ot, shu sababli all of ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We spent ___ day at the lake.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "all of the whole"
+       },
+       {
+        "key": "B",
+        "text": "every"
+       },
+       {
+        "key": "C",
+        "text": "the whole"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Bir kunning to‘liq davomiyligini the whole day ifodalaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ of my relatives live nearby.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "All"
+       },
+       {
+        "key": "B",
+        "text": "Every"
+       },
+       {
+        "key": "C",
+        "text": "Whole"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Of bilan kelgan shaklda olmosh yoki aniqlovchi oldidan all ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ child in the group got a sticker.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Every"
+       },
+       {
+        "key": "B",
+        "text": "All"
+       },
+       {
+        "key": "C",
+        "text": "Whole"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Child birlikdagi sanaladigan ot bo‘lgani uchun every kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The ___ village joined the festival.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "all"
+       },
+       {
+        "key": "B",
+        "text": "whole"
+       },
+       {
+        "key": "C",
+        "text": "every"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Whole birlikdagi village otidan oldin kelib, butun qishloqni anglatadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (every) guest received a printed ticket.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Every"
+     ],
+     "explanation": "Guest birlikdagi sanaladigan ot, shuning uchun every ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I spent ___ (whole) morning looking for my keys.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the whole"
+     ],
+     "explanation": "Bir vaqt oralig‘ining to‘liqligi the whole morning bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (all) the chairs are made of wood.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "All"
+     ],
+     "explanation": "Chairs ko‘plikda, unga all mos keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (all) the soup is still warm.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "All",
+      "All of"
+     ],
+     "explanation": "Soup sanalmaydigan ot, shuning uchun all ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She talked to ___ (all) of us after class.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "all"
+     ],
+     "explanation": "Olmosh us oldidan all of keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We watched ___ (whole) film without stopping.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the whole"
+     ],
+     "explanation": "Filmning to‘liq davomiyligi the whole film bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (every) window in the house was open.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Every"
+     ],
+     "explanation": "Window birlikdagi sanaladigan ot bo‘lgani uchun every ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ (all) my luggage fits in one bag.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "All"
+     ],
+     "explanation": "Luggage sanalmaydigan ot, unga all ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "All",
+       "the",
+       "lights",
+       "were",
+       "on",
+       "upstairs"
+      ],
+      "distractors": [
+       "every"
+      ]
+     },
+     "acceptedAnswers": [
+      "All the lights were on upstairs."
+     ],
+     "explanation": "Ko‘plikdagi lights bilan all ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Every",
+       "guest",
+       "received",
+       "a",
+       "small",
+       "welcome",
+       "card"
+      ],
+      "distractors": [
+       "all"
+      ]
+     },
+     "acceptedAnswers": [
+      "Every guest received a small welcome card."
+     ],
+     "explanation": "Birlikdagi guest oldidan every keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Our",
+       "whole",
+       "class",
+       "visited",
+       "the",
+       "history",
+       "museum"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Our whole class visited the history museum."
+     ],
+     "explanation": "Egalik bildiruvchi our whole dan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "All",
+       "of",
+       "us",
+       "arrived",
+       "before",
+       "the",
+       "rain"
+      ],
+      "distractors": [
+       "every"
+      ]
+     },
+     "acceptedAnswers": [
+      "All of us arrived before the rain."
+     ],
+     "explanation": "Olmosh us oldidan all of ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "spent",
+       "the",
+       "whole",
+       "evening",
+       "making",
+       "soup"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She spent the whole evening making soup."
+     ],
+     "explanation": "Whole oldidan the, undan keyin birlikdagi evening keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "All",
+       "the",
+       "information",
+       "is",
+       "in",
+       "this",
+       "email"
+      ],
+      "distractors": [
+       "every"
+      ]
+     },
+     "acceptedAnswers": [
+      "All the information is in this email."
+     ],
+     "explanation": "Information sanalmaydigan ot, shuning uchun all mos keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Every student are ready.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Every bilan kelgan birlikdagi otga birlik fe’l kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "All of the equipment are ready.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "Equipment sanalmaydigan ot sifatida birlik fe’l bilan keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We waited the whole hours.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "hour"
+     ],
+     "explanation": "Whole oldidan kelgan ot bu qolipda birlikda bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "All of my cousins is visiting.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "are"
+     ],
+     "explanation": "Cousins ko‘plikda, shuning uchun ko‘plik fe’li ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Every room have a window.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "has"
+     ],
+     "explanation": "Every room birlik hisoblanadi va has bilan keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They cleaned whole kitchen after dinner.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the whole"
+     ],
+     "explanation": "Whole oldidan bu misolda the artikli kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir gapni undagi asosiy miqdor bildiruvchi so‘zga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "all"
+       },
+       {
+        "id": "c2",
+        "label": "every"
+       },
+       {
+        "id": "c3",
+        "label": "whole"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "All the windows are open.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Every visitor needs a badge.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "the whole afternoon",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "All of them were laughing.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "Every page has a number.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "our whole team",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "all my luggage",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "Every seat is taken.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "the whole village",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Barcha mehmonlar xarita oldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "All the guests received a map.",
+      "All of the guests received a map."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Har bir xonada deraza bor.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Every room has a window."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U butun filmni tomosha qildi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She watched the whole film.",
+      "He watched the whole film.",
+      "They watched the whole film."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Hammamiz ertaroq yetib keldik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "All of us arrived early."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U kun bo‘yi ishladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She worked all day.",
+      "He worked all day.",
+      "They worked all day."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

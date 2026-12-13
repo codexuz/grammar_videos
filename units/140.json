@@ -1,0 +1,677 @@
+{
+ "unit": 140,
+ "section": "Phrasal verbs",
+ "sectionUz": "Frazali fe’llar",
+ "title": "Phrasal verbs 4: on/off (1)",
+ "level": "B2",
+ "summary": "Chiroq va kiyimlar bilan bog‘liq turn on/off, put on, take off va try on fe’llarini to‘g‘ri ishlatasiz.",
+ "explanation": "<p>Phrasal verb — fe’l va qisqa qo‘shimcha so‘zdan tuzilib, birgalikda alohida ma’no beradigan birlik. Bu darsda on/off bilan keladigan ayrim phrasal verblarni va ularning so‘z tartibini o‘rganasiz.</p> <h3>Qurilmani yoqish va o‘chirish</h3> <p>Elektr qurilmalarini ishga tushirish yoki to‘xtatish uchun <strong>turn on/off</strong> va <strong>switch on/off</strong> ishlatiladi.</p>\n<ul><li>Please turn the lamp on.<br><em>Iltimos, chiroqni yoqing.</em></li><li>Switch the computer off.<br><em>Kompyuterni o‘chiring.</em></li></ul>\n<h3>Kiyimni kiyish va yechish</h3>\n<p><strong>Put on</strong> kiyimni kiyish, <strong>take off</strong> esa yechish ma’nosini beradi. Kiyimni xarid qilishdan oldin kiyib ko‘rish uchun <strong>try on</strong> ishlatiladi.</p>\n<ul><li>He put his coat on before leaving.<br><em>U ketishdan oldin paltosini kiydi.</em></li><li>She took her boots off at the door.<br><em>U eshik oldida etiklarini yechdi.</em></li></ul>\n<h3>So‘z tartibi va olmoshlar</h3>\n<p>Bu phrasal verblarda ot to‘ldiruvchi fe’l bilan on/off orasida yoki on/off dan keyin kelishi mumkin. Ammo it, them kabi olmoshlar doim fe’l bilan qo‘shimcha orasida turadi.</p>\n<ul><li>Turn the radio off.<br><em>Radioni o‘chiring.</em></li><li>Turn it off.<br><em>Uni o‘chiring.</em></li></ul>\n<h3>Signalizatsiya chalinishi</h3>\n<p><strong>Go off</strong> signal yoki budilnikning ovoz chiqarishini, ya’ni jiringlashi yoki chalinishini bildiradi. Bu ma’noda go off qurilmani o‘chirib qo‘yish degani emas.</p>\n<ul><li>My alarm went off at six.<br><em>Budilnigim soat oltida jiringladi.</em></li><li>The smoke alarm went off during the night.<br><em>Tutun signalizatsiyasi tunda ishga tushdi.</em></li></ul>\n<h3>Asosiy phrasal verblar</h3>\n<table><thead><tr><th>Ma’no</th><th>Phrasal verb</th><th>Misol</th></tr></thead><tbody><tr><td>yoqmoq</td><td>turn/switch on</td><td>Turn the light on.</td></tr><tr><td>o‘chirmoq</td><td>turn/switch off</td><td>Switch the TV off.</td></tr><tr><td>kiymoq</td><td>put on</td><td>Put your coat on.</td></tr><tr><td>yechmoq</td><td>take off</td><td>Take your shoes off.</td></tr><tr><td>kiyib ko‘rmoq</td><td>try on</td><td>Try this jacket on.</td></tr><tr><td>signal chalinmoq</td><td>go off</td><td>The alarm went off.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>On qurilmani yoqish, off esa o‘chirish ma’nosini berishi mumkin.</li><li>Kiyimga nisbatan put on — kiyish, take off — yechish.</li><li>It yoki them ishlatilsa, uni phrasal verbning o‘rtasiga qo‘ying: turn it off.</li><li>Signal haqida gapirganda go off «jiringlamoq, chalinmoq» degani.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Turn off it, please.</s><br>✓ <strong>Turn it off, please.</strong><br>Olmosh fe’l bilan off orasida keladi.</li><li>✗ <s>She put off her jacket because it was cold.</s><br>✓ <strong>She put her jacket on because it was cold.</strong><br>Kiyimni kiyish uchun put on ishlatiladi.</li><li>✗ <s>I took on my shoes at the door.</s><br>✓ <strong>I took my shoes off at the door.</strong><br>Kiyim yoki oyoq kiyimini yechish uchun take off ishlatiladi.</li><li>✗ <s>He tried off the trousers in the shop.</s><br>✓ <strong>He tried the trousers on in the shop.</strong><br>Kiyimni kiyib ko‘rish uchun try on ishlatiladi.</li><li>✗ <s>The alarm went on at midnight.</s><br>✓ <strong>The alarm went off at midnight.</strong><br>Signalning chalinishi go off bilan ifodalanadi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please ___ the lights before you leave.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "turn off"
+       },
+       {
+        "key": "B",
+        "text": "try on"
+       },
+       {
+        "key": "C",
+        "text": "put on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ketishdan oldin chiroqlarni o‘chirish uchun turn off ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She ___ her coat because it was cold.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "switched off"
+       },
+       {
+        "key": "B",
+        "text": "took off"
+       },
+       {
+        "key": "C",
+        "text": "put on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Sovuqda palto kiyish put on bilan aytiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He ___ his muddy shoes by the door.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "put on"
+       },
+       {
+        "key": "B",
+        "text": "took off"
+       },
+       {
+        "key": "C",
+        "text": "turned on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Iflos oyoq kiyimini yechish uchun take off kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Can I ___ this jacket before buying it?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "switch off"
+       },
+       {
+        "key": "B",
+        "text": "go off"
+       },
+       {
+        "key": "C",
+        "text": "try on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Xarid qilishdan avval kiyimni kiyib ko‘rish try on bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The alarm ___ at five this morning.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "went off"
+       },
+       {
+        "key": "B",
+        "text": "put on"
+       },
+       {
+        "key": "C",
+        "text": "turned off"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Budilnikning jiringlashi went off bilan aytiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The room is too bright. Could you ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "turn off it"
+       },
+       {
+        "key": "B",
+        "text": "put it on"
+       },
+       {
+        "key": "C",
+        "text": "turn it off"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Olmosh turn va off orasida kelishi kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ the TV to save electricity.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "tried on"
+       },
+       {
+        "key": "B",
+        "text": "switched off"
+       },
+       {
+        "key": "C",
+        "text": "switched on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Elektrni tejash uchun televizorni o‘chiramiz."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ your gloves before you go outside.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Put on"
+       },
+       {
+        "key": "B",
+        "text": "Take off"
+       },
+       {
+        "key": "C",
+        "text": "Turn off"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Tashqariga chiqishdan oldin qo‘lqop kiyiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Could you ___ (turn off) the oven after cooking?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "turn off"
+     ],
+     "explanation": "Pishirish tugagach, pechni o‘chirish uchun turn off ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children ___ (take off) their coats when they came inside.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "took off"
+     ],
+     "explanation": "O‘tgan zamonda take off ning shakli took off bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She ___ (try on) three dresses before choosing one.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "tried on"
+     ],
+     "explanation": "O‘tgan zamonda try on ning shakli tried on bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our smoke alarm ___ (go off) at two last night.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "went off"
+     ],
+     "explanation": "O‘tgan zamonda go off ning shakli went off bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please ___ (switch off) the printer before you leave.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "switch off"
+     ],
+     "explanation": "Please dan keyin fe’lning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Arman ___ (put on) his gloves before going out.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "put on"
+     ],
+     "explanation": "Arman birlikdagi ega bo‘lsa ham, put ning shakli o‘zgarmaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (turn on) the lamp because the room was dark.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "turned on"
+     ],
+     "explanation": "O‘tgan zamonda turn on ning shakli turned on bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The shop ___ (switch on) its window lights at dusk.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "switches on"
+     ],
+     "explanation": "The shop birlikdagi ega, shuning uchun hozirgi zamonda switches on ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "turn",
+       "the",
+       "hallway",
+       "light",
+       "off",
+       "before",
+       "bed"
+      ],
+      "distractors": [
+       "up"
+      ]
+     },
+     "acceptedAnswers": [
+      "Please turn the hallway light off before bed."
+     ],
+     "explanation": "Ot to‘ldiruvchi the hallway light fe’l bilan off orasida kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Could",
+       "you",
+       "switch",
+       "the",
+       "computer",
+       "on",
+       "for",
+       "me"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Could you switch the computer on for me?"
+     ],
+     "explanation": "Qurilmani yoqish uchun switch on ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Layla",
+       "put",
+       "her",
+       "new",
+       "coat",
+       "on",
+       "outside"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Layla put her new coat on outside."
+     ],
+     "explanation": "Kiyimni kiyish ma’nosida put on qo‘llanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "took",
+       "his",
+       "muddy",
+       "boots",
+       "off",
+       "by",
+       "the",
+       "door"
+      ],
+      "distractors": [
+       "up"
+      ]
+     },
+     "acceptedAnswers": [
+      "He took his muddy boots off by the door."
+     ],
+     "explanation": "Oyoq kiyimini yechish uchun take off ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Can",
+       "I",
+       "try",
+       "this",
+       "blue",
+       "jacket",
+       "on"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Can I try this blue jacket on?"
+     ],
+     "explanation": "Kiyimni kiyib ko‘rishda try on ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "turn",
+       "it",
+       "off",
+       "before",
+       "you",
+       "leave"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Please turn it off before you leave."
+     ],
+     "explanation": "It olmoshi turn va off orasida turadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Please turn in the fan before you leave.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "off"
+     ],
+     "explanation": "Xonadan chiqayotganda ventilyatorni o‘chirish uchun turn off deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Nodira put off her scarf because it was cold.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Sovuqda sharfni kiyish put on bilan ifodalanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He took on his wet shoes at the entrance.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "off"
+     ],
+     "explanation": "Oyoq kiyimini yechish uchun take off ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I want to try off these trousers.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Kiyimni kiyib ko‘rish try on deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The smoke alarm went on during the night.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "off"
+     ],
+     "explanation": "Signalizatsiyaning chalinishi go off bilan aytiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We switched the TV on to save electricity.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "off"
+     ],
+     "explanation": "Elektrni tejash uchun televizorni o‘chirish kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni ma’nosiga ko‘ra guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Qurilmani boshqarish"
+       },
+       {
+        "id": "c2",
+        "label": "Kiyim"
+       },
+       {
+        "id": "c3",
+        "label": "Signal"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "turn on the lamp",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "switch off the laptop",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "turn it off",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "put on a jacket",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "take off your shoes",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "try on this shirt",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "The alarm went off.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "go off at midnight",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "My phone alarm went off.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Iltimos, chiroqni o‘chira olasizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Could you turn off the light, please?",
+      "Could you switch off the light, please?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U yangi kurtkasini kiyib ko‘rdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She tried on her new jacket.",
+      "He tried on his new jacket."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Uyga kirgach, paltomni yechdim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I took off my coat when I came inside.",
+      "I took my coat off when I came inside.",
+      "I took off my coat after I came inside.",
+      "I took my coat off after I came inside."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Signalizatsiya yarim tunda jiringladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The alarm went off at midnight.",
+      "The alarm went off in the middle of the night."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Sovuq bo‘lgani uchun qo‘lqoplarini kiydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She put on her gloves because it was cold.",
+      "He put on his gloves because it was cold."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

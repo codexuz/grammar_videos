@@ -1,0 +1,678 @@
+{
+ "unit": 28,
+ "section": "Modals",
+ "sectionUz": "Modal fe’llar",
+ "title": "Must and can't",
+ "level": "B1",
+ "summary": "Kuchli dalil asosida hozirgi yoki o‘tmishdagi holat haqida ishonchli xulosa aytasiz.",
+ "explanation": "<p>Must va can’t dalillarga qarab biror narsa rost yoki imkonsiz degan xulosaga kelganimizda ishlatiladi. Bu yerda must majburiyatni emas, kuchli ishonchni bildiradi.</p>\n<h3>Hozirgi holat haqida ijobiy xulosa</h3>\n<p>Kuchli dalil biror holat rostligini ko‘rsatsa, <strong>must</strong> bilan xulosa qilamiz. Hozirgi holat uchun <strong>must be</strong> yoki davom etayotgan ish uchun <strong>must be + -ing</strong> ishlatiladi. Bu shakldagi must «shart» emas, «shunday bo‘lsa kerak» degan ma’noni bildiradi.</p>\n<ul><li>The lights are on, so someone must be inside.<br><em>Chiroqlar yoniq, demak, ichkarida kimdir bo‘lsa kerak.</em></li><li>Dilnoza is wearing her running shoes; she must be going for a run.<br><em>Dilnoza yugurish oyoq kiyimini kiyib olgan, yugurishga ketayotgan bo‘lsa kerak.</em></li></ul>\n<h3>Hozirgi holat haqida salbiy xulosa</h3>\n<p>Dalillar biror holat rost bo‘lishi mumkin emasligini ko‘rsatsa, <strong>can’t</strong> ishlatiladi. Hozirgi holat uchun undan keyin <strong>be</strong>, davom etayotgan ish uchun esa <strong>be + -ing</strong> keladi. Bu xulosadagi can’t taqiq emas, kuchli ishonchsizlikni bildiradi.</p>\n<ul><li>I can hear Kamol in the kitchen; he can’t be in the garden.<br><em>Kamolning ovozi oshxonadan eshitilyapti, u bog‘da bo‘lishi mumkin emas.</em></li><li>The shop is closed and the lights are off; they can’t be serving customers.<br><em>Do‘kon yopiq va chiroqlar o‘chiq, ular mijozlarga xizmat ko‘rsatayotgan bo‘lishi mumkin emas.</em></li></ul>\n<h3>O‘tmish haqida xulosa</h3>\n<p>O‘tmishda sodir bo‘lgan ish haqida xulosa qilish uchun <strong>must have + past participle</strong> yoki <strong>can’t have + past participle</strong> ishlatiladi. Past participle fe’lning uchinchi shaklidir. Bu tuzilma o‘tmishdagi dalilni izohlashga yordam beradi.</p>\n<ul><li>The roads are covered in snow; it must have snowed overnight.<br><em>Yo‘llar qor bilan qoplangan, tunda qor yog‘gan bo‘lsa kerak.</em></li><li>The café receipt is dated today; they can’t have eaten there yesterday.<br><em>Kafe cheki bugungi sana bilan, ular u yerda kecha ovqatlangan bo‘lishi mumkin emas.</em></li></ul>\n<h3>Must va mustn’t farqi</h3>\n<p>Xulosa bildiradigan ijobiy shakl <strong>must</strong>, salbiy shakl esa <strong>can’t</strong> bo‘ladi. <strong>Mustn’t</strong> odatda taqiqni bildiradi, shuning uchun «bo‘lishi mumkin emas» degan xulosa o‘rnida ishlatilmaydi. Ma’noni to‘g‘ri tanlash uchun gap dalil asosidagi xulosami yoki taqiqmi, shuni aniqlang.</p>\n<ul><li>The car is outside, so Farid must be at home.<br><em>Mashina tashqarida, demak, Farid uyda bo‘lsa kerak.</em></li><li>You mustn’t park here.<br><em>Bu yerga mashina qo‘yish mumkin emas.</em></li></ul>\n<h3>Dalil asosidagi xulosa shakllari</h3>\n<table><thead><tr><th>Vaqt</th><th>Ijobiy xulosa</th><th>Salbiy xulosa</th></tr></thead><tbody><tr><td>Hozirgi holat</td><td>must be / must be + -ing</td><td>can’t be / can’t be + -ing</td></tr><tr><td>O‘tmishdagi ish</td><td>must have + past participle</td><td>can’t have + past participle</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Mustdan keyin fe’lning oddiy shakli keladi: «must be», «must go»; «must to» emas.</li><li>O‘tmishdagi xulosa uchun «must have» yoki «can’t have»dan keyin past participle qo‘ying.</li><li>Salbiy xulosa uchun «mustn’t» emas, «can’t» ishlating.</li><li>Must va can’tni ishlatishdan oldin xulosangizni qo‘llab-quvvatlaydigan dalil borligini tekshiring.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She must to be at home.</s><br>✓ <strong>She must be at home.</strong><br>Mustdan keyin fe’l «to»siz keladi.</li><li>✗ <s>They must be left already.</s><br>✓ <strong>They must have left already.</strong><br>O‘tmishdagi ish haqida xulosa qilishda «must have + past participle» kerak.</li><li>✗ <s>He mustn’t be the teacher; I recognise him.</s><br>✓ <strong>He can’t be the teacher; I recognise him.</strong><br>Bu gapda taqiq emas, dalilga asoslangan salbiy xulosa kerak.</li><li>✗ <s>She can’t has seen the message.</s><br>✓ <strong>She can’t have seen the message.</strong><br>Can’tdan keyin have fe’lning oddiy shaklida keladi.</li><li>✗ <s>The door is locked; they must have go out.</s><br>✓ <strong>The door is locked; they must have gone out.</strong><br>Have fe’lidan keyin «go»ning past participle shakli «gone» ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The lights are on and voices are coming from the room. The meeting ___ still in progress.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "can’t be"
+       },
+       {
+        "key": "B",
+        "text": "must be"
+       },
+       {
+        "key": "C",
+        "text": "must have been"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Chiroqlar va ovozlar majlis hozir davom etayotganini ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I can see Aziz talking to the receptionist. He ___ asleep.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "can’t be"
+       },
+       {
+        "key": "B",
+        "text": "can’t have been"
+       },
+       {
+        "key": "C",
+        "text": "must be"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Aziz uyg‘oq holda gaplashayotgani uning uxlayotgan bo‘lishi mumkin emasligini ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The team is holding the trophy after the final. They ___ the match.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "must win"
+       },
+       {
+        "key": "B",
+        "text": "must have won"
+       },
+       {
+        "key": "C",
+        "text": "can’t have won"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Kubokni ko‘tarib turishlari o‘yinda g‘olib bo‘lganini ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The receipt is dated Monday, and today is Tuesday. He ___ the laptop today.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "must have bought"
+       },
+       {
+        "key": "B",
+        "text": "can’t buy"
+       },
+       {
+        "key": "C",
+        "text": "can’t have bought"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Dushanba sanali chek noutbukni bugun olmaganini ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I can hear Malika’s voice from the kitchen. She ___ there.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "must have been"
+       },
+       {
+        "key": "B",
+        "text": "can’t be"
+       },
+       {
+        "key": "C",
+        "text": "must be"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ovoz oshxonadan eshitilayotgani Malika hozir u yerda ekanini ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The plane left at noon; she arrived at the airport at one. She ___ that flight.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "can’t have caught"
+       },
+       {
+        "key": "B",
+        "text": "must have caught"
+       },
+       {
+        "key": "C",
+        "text": "can’t be catching"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "U samolyot uchib ketganidan keyin yetib kelgan, demak, o‘sha reysga ulgurmagan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The kitchen smells of fresh bread, and the oven is warm. Mum ___ bread.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "must have baked"
+       },
+       {
+        "key": "B",
+        "text": "can’t have baked"
+       },
+       {
+        "key": "C",
+        "text": "must be baking yesterday"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Yangi non hidi va iliq pech non pishirilganini ko‘rsatadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I watched him put the keys in his pocket. He ___ them at home.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "must be leaving"
+       },
+       {
+        "key": "B",
+        "text": "must have left"
+       },
+       {
+        "key": "C",
+        "text": "can’t have left"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Kalitlarni cho‘ntagiga solganini ko‘rganimiz uchun ularni uyda qoldirgan bo‘lishi mumkin emas."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The lights are on and I can hear voices; someone ___ (be) inside.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "must be"
+     ],
+     "explanation": "Chiroq va ovozlar ichkarida kimdir borligini ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I can hear Kamol speaking on the phone; he ___ (sleep).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "can’t be sleeping",
+      "cannot be sleeping"
+     ],
+     "explanation": "Gapirayotgan odam uxlayotgan bo‘lishi mumkin emas."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The snow is fresh, and the paths were clear yesterday; it ___ (snow) overnight.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "must have snowed",
+      "must’ve snowed"
+     ],
+     "explanation": "Yangi qor tunda yog‘gan bo‘lsa kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The flight left at noon; she reached the airport at one. She ___ (catch) it.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "can’t have caught",
+      "cannot have caught",
+      "can’t’ve caught"
+     ],
+     "explanation": "Samolyot uchib ketgandan keyin kelgan odam unga ulgurmagan bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The delivery app shows a photo of the parcel at our door; the courier ___ (deliver) it.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "must have delivered",
+      "must’ve delivered"
+     ],
+     "explanation": "Ilovadagi surat kuryer posilkani yetkazganini ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I can see Akmal sitting in the office; he ___ (work) from home today.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "can’t be working",
+      "cannot be working"
+     ],
+     "explanation": "Akmal ayni paytda ofisda ekan, u uyda ishlamayapti."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The restaurant was closed all day, so they ___ (eat) there last night.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "can’t have eaten",
+      "cannot have eaten",
+      "can’t’ve eaten"
+     ],
+     "explanation": "Restoran kun bo‘yi yopiq bo‘lgan, demak, ular u yerda ovqatlanmagan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The car is in the driveway and the front door is open; Dad ___ (be) home.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "must be"
+     ],
+     "explanation": "Mashina va ochiq eshik Dad uyda bo‘lsa kerakligini ko‘rsatadi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "lights",
+       "are",
+       "on;",
+       "someone",
+       "must",
+       "be",
+       "inside"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "The lights are on; someone must be inside."
+     ],
+     "explanation": "Mustdan keyin «be» to‘g‘ridan-to‘g‘ri keladi; «to» qo‘shilmaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Her",
+       "coat",
+       "is",
+       "wet;",
+       "it",
+       "must",
+       "be",
+       "raining",
+       "outside"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Her coat is wet; it must be raining outside."
+     ],
+     "explanation": "Hozir davom etayotgan ish haqidagi xulosa «must be + -ing» bilan tuziladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "can",
+       "hear",
+       "him;",
+       "he",
+       "can’t",
+       "be",
+       "asleep"
+      ],
+      "distractors": [
+       "must"
+      ]
+     },
+     "acceptedAnswers": [
+      "I can hear him; he can’t be asleep."
+     ],
+     "explanation": "Ovozini eshitish uning uxlayotgan bo‘lishi mumkin emasligini anglatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "streets",
+       "are",
+       "white;",
+       "it",
+       "must",
+       "have",
+       "snowed",
+       "overnight"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The streets are white; it must have snowed overnight."
+     ],
+     "explanation": "O‘tmishdagi xulosada «must have»dan keyin past participle keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "arrived",
+       "late;",
+       "she",
+       "can’t",
+       "have",
+       "caught",
+       "the",
+       "bus"
+      ],
+      "distractors": [
+       "has"
+      ]
+     },
+     "acceptedAnswers": [
+      "She arrived late; she can’t have caught the bus."
+     ],
+     "explanation": "Can’tdan keyin «have» oddiy shaklda ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "cake",
+       "is",
+       "gone;",
+       "the",
+       "children",
+       "must",
+       "have",
+       "eaten",
+       "it"
+      ],
+      "distractors": [
+       "eat"
+      ]
+     },
+     "acceptedAnswers": [
+      "The cake is gone; the children must have eaten it."
+     ],
+     "explanation": "«Have»dan keyin «eat»ning past participle shakli «eaten» keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I can see Laylo in the garden; she must be inside.",
+     "config": {
+      "errorIndex": 8,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "can’t"
+     ],
+     "explanation": "Uni bog‘da ko‘rib turganimiz uchun u ichkarida bo‘lishi mumkin emas."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The ground is dry; it must have rain last night.",
+     "config": {
+      "errorIndex": 7,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "rained"
+     ],
+     "explanation": "Have fe’lidan keyin past participle shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "His car is outside, so he can’t be at home.",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "must"
+     ],
+     "explanation": "Mashinasining tashqarida ekani uning uyda bo‘lsa kerakligini anglatadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The shop is closed; they can’t have went home.",
+     "config": {
+      "errorIndex": 7,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "gone"
+     ],
+     "explanation": "«Go» fe’lining past participle shakli «gone»."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The lights are off and the door is locked; they mustn’t be inside.",
+     "config": {
+      "errorIndex": 10,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "can’t"
+     ],
+     "explanation": "Dalilga asoslangan salbiy xulosada «can’t» ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni xulosa qaysi vaqtga tegishli ekaniga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Hozirgi xulosa"
+       },
+       {
+        "id": "c2",
+        "label": "O‘tmishdagi xulosa"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "The kitchen light is on; someone must be cooking.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "I can see Farida in the room; she can’t be outside.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "He is wearing a uniform; he must be a police officer.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "The shop is dark; they can’t be serving customers.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "The road is wet; it must have rained overnight.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "The team has the trophy; they must have won.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "The room was locked; she can’t have entered.",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "The meal is finished; they must have enjoyed it.",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U hozir uyda bo‘lsa kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He must be at home now.",
+      "She must be at home now."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu kalit unga tegishli bo‘lishi mumkin emas.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This key can’t belong to him.",
+      "This key cannot belong to him.",
+      "This key can’t belong to her.",
+      "This key cannot belong to her."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular poyezdga ulgurmagan bo‘lsa kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They can’t have caught the train.",
+      "They cannot have caught the train."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Eshik ochiq, u kirgan bo‘lsa kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The door is open; he must have come in.",
+      "The door is open; she must have come in.",
+      "The door is open, so he must have come in.",
+      "The door is open, so she must have come in."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U hozir uxlayotgan bo‘lishi mumkin emas.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He can’t be sleeping now.",
+      "He cannot be sleeping now.",
+      "She can’t be sleeping now.",
+      "She cannot be sleeping now."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

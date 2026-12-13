@@ -1,0 +1,674 @@
+{
+ "unit": 107,
+ "section": "Adjectives and adverbs",
+ "sectionUz": "Sifat va ravishlar",
+ "title": "Comparative 3 (as … as / than)",
+ "level": "B1",
+ "summary": "As … as va than yordamida sifatlar hamda ravishlarni to‘g‘ri taqqoslashni o‘rganasiz.",
+ "explanation": "<p>Bu mavzuda ikki odam, narsa yoki harakatning teng yoki farqli darajasini taqqoslashni o‘rganasiz. Tenglik uchun as … as, farqni ko‘rsatish uchun esa comparative shaklidan keyin than ishlatiladi.</p>\n<h3>Sifatlar bilan tenglik</h3>\n<p>Ikki narsaning sifati tengligini aytish uchun as + sifat + as qolipidan foydalaning. Bu qolipda sifatning oddiy shakli keladi; qiyosiy shakl ishlatilmaydi.</p>\n<ul><li>This room is as bright as yours.<br><em>Bu xona siznikidek yorug‘.</em></li><li>The blue bag is as heavy as the black one.<br><em>Ko‘k sumka qora sumkaday og‘ir.</em></li></ul>\n<h3>Ravishlar bilan tenglik</h3>\n<p>Harakatlar qanday bajarilishini teng darajada taqqoslashda as + ravish + as ishlatiladi. Ravish fe’lni izohlaydi va ko‘pincha -ly bilan tugaydi.</p>\n<ul><li>Aziza speaks as clearly as her teacher.<br><em>Aziza o‘qituvchisidek aniq gapiradi.</em></li><li>The bus arrived as early as we expected.<br><em>Avtobus biz kutgan paytda yetib keldi.</em></li></ul>\n<h3>Teng emasligini aytish</h3>\n<p>Bir narsa yoki harakat boshqasiga teng emasligini bildirish uchun as … as qolipidan oldin not qo‘ying. So … as shakli ham inkor gaplarda ishlatilishi mumkin, lekin as … as ko‘proq uchraydi.</p>\n<ul><li>This café isn’t as quiet as the library.<br><em>Bu kafe kutubxonachalik tinch emas.</em></li><li>He doesn’t work as quickly as his colleague.<br><em>U hamkasbichalik tez ishlamaydi.</em></li></ul>\n<h3>Farqni than bilan ko‘rsatish</h3>\n<p>Bir sifat yoki harakat darajasi boshqasidan yuqoriroq bo‘lsa, qiyosiy shakldan keyin than ishlating. Qisqa sifatlarga odatda -er qo‘shiladi; uzun sifatlar va ko‘p ravishlar bilan more qo‘yiladi.</p>\n<ul><li>The new road is wider than the old one.<br><em>Yangi yo‘l eskisidan kengroq.</em></li><li>Nodira explains things more patiently than I do.<br><em>Nodira narsalarni mendan sabrliroq tushuntiradi.</em></li></ul>\n<h3>Taqqoslash qoliplari</h3>\n<table><thead><tr><th>Ma’no</th><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>Sifatlar teng</td><td>as + sifat + as</td><td>as tall as</td></tr><tr><td>Ravishlar teng</td><td>as + ravish + as</td><td>as quickly as</td></tr><tr><td>Teng emas</td><td>not as/so + sifat yoki ravish + as</td><td>not as warm as</td></tr><tr><td>Farq bor</td><td>qiyosiy shakl + than</td><td>smaller than; more slowly than</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>As … as orasida sifat yoki ravishning oddiy shaklini qo‘ying.</li><li>Than oldidan qiyosiy shakl keladi: faster than yoki more carefully than.</li><li>As … as qolipida ikkala as ham kerak.</li><li>Fe’l qanday bajarilganini taqqoslasangiz, sifat emas, ravish tanlang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>This chair is as comfortable than that one.</s><br>✓ <strong>This chair is as comfortable as that one.</strong><br>Tenglikni bildiradigan qolipda ikki tomonda ham as ishlatiladi.</li><li>✗ <s>She speaks English more confidently as her cousin.</s><br>✓ <strong>She speaks English more confidently than her cousin.</strong><br>More confidently qiyosiy shakli than bilan keladi.</li><li>✗ <s>Our new flat is as larger as the old one.</s><br>✓ <strong>Our new flat is as large as the old one.</strong><br>As … as orasida sifatning oddiy shakli ishlatiladi.</li><li>✗ <s>The bus isn't as fast than the train.</s><br>✓ <strong>The bus isn't as fast as the train.</strong><br>Inkor tenglik qolipida than emas, as ishlatiladi.</li><li>✗ <s>The baby sleeps as peaceful as his sister.</s><br>✓ <strong>The baby sleeps as peacefully as his sister.</strong><br>Sleeps fe’lini izohlayotgani uchun bu yerda ravish kerak.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My room is ___ yours.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "bigger as"
+       },
+       {
+        "key": "B",
+        "text": "as bigger as"
+       },
+       {
+        "key": "C",
+        "text": "as big as"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Tenglik qolipida sifatning oddiy shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Akmal walks ___ his brother.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "as slowly than"
+       },
+       {
+        "key": "B",
+        "text": "slower as"
+       },
+       {
+        "key": "C",
+        "text": "more slowly than"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ravishning qiyosiy shaklidan keyin than ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This café isn’t ___ the one near school.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "crowded than"
+       },
+       {
+        "key": "B",
+        "text": "as more crowded as"
+       },
+       {
+        "key": "C",
+        "text": "as crowded as"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Inkor tenglik uchun not as … as qolipi kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Your explanation is ___ mine.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "clearer than"
+       },
+       {
+        "key": "B",
+        "text": "as clearer as"
+       },
+       {
+        "key": "C",
+        "text": "clear than"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Clear sifatining qiyosiy shakli clearer bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The train arrived ___ we expected.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "as earlier than"
+       },
+       {
+        "key": "B",
+        "text": "as early as"
+       },
+       {
+        "key": "C",
+        "text": "earlier as"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Kutilgan darajaga tenglik as early as bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This phone isn’t ___ my old one.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "as reliably as"
+       },
+       {
+        "key": "B",
+        "text": "more reliable as"
+       },
+       {
+        "key": "C",
+        "text": "as reliable as"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Phone otini sifat izohlaydi va inkor tenglik qolipi ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nargiza can type ___ her manager.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "as faster as"
+       },
+       {
+        "key": "B",
+        "text": "faster than"
+       },
+       {
+        "key": "C",
+        "text": "fast as than"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Fast ravishining qiyosiy shakli faster, undan keyin than keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Is your new desk ___ the old one?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "wider as"
+       },
+       {
+        "key": "B",
+        "text": "as wider as"
+       },
+       {
+        "key": "C",
+        "text": "as wide as"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Savolda ikki stol tengligi as wide as bilan so‘ralgan."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My backpack is ___ (heavy) yours.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "heavier than"
+     ],
+     "explanation": "Heavy sifatining qiyosiy shakli heavier bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This street is ___ (quiet) the next one.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "as quiet as"
+     ],
+     "explanation": "Ko‘cha tinchligi teng darajada ekanini as … as ko‘rsatadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He doesn’t drive ___ (carefully) his wife.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "as carefully as"
+     ],
+     "explanation": "Inkor gapda teng bo‘lmagan harakat as … as bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The film was ___ (funny) we expected.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "funnier than"
+     ],
+     "explanation": "Kutilganidan farqli darajani qiyosiy shakl va than bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I can’t run ___ (fast) you.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "as fast as"
+     ],
+     "explanation": "Bu gap yugurish tezligi teng emasligini bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This box isn’t ___ (large) that one.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "as large as"
+     ],
+     "explanation": "Inkor tenglik qolipida sifat oddiy shaklda keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Madina writes ___ (neatly) her brother.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "more neatly than"
+     ],
+     "explanation": "Neatly ravishining qiyosiy shakli more neatly bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Was the exam ___ (easy) the practice test?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "as easy as"
+     ],
+     "explanation": "Savolda imtihon va mashq testi tengligi so‘ralgan."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Our",
+       "garden",
+       "is",
+       "as",
+       "large",
+       "as",
+       "theirs"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Our garden is as large as theirs."
+     ],
+     "explanation": "Tenglikni ifodalash uchun large ikki as orasida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Dilshod",
+       "speaks",
+       "more",
+       "clearly",
+       "than",
+       "I",
+       "do"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Dilshod speaks more clearly than I do."
+     ],
+     "explanation": "Clearly ravishining qiyosiy shakli more clearly bo‘ladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "route",
+       "is",
+       "not",
+       "as",
+       "busy",
+       "as",
+       "the",
+       "main",
+       "road"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "This route is not as busy as the main road."
+     ],
+     "explanation": "Not as … as qolipi teng emaslikni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "soup",
+       "tastes",
+       "better",
+       "than",
+       "it",
+       "did",
+       "yesterday"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The soup tastes better than it did yesterday."
+     ],
+     "explanation": "Better qiyosiy shaklidan keyin than ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "sister",
+       "can",
+       "swim",
+       "as",
+       "well",
+       "as",
+       "her",
+       "coach"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "My sister can swim as well as her coach."
+     ],
+     "explanation": "Harakatlarning darajasi as well as bilan taqqoslangan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Is",
+       "your",
+       "laptop",
+       "as",
+       "light",
+       "as",
+       "mine"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Is your laptop as light as mine?"
+     ],
+     "explanation": "Savol tartibida yordamchi fe’l egadan oldin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "This chair is as comfortable than that one.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "as"
+     ],
+     "explanation": "As … as qolipining ikki qismida ham as ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She speaks more confidently as her cousin.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "than"
+     ],
+     "explanation": "More confidently qiyosiy shaklidan keyin than keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Our new flat is as larger as the old one.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "large"
+     ],
+     "explanation": "As … as bilan sifatning oddiy shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The bus isn't as fast than the train.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "as"
+     ],
+     "explanation": "Inkor tenglik qolipida ikkinchi as kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Murod arrived earlier as I did.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "than"
+     ],
+     "explanation": "Earlier qiyosiy shaklidan keyin than ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The baby sleeps as peaceful as his sister.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "peacefully"
+     ],
+     "explanation": "Sleeps fe’li sifat bilan emas, ravish bilan izohlanadi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gap va iboralarni taqqoslash qolipiga ko‘ra guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "as … as qolipi"
+       },
+       {
+        "id": "c2",
+        "label": "Qiyosiy shakl + than"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "as cold as",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "more useful than",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "not as loudly as",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "shorter than",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "as carefully as",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "more expensive than",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "not so easy as",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "earlier than",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "as well as",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "more confidently than",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu xona menikidek keng.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This room is as wide as mine.",
+      "This room is as spacious as mine."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U akasidan tezroq yuguradi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He runs faster than his brother.",
+      "She runs faster than her brother."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men sendek baland gapira olmayman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I can’t speak as loudly as you.",
+      "I cannot speak as loudly as you."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu vazifa avvalgisidek qiyin emas.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This task isn’t as difficult as the previous one.",
+      "This task is not as difficult as the previous one."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Poyezd biz kutgandan ertaroq keldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The train arrived earlier than we expected.",
+      "The train came earlier than we expected."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

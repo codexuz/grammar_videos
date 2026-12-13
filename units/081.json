@@ -1,0 +1,688 @@
+{
+ "unit": 81,
+ "section": "Articles and nouns",
+ "sectionUz": "Artikllar va otlar",
+ "title": "-'s (your sister's name) and of … (the name of the book)",
+ "level": "B2",
+ "summary": "Odamlar va narsalar bilan egalikni ’s yoki of orqali ifodalashni o‘rganasiz.",
+ "explanation": "<p>Ingliz tilida kimga yoki nimaga tegishli ekanini ko‘rsatish uchun odatda ’s yoki of ishlatiladi. Qaysi shaklni tanlash egasi odammi yoki narsa ekaniga va iboraning tuzilishiga bog‘liq.</p> <h3>Odamlar va hayvonlar bilan ’s</h3> <p>Odam yoki hayvonning nimasi borligini aytganda, egadan keyin <strong>’s</strong> qo‘shiladi.</p>\n<ul><li>My sister’s name is Mohira.<br><em>Singlimning ismi Mohira.</em></li><li>The dog’s ears are very long.<br><em>Itning quloqlari juda uzun.</em></li></ul>\n<h3>Ko‘plikdagi egalik</h3>\n<p>Ko‘plik shakli <strong>-s</strong> bilan tugamasa, odatdagidek <strong>’s</strong> qo‘shiladi; masalan, <strong>children’s</strong>. Ko‘plik shakli allaqachon <strong>-s</strong> bilan tugasa, faqat apostrof qo‘yiladi.</p>\n<ul><li>The children’s room is upstairs.<br><em>Bolalarning xonasi yuqori qavatda.</em></li><li>Our neighbors’ garden looks lovely.<br><em>Qo‘shnilarimizning bog‘i juda chiroyli ko‘rinadi.</em></li></ul>\n<h3>Narsalar bilan of</h3>\n<p>Narsa yoki joyning bir qismi, nomi kabi ma’nolarni ifodalashda ko‘pincha <strong>of</strong> ishlatiladi. Tuzilishi odatda <strong>narsa + of + egasi</strong> bo‘ladi.</p>\n<ul><li>The handle of the suitcase is broken.<br><em>Jomadonning dastasi singan.</em></li><li>What is the name of this street?<br><em>Bu ko‘chaning nomi nima?</em></li></ul>\n<h3>Vaqt va tayyor birikmalarda ’s</h3>\n<p>Vaqtni bildiradigan ayrim so‘zlar bilan ham <strong>’s</strong> ishlatiladi; bu ko‘pincha muddat yoki vaqtga tegishlilikni anglatadi. Shuningdek, ayrim vaqt birikmalarida bu shakl tabiiy eshitiladi.</p>\n<ul><li>We had a week’s holiday in Bukhara.<br><em>Buxoroda bir haftalik ta’til qildik.</em></li><li>I’ll see you at tomorrow’s meeting.<br><em>Ertangi yig‘ilishda ko‘rishamiz.</em></li></ul>\n<h3>Egalikni ifodalash shakllari</h3>\n<table><thead><tr><th>Holat</th><th>Shakl</th><th>Misol</th></tr></thead><tbody><tr><td>Birlikdagi odam yoki hayvon</td><td>egasi + ’s + narsa</td><td>my brother’s phone</td></tr><tr><td>-s bilan tugamaydigan ko‘plik</td><td>egasi + ’s + narsa</td><td>the children’s room</td></tr><tr><td>-s bilan tugaydigan ko‘plik</td><td>egasi + ’ + narsa</td><td>the students’ books</td></tr><tr><td>Narsa yoki joy</td><td>narsa + of + egasi</td><td>the roof of the house</td></tr><tr><td>Vaqt</td><td>vaqt + ’s + narsa</td><td>a day’s work</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>’s shaklida avval egani, keyin tegishli narsani yozing: <strong>Malika’s bag</strong>.</li><li>Ko‘plik egasi -s bilan tugasa, yangi s qo‘shmang: <strong>the players’ room</strong>.</li><li>Narsa qismini aytganda <strong>of</strong> bilan tuzilgan shakl ko‘pincha eng tabiiy tanlov bo‘ladi: <strong>the back of the car</strong>.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>My sister name is Mohira.</s><br>✓ <strong>My sister’s name is Mohira.</strong><br>Odamga tegishli narsani ko‘rsatishda birlikdagi egadan keyin ’s qo‘shiladi.</li><li>✗ <s>The childrens’ room is upstairs.</s><br>✓ <strong>The children’s room is upstairs.</strong><br>Children ko‘plik bo‘lsa ham -s bilan tugamaydi, shuning uchun ’s oladi.</li><li>✗ <s>The students’s books are here.</s><br>✓ <strong>The students’ books are here.</strong><br>Students allaqachon -s bilan tugagani uchun faqat apostrof qo‘yiladi.</li><li>✗ <s>The handle the suitcase is broken.</s><br>✓ <strong>The handle of the suitcase is broken.</strong><br>Narsaning bir qismini egasiga bog‘lash uchun bu gapda of kerak.</li><li>✗ <s>What is the street’s name of this?</s><br>✓ <strong>What is the name of this street?</strong><br>Bu ma’noda ingliz tilida odatda the name of + narsa tuzilishi ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The handle ___ is loose.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the suitcase’s"
+       },
+       {
+        "key": "B",
+        "text": "of the suitcase"
+       },
+       {
+        "key": "C",
+        "text": "suitcase of the"
+       },
+       {
+        "key": "D",
+        "text": "of suitcase’s"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Narsaning qismini ko‘rsatishda bu gapda of the suitcase ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ is waiting outside.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "My fathers car"
+       },
+       {
+        "key": "B",
+        "text": "The car of my father’s"
+       },
+       {
+        "key": "C",
+        "text": "My father car"
+       },
+       {
+        "key": "D",
+        "text": "My father’s car"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Birlikdagi odamga tegishli narsadan oldin ’s qo‘yiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Do you know ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the name this café"
+       },
+       {
+        "key": "B",
+        "text": "the café of name"
+       },
+       {
+        "key": "C",
+        "text": "this café name of"
+       },
+       {
+        "key": "D",
+        "text": "the name of this café"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Narsaning nomini so‘rashda the name of + narsa tuzilishi ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We met at ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the entrance of the museum"
+       },
+       {
+        "key": "B",
+        "text": "the entrance the museum’s"
+       },
+       {
+        "key": "C",
+        "text": "the of entrance museum"
+       },
+       {
+        "key": "D",
+        "text": "the museum entrance’s of"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu gapda joyning kirish qismini of bilan ifodalash tabiiy."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ has just arrived.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "The teacher of children"
+       },
+       {
+        "key": "B",
+        "text": "The children’s teacher"
+       },
+       {
+        "key": "C",
+        "text": "The children teacher’s"
+       },
+       {
+        "key": "D",
+        "text": "The childrens’ teacher"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Children shakli -s bilan tugamagani uchun egalikda ’s oladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I liked ___ in the film.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the film’s of ending"
+       },
+       {
+        "key": "B",
+        "text": "the ending of"
+       },
+       {
+        "key": "C",
+        "text": "the ending of the"
+       },
+       {
+        "key": "D",
+        "text": "the ending of the film"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Filmning yakunini aytish uchun the ending of the film deyiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ is on the desk.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Murod phone’s"
+       },
+       {
+        "key": "B",
+        "text": "Murods’ phone"
+       },
+       {
+        "key": "C",
+        "text": "The phone of Murod’s"
+       },
+       {
+        "key": "D",
+        "text": "Murod’s phone"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Birlikdagi ismga tegishlilikni bildirish uchun ’s qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The roof ___ needs repair.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "of our house"
+       },
+       {
+        "key": "B",
+        "text": "of our house’s"
+       },
+       {
+        "key": "C",
+        "text": "our house’s of"
+       },
+       {
+        "key": "D",
+        "text": "our of house"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Uy tomi kabi narsa qismini of our house shaklida ifodalash mumkin."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Have you met ___? (my new colleague / husband)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "my new colleague’s husband"
+     ],
+     "explanation": "Birlikdagi odamga tegishli qarindoshni ko‘rsatish uchun ’s ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ is painted bright red. (the door / the barn)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The door of the barn"
+     ],
+     "explanation": "Barn eshigini narsa qismi va of bilan ifodalash mumkin."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Do you know ___? (the name / that restaurant)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the name of that restaurant"
+     ],
+     "explanation": "Restoranning nomi the name of that restaurant shaklida tuziladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ are hanging by the door. (the children / coats)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The children’s coats"
+     ],
+     "explanation": "Children -s bilan tugamaydigan ko‘plik bo‘lgani uchun ’s oladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ is near the window. (my uncle / desk)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "My uncle’s desk"
+     ],
+     "explanation": "Birlikdagi odamga tegishli buyumdan oldin ’s qo‘yiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "At the top ___, there is a small flag. (the tower)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "of the tower"
+     ],
+     "explanation": "Joyning yuqori qismini aytganda of the tower ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ was surprisingly moving. (the end / the play)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "The end of the play"
+     ],
+     "explanation": "Asarning yakunini the end of + asar shaklida ifodalash mumkin."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Did you see ___? (Laylo / new painting)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Laylo’s new painting"
+     ],
+     "explanation": "Layloga tegishli rasmni ko‘rsatish uchun ismga ’s qo‘shiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Aziza’s",
+       "brother",
+       "studies",
+       "at",
+       "the",
+       "university"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Aziza’s brother studies at the university."
+     ],
+     "explanation": "Azizaga tegishlilikni ko‘rsatadigan ’s brother so‘zidan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "What’s",
+       "the",
+       "title",
+       "of",
+       "this",
+       "short",
+       "story"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "What’s the title of this short story?"
+     ],
+     "explanation": "Narsaning nomi yoki sarlavhasi the title of + narsa shaklida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "handle",
+       "of",
+       "my",
+       "suitcase",
+       "is",
+       "broken"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The handle of my suitcase is broken."
+     ],
+     "explanation": "Narsa qismi handle, undan keyin esa of my suitcase keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "That",
+       "is",
+       "our",
+       "neighbors’",
+       "garden"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "That is our neighbors’ garden."
+     ],
+     "explanation": "Neighbors -s bilan tugagan ko‘plik, shuning uchun faqat apostrof qo‘yiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "children’s",
+       "room",
+       "faces",
+       "the",
+       "quiet",
+       "courtyard"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The children’s room faces the quiet courtyard."
+     ],
+     "explanation": "Children -s bilan tugamaydigan ko‘plik bo‘lgani uchun ’s oladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Do",
+       "you",
+       "know",
+       "the",
+       "name",
+       "of",
+       "this",
+       "café"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Do you know the name of this café?"
+     ],
+     "explanation": "Name so‘zidan keyin of this café kelib, narsa nomini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "My brothers’s bicycle is new.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "brothers’"
+     ],
+     "explanation": "Ko‘plik shakli -s bilan tugasa, egalik uchun yana s qo‘shilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The name my teacher is Dilbar.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "name of"
+     ],
+     "explanation": "Odam yoki narsa nomini aytganda bu tuzilmada name of ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She remembers the singer’s of the song.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "singer"
+     ],
+     "explanation": "Of dan keyin egalik qo‘shimchasiz singer keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The legs of the table’s are uneven.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "table"
+     ],
+     "explanation": "Of dan keyingi egaga ’s qo‘shilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Is this your parents’s house?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "parents’"
+     ],
+     "explanation": "Parents -s bilan tugagan ko‘plik bo‘lgani uchun faqat apostrof oladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "That is the door’s of the garage.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "door"
+     ],
+     "explanation": "Narsaning qismini ifodalovchi bu birikmada door of shakli kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birikmalarni egalikni ifodalash uchun ishlatilgan shakliga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "’s yoki ’ ishlatiladi"
+       },
+       {
+        "id": "c2",
+        "label": "of ishlatiladi"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "my cousin’s camera",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "the cover of the magazine",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "the players’ changing room",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "the name of the hotel",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "the children’s books",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "the back of the bus",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "tomorrow’s schedule",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "the entrance of the library",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "my aunt’s garden",
+        "category": "c1"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Singlimning ismi Mohira.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "My sister’s name is Mohira."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu kitobning muallifi mashhur.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The author of this book is famous."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bolalarning xonasi juda yorug‘.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The children’s room is very bright."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Muzeyning kirish joyi chapda.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The entrance of the museum is on the left."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu mening qo‘shnimning iti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This is my neighbor’s dog."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

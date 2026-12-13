@@ -1,0 +1,710 @@
+{
+ "unit": 132,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "Verb + preposition 1: to and at",
+ "level": "B2",
+ "summary": "To va at bilan keladigan keng tarqalgan fe’llarni to‘g‘ri ishlata olasiz.",
+ "explanation": "<p>Ingliz tilida ayrim fe’llardan keyin aniq bir predlog keladi: masalan, <strong>listen to</strong> va <strong>look at</strong>. Fe’lning ma’nosi o‘xshash bo‘lsa ham, predlogni tushirib qoldirish yoki almashtirish mumkin emas.</p>\n<h3>To bilan keladigan fe’llar</h3>\n<p><strong>Listen</strong>, <strong>belong</strong>, <strong>reply</strong> va <strong>speak</strong> kabi fe’llardan keyin ko‘pincha <strong>to</strong> ishlatiladi. Predlogdan keyin ot yoki olmosh keladi. «Ishga ketayotib radio tinglayman» — «Bu sharf opamga tegishli».</p>\n<ul><li>I listen to the radio on my way to work.<br><em>Ishga ketayotib radio tinglayman.</em></li><li>This scarf belongs to my sister.<br><em>Bu sharf opamga tegishli.</em></li></ul>\n<h3>Biror narsani kimgadir tushuntirish</h3>\n<p><strong>Explain</strong> va <strong>describe</strong> fe’llarida avval tushuntirilayotgan narsa, keyin <strong>to</strong> bilan odam keladi. Bu tuzilishda fe’ldan keyin odamni bevosita qo‘ymang. «Yo‘lboshchi bizga yo‘nalishni tushuntirdi» — «Muammoni texnik xodimga tasvirlab bera olasizmi?».</p>\n<ul><li>The guide explained the route to us.<br><em>Yo‘lboshchi bizga yo‘nalishni tushuntirdi.</em></li><li>Can you describe the problem to the technician?<br><em>Muammoni texnik xodimga tasvirlab bera olasizmi?</em></li></ul>\n<h3>At bilan keladigan fe’llar</h3>\n<p><strong>Look</strong>, <strong>laugh</strong>, <strong>smile</strong> va <strong>shout</strong> fe’llari ma’lum nishon yoki odamga qaratilganda <strong>at</strong> bilan ishlatiladi. <strong>At</strong> dan keyin nishon yoki odam keladi. «Biz xaritaga birga qaradik» — «Bolalar kulgili qo‘g‘irchoq ustidan kulishdi».</p>\n<ul><li>We looked at the map together.<br><em>Biz xaritaga birga qaradik.</em></li><li>The children laughed at the silly puppet.<br><em>Bolalar kulgili qo‘g‘irchoq ustidan kulishdi.</em></li></ul>\n<h3>Predlogni fe’l bilan birga yodlang</h3>\n<p>Inglizcha fe’lning o‘zbekchadagi tarjimasi predlogni tanlashga har doim yordam bermaydi. Shuning uchun yangi fe’lni uning predlogi bilan birga o‘rganing: <strong>reply to</strong>, <strong>smile at</strong>. «Nodira bugun ertalab xabarimga javob berdi» — «Murabbiy yosh o‘yinchilarga tabassum qildi».</p>\n<ul><li>Nodira replied to my message this morning.<br><em>Nodira bugun ertalab xabarimga javob berdi.</em></li><li>The coach smiled at the young players.<br><em>Murabbiy yosh o‘yinchilarga tabassum qildi.</em></li></ul>\n<h3>Fe’l va predlog tartibi</h3>\n<table><thead><tr><th>Tuzilma</th><th>Misol</th></tr></thead><tbody><tr><td>Fe’l + to + narsa yoki odam</td><td>reply to a message</td></tr><tr><td>Fe’l + narsa + to + odam</td><td>explain the rule to us</td></tr><tr><td>Fe’l + at + nishon yoki odam</td><td>look at the screen</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Fe’lni alohida emas, predlogi bilan birga yodlang: <strong>belong to</strong>, <strong>laugh at</strong>.</li><li><strong>Explain</strong> va <strong>describe</strong> dan keyin «narsa + to + odam» tartibiga rioya qiling.</li><li>Fe’l bilan predlog orasiga kerakli ot yoki olmoshni qo‘ying: <strong>look at the sign</strong>.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I listen music while I cook.</s><br>✓ <strong>I listen to music while I cook.</strong><br><strong>Listen</strong> dan keyin narsa kelganda <strong>to</strong> kerak.</li><li>✗ <s>The children looked to the painting.</s><br>✓ <strong>The children looked at the painting.</strong><br>Biror narsaga qarash ma’nosidagi <strong>look</strong> dan keyin <strong>at</strong> ishlatiladi.</li><li>✗ <s>He explained me the schedule.</s><br>✓ <strong>He explained the schedule to me.</strong><br><strong>Explain</strong> fe’lida tushuntirilayotgan narsa odamdan oldin keladi.</li><li>✗ <s>This bicycle belongs at my cousin.</s><br>✓ <strong>This bicycle belongs to my cousin.</strong><br><strong>Belong</strong> fe’li <strong>to</strong> bilan ishlatiladi.</li><li>✗ <s>We laughed to the comedian’s joke.</s><br>✓ <strong>We laughed at the comedian’s joke.</strong><br>Biror narsaga kulish uchun <strong>laugh at</strong> deyiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I ___ the audio carefully before class.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "listen at"
+       },
+       {
+        "key": "B",
+        "text": "listen to"
+       },
+       {
+        "key": "C",
+        "text": "hear at"
+       },
+       {
+        "key": "D",
+        "text": "hear to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Audio tinglash ma’nosida listen to ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This old house ___ my grandparents.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "belongs with"
+       },
+       {
+        "key": "B",
+        "text": "belongs at"
+       },
+       {
+        "key": "C",
+        "text": "belongs to"
+       },
+       {
+        "key": "D",
+        "text": "belongs for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Belong fe’lidan keyin to keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please reply ___ this email by noon.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "for"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "at"
+       },
+       {
+        "key": "D",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Reply fe’li to predlogi bilan ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Maya explained the new system ___ her colleagues.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       },
+       {
+        "key": "D",
+        "text": "from"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Tushuntirish kimga qaratilganini ko‘rsatish uchun to ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We looked ___ the menu before ordering.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "to"
+       },
+       {
+        "key": "D",
+        "text": "at"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Look fe’li «qaramoq» ma’nosida at bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children laughed ___ the clown’s silly hat.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "for"
+       },
+       {
+        "key": "C",
+        "text": "with"
+       },
+       {
+        "key": "D",
+        "text": "to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Biror narsaga kulish ma’nosida laugh at deyiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The waiter smiled ___ us as we sat down.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "on"
+       },
+       {
+        "key": "D",
+        "text": "for"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Kimga tabassum qilinganini ko‘rsatishda smile at ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The angry customer shouted ___ the cashier.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "for"
+       },
+       {
+        "key": "D",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Jahli chiqib birovga baqirish uchun shout at ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Every evening, I ___ (listen) the news.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "listen to"
+     ],
+     "explanation": "Listen dan keyin tinglanayotgan narsa uchun to qo‘yiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "After class, Farida ___ (speak) her tutor about the essay.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "spoke to"
+     ],
+     "explanation": "Speak to someone — kim bilandir gaplashmoq."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The blue bicycle ___ (belong) my cousin.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "belongs to"
+     ],
+     "explanation": "Egalikni bildiruvchi belong fe’li to bilan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "At the gallery, we ___ (look) the paintings closely.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "looked at"
+     ],
+     "explanation": "Biror narsani sinchiklab ko‘rish uchun look at ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Have you ___ (reply) the teacher’s email yet?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "replied to"
+     ],
+     "explanation": "Reply dan keyin xabarni ko‘rsatish uchun to kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The audience ___ (laugh) the comedian’s joke.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "laughed at"
+     ],
+     "explanation": "Hazilga kulish ma’nosida laugh at deyiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please ___ (explain) the last question me.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "explain the last question to"
+     ],
+     "explanation": "Explain dan keyin narsa, keyin to bilan odam keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The guard ___ (aim) his torch the dark path.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "aimed at"
+     ],
+     "explanation": "Aim fe’lida nishonni ko‘rsatish uchun at ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "listen",
+       "to",
+       "the",
+       "news",
+       "every",
+       "morning"
+      ],
+      "distractors": [
+       "at"
+      ]
+     },
+     "acceptedAnswers": [
+      "I listen to the news every morning."
+     ],
+     "explanation": "Listen dan keyin tinglanayotgan narsa oldidan to qo‘yiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "This",
+       "key",
+       "belongs",
+       "to",
+       "my",
+       "older",
+       "brother"
+      ],
+      "distractors": [
+       "at"
+      ]
+     },
+     "acceptedAnswers": [
+      "This key belongs to my older brother."
+     ],
+     "explanation": "Belong va egalik qiluvchi odam orasida to keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "reply",
+       "to",
+       "my",
+       "email",
+       "before",
+       "lunch"
+      ],
+      "distractors": [
+       "at"
+      ]
+     },
+     "acceptedAnswers": [
+      "Please reply to my email before lunch."
+     ],
+     "explanation": "Reply to biror xabarga javob berishni anglatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "looked",
+       "at",
+       "the",
+       "photos",
+       "after",
+       "dinner"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "We looked at the photos after dinner."
+     ],
+     "explanation": "Look at — biror narsaga qaramoq."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "children",
+       "laughed",
+       "at",
+       "the",
+       "silly",
+       "puppet"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "The children laughed at the silly puppet."
+     ],
+     "explanation": "Nimaga kulish bildirilganda at ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Nodira",
+       "explained",
+       "the",
+       "new",
+       "schedule",
+       "to",
+       "us"
+      ],
+      "distractors": [
+       "at"
+      ]
+     },
+     "acceptedAnswers": [
+      "Nodira explained the new schedule to us."
+     ],
+     "explanation": "Avval tushuntirilayotgan narsa, undan keyin to bilan odam keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I listen at jazz while cooking.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Listen fe’li tinglanayotgan narsadan oldin to oladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Maya looked to the menu before ordering.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Biror narsaga qarash ma’nosida look at deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The red scarf belongs at my cousin.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Belong fe’li bilan to ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We laughed to his funny story.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Biror narsaga kulish ma’nosida laugh at ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Did you reply at my message last night?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Xabarga javob berish uchun reply to deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The guide explained the route at us.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Kimga tushuntirilganini bildirishda to kerak."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni to‘g‘ri guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Verb + to"
+       },
+       {
+        "id": "c2",
+        "label": "Verb + at"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "listen to the news",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "look at the screen",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "belong to my aunt",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "laugh at the joke",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "reply to the email",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "smile at the baby",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "speak to her coach",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "shout at someone",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "happen to my phone",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "point at the sign",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu xatga hali javob bermadim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I haven’t replied to this letter yet.",
+      "I have not replied to this letter yet."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U opasi bilan telefonda gaplashdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She spoke to her sister on the phone.",
+      "She talked to her sister on the phone."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu sumka Diloromga tegishli.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This bag belongs to Dilorom."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bolalar xaritaga qarashdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The children looked at the map."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U hazilga kuldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He laughed at the joke.",
+      "She laughed at the joke."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

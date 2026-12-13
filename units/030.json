@@ -1,0 +1,719 @@
+{
+ "unit": 30,
+ "section": "Modals",
+ "sectionUz": "Modal fe’llar",
+ "title": "May and might 2",
+ "level": "B2",
+ "summary": "May/might have + past participle yordamida o‘tmish haqida noaniq taxmin ayta olasiz.",
+ "explanation": "<p>May have va might have o‘tmishda biror voqea sodir bo‘lgan yoki bo‘lmagan bo‘lishi mumkinligini aytadi. Bu shakl voqeani aniq bilmaganimizda taxmin bildirish uchun kerak.</p>\n<h3>O‘tmish haqida taxmin</h3>\n<p>O‘tmishdagi voqea haqida aniq bilmasak, <strong>may have + past participle</strong> yoki <strong>might have + past participle</strong> ishlatamiz. Ikkala shakldan keyin fe’lning past participle shakli keladi.</p>\n<ul><li>The bus may have left ten minutes ago.<br><em>Avtobus o‘n daqiqa oldin ketgan bo‘lishi mumkin.</em></li><li>Dilnoza might have forgotten her umbrella.<br><em>Dilnoza soyabonini unutgan bo‘lishi mumkin.</em></li></ul>\n<h3>May va might orasidagi farq</h3>\n<p><strong>May</strong> va <strong>might</strong> ikkalasi ham o‘tmish haqidagi noaniq taxminni bildiradi. Ba’zan <strong>might</strong> taxminni biroz ehtiyotkorroq eshittiradi, ammo bu farq qat’iy emas.</p>\n<ul><li>The lights are off; they may have gone home.<br><em>Chiroqlar o‘chiq; ular uyga ketgan bo‘lishi mumkin.</em></li><li>He might have taken the earlier train.<br><em>U oldinroq ketadigan poyezdga chiqqan bo‘lishi mumkin.</em></li></ul>\n<h3>Inkor taxmini</h3>\n<p>Biror voqea sodir bo‘lmagan bo‘lishi mumkinligini aytish uchun <strong>may not have</strong> yoki <strong>might not have</strong> ishlatiladi. <strong>Not</strong> so‘zi may yoki might dan keyin keladi.</p>\n<ul><li>Amina might not have seen your message.<br><em>Amina xabaringizni ko‘rmagan bo‘lishi mumkin.</em></li><li>They may not have heard the announcement.<br><em>Ular e’lonni eshitmagan bo‘lishi mumkin.</em></li></ul>\n<h3>Savol berish</h3>\n<p>Bunday taxmin haqida savol berishda odatda <strong>Do you think ...?</strong> iborasidan foydalaniladi. May yoki might dan keyin ega va have keladigan savol tartibini ishlatmaymiz.</p>\n<ul><li>Do you think she may have left already?<br><em>Sizningcha, u allaqachon ketgan bo‘lishi mumkinmi?</em></li><li>Do you think they might have missed the turn?<br><em>Sizningcha, ular burilishni o‘tkazib yuborgan bo‘lishi mumkinmi?</em></li></ul>\n<h3>May/might have shakllari</h3>\n<table><thead><tr><th>Vazifa</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Tasdiq</td><td>Ega + may/might have + V3</td><td>He may have left.</td></tr><tr><td>Inkor</td><td>Ega + may/might not have + V3</td><td>He might not have left.</td></tr><tr><td>Savol</td><td>Do you think + ega + may/might have + V3?</td><td>Do you think he may have left?</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>May yoki might dan keyin have ishlatishni unutmang.</li><li>Have dan keyin fe’lning past participle shakli keladi: go — gone, see — seen.</li><li>Not so‘zi may yoki might dan keyin qo‘yiladi: might not have heard.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>He may has missed the last bus.</s><br>✓ <strong>He may have missed the last bus.</strong><br>May dan keyin has emas, have keladi.</li><li>✗ <s>They might have went to the wrong station.</s><br>✓ <strong>They might have gone to the wrong station.</strong><br>Have dan keyin went emas, past participle bo‘lgan gone ishlatiladi.</li><li>✗ <s>She may not have saw my email.</s><br>✓ <strong>She may not have seen my email.</strong><br>Have dan keyin saw emas, seen keladi.</li><li>✗ <s>We might have forget the tickets at home.</s><br>✓ <strong>We might have forgotten the tickets at home.</strong><br>Forget fe’lining past participle shakli forgotten.</li><li>✗ <s>The parcel may have arrive this morning.</s><br>✓ <strong>The parcel may have arrived this morning.</strong><br>May have dan keyin arrive emas, arrived ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They ___ the wrong train.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "might took"
+       },
+       {
+        "key": "B",
+        "text": "may took"
+       },
+       {
+        "key": "C",
+        "text": "might has taken"
+       },
+       {
+        "key": "D",
+        "text": "may have taken"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "May have dan keyin past participle — taken keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Amina ___ my message; her phone was off.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "might not have seen"
+       },
+       {
+        "key": "B",
+        "text": "might have not saw"
+       },
+       {
+        "key": "C",
+        "text": "might has not seen"
+       },
+       {
+        "key": "D",
+        "text": "might not saw"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Inkor shaklida not may yoki might dan keyin, fe’l esa have dan keyin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The lights are off; they ___ home early.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "may went"
+       },
+       {
+        "key": "B",
+        "text": "may has gone"
+       },
+       {
+        "key": "C",
+        "text": "might have go"
+       },
+       {
+        "key": "D",
+        "text": "may have gone"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Go fe’lining past participle shakli gone."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ the meeting time wrong.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "may got"
+       },
+       {
+        "key": "B",
+        "text": "might have got"
+       },
+       {
+        "key": "C",
+        "text": "might has got"
+       },
+       {
+        "key": "D",
+        "text": "may have get"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Might have dan keyin got shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The road is wet; it ___ overnight.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "may has rained"
+       },
+       {
+        "key": "B",
+        "text": "may have rained"
+       },
+       {
+        "key": "C",
+        "text": "might have rain"
+       },
+       {
+        "key": "D",
+        "text": "might rained"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "May have dan keyin rained past participle shaklida turadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Jamshid ___ the keys at work.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "might have left"
+       },
+       {
+        "key": "B",
+        "text": "might left"
+       },
+       {
+        "key": "C",
+        "text": "may has left"
+       },
+       {
+        "key": "D",
+        "text": "may have leave"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Might have dan keyin left shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The café is closed; it ___ for a holiday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "may have closed"
+       },
+       {
+        "key": "B",
+        "text": "might has closed"
+       },
+       {
+        "key": "C",
+        "text": "might have close"
+       },
+       {
+        "key": "D",
+        "text": "may closed"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Closed fe’lning past participle shakli."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They ___ the notice because it was posted late.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "may not has received"
+       },
+       {
+        "key": "B",
+        "text": "might have not receive"
+       },
+       {
+        "key": "C",
+        "text": "might not received"
+       },
+       {
+        "key": "D",
+        "text": "might not have received"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Inkor shakli might not have + past participle tartibida bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The driver ___ (leave) before we arrived.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may have left",
+      "might have left"
+     ],
+     "explanation": "O‘tmishdagi ketish haqida noaniq taxmin aytilmoqda."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Nodira ___ (forget) to lock the door.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may have forgotten",
+      "might have forgotten"
+     ],
+     "explanation": "Forget fe’lining past participle shakli forgotten."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They ___ (not hear) the phone in the noisy café.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may not have heard",
+      "might not have heard"
+     ],
+     "explanation": "Inkor taxmini may/might not have + past participle shaklida bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The parcel ___ (arrive) while you were out.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may have arrived",
+      "might have arrived"
+     ],
+     "explanation": "Arrive fe’lining past participle shakli arrived."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (take) the wrong road near Bukhara.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may have taken",
+      "might have taken"
+     ],
+     "explanation": "Take fe’lining past participle shakli taken."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Aziz ___ (not see) the new sign.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may not have seen",
+      "might not have seen"
+     ],
+     "explanation": "See fe’lining past participle shakli seen."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children ___ (eat) all the biscuits already.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may have eaten",
+      "might have eaten"
+     ],
+     "explanation": "Eat fe’lining past participle shakli eaten."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She ___ (put) the documents in the top drawer.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "may have put",
+      "might have put"
+     ],
+     "explanation": "Put fe’lining past participle shakli put bilan bir xil."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "bus",
+       "may",
+       "have",
+       "left",
+       "ten",
+       "minutes",
+       "ago"
+      ],
+      "distractors": [
+       "has"
+      ]
+     },
+     "acceptedAnswers": [
+      "The bus may have left ten minutes ago."
+     ],
+     "explanation": "May dan keyin have va fe’lning past participle shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Dilnoza",
+       "might",
+       "have",
+       "forgotten",
+       "her",
+       "umbrella"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Dilnoza might have forgotten her umbrella."
+     ],
+     "explanation": "Might have dan keyin forgotten ishlatilgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "may",
+       "not",
+       "have",
+       "heard",
+       "the",
+       "announcement",
+       "clearly"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They may not have heard the announcement clearly."
+     ],
+     "explanation": "Not may dan keyin, heard esa have dan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "guests",
+       "might",
+       "have",
+       "taken",
+       "a",
+       "different",
+       "road"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The guests might have taken a different road."
+     ],
+     "explanation": "Taxmin shakli might have + taken tartibida tuziladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "may",
+       "have",
+       "put",
+       "your",
+       "book",
+       "upstairs"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I may have put your book upstairs."
+     ],
+     "explanation": "Put fe’lining past participle shakli ham put bo‘ladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "team",
+       "might",
+       "have",
+       "finished",
+       "the",
+       "work",
+       "last",
+       "night"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The team might have finished the work last night."
+     ],
+     "explanation": "Might have dan keyin finished past participle shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He may has missed the last bus.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "May dan keyin have ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They might have went to the wrong station.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "gone"
+     ],
+     "explanation": "Have dan keyin go fe’lining past participle shakli gone keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She may not have saw my email.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "seen"
+     ],
+     "explanation": "See fe’lining past participle shakli seen."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We might have forget the tickets at home.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "forgotten"
+     ],
+     "explanation": "Have dan keyin forget fe’lining past participle shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The parcel may have arrive this morning.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "arrived"
+     ],
+     "explanation": "Arrive fe’lining past participle shakli arrived."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I might have took your jacket by mistake.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "taken"
+     ],
+     "explanation": "Take fe’lining past participle shakli taken."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni mos guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "May bilan"
+       },
+       {
+        "id": "c2",
+        "label": "Might bilan"
+       },
+       {
+        "id": "c3",
+        "label": "Bu shakl emas"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "may have missed the bus",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "might have found the address",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "may not have seen the sign",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "might not have received the email",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "may have gone home early",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "might have taken the wrong train",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "may leave after lunch",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "might be at the station now",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "may have forgot the tickets",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U kalitlarini uyda qoldirgan bo‘lishi mumkin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He may have left his keys at home.",
+      "He might have left his keys at home.",
+      "She may have left her keys at home.",
+      "She might have left her keys at home."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men uning xabarini ko‘rmagan bo‘lishim mumkin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I may not have seen his message.",
+      "I might not have seen his message.",
+      "I may not have seen her message.",
+      "I might not have seen her message."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular poyezdni o‘tkazib yuborgan bo‘lishi mumkin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They may have missed the train.",
+      "They might have missed the train."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Yomg‘ir tunda yog‘gan bo‘lishi mumkin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It may have rained during the night.",
+      "It might have rained during the night.",
+      "It may have rained overnight.",
+      "It might have rained overnight."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Siz burilishni payqamay qolgan bo‘lishingiz mumkin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "You may have missed the turn.",
+      "You might have missed the turn."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,662 @@
+{
+ "unit": 77,
+ "section": "Articles and nouns",
+ "sectionUz": "Artikllar va otlar",
+ "title": "Names with and without the 1",
+ "level": "B2",
+ "summary": "Geografik nomlar bilan the qachon ishlatilishi yoki tushirib qoldirilishini bilib olasiz.",
+ "explanation": "<p>Ingliz tilida ayrim geografik nomlardan oldin the qo‘yiladi, boshqalaridan esa qo‘yilmaydi. Nomning qaysi turga kirishini bilish bu tanlovni osonlashtiradi.</p>\n<h3>Ko‘pchilik mamlakatlar, shaharlar va qit’alar</h3>\n<p>Ko‘pchilik mamlakat, shahar va qit’a nomlari bilan the ishlatilmaydi. Bu qoida odatda bitta so‘zdan iborat bo‘lgan nomlarga tegishli.</p>\n<ul><li>We spent a week in Japan.<br><em>Yaponiyada bir hafta bo‘ldik.</em></li><li>Nairobi is in Africa.<br><em>Nayrobi Afrikada joylashgan.</em></li></ul>\n<h3>Ko‘plikdagi va tarkibida umumiy ot bo‘lgan nomlar</h3>\n<p>Mamlakat nomi ko‘plik shaklida bo‘lsa, ko‘pincha the ishlatiladi. Shuningdek, nom tarkibida <strong>kingdom</strong>, <strong>states</strong> yoki <strong>republic</strong> kabi umumiy ot bo‘lsa, odatda uning oldidan the keladi.</p>\n<ul><li>The Netherlands is famous for its canals.<br><em>Niderlandiya kanallari bilan mashhur.</em></li><li>The United Kingdom includes four countries.<br><em>Birlashgan Qirollik tarkibiga to‘rtta mamlakat kiradi.</em></li></ul>\n<h3>Dengizlar, daryolar va tog‘ tizmalari</h3>\n<p>Okean, dengiz, daryo va kanal nomlaridan oldin the qo‘yiladi. Tog‘ tizmalari, cho‘llar va orollar guruhining nomlari ham odatda the bilan ishlatiladi.</p>\n<ul><li>The Nile flows through several countries.<br><em>Nil daryosi bir necha mamlakatdan oqib o‘tadi.</em></li><li>They hiked in the Andes last summer.<br><em>Ular o‘tgan yozda And tog‘larida sayr qilishdi.</em></li></ul>\n<h3>Alohida tog‘lar, ko‘llar va orollar</h3>\n<p>Alohida tog‘, ko‘l va orol nomlaridan odatda the ishlatilmaydi. Ko‘l nomida <strong>Lake</strong>, tog‘ nomida esa <strong>Mount</strong> so‘zi kelsa, ularni katta harf bilan yozing va oldiga the qo‘ymang.</p>\n<ul><li>Lake Victoria is in East Africa.<br><em>Viktoriya ko‘li Sharqiy Afrikada joylashgan.</em></li><li>Mount Kilimanjaro attracts many climbers.<br><em>Kilimanjaro tog‘i ko‘plab alpinistlarni o‘ziga jalb qiladi.</em></li></ul>\n<h3>Geografik nomlar bilan the</h3>\n<table><thead><tr><th>Nom turi</th><th>Qoida</th><th>Misol</th></tr></thead><tbody><tr><td>Mamlakat, shahar, qit’a</td><td>Odatda the ishlatilmaydi</td><td>Brazil, Madrid, Asia</td></tr><tr><td>Ko‘plikdagi mamlakat nomi</td><td>the ishlatiladi</td><td>the Philippines</td></tr><tr><td>Kingdom, States, Republic kabi so‘zli nom</td><td>Odatda the ishlatiladi</td><td>the United States</td></tr><tr><td>Daryo, dengiz, okean, kanal</td><td>the ishlatiladi</td><td>the Danube</td></tr><tr><td>Tog‘ tizmasi, cho‘l, orollar guruhi</td><td>the ishlatiladi</td><td>the Sahara</td></tr><tr><td>Alohida tog‘, ko‘l, orol</td><td>Odatda the ishlatilmaydi</td><td>Mount Fuji, Lake Como, Crete</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Nomda <strong>Lake</strong> yoki <strong>Mount</strong> bo‘lsa, odatda the qo‘ymang.</li><li>Daryo, dengiz va okean nomlari bilan the ishlatishni eslab qoling.</li><li>Mamlakat nomida <strong>States</strong>, <strong>Kingdom</strong> yoki <strong>Republic</strong> bor-yo‘qligini tekshiring.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>We travelled across the France.</s><br>✓ <strong>We travelled across France.</strong><br>Ko‘pchilik mamlakat nomlaridan oldin the ishlatilmaydi.</li><li>✗ <s>The Mount Fuji is beautiful.</s><br>✓ <strong>Mount Fuji is beautiful.</strong><br>Alohida tog‘ nomida Mount so‘zi bo‘lsa, the qo‘yilmaydi.</li><li>✗ <s>They sailed across Pacific Ocean.</s><br>✓ <strong>They sailed across the Pacific Ocean.</strong><br>Okean nomidan oldin the ishlatiladi.</li><li>✗ <s>My aunt lives in Philippines.</s><br>✓ <strong>My aunt lives in the Philippines.</strong><br>Ko‘plikdagi mamlakat nomi oldidan the keladi.</li><li>✗ <s>Lake the Como is in Italy.</s><br>✓ <strong>Lake Como is in Italy.</strong><br>Lake bilan boshlangan alohida ko‘l nomida the ishlatilmaydi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "My brother lives in ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the Canada"
+       },
+       {
+        "key": "B",
+        "text": "Canada"
+       },
+       {
+        "key": "C",
+        "text": "a Canada"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Ko‘pchilik mamlakat nomlari oldidan artikl kelmaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We took a boat along ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a Danube"
+       },
+       {
+        "key": "B",
+        "text": "the Danube"
+       },
+       {
+        "key": "C",
+        "text": "Danube"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Daryo nomidan oldin the ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They spent their holiday in ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Crete"
+       },
+       {
+        "key": "B",
+        "text": "the Crete"
+       },
+       {
+        "key": "C",
+        "text": "a Crete"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Alohida orol nomi odatda the bilan kelmaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Our flight landed in ___ last night.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a Singapore"
+       },
+       {
+        "key": "B",
+        "text": "the Singapore"
+       },
+       {
+        "key": "C",
+        "text": "Singapore"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Shahar nomlaridan odatda oldin artikl ishlatilmaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The climbers reached the top of ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a Mount Everest"
+       },
+       {
+        "key": "B",
+        "text": "the Mount Everest"
+       },
+       {
+        "key": "C",
+        "text": "Mount Everest"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Alohida tog‘ nomidagi Mount oldidan the qo‘yilmaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Several famous cities are in ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the Netherlands"
+       },
+       {
+        "key": "B",
+        "text": "a Netherlands"
+       },
+       {
+        "key": "C",
+        "text": "Netherlands"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ko‘plik shaklidagi mamlakat nomi the bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The ship crossed ___ in two days.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Atlantic Ocean"
+       },
+       {
+        "key": "B",
+        "text": "an Atlantic Ocean"
+       },
+       {
+        "key": "C",
+        "text": "the Atlantic Ocean"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Okean nomidan oldin the ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They travelled through ___ by train.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the Germany"
+       },
+       {
+        "key": "B",
+        "text": "a Germany"
+       },
+       {
+        "key": "C",
+        "text": "Germany"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Germany kabi mamlakat nomlaridan oldin the qo‘yilmaydi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We flew to ___ (Japan) in May.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Japan"
+     ],
+     "explanation": "Ko‘pchilik mamlakat nomlari oldidan the qo‘yilmaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My uncle lives in ___ (United Kingdom).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the United Kingdom"
+     ],
+     "explanation": "United Kingdom nomi oldidan the ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The ferry crosses ___ (English Channel) every day.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the English Channel"
+     ],
+     "explanation": "Kanal nomlari oldidan the keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They went hiking in ___ (Rocky Mountains).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the Rocky Mountains"
+     ],
+     "explanation": "Tog‘ tizmasi nomi odatda the bilan ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our hotel overlooks ___ (Lake Garda).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Lake Garda"
+     ],
+     "explanation": "Lake bilan boshlangan alohida ko‘l nomida the bo‘lmaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She wants to visit ___ (Philippines).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the Philippines"
+     ],
+     "explanation": "Ko‘plikdagi mamlakat nomidan oldin the qo‘yiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The hikers crossed ___ (Sahara) by camel.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the Sahara"
+     ],
+     "explanation": "Cho‘l nomlari odatda the bilan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We took photos of ___ (Mount Kilimanjaro).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Mount Kilimanjaro"
+     ],
+     "explanation": "Mount bilan kelgan alohida tog‘ nomi the olmaydi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "crossed",
+       "the",
+       "Nile",
+       "before",
+       "sunset"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We crossed the Nile before sunset."
+     ],
+     "explanation": "Daryo nomidan oldin the keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "cousins",
+       "moved",
+       "to",
+       "the",
+       "United",
+       "States"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "My cousins moved to the United States."
+     ],
+     "explanation": "United States tarkibidagi States so‘zi sababli the ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Lake",
+       "Como",
+       "looks",
+       "especially",
+       "peaceful",
+       "at",
+       "dawn"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Lake Como looks especially peaceful at dawn."
+     ],
+     "explanation": "Alohida ko‘l nomidagi Lake oldidan the qo‘yilmaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "explored",
+       "the",
+       "Sahara",
+       "during",
+       "their",
+       "trip"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They explored the Sahara during their trip."
+     ],
+     "explanation": "Cho‘l nomidan oldin odatda the ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Mount",
+       "Fuji",
+       "attracts",
+       "visitors",
+       "throughout",
+       "the",
+       "year"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Mount Fuji attracts visitors throughout the year."
+     ],
+     "explanation": "Alohida tog‘ nomi Mount bilan kelsa, the ishlatilmaydi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "Philippines",
+       "has",
+       "many",
+       "beautiful",
+       "beaches"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The Philippines has many beautiful beaches."
+     ],
+     "explanation": "Ko‘plikdagi mamlakat nomi oldidan the keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We flew to the Brazil yesterday.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "—"
+     ],
+     "explanation": "Brazil kabi ko‘pchilik mamlakat nomlari oldidan the qo‘yilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The boat sailed along Amazon.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the Amazon"
+     ],
+     "explanation": "Daryo nomi the bilan ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She climbed the Mount Kenya last year.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "—"
+     ],
+     "explanation": "Mount bilan boshlangan alohida tog‘ nomi the olmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They visited Philippines in April.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the Philippines"
+     ],
+     "explanation": "Ko‘plikdagi mamlakat nomidan oldin the ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Lake the Geneva is very deep.",
+     "config": {
+      "errorIndex": 1,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "—"
+     ],
+     "explanation": "Lake bilan boshlangan ko‘l nomi oldiga the qo‘yilmaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We sailed across a Pacific Ocean.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the"
+     ],
+     "explanation": "Okean nomi oldidan a emas, the ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Nomlarni the ishlatilishiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "the ishlatiladi"
+       },
+       {
+        "id": "c2",
+        "label": "the ishlatilmaydi"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "the Danube",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "South America",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "the Canary Islands",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Mount Everest",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "the Indian Ocean",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "Lake Victoria",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "the United States",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "Crete",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "the Andes",
+        "category": "c1"
+       },
+       {
+        "id": "i10",
+        "text": "Seoul",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular Italiyaga poyezdda borishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They went to Italy by train."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Nil daryosi bir necha mamlakatdan oqadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The Nile flows through several countries."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Singlim Filippinda o‘qiydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "My sister studies in the Philippines."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kilimanjaro tog‘i juda baland.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Mount Kilimanjaro is very high."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular Tinch okeanini samolyotda kesib o‘tishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They flew across the Pacific Ocean.",
+      "They crossed the Pacific Ocean by plane."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

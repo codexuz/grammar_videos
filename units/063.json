@@ -1,0 +1,686 @@
+{
+ "unit": 63,
+ "section": "-ing and to …",
+ "sectionUz": "-ing va to …",
+ "title": "There's no point in -ing, it's worth -ing etc.",
+ "level": "B2",
+ "summary": "Worth, no point, no use va boshqa iboralardan keyin -ing shaklini to‘g‘ri ishlatasiz.",
+ "explanation": "<p>Ayrim kundalik iboralardan keyin fe’lning -ing shakli keladi. Bu qoliplarni bilish biror ishga arziydimi, foydasi bormi yoki uni bajarish qiyinmi, degan fikrlarni tabiiy ifodalashga yordam beradi.</p>\n<h3>Arziydigan ish: worth + -ing</h3>\n<p>Biror narsa foydali yoki qiziqarli bo‘lib, unga vaqt sarflashga arziganda <strong>be worth + -ing</strong> ishlatiladi. Bu qolipda <strong>worth</strong> so‘zidan keyin fe’lning -ing shakli keladi.</p>\n<ul><li>The old market is worth visiting.<br><em>Eski bozorga borishga arziydi.</em></li><li>Is this book worth reading?<br><em>Bu kitobni o‘qishga arziydimi?</em></li></ul>\n<h3>Foydasi yo‘q ish: no point, no use va no good</h3>\n<p><strong>There’s no point in + -ing</strong> biror ishni qilish befoyda ekanini bildiradi; <strong>in</strong> ba’zan tushirib qoldiriladi. <strong>It’s no use</strong> va <strong>it’s no good</strong> iboralaridan keyin ham -ing shakli keladi.</p>\n<ul><li>There’s no point in calling him again.<br><em>Unga yana qo‘ng‘iroq qilishdan foyda yo‘q.</em></li><li>It’s no use worrying about the result now.<br><em>Hozir natija haqida xavotirlanishdan foyda yo‘q.</em></li></ul>\n<h3>Qiyinchilikni ifodalash</h3>\n<p><strong>Have difficulty</strong> va <strong>have trouble</strong> dan keyin qiyin bo‘lgan ishni -ing bilan ifodalaysiz. Bu iboralar ortidan fe’lning asosiy shakli emas, -ing shakli keladi.</p>\n<ul><li>We had difficulty finding the right platform.<br><em>Kerakli platformani topishda qiynaldik.</em></li><li>He has trouble sleeping on the train.<br><em>U poyezdda uxlay olmay qiynaladi.</em></li></ul>\n<h3>Vaqt sarflash yoki ish bilan band bo‘lish</h3>\n<p><strong>Spend time</strong> dan keyin nima bilan vaqt o‘tkazilganini -ing shaklida aytamiz. <strong>Be busy</strong> ham undan keyingi faoliyat fe’lining -ing shaklini talab qiladi.</p>\n<ul><li>Maya spent an hour looking for her keys.<br><em>Maya kalitlarini izlashga bir soat sarfladi.</em></li><li>They’re busy preparing for the festival.<br><em>Ular festivalga tayyorgarlik ko‘rish bilan band.</em></li></ul>\n<h3>Asosiy qoliplar</h3>\n<table><thead><tr><th>Iboraning qolipi</th><th>Misol</th></tr></thead><tbody><tr><td>be worth + -ing</td><td>The film is worth watching.</td></tr><tr><td>there’s no point (in) + -ing</td><td>There’s no point in waiting.</td></tr><tr><td>it’s no use / no good + -ing</td><td>It’s no use complaining.</td></tr><tr><td>have difficulty / trouble + -ing</td><td>I had trouble sleeping.</td></tr><tr><td>spend time / be busy + -ing</td><td>She spent hours studying. / She’s busy studying.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Worth, no use va no good dan keyin fe’lga -ing qo‘shing.</li><li>No point iborasida in bo‘lishi ham, tushib qolishi ham mumkin.</li><li>Difficulty va trouble dan keyin ham -ing shaklini ishlating.</li><li>Spend time va be busy dan keyin ish-harakatni -ing bilan ifodalang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>This café is worth to try.</s><br>✓ <strong>This café is worth trying.</strong><br>Worth dan keyin fe’lning -ing shakli keladi.</li><li>✗ <s>There’s no point to argue about it.</s><br>✓ <strong>There’s no point in arguing about it.</strong><br>No point qolipida fe’l -ing shaklida bo‘ladi.</li><li>✗ <s>It’s no use to complain now.</s><br>✓ <strong>It’s no use complaining now.</strong><br>No use dan keyin fe’lga -ing qo‘shiladi.</li><li>✗ <s>I had difficulty to understand the map.</s><br>✓ <strong>I had difficulty understanding the map.</strong><br>Difficulty dan keyin -ing shakli ishlatiladi.</li><li>✗ <s>He spent an hour to fix the chair.</s><br>✓ <strong>He spent an hour fixing the chair.</strong><br>Spend time dan keyin faoliyat -ing bilan keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This guide is ___ before your trip.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "worth to read"
+       },
+       {
+        "key": "B",
+        "text": "worth reading"
+       },
+       {
+        "key": "C",
+        "text": "worth read"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Worth dan keyin fe’lning -ing shakli keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There’s no point ___ with Ali; he has already decided.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "argue"
+       },
+       {
+        "key": "B",
+        "text": "arguing"
+       },
+       {
+        "key": "C",
+        "text": "to argue"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "No point iborasidan keyin fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "It’s no use ___ the printer; it’s completely broken.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "try to repair"
+       },
+       {
+        "key": "B",
+        "text": "to try repairing"
+       },
+       {
+        "key": "C",
+        "text": "trying to repair"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "No use dan keyin trying keladi, undan keyingi fe’l esa to repair bo‘lishi mumkin."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We had difficulty ___ a taxi after midnight.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "find"
+       },
+       {
+        "key": "B",
+        "text": "finding"
+       },
+       {
+        "key": "C",
+        "text": "to find"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Difficulty dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Mina spent the afternoon ___ her presentation.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to prepare"
+       },
+       {
+        "key": "B",
+        "text": "preparing"
+       },
+       {
+        "key": "C",
+        "text": "prepare"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Spend time dan keyin faoliyat -ing bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children are busy ___ a model bridge.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to build"
+       },
+       {
+        "key": "B",
+        "text": "building"
+       },
+       {
+        "key": "C",
+        "text": "build"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Be busy dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There’s no point in ___ the same question again.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to ask"
+       },
+       {
+        "key": "B",
+        "text": "asking"
+       },
+       {
+        "key": "C",
+        "text": "ask"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "In dan keyingi fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Is the museum worth ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "visit"
+       },
+       {
+        "key": "B",
+        "text": "visiting"
+       },
+       {
+        "key": "C",
+        "text": "to visit"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Worth dan keyin visiting kabi -ing shakli ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The documentary is worth ___ (watch).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "watching"
+     ],
+     "explanation": "Worth dan keyin fe’lning -ing shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There’s no use ___ (complain) about the weather.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "complaining"
+     ],
+     "explanation": "No use dan keyin fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There is no point in ___ (drive) there now; it’s closed.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "driving"
+     ],
+     "explanation": "No point in dan keyin -ing shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I had trouble ___ (log) into the account.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "logging"
+     ],
+     "explanation": "Trouble dan keyingi fe’l -ing shaklida ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Sam spent three days ___ (paint) the bedroom.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "painting"
+     ],
+     "explanation": "Spend time dan keyin faoliyat -ing bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We’re busy ___ (organize) the school fair.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "organizing"
+     ],
+     "explanation": "Be busy dan keyingi fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It’s not worth ___ (wait) another hour.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "waiting"
+     ],
+     "explanation": "Worth dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They had difficulty ___ (understand) the instructions.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "understanding"
+     ],
+     "explanation": "Difficulty dan keyin -ing shakli ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There’s",
+       "no",
+       "point",
+       "in",
+       "discussing",
+       "this",
+       "by",
+       "email"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "There’s no point in discussing this by email."
+     ],
+     "explanation": "No point in dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "That",
+       "old",
+       "film",
+       "is",
+       "worth",
+       "watching",
+       "again"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "That old film is worth watching again."
+     ],
+     "explanation": "Worth dan keyingi fe’lga -ing qo‘shiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "had",
+       "difficulty",
+       "finding",
+       "the",
+       "correct",
+       "address"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "I had difficulty finding the correct address."
+     ],
+     "explanation": "Difficulty dan keyin finding shakli ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "spent",
+       "two",
+       "hours",
+       "preparing",
+       "for",
+       "the",
+       "interview"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "She spent two hours preparing for the interview."
+     ],
+     "explanation": "Spend time dan keyin faoliyat -ing bilan keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "are",
+       "busy",
+       "fixing",
+       "the",
+       "kitchen",
+       "this",
+       "week"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "They are busy fixing the kitchen this week."
+     ],
+     "explanation": "Be busy dan keyingi fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "It’s",
+       "no",
+       "use",
+       "worrying",
+       "about",
+       "tomorrow",
+       "all",
+       "night"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "It’s no use worrying about tomorrow all night."
+     ],
+     "explanation": "No use dan keyin worrying shakli ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It is worth visit the old bazaar.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "visiting"
+     ],
+     "explanation": "Worth dan keyin -ing shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "There is no point in to wait.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "waiting"
+     ],
+     "explanation": "No point in dan keyin fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She had difficulty to explain it.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "explaining"
+     ],
+     "explanation": "Difficulty dan keyin -ing shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He spent an hour to fix the bike.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "fixing"
+     ],
+     "explanation": "Spend time dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They are busy to prepare dinner.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "preparing"
+     ],
+     "explanation": "Be busy dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It’s no use complain now.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "complaining"
+     ],
+     "explanation": "No use dan keyin fe’lga -ing qo‘shiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Iboralarni mos guruhga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Arziydigan ish"
+       },
+       {
+        "id": "c2",
+        "label": "Foydasi yo‘q ish"
+       },
+       {
+        "id": "c3",
+        "label": "Qiyinchilik yoki vaqt"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "The museum is worth visiting.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "This recipe is worth trying.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "There’s no point in arguing.",
+        "category": "c2"
+       },
+       {
+        "id": "i4",
+        "text": "It’s no good complaining.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "It’s no use waiting.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "We had trouble finding the hotel.",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "I spent an hour revising.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "He’s busy cleaning the kitchen.",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "They had difficulty opening the window.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu maqolani o‘qishga arziydi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This article is worth reading.",
+      "It is worth reading this article."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U bilan bahslashishdan foyda yo‘q.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "There’s no point in arguing with him.",
+      "There is no point in arguing with him.",
+      "There’s no point arguing with him."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Shikoyat qilishdan foyda yo‘q.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It’s no use complaining.",
+      "It is no use complaining.",
+      "It’s no good complaining."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu manzilni topishda qiynaldim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I had difficulty finding this address.",
+      "I had trouble finding this address."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular kechqurun ovqat tayyorlash bilan band.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They are busy preparing dinner this evening.",
+      "They’re busy preparing dinner this evening.",
+      "They are busy cooking dinner this evening."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

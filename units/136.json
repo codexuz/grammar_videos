@@ -1,0 +1,680 @@
+{
+ "unit": 136,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "Verb + preposition 5: in/into/with/to/on",
+ "level": "B2",
+ "summary": "In, into, with, to va on bilan keladigan fe’l birikmalarini to‘g‘ri ishlata olasiz.",
+ "explanation": "<p>Ko‘p inglizcha fe’llar ma’lum bir preposition bilan birikadi; boshqa preposition ishlatilsa, gap g‘alati yoki noto‘g‘ri eshitiladi. Bu birikmalarni fe’l bilan birga yodlash va undan keyin otmi yoki -ing shaklidagi fe’l kelishini kuzatish muhim.</p>\n<h3>In: faoliyat va ishonch</h3>\n<p>Ayrim fe’llar <strong>in</strong> bilan keladi; birikmani to‘liq yodlang. <strong>Believe in</strong> dan keyin nimaga ishonilayotgani, <strong>succeed in</strong> dan keyin esa ko‘pincha ot yoki fe’lning -ing shakli keladi.</p>\n<ul><li>Malika believes in equal opportunities.<br><em>Malika teng imkoniyatlar borligiga ishonadi.</em></li><li>He succeeded in finding a quiet place.<br><em>U tinch joy topishga muvaffaq bo‘ldi.</em></li></ul>\n<h3>Into: ichiga kirish yoki qiziqib qolish</h3>\n<p><strong>Get into</strong> birikmasi biror joy yoki transport ichiga kirishni, shuningdek, bir mashg‘ulotga qiziqib qolishni anglatishi mumkin. Bu yerda <strong>into</strong> fe’l bilan birikib, yo‘nalish yoki yangi qiziqishni bildiradi.</p>\n<ul><li>We got into the taxi near the station.<br><em>Biz bekat yaqinida taksiga o‘tirdik.</em></li><li>Aziz got into photography at university.<br><em>Aziz universitetda fotografiyaga qiziqib qoldi.</em></li></ul>\n<h3>With: odam, fikr yoki muammo</h3>\n<p><strong>Agree with</strong> odam yoki fikrga qo‘shilishni, <strong>deal with</strong> esa muammo yoki vaziyat bilan shug‘ullanishni bildiradi. Bu fe’llardan keyin odam, fikr yoki narsa nomi kelishi mumkin.</p>\n<ul><li>I agree with your suggestion.<br><em>Taklifingizga qo‘shilaman.</em></li><li>The team dealt with the problem quickly.<br><em>Jamoa muammoni tezda hal qildi.</em></li></ul>\n<h3>To: kimga tegishli yoki kimga qaratilgan</h3>\n<p><strong>Belong to</strong> egalikni bildiradi. <strong>Explain something to someone</strong> qolipida avval tushuntirilayotgan narsa, keyin esa tinglovchi keladi.</p>\n<ul><li>This blue notebook belongs to Kamola.<br><em>Bu ko‘k daftar Kamolaga tegishli.</em></li><li>Please explain the rule to the class.<br><em>Iltimos, qoidani sinfga tushuntiring.</em></li></ul>\n<h3>On: tayanish va talab qilish</h3>\n<p><strong>Depend on</strong> yoki <strong>rely on</strong> biror narsaga bog‘liq bo‘lish yoxud unga tayanishni bildiradi. <strong>Insist on</strong> dan keyin ot yoki fe’lning -ing shakli ishlatiladi.</p>\n<ul><li>Our plans depend on the weather.<br><em>Rejalarimiz ob-havoga bog‘liq.</em></li><li>They insisted on paying for dinner.<br><em>Ular kechki ovqat haqini to‘lashni qat’iy talab qilishdi.</em></li></ul>\n<h3>Ko‘p uchraydigan fe’l + preposition qoliplari</h3>\n<table><thead><tr><th>Preposition</th><th>Birikmalar</th><th>Keyingi so‘z</th></tr></thead><tbody><tr><td>in</td><td>believe in; succeed in</td><td>ot yoki -ing shakli</td></tr><tr><td>into</td><td>get into</td><td>ot yoki faoliyat nomi</td></tr><tr><td>with</td><td>agree with; deal with</td><td>odam, fikr yoki narsa</td></tr><tr><td>to</td><td>belong to; explain something to someone</td><td>egalik egasi yoki tinglovchi</td></tr><tr><td>on</td><td>depend on; insist on</td><td>ot yoki -ing shakli</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Fe’lni yolg‘iz emas, u bilan keladigan preposition bilan birga yodlang.</li><li>Succeed in va insist on dan keyin fe’l kelsa, odatda -ing shaklini ishlating.</li><li>Explain qolipida tushuntirilayotgan narsa to dan oldin, tinglovchi esa undan keyin keladi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I believe on second chances.</s><br>✓ <strong>I believe in second chances.</strong><br>Believe fe’li ishonch ma’nosida in bilan ishlatiladi.</li><li>✗ <s>We got in the car and drove away.</s><br>✓ <strong>We got into the car and drove away.</strong><br>Ichiga kirish yoki o‘tirish yo‘nalishini ko‘rsatganda get bilan into ishlatiladi.</li><li>✗ <s>She agreed to my idea.</s><br>✓ <strong>She agreed with my idea.</strong><br>Fikrga qo‘shilishni aytishda agree with birikmasi kerak.</li><li>✗ <s>This umbrella belongs with me.</s><br>✓ <strong>This umbrella belongs to me.</strong><br>Egalikni bildirish uchun belong fe’lidan keyin to keladi.</li><li>✗ <s>He insisted on pay the bill.</s><br>✓ <strong>He insisted on paying the bill.</strong><br>Insist on dan keyin fe’l -ing shaklida keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Nodira believes ___ hard work.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "with"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Believe ishonch bildirilganda in bilan keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They succeeded ___ solving the puzzle.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Succeed dan keyin in va fe’lning -ing shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children got ___ the bus.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "into"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "with"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Transport ichiga chiqishni bu gapda get into ifodalaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I completely agree ___ your decision.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "with"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Agree with fikr yoki qarorga qo‘shilishni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The guide explained the route ___ us.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "with"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Explain something to someone qolipida tinglovchidan oldin to keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Our picnic depends ___ the weather.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "into"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Biror narsaga bog‘liqlik depend on bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Murod is getting ___ chess these days.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "with"
+       },
+       {
+        "key": "B",
+        "text": "to"
+       },
+       {
+        "key": "C",
+        "text": "into"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Yangi mashg‘ulotga qiziqib qolish get into bilan aytiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The students insisted ___ checking the figures.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Insist dan keyin on keladi va undan so‘ng -ing shakli ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I ___ (believe) second chances.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "believe in"
+     ],
+     "explanation": "Believe ishonchni bildirish uchun in bilan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Farida ___ (succeed) getting a place on the course.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "succeeds in"
+     ],
+     "explanation": "Succeed in dan keyin getting kabi -ing shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (get) the lift on the ground floor.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "got into"
+     ],
+     "explanation": "Lift ichiga kirishni get into ifodalaydi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "My parents ___ (agree) the teacher’s advice.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "agree with"
+     ],
+     "explanation": "Maslahatga qo‘shilish agree with bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This key ___ (belong) my landlord.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "belongs to"
+     ],
+     "explanation": "Egalik egasini ko‘rsatish uchun belong to ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Our final choice ___ (depend) the cost.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "depends on"
+     ],
+     "explanation": "Depend fe’li bog‘liqlikni bildirishda on bilan keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The coach ___ (insist) practising every morning.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "insisted on"
+     ],
+     "explanation": "Insist on dan so‘ng fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Could you ___ (explain) the delay the passengers?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "explain to"
+     ],
+     "explanation": "Tinglovchini bildirish uchun explain dan keyin to ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "succeeded",
+       "in",
+       "reaching",
+       "the",
+       "village",
+       "before",
+       "sunset"
+      ],
+      "distractors": [
+       "on"
+      ]
+     },
+     "acceptedAnswers": [
+      "We succeeded in reaching the village before sunset."
+     ],
+     "explanation": "Succeed in birikmasidan so‘ng fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "cousin",
+       "got",
+       "into",
+       "jazz",
+       "during",
+       "college"
+      ],
+      "distractors": [
+       "with"
+      ]
+     },
+     "acceptedAnswers": [
+      "My cousin got into jazz during college."
+     ],
+     "explanation": "Qiziqib qolishni bildirish uchun get into ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Do",
+       "you",
+       "agree",
+       "with",
+       "our",
+       "new",
+       "plan"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Do you agree with our new plan?"
+     ],
+     "explanation": "Agree with birikmasida fikr yoki reja fe’ldan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "That",
+       "small",
+       "house",
+       "belongs",
+       "to",
+       "my",
+       "aunt"
+      ],
+      "distractors": [
+       "on"
+      ]
+     },
+     "acceptedAnswers": [
+      "That small house belongs to my aunt."
+     ],
+     "explanation": "Belong to dan keyin egasi ko‘rsatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "depend",
+       "on",
+       "each",
+       "other",
+       "during",
+       "difficult",
+       "times"
+      ],
+      "distractors": [
+       "in"
+      ]
+     },
+     "acceptedAnswers": [
+      "We depend on each other during difficult times."
+     ],
+     "explanation": "Depend on birikmasida tayanilayotgan odam yoki narsa on dan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "explained",
+       "the",
+       "instructions",
+       "to",
+       "the",
+       "new",
+       "staff"
+      ],
+      "distractors": [
+       "with"
+      ]
+     },
+     "acceptedAnswers": [
+      "She explained the instructions to the new staff."
+     ],
+     "explanation": "Avval tushuntirilayotgan narsa, keyin to bilan tinglovchi keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I believe on your story.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Believe ishonmoq ma’nosida in bilan ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He succeeded on finding a solution.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Succeed fe’li bu qolipda in bilan keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We got in the van at noon.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "into"
+     ],
+     "explanation": "Transport ichiga kirishni ifodalash uchun into kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I agree to your conclusion.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "with"
+     ],
+     "explanation": "Xulosa yoki fikrga qo‘shilish agree with bilan aytiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The red bicycle belongs with my brother.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "to"
+     ],
+     "explanation": "Belong fe’li egalik ma’nosida to bilan birikadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They insisted in waiting outside.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Insist fe’lidan keyin on va undan so‘ng -ing shakli keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Har bir birikmani unda ishlatilgan preposition guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "in / into"
+       },
+       {
+        "id": "c2",
+        "label": "with / to"
+       },
+       {
+        "id": "c3",
+        "label": "on"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "believe in",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "succeed in",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "get into",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "agree with",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "deal with",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "belong to",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "explain something to someone",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "depend on",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "insist on",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U yangi g‘oyaga ishonadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She believes in the new idea.",
+      "He believes in the new idea."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu fikrga qo‘shilaman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I agree with this idea.",
+      "I agree with this opinion."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu sumka opamga tegishli.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "This bag belongs to my sister."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Rejamiz ob-havoga bog‘liq.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Our plan depends on the weather."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular kutishni talab qilishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They insisted on waiting.",
+      "They insisted on waiting for us."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,698 @@
+{
+ "unit": 50,
+ "section": "Questions and auxiliary verbs",
+ "sectionUz": "Savollar va yordamchi fe’llar",
+ "title": "Questions 2 (do you know where … ? / he asked me where …)",
+ "level": "B2",
+ "summary": "Ichki va bilvosita savollarda so‘z tartibini to‘g‘ri qo‘llay olasiz.",
+ "explanation": "<p>Ichki savol boshqa bir gap yoki savol tarkibida keladi: masalan, <strong>Do you know where …?</strong> Bilvosita savollar muloyimroq so‘rash va birovning savolini bayon qilish uchun kerak.</p>\n<h3>Ichki savolda darak gap tartibi</h3>\n<p>Savol so‘zi ichki savolni boshlasa, undan keyin ega, so‘ng fe’l keladi. Ichki qismda yordamchi fe’lni egadan oldinga chiqarmang; asosiy savolning boshidagi so‘z tartibi esa odatdagidek qoladi.</p>\n<ul><li>Do you know where the station is?<br><em>Bekat qayerdaligini bilasizmi?</em></li><li>Could you tell me when the shop closes?<br><em>Do‘kon qachon yopilishini ayta olasizmi?</em></li></ul>\n<h3>Birovning savolini bayon qilish</h3>\n<p>Savolni bayon qilganda, <strong>asked</strong> so‘zidan keyin ichki savolning odatdagi so‘z tartibini ishlating: avval ega, keyin fe’l. O‘tgan zamondagi xabar fe’li bilan bayon qilinganda, ichki qismdagi zamon ham ko‘pincha o‘tgan zamonga moslashadi.</p>\n<ul><li>He asked me where I lived.<br><em>U mendan qayerda yashashimni so‘radi.</em></li><li>The guide asked us what we wanted to see.<br><em>Gid bizdan nimani ko‘rmoqchi ekanimizni so‘radi.</em></li></ul>\n<h3>Ha yoki yo‘q javobli ichki savollar</h3>\n<p>Ichki savolda savol so‘zi bo‘lmasa, ha yoki yo‘q javobli savolni <strong>if</strong> yoki <strong>whether</strong> bilan boshlang. Bu so‘zlardan keyin ham ega fe’ldan oldin keladi.</p>\n<ul><li>Do you know if the café is open?<br><em>Kafe ochiqmi, bilasizmi?</em></li><li>She asked me whether I had a ticket.<br><em>U mendan chiptam bor-yo‘qligini so‘radi.</em></li></ul>\n<h3>Savol belgisi va so‘z tanlovi</h3>\n<p>Asosiy gap savol bo‘lsa, uning oxiriga savol belgisi qo‘yiladi; asosiy gap darak bo‘lsa, odatda nuqta ishlatiladi. <strong>Whether</strong> so‘zi biroz rasmiyroq eshitiladi va ko‘pincha ikki imkoniyat orasidagi tanlovni ko‘rsatadi.</p>\n<ul><li>I wonder why the bus is late.<br><em>Avtobus nega kechikayotganiga hayronman.</em></li><li>Can you explain whether this seat is free?<br><em>Bu joy bo‘shmi-yo‘qmi, tushuntirib bera olasizmi?</em></li></ul>\n<h3>Ichki savol qoliplari</h3>\n<table><thead><tr><th>Vaziyat</th><th>Qolip</th><th>Misol</th></tr></thead><tbody><tr><td>Savol so‘zi bilan</td><td>Asosiy gap + savol so‘zi + ega + fe’l</td><td>Do you know where Mina works?</td></tr><tr><td>Ha/yo‘q javobli savol</td><td>Asosiy gap + if/whether + ega + fe’l</td><td>I asked if they were ready.</td></tr><tr><td>Birovning savolini bayon qilish</td><td>asked + savol so‘zi/if/whether + ega + fe’l</td><td>He asked where I lived.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Ichki savol ichida egani fe’ldan oldin qo‘ying.</li><li><strong>Do you know…?</strong> — asosiy savol; uning ichidagi qism esa darak gap tartibida bo‘ladi.</li><li><strong>If</strong> va <strong>whether</strong> ikkalasi ham ha/yo‘q javobli ichki savolni bog‘laydi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Do you know where is the station?</s><br>✓ <strong>Do you know where the station is?</strong><br>Ichki savolda ega fe’ldan oldin keladi.</li><li>✗ <s>She asked me what did I want.</s><br>✓ <strong>She asked me what I wanted.</strong><br>Bayon qilingan savolda <strong>did</strong> bilan teskari so‘z tartibi ishlatilmaydi.</li><li>✗ <s>I wonder if are they at home.</s><br>✓ <strong>I wonder if they are at home.</strong><br><strong>If</strong> dan keyin ega, so‘ng fe’l keladi.</li><li>✗ <s>He asked me that I was free.</s><br>✓ <strong>He asked me if I was free.</strong><br>Ha/yo‘q javobli bayon qilingan savolni <strong>if</strong> yoki <strong>whether</strong> bilan boshlang.</li><li>✗ <s>Can you tell me where does this bus stop?</s><br>✓ <strong>Can you tell me where this bus stops?</strong><br>Ichki savolda <strong>does</strong> ishlatilmaydi va fe’l egaga moslashadi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Do you know where ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is the station"
+       },
+       {
+        "key": "B",
+        "text": "does the station"
+       },
+       {
+        "key": "C",
+        "text": "the station is"
+       },
+       {
+        "key": "D",
+        "text": "the station does"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ichki savolda ega fe’ldan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The receptionist asked me what ___ at that moment.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "was I doing"
+       },
+       {
+        "key": "B",
+        "text": "I was doing"
+       },
+       {
+        "key": "C",
+        "text": "did I do"
+       },
+       {
+        "key": "D",
+        "text": "I do"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bayon qilingan savolda ega fe’ldan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Can you tell me whether ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the doors are locked"
+       },
+       {
+        "key": "B",
+        "text": "are the doors locked"
+       },
+       {
+        "key": "C",
+        "text": "the doors locked are"
+       },
+       {
+        "key": "D",
+        "text": "do the doors locked"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Whether dan keyin darak gap tartibi ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I wonder ___ the meeting starts.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "what time is"
+       },
+       {
+        "key": "B",
+        "text": "what time does"
+       },
+       {
+        "key": "C",
+        "text": "does what time"
+       },
+       {
+        "key": "D",
+        "text": "what time"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Savol so‘zidan keyin ichki savolning ega-fe’l tartibi keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He asked us where ___ the night before.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "had we stayed"
+       },
+       {
+        "key": "B",
+        "text": "we had stayed"
+       },
+       {
+        "key": "C",
+        "text": "did we stay"
+       },
+       {
+        "key": "D",
+        "text": "we stay"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bayon qilingan savolda ega fe’ldan oldin keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Do you remember who ___ my notebook?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "did taking"
+       },
+       {
+        "key": "B",
+        "text": "was take"
+       },
+       {
+        "key": "C",
+        "text": "did took"
+       },
+       {
+        "key": "D",
+        "text": "took"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Bu ichki savolda ega vazifasidagi who dan keyin fe’l keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The teacher asked whether ___ ready.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "we are"
+       },
+       {
+        "key": "B",
+        "text": "did we be"
+       },
+       {
+        "key": "C",
+        "text": "we were"
+       },
+       {
+        "key": "D",
+        "text": "were we"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "O‘tgan zamondagi asked bilan ichki savol darak gap tartibida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Could you explain why ___?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the computer is keeps restarting"
+       },
+       {
+        "key": "B",
+        "text": "keeps the computer restarting"
+       },
+       {
+        "key": "C",
+        "text": "the computer keeps restarting"
+       },
+       {
+        "key": "D",
+        "text": "does the computer keep restarting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ichki savol so‘zidan keyin ega fe’ldan oldin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Do you know where ___ (Maya / work)?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Maya works"
+     ],
+     "explanation": "Ichki savolda ega fe’ldan oldin, hozirgi zamonda esa Maya bilan works keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Could you tell me what time ___ (the library / close)?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the library closes"
+     ],
+     "explanation": "Ichki savol darak gap tartibida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He asked me where ___ (I / put) the keys the day before.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "I had put"
+     ],
+     "explanation": "Avvalgi kun haqida bayon qilingan savolda Past perfect mos keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I wonder whether ___ (they / need) tickets.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "they need"
+     ],
+     "explanation": "Whether dan keyin ega fe’ldan oldin keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The officer asked us why ___ (we / park) there.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "we had parked"
+     ],
+     "explanation": "Oldinroq sodir bo‘lgan ish uchun Past perfect ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Do you know who ___ (make) this cake?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "made"
+     ],
+     "explanation": "Bu gapda who ishni bajargan shaxsni bildiradi, undan keyin fe’l keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She asked if ___ (I / be) free the next day.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "I was"
+     ],
+     "explanation": "O‘tgan zamondagi savol bayon qilinganda am shakli was ga moslashadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Can you tell me how ___ (this app / work)?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "this app works"
+     ],
+     "explanation": "Ichki savolda ega fe’ldan oldin keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Do",
+       "you",
+       "know",
+       "where",
+       "the",
+       "nearest",
+       "pharmacy",
+       "is"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Do you know where the nearest pharmacy is?"
+     ],
+     "explanation": "Ichki savolda the nearest pharmacy egasi is dan oldin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Could",
+       "you",
+       "tell",
+       "me",
+       "when",
+       "the",
+       "next",
+       "bus",
+       "leaves"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Could you tell me when the next bus leaves?"
+     ],
+     "explanation": "When dan keyin ega va fe’l tartibini saqlang."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "asked",
+       "him",
+       "why",
+       "he",
+       "looked",
+       "so",
+       "worried"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I asked him why he looked so worried."
+     ],
+     "explanation": "Asked dan keyin ichki savol darak gap tartibida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "wanted",
+       "to",
+       "know",
+       "whether",
+       "we",
+       "had",
+       "enough",
+       "time"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She wanted to know whether we had enough time."
+     ],
+     "explanation": "Whether dan keyin ega, so‘ng fe’l keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Do",
+       "you",
+       "remember",
+       "what",
+       "Maya",
+       "ordered",
+       "for",
+       "lunch"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Do you remember what Maya ordered for lunch?"
+     ],
+     "explanation": "What dan keyin ega bo‘lgan Maya keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "receptionist",
+       "asked",
+       "me",
+       "where",
+       "I",
+       "was",
+       "staying"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The receptionist asked me where I was staying."
+     ],
+     "explanation": "Where dan keyin ega va fe’l tartibini ishlating."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Do you know where Ali live?",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "lives"
+     ],
+     "explanation": "Hozirgi zamonda Ali bilan fe’lga -s qo‘shiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She asked me if I was need help.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "needed"
+     ],
+     "explanation": "Bu gapda need asosiy fe’l bo‘lib, o‘tgan zamon shakli kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He asked whether the doors was locked.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "were"
+     ],
+     "explanation": "The doors ko‘plikda, shuning uchun were ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I wonder if the café are open.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "is"
+     ],
+     "explanation": "The café birlikda bo‘lgani uchun is kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Maya asked what I wanted to ate.",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "eat"
+     ],
+     "explanation": "To dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The driver asked where we had parked the car yesterday.",
+     "config": {
+      "errorIndex": 9,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the day before"
+     ],
+     "explanation": "Bayon qilingan o‘tgan savolda yesterday o‘rniga odatda the day before ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Quyidagi gap va iboralarni so‘z tartibiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Bevosita savol tartibi"
+       },
+       {
+        "id": "c2",
+        "label": "Ichki savol tartibi"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "Where is the station?",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "where the station is",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "What did she order?",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "what she ordered",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "Are the seats free?",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "whether the seats are free",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "When does the shop close?",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "when the shop closes",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bekat qayerdaligini bilasizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Do you know where the station is?",
+      "Do you know where the bus stop is?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U mendan nimani xohlashimni so‘radi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He asked me what I wanted.",
+      "She asked me what I wanted."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Kafe ochiqmi, bilmoqchiman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I want to know if the café is open.",
+      "I want to know whether the café is open."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Keyingi avtobus qachon kelishini ayta olasizmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Can you tell me when the next bus arrives?",
+      "Could you tell me when the next bus arrives?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular qayerda qolganini so‘radim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I asked where they had stayed.",
+      "I asked them where they had stayed."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

@@ -1,0 +1,660 @@
+{
+ "unit": 74,
+ "section": "Articles and nouns",
+ "sectionUz": "Artikllar va otlar",
+ "title": "The 2 (school / the school etc.)",
+ "level": "B2",
+ "summary": "Maktab muassasa sifatida yoki aniq bino sifatida kelganda artiklni to‘g‘ri tanlaysiz.",
+ "explanation": "<p>School so‘zi ta’lim olish faoliyatini bildirsa, odatda artiklsiz ishlatiladi: go to school, be at school. Muayyan maktab binosini nazarda tutsak, the school deymiz.</p>\n<h3>Ta’lim olish ma’nosida artiklsiz</h3>\n<p>Kimdir o‘quvchi sifatida maktabga borishi, maktabda o‘qishi yoki o‘qishni boshlashi haqida gapirsak, school oldidan the qo‘yilmaydi. Bu holatda school aniq binoni emas, ta’lim olish faoliyatini anglatadi.</p>\n<ul><li>My younger brother started school at six.<br><em>Ukam olti yoshida maktabga bordi.</em></li><li>The children are at school until three.<br><em>Bolalar soat uchgacha maktabda bo‘lishadi.</em></li></ul>\n<h3>Aniq maktab binosi haqida</h3>\n<p>Muayyan maktab binosiga borish, uning manzili yoki binosidagi biror ish haqida gap ketganda the school ishlatiladi. Masalan, kimnidir kutib olish yoki binoni ta’mirlash uchun borish maktabda o‘qish ma’nosidan farq qiladi.</p>\n<ul><li>I went to the school to meet her teacher.<br><em>Uning o‘qituvchisi bilan uchrashish uchun maktabga bordim.</em></li><li>The school on Oak Street closes at six.<br><em>Oak ko‘chasidagi maktab soat oltida yopiladi.</em></li></ul>\n<h3>Bir xil harakat, boshqa ma’no</h3>\n<p>Ba’zi gaplarda artikl bor-yo‘qligi maktabni qanday ma’noda ishlatayotganimizga bog‘liq. At school o‘quvchi sifatidagi holatni, at the school esa muayyan joy yoki binoni ko‘rsatishi mumkin; ma’noni vaziyat belgilaydi.</p>\n<ul><li>Samira is at school, taking her final exams.<br><em>Samira maktabda yakuniy imtihonlarini topshiryapti.</em></li><li>Samira is at the school, waiting by the main entrance.<br><em>Samira maktab binosida, asosiy kirish eshigi yonida kutyapti.</em></li></ul>\n<h3>School bilan ko‘p uchraydigan birikmalar</h3>\n<p>Start school va leave school kabi birikmalarda school odatda artiklsiz keladi, chunki gap maktab ta’limi haqida. Lekin muayyan maktabni aniq ko‘rsatadigan so‘zlar bo‘lsa, the school shakli ishlatiladi.</p>\n<ul><li>Most children start school at about five.<br><em>Aksariyat bolalar taxminan besh yoshida maktabga borishni boshlaydi.</em></li><li>He left school and found a job.<br><em>U maktabni tugatib, ish topdi.</em></li></ul>\n<h3>School bilan artikl tanlash</h3>\n<table><thead><tr><th>Ma’no</th><th>Shakl</th><th>Misol</th></tr></thead><tbody><tr><td>Maktabda o‘qish yoki o‘quvchi bo‘lish</td><td>school</td><td>go to school</td></tr><tr><td>Muayyan maktab binosi yoki maktab</td><td>the school</td><td>go to the school</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>O‘qish faoliyatini nazarda tutsangiz, ko‘pincha school oldidan the ishlatmang.</li><li>Aniq bino, manzil yoki maktabni ko‘rsatsangiz, the school ishlating.</li><li>Go to school va go to the school birikmalarining ma’nosini gapdagi vaziyatdan aniqlang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>At six, Asal started the school.</s><br>✓ <strong>At six, Asal started school.</strong><br>Maktab ta’limini boshlash ma’nosidagi start school birikmasi artiklsiz keladi.</li><li>✗ <s>He is at the school as a pupil, taking lessons.</s><br>✓ <strong>He is at school as a pupil, taking lessons.</strong><br>O‘quvchi sifatida maktabda bo‘lish maktab binosini emas, ta’lim olish holatini bildiradi.</li><li>✗ <s>We visited school on Sunday to repair its roof.</s><br>✓ <strong>We visited the school on Sunday to repair its roof.</strong><br>Tomini ta’mirlash uchun borilayotgan muayyan bino nazarda tutilgan.</li><li>✗ <s>After finishing his education, he left the school.</s><br>✓ <strong>After finishing his education, he left school.</strong><br>Leave school ta’limni tugatish ma’nosida artiklsiz ishlatiladi.</li><li>✗ <s>The workers went to school building to fix the windows.</s><br>✓ <strong>The workers went to the school building to fix the windows.</strong><br>Muayyan maktab binosi haqida gap ketganda uning oldidan the keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "At six, my cousin started ___ as a pupil.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the school"
+       },
+       {
+        "key": "B",
+        "text": "a school"
+       },
+       {
+        "key": "C",
+        "text": "school"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "O‘quvchi sifatida ta’limni boshlash ma’nosida school artiklsiz keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We went to ___ shown on the map to meet the principal.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "school"
+       },
+       {
+        "key": "B",
+        "text": "the school"
+       },
+       {
+        "key": "C",
+        "text": "a school"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Xaritada ko‘rsatilgan muayyan maktab binosi nazarda tutilgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Madinabonu is at ___ now; her lessons finish at three.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the school"
+       },
+       {
+        "key": "B",
+        "text": "a school"
+       },
+       {
+        "key": "C",
+        "text": "school"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Darsda o‘quvchi sifatida bo‘lish at school bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The engineers entered ___ to inspect its roof; classes were elsewhere.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "school"
+       },
+       {
+        "key": "B",
+        "text": "a school"
+       },
+       {
+        "key": "C",
+        "text": "the school"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Muhandislar darsga emas, aniq maktab binosini tekshirishga kirishgan."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Most children start ___ at about five.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a school"
+       },
+       {
+        "key": "B",
+        "text": "the school"
+       },
+       {
+        "key": "C",
+        "text": "school"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Start school maktab ta’limini boshlashni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ on Elm Street has a new sports hall.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "The school"
+       },
+       {
+        "key": "B",
+        "text": "A school"
+       },
+       {
+        "key": "C",
+        "text": "School"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Elm ko‘chasidagi aniq maktab haqida gap ketyapti."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "After many years of study, he left ___ and started work.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "the school"
+       },
+       {
+        "key": "B",
+        "text": "school"
+       },
+       {
+        "key": "C",
+        "text": "a school"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Leave school ta’limni tugatishni anglatadi va artiklsiz ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The caretaker locked ___ after checking every classroom.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "a school"
+       },
+       {
+        "key": "B",
+        "text": "school"
+       },
+       {
+        "key": "C",
+        "text": "the school"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Qorovul aniq binoni qulflagan, shuning uchun the school kerak."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "At six, Farida began ___ (school) as a pupil.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "school"
+     ],
+     "explanation": "O‘quvchi sifatida ta’limni boshlash ma’nosida school artiklsiz keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We went to ___ (school) shown on the map to meet the principal.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the school"
+     ],
+     "explanation": "Xaritada ko‘rsatilgan aniq maktab binosi nazarda tutilgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Karim is at ___ (school) now; his lessons finish at three.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "school"
+     ],
+     "explanation": "Darsda o‘quvchi sifatida bo‘lish at school bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please wait outside ___ (school) on Elm Street; that is the building.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the school"
+     ],
+     "explanation": "Elm ko‘chasidagi muayyan bino haqida gap ketyapti."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "After graduation, she left ___ (school) and started work.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "school"
+     ],
+     "explanation": "Leave school ta’limni tugatish ma’nosini beradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Workers entered ___ (school) to repair its roof while classes were elsewhere.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "the school"
+     ],
+     "explanation": "Ishchilar darsga emas, maktabning aniq binosiga kirishgan."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Most children start ___ (school) around the age of five.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "school"
+     ],
+     "explanation": "Start school maktab ta’limini boshlashni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The bus brought the pupils to ___ (school) for their lessons.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "school"
+     ],
+     "explanation": "O‘quvchilar darsga borishi to school bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "At",
+       "seven,",
+       "my",
+       "cousin",
+       "started",
+       "school",
+       "in",
+       "Samarkand"
+      ],
+      "distractors": [
+       "the"
+      ]
+     },
+     "acceptedAnswers": [
+      "At seven, my cousin started school in Samarkand."
+     ],
+     "explanation": "Maktabga o‘quvchi sifatida borishni boshlash ma’nosida school artiklsiz keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "went",
+       "to",
+       "the",
+       "school",
+       "to",
+       "meet",
+       "her",
+       "teacher"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We went to the school to meet her teacher."
+     ],
+     "explanation": "Aniq maktab binosiga borilgani uchun the school ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "My",
+       "brother",
+       "is",
+       "at",
+       "school",
+       "until",
+       "three",
+       "today"
+      ],
+      "distractors": [
+       "the"
+      ]
+     },
+     "acceptedAnswers": [
+      "My brother is at school until three today."
+     ],
+     "explanation": "Darslarda o‘quvchi bo‘lib qatnashish at school bilan ifodalanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "school",
+       "on",
+       "this",
+       "street",
+       "closes",
+       "at",
+       "six"
+      ],
+      "distractors": [
+       "a"
+      ]
+     },
+     "acceptedAnswers": [
+      "The school on this street closes at six."
+     ],
+     "explanation": "Ko‘chadagi aniq maktab haqida gap ketgani uchun the ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "After",
+       "school,",
+       "Dilshod",
+       "went",
+       "home",
+       "by",
+       "bus"
+      ],
+      "distractors": [
+       "the"
+      ]
+     },
+     "acceptedAnswers": [
+      "After school, Dilshod went home by bus."
+     ],
+     "explanation": "After school birikmasi maktab mashg‘ulotlaridan keyingi vaqtni anglatadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "left",
+       "school",
+       "and",
+       "found",
+       "jobs",
+       "in",
+       "Tashkent"
+      ],
+      "distractors": [
+       "the"
+      ]
+     },
+     "acceptedAnswers": [
+      "They left school and found jobs in Tashkent."
+     ],
+     "explanation": "Leave school ta’limni tugatish ma’nosida artiklsiz ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "At six, Asal started the school.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "∅"
+     ],
+     "explanation": "Maktabda o‘qishni boshlash ma’nosidagi start school artiklsiz keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He is at the school as a pupil, taking lessons.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "∅"
+     ],
+     "explanation": "O‘quvchi sifatidagi holat at school bilan ifodalanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We visited school on Sunday to repair its roof.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the school"
+     ],
+     "explanation": "Tomini ta’mirlash uchun borilgan muayyan bino nazarda tutilgan."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The workers went to school building to fix the windows.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "the school"
+     ],
+     "explanation": "Aniq maktab binosi oldidan the school building deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "After finishing his education, he left the school.",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "∅"
+     ],
+     "explanation": "Leave school o‘qishni tugatish ma’nosida artiklsiz keladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni ma’nosiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Ta’lim faoliyati: school"
+       },
+       {
+        "id": "c2",
+        "label": "Aniq bino: the school"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "go to school to study",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "be at school as a pupil",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "start school at five",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "leave school and find a job",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "go to the school to repair its roof",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "wait outside the school on Elm Street",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "the school near the river has a new hall",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "visit the school building on Sunday",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U olti yoshida maktabga bordi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He started school at six.",
+      "She started school at six."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men o‘qituvchisi bilan uchrashish uchun maktabga bordim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I went to the school to meet her teacher.",
+      "I went to the school to meet his teacher."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U hozir darsda, maktabda.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He is at school now, taking lessons.",
+      "She is at school now, taking lessons."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ko‘chamizdagi maktab soat oltida yopiladi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The school on our street closes at six."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U maktabni tugatib, ish topdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He left school and found a job.",
+      "She left school and found a job."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

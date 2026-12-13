@@ -1,0 +1,670 @@
+{
+ "unit": 27,
+ "section": "Modals",
+ "sectionUz": "Modal fe’llar",
+ "title": "Could (do) and could have (done)",
+ "level": "B2",
+ "summary": "Could do va could have done orqali hozirgi, kelajakdagi va o‘tmishdagi ehtimollarni ifodalashni o‘rganasiz.",
+ "explanation": "<p>Could do hozir yoki kelajakda yuz berishi mumkin bo‘lgan narsani, could have done esa o‘tmishda bo‘lishi mumkin bo‘lgan yoki amalga oshmay qolgan imkoniyatni bildiradi. Bu shakllar ehtimolni aniq fakt yoki qat’iy xulosadan ajratishga yordam beradi.</p> <h3>Hozirgi va kelajakdagi ehtimol: could do</h3> <p><strong>Could + fe’lning asosiy shakli</strong> hozirgi holat yoki kelajak rejasi haqida ehtimol, taxmin yoxud mumkin bo‘lgan variantni bildiradi. Bu shakl gapiruvchi natijani aniq deb bilmasligini ko‘rsatadi.</p>\n<ul><li>The café could be busy tonight.<br><em>Kafe bugun kechqurun gavjum bo‘lishi mumkin.</em></li><li>We could take the earlier train.<br><em>Biz ertaroq poyezdga chiqishimiz mumkin.</em></li></ul>\n<h3>O‘tmishdagi ehtimol: could have done</h3>\n<p><strong>Could have + past participle</strong> o‘tmishda sodir bo‘lgan bo‘lishi mumkin bo‘lgan ish yoki holat haqida taxmin qiladi. Gapiruvchi bu ish rostdan bo‘lganini tasdiqlamaydi.</p>\n<ul><li>Nodira could have left her phone in the taxi.<br><em>Nodira telefonini taksida qoldirgan bo‘lishi mumkin.</em></li><li>The noise could have come from the kitchen.<br><em>Shovqin oshxonadan chiqqan bo‘lishi mumkin.</em></li></ul>\n<h3>Amalga oshmay qolgan imkoniyat</h3>\n<p>Kontekstda <strong>could have done</strong> o‘tmishda biror ishni qilish imkoniyati bo‘lganini, ammo u amalga oshmaganini anglatishi mumkin. Ba’zan bu shakl yengil tanbeh yoki afsusni ham bildiradi.</p>\n<ul><li>You could have called me after the meeting.<br><em>Yig‘ilishdan keyin menga qo‘ng‘iroq qilishing mumkin edi.</em></li><li>We could have booked a table, but we forgot.<br><em>Stol band qilishimiz mumkin edi, lekin esimizdan chiqibdi.</em></li></ul>\n<h3>Inkor va so‘roq shakllari</h3>\n<p>Inkor shaklida <strong>couldn’t</strong> dan keyin fe’lning asosiy shakli, o‘tmish shaklida esa <strong>have + past participle</strong> keladi. So‘roqda <strong>could</strong> egadan oldinga chiqadi.</p>\n<ul><li>It couldn’t be the right address.<br><em>Bu to‘g‘ri manzil bo‘lishi mumkin emas.</em></li><li>Could they have missed the last bus?<br><em>Ular oxirgi avtobusga ulgurmay qolgan bo‘lishi mumkinmi?</em></li></ul>\n<h3>Could shakllari</h3>\n<table><thead><tr><th>Shakl</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Ijobiy: hozir yoki kelajak</td><td>Ega + could + fe’lning asosiy shakli</td><td>It could rain.</td></tr><tr><td>Inkor: hozir yoki kelajak</td><td>Ega + couldn’t + fe’lning asosiy shakli</td><td>It couldn’t rain.</td></tr><tr><td>So‘roq: hozir yoki kelajak</td><td>Could + ega + fe’lning asosiy shakli?</td><td>Could it rain?</td></tr><tr><td>Ijobiy: o‘tmish</td><td>Ega + could have + past participle</td><td>It could have rained.</td></tr><tr><td>Inkor: o‘tmish</td><td>Ega + couldn’t have + past participle</td><td>It couldn’t have rained.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Could dan keyin fe’lning asosiy shaklini ishlating: could go, could be.</li><li>O‘tmish uchun have dan keyin past participle qo‘ying: could have gone, could have seen.</li><li>Could have done taxminmi yoki o‘tkazib yuborilgan imkoniyatmi — buni ko‘pincha kontekst ko‘rsatadi.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>She could went home early.</s><br>✓ <strong>She could go home early.</strong><br>Could dan keyin fe’lning asosiy shakli keladi, past simple shakli emas.</li><li>✗ <s>They could have hear the announcement.</s><br>✓ <strong>They could have heard the announcement.</strong><br>Could have dan keyin fe’lning past participle shakli kerak.</li><li>✗ <s>It could rains later.</s><br>✓ <strong>It could rain later.</strong><br>Could dan keyingi fe’lga -s qo‘shilmaydi.</li><li>✗ <s>Could he have saw the message?</s><br>✓ <strong>Could he have seen the message?</strong><br>Have dan keyin see fe’lining past participle shakli seen ishlatiladi.</li><li>✗ <s>There could has been a problem.</s><br>✓ <strong>There could have been a problem.</strong><br>Could dan keyin have keladi, has emas.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The lights are off; the shop ___ closed.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "could have been"
+       },
+       {
+        "key": "B",
+        "text": "could be"
+       },
+       {
+        "key": "C",
+        "text": "could being"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Gap hozirgi holat haqidagi ehtimolni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I can’t find my card. I ___ it at the office.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "could left"
+       },
+       {
+        "key": "B",
+        "text": "could have left"
+       },
+       {
+        "key": "C",
+        "text": "could leave"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Kartani qayerda qoldirganlik haqidagi o‘tmish taxmini uchun could have left kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ the bus, but we chose to walk.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "could have taken"
+       },
+       {
+        "key": "B",
+        "text": "could took"
+       },
+       {
+        "key": "C",
+        "text": "could take"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Avtobusga chiqish o‘tmishdagi, amalga oshmagan imkoniyat edi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Take a jacket; it ___ cold this evening.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "could get"
+       },
+       {
+        "key": "B",
+        "text": "could have got"
+       },
+       {
+        "key": "C",
+        "text": "could gets"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu kelajakdagi ehtimol, shuning uchun could dan keyin asosiy shakl keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ the delivery have arrived already?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "Could"
+       },
+       {
+        "key": "B",
+        "text": "Did could"
+       },
+       {
+        "key": "C",
+        "text": "Could have"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "O‘tmishdagi ehtimol so‘rog‘ida tuzilma Could + ega + have bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "That ___ Sara; she is abroad this week.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "could be"
+       },
+       {
+        "key": "B",
+        "text": "could being"
+       },
+       {
+        "key": "C",
+        "text": "could have been"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Bu hozirgi shaxsni aniqlash haqidagi taxmin."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The roads were clear, so the trip ___ much longer.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "could have taken"
+       },
+       {
+        "key": "B",
+        "text": "could take"
+       },
+       {
+        "key": "C",
+        "text": "could took"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Trip o‘tmishda bo‘lgani uchun could have taken ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "You ___ the museum before it closed yesterday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "could visited"
+       },
+       {
+        "key": "B",
+        "text": "could have visited"
+       },
+       {
+        "key": "C",
+        "text": "could visit"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Yopilishdan oldin tashrif buyurish o‘tmishdagi imkoniyat edi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "This road ___ (be) closed after the storm.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "could be"
+     ],
+     "explanation": "Gap hozirgi holat haqidagi ehtimolni bildiradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ (take) a taxi if the buses stop.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "could take"
+     ],
+     "explanation": "Bu kelajakda amalga oshishi mumkin bo‘lgan variant."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "___ the noise ___ (come) from upstairs?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "Could the noise come"
+     ],
+     "explanation": "So‘roq shaklida could egadan oldin keladi, fe’l esa asosiy shaklda bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The package ___ (arrive) yesterday, but I haven’t checked.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "could have arrived"
+     ],
+     "explanation": "Yesterdy bilan berilgan o‘tmish taxminida could have + past participle kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Amir ___ (leave) his wallet at the office.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "could have left"
+     ],
+     "explanation": "Bu hamyon qayerda qolgan bo‘lishi mumkinligi haqidagi o‘tmish taxmini."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The speakers were off, so they ___ (not hear) the announcement.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "could not have heard",
+      "couldn't have heard"
+     ],
+     "explanation": "O‘tmishda eshitish imkoni bo‘lmagani uchun could not have heard ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "You ___ (ask) Salma for directions before leaving.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "could have asked"
+     ],
+     "explanation": "Bu ketishdan oldin foydalanish mumkin bo‘lgan, ammo o‘tib ketgan imkoniyat."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The file ___ (not be) correct; check its name.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "could not be",
+      "couldn't be"
+     ],
+     "explanation": "Hozirgi taxminni inkor qilish uchun couldn’t be ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "It",
+       "could",
+       "rain",
+       "before",
+       "the",
+       "match",
+       "starts"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "It could rain before the match starts."
+     ],
+     "explanation": "Could dan keyin rain asosiy shaklda keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Mina",
+       "could",
+       "have",
+       "left",
+       "her",
+       "notebook",
+       "at",
+       "school"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Mina could have left her notebook at school."
+     ],
+     "explanation": "O‘tmish taxminida have dan keyin left ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "could",
+       "try",
+       "the",
+       "new",
+       "café",
+       "after",
+       "work"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We could try the new café after work."
+     ],
+     "explanation": "Kelajakdagi variant could + try shaklida tuziladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "delay",
+       "could",
+       "have",
+       "caused",
+       "some",
+       "confusion"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The delay could have caused some confusion."
+     ],
+     "explanation": "O‘tmishdagi ehtimol uchun caused past participle shakli kerak."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Could",
+       "this",
+       "email",
+       "be",
+       "from",
+       "the",
+       "bank"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Could this email be from the bank?"
+     ],
+     "explanation": "So‘roqda could egadan oldinga chiqadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "You",
+       "could",
+       "have",
+       "checked",
+       "the",
+       "opening",
+       "hours",
+       "online"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "You could have checked the opening hours online."
+     ],
+     "explanation": "Could have checked o‘tmishdagi amalga oshmagan imkoniyatni bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The keys could have be in your bag.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "been"
+     ],
+     "explanation": "Could have dan keyin be fe’lining past participle shakli been keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It could rains later this evening.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "rain"
+     ],
+     "explanation": "Could dan keyin fe’lning asosiy shakli ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He could have took the wrong train.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "taken"
+     ],
+     "explanation": "Take fe’lining past participle shakli taken."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Could they have forgot the appointment?",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "forgotten"
+     ],
+     "explanation": "Have dan keyin forget fe’lining past participle shakli forgotten keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The message could have came from Dilorom.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "come"
+     ],
+     "explanation": "Come fe’lining past participle shakli come bilan bir xil."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She could has left her umbrella here.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have"
+     ],
+     "explanation": "Could dan keyin ega qanday bo‘lishidan qat’i nazar have ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ma’nosiga qarab guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Hozir yoki kelajak ehtimoli"
+       },
+       {
+        "id": "c2",
+        "label": "O‘tmish taxmini"
+       },
+       {
+        "id": "c3",
+        "label": "O‘tkazib yuborilgan imkoniyat"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "The train could be late tonight.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "Ravshan could have left his keys at work.",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "We could have ordered dinner earlier, but we didn’t.",
+        "category": "c3"
+       },
+       {
+        "id": "i4",
+        "text": "This path could get muddy after the rain.",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "The parcel could have gone to the wrong address.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "You could have told me about the change.",
+        "category": "c3"
+       },
+       {
+        "id": "i7",
+        "text": "There could be a pharmacy near the station.",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "They could have taken the earlier flight.",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "I could have saved the document before closing it.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bugun kechqurun yomg‘ir yog‘ishi mumkin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It could rain this evening.",
+      "It could rain tonight."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U kalitlarini uyda qoldirgan bo‘lishi mumkin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He could have left his keys at home.",
+      "She could have left her keys at home."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz oldinroq stol band qilishimiz mumkin edi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We could have booked a table earlier."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu xabar bankdan bo‘lishi mumkinmi?",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Could this message be from the bank?",
+      "Could this text be from the bank?"
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular oxirgi avtobusga ulgurmay qolgan bo‘lishi mumkin.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They could have missed the last bus."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

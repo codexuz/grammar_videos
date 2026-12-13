@@ -1,0 +1,686 @@
+{
+ "unit": 138,
+ "section": "Phrasal verbs",
+ "sectionUz": "Frazali fe’llar",
+ "title": "Phrasal verbs 2: in/out",
+ "level": "B2",
+ "summary": "In va out bilan keladigan phrasal verb’larni ma’no va gapdagi o‘rniga qarab to‘g‘ri ishlatasiz.",
+ "explanation": "<p>Phrasal verb — fe’l va undan keyin keladigan qisqa so‘z birikib, yangi ma’no beradigan tuzilma. In va out ko‘pincha ichkariga kirish yoki tashqariga chiqishni bildiradi, ammo ayrim birikmalarda ma’noni alohida yodlash kerak.</p>\n<h3>In va out: yo‘nalish va ma’no</h3>\n<p><strong>In</strong> ko‘pincha ichkariga kirish yoki biror narsaga qo‘shishni, <strong>out</strong> esa tashqariga chiqish yoki ma’lumotni bilib olishni anglatadi. Lekin ma’no doim so‘zma-so‘z bo‘lavermaydi: <strong>find out</strong> — «bilmoq, aniqlamoq».</p>\n<ul><li>Come in and sit down.<br><em>Kiring va o‘tiring.</em></li><li>The children went out after lunch.<br><em>Bolalar tushlikdan keyin tashqariga chiqishdi.</em></li></ul>\n<h3>Kundalik vaziyatlardagi birikmalar</h3>\n<p>Sayohatda <strong>check in</strong> — kelganingizni qayd ettirish, <strong>check out</strong> esa mehmonxonadan ketayotganda hisob-kitobni yakunlashdir. Mashinaga chiqish uchun <strong>get in the car</strong>, undan tushish uchun esa <strong>get out of the car</strong> ishlatiladi.</p>\n<ul><li>We checked in at the hotel at four.<br><em>Biz mehmonxonada soat to‘rtda ro‘yxatdan o‘tdik.</em></li><li>They checked out of the hotel early.<br><em>Ular mehmonxonadan erta chiqib ketishdi.</em></li></ul>\n<h3>To‘ldiruvchi qayerda keladi?</h3>\n<p><strong>Hand in</strong> va <strong>fill in</strong> kabi ayrim birikmalarda ot to‘ldiruvchi fe’l bilan qisqa so‘z orasida yoki undan keyin kelishi mumkin. Olmosh ishlatilganda esa u doim o‘rtada turadi: fe’l + olmosh + qisqa so‘z.</p>\n<ul><li>Please hand in your form today.<br><em>Iltimos, shaklni bugun topshiring.</em></li><li>Please hand it in today.<br><em>Iltimos, uni bugun topshiring.</em></li></ul>\n<h3>Ba’zi birikmalarni yaxlit o‘rganing</h3>\n<p><strong>Find out</strong> — ma’lumotni aniqlash, <strong>move in</strong> esa yangi uyga ko‘chib kirishdir. Bu ma’nolarni faqat <strong>in</strong> yoki <strong>out</strong> so‘zidan taxmin qilmang; butun phrasal verb’ni va odatda u bilan keladigan so‘zlarni birga yodlang.</p>\n<ul><li>I found out the train time online.<br><em>Men poyezd vaqtini internetdan bilib oldim.</em></li><li>They moved in last Saturday.<br><em>Ular o‘tgan shanba yangi uylariga ko‘chib kirishdi.</em></li></ul>\n<h3>Ko‘p ishlatiladigan in/out birikmalari</h3>\n<table><thead><tr><th>Birikma</th><th>Ma’nosi</th><th>Namuna qolipi</th></tr></thead><tbody><tr><td>come in / go out</td><td>ichkariga kirmoq / tashqariga chiqmoq</td><td>come in; go out</td></tr><tr><td>check in / check out</td><td>mehmonxonada qayd ettirmoq / chiqishda hisob-kitob qilmoq</td><td>check in at a hotel; check out of a hotel</td></tr><tr><td>get in / get out of</td><td>transportga chiqmoq / transportdan tushmoq</td><td>get in the car; get out of the car</td></tr><tr><td>hand in / fill in</td><td>topshirmoq / bo‘sh joyni to‘ldirmoq</td><td>hand in a form; fill in a form</td></tr><tr><td>find out / move in</td><td>aniqlamoq / yangi uyga ko‘chib kirmoq</td><td>find out the answer; move in</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Olmosh bilan: hand it in, fill it in — olmosh fe’l bilan in/out orasida turadi.</li><li>Mashina uchun get in the car deyiladi; undan tushishda get out of the car ishlatiladi.</li><li>Phrasal verb’ni gapdagi vaziyat bilan birga yodlang: check in — kelganda, check out — ketayotganda.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>Please hand out your homework to the teacher.</s><br>✓ <strong>Please hand in your homework to the teacher.</strong><br>Topshiriqni o‘qituvchiga topshirishda hand in ishlatiladi.</li><li>✗ <s>I found in the answer online.</s><br>✓ <strong>I found out the answer online.</strong><br>Ma’lumotni aniqlash yoki bilib olish ma’nosi find out bilan beriladi.</li><li>✗ <s>We got out the car near the station.</s><br>✓ <strong>We got out of the car near the station.</strong><br>Transportdan tushishni get out of bilan aytamiz.</li><li>✗ <s>They checked out at the hotel when they arrived.</s><br>✓ <strong>They checked in at the hotel when they arrived.</strong><br>Mehmonxonaga kelganda qayd ettirish uchun check in ishlatiladi.</li><li>✗ <s>Please come out and sit inside.</s><br>✓ <strong>Please come in and sit inside.</strong><br>Ichkariga kirishni come in bildiradi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The door is open; please ___ and wait here.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "check out"
+       },
+       {
+        "key": "B",
+        "text": "go out"
+       },
+       {
+        "key": "C",
+        "text": "come in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Ichkariga kirish uchun come in ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The receptionist asked us to ___ at noon.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "check in"
+       },
+       {
+        "key": "B",
+        "text": "check out"
+       },
+       {
+        "key": "C",
+        "text": "find out"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Mehmonxonadan ketishda check out qilinadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Hana ___ her application before the deadline.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "handed in"
+       },
+       {
+        "key": "B",
+        "text": "went out"
+       },
+       {
+        "key": "C",
+        "text": "found out"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Arizani topshirish hand in bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Can you ___ who called this morning?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "find out"
+       },
+       {
+        "key": "B",
+        "text": "get in"
+       },
+       {
+        "key": "C",
+        "text": "move in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Kim qo‘ng‘iroq qilganini aniqlash — find out."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The driver opened the door, so we ___.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "got in the taxi"
+       },
+       {
+        "key": "B",
+        "text": "went out the taxi"
+       },
+       {
+        "key": "C",
+        "text": "checked out the taxi"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Transportga chiqish uchun get in ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They ___ every Friday to see a film.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "go out"
+       },
+       {
+        "key": "B",
+        "text": "hand in"
+       },
+       {
+        "key": "C",
+        "text": "come in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Uy tashqarisida vaqt o‘tkazish ma’nosida go out ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please ___ the missing details on this form.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "fill in"
+       },
+       {
+        "key": "B",
+        "text": "check out"
+       },
+       {
+        "key": "C",
+        "text": "move in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Shakldagi bo‘sh ma’lumotlarni to‘ldirish fill in bilan aytiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "After buying furniture, they ___ last weekend.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "checked out"
+       },
+       {
+        "key": "B",
+        "text": "found out"
+       },
+       {
+        "key": "C",
+        "text": "moved in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Yangi uyga ko‘chib kirish move in bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please ___ and take your shoes off. (come)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "come in"
+     ],
+     "explanation": "Uy yoki xonaga kirish come in bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We ___ of the guesthouse at ten. (check)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "checked out"
+     ],
+     "explanation": "Mehmonxonadan ketishda check out ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Sam ___ the assignment before dinner. (hand)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "handed in"
+     ],
+     "explanation": "Vazifani topshirishda hand in ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I want to ___ why the meeting was cancelled. (find)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "find out"
+     ],
+     "explanation": "Sababni bilib olish find out bilan aytiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children ___ to play after lunch. (go)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "went out"
+     ],
+     "explanation": "Tashqariga chiqish ma’nosida go out ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please ___ the car beside the entrance. (get)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "get out of"
+     ],
+     "explanation": "Mashina ichidan chiqish uchun get out of ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please ___ the van; we are leaving now. (get)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "get in",
+      "get into"
+     ],
+     "explanation": "Transportga chiqishda get in yoki get into ishlatish mumkin."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "After the decorators finished, we ___ last Sunday. (move)",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "moved in"
+     ],
+     "explanation": "Uyga ko‘chib kirish move in bilan ifodalanadi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "come",
+       "in",
+       "and",
+       "make",
+       "yourself",
+       "comfortable"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "Please come in and make yourself comfortable."
+     ],
+     "explanation": "Come in birikmasida in fe’ldan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "handed",
+       "in",
+       "the",
+       "report",
+       "before",
+       "lunch"
+      ],
+      "distractors": [
+       "out"
+      ]
+     },
+     "acceptedAnswers": [
+      "He handed in the report before lunch.",
+      "He handed the report in before lunch."
+     ],
+     "explanation": "Hand in ajraladigan birikma; ot ikki o‘rinda ham kelishi mumkin."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "checked",
+       "out",
+       "of",
+       "the",
+       "hotel",
+       "at",
+       "ten"
+      ],
+      "distractors": [
+       "in"
+      ]
+     },
+     "acceptedAnswers": [
+      "We checked out of the hotel at ten."
+     ],
+     "explanation": "Mehmonxonadan ketish check out of bilan ifodalanadi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "found",
+       "out",
+       "who",
+       "left",
+       "the",
+       "window",
+       "open"
+      ],
+      "distractors": [
+       "in"
+      ]
+     },
+     "acceptedAnswers": [
+      "I found out who left the window open."
+     ],
+     "explanation": "Find out birikmasi biror narsani aniqlash ma’nosini beradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "children",
+       "went",
+       "out",
+       "after",
+       "finishing",
+       "their",
+       "homework"
+      ],
+      "distractors": [
+       "in"
+      ]
+     },
+     "acceptedAnswers": [
+      "The children went out after finishing their homework."
+     ],
+     "explanation": "Tashqariga chiqish uchun go out ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "got",
+       "in",
+       "the",
+       "car",
+       "and",
+       "drove",
+       "away"
+      ],
+      "distractors": [
+       "of"
+      ]
+     },
+     "acceptedAnswers": [
+      "They got in the car and drove away."
+     ],
+     "explanation": "Mashinaga chiqish uchun get in the car deyiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We checked in of the hotel at noon.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "out"
+     ],
+     "explanation": "Mehmonxonadan chiqish check out of bilan ifodalanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "For marking, Mina handed out her essay to the teacher.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Ishni tekshirish uchun topshirishda hand in ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I found in the exact address online.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "out"
+     ],
+     "explanation": "Manzilni aniqlash ma’nosida find out deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Please come out and sit inside the office.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Ofis ichkarisiga kirish uchun come in ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They checked out at reception when they arrived.",
+     "config": {
+      "errorIndex": 2,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Kelganda ro‘yxatdan o‘tish check in bilan aytiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The workers brought the boxes inside, and we moved out.",
+     "config": {
+      "errorIndex": 9,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Yangi uyga ko‘chib kirish move in deyiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birikmalarni in yoki out bilan kelishiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "In bilan"
+       },
+       {
+        "id": "c2",
+        "label": "Out bilan"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "come in",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "check in at reception",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "hand in your homework",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "fill in the form",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "get in the car",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "go out for dinner",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "check out of the hotel",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "get out of the taxi",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "find out the answer",
+        "category": "c2"
+       },
+       {
+        "id": "i10",
+        "text": "move out of the flat",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Iltimos, ichkariga kiring.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Please come in."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U hisobotni juma kuni topshirdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She handed in the report on Friday.",
+      "He handed in the report on Friday.",
+      "They handed in the report on Friday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz mehmonxonadan tushda chiqib ketdik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We checked out of the hotel at noon."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Mashinaga ehtiyotkorlik bilan o‘tiring.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Get in the car carefully.",
+      "Get into the car carefully."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U poyezd qachon ketishini bilib oldi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She found out when the train left.",
+      "He found out when the train left.",
+      "They found out when the train left."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

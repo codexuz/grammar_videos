@@ -1,0 +1,715 @@
+{
+ "unit": 45,
+ "section": "Passive",
+ "sectionUz": "Majhul nisbat",
+ "title": "It is said that … he is said to … he is supposed to …",
+ "level": "C1",
+ "summary": "Aytish, taxmin qilish va kutilgan ishlarni passive shakllar bilan ifodalashni o‘rganasiz.",
+ "explanation": "<p>Bu tuzilmalar gapiruvchi manbani aytmasdan xabar, fikr yoki taxminni berishga yordam beradi. <strong>It is said that …</strong>, <strong>he is said to …</strong> va <strong>be supposed to</strong> shakllari rasmiy hamda kundalik ingliz tilida uchraydi.</p>\n<h3>It is said that + gap</h3>\n<p>Bu shaklda <strong>It</strong> gapning grammatik egasi bo‘lib, xabar manbasi noma’lum yoki muhim bo‘lmaganda ishlatiladi. <strong>It</strong> dan keyin <strong>is/was + said, believed, reported</strong> kabi past participle, so‘ng <strong>that</strong> bilan boshlangan gap keladi.</p>\n<ul><li>It is said that the lake is very deep.<br><em>Aytishlaricha, ko‘l juda chuqur.</em></li><li>It was reported that the road was closed.<br><em>Xabarlarga ko‘ra, yo‘l yopilgan edi.</em></li></ul>\n<h3>He is said to …</h3>\n<p>Agar xabar kim haqidaligi muhim bo‘lsa, o‘sha kishini gap boshiga chiqarib, <strong>be + said/believed/reported + to</strong> ishlating. Hozirgi yoki bir vaqtdagi holat uchun <strong>to + fe’l</strong>, undan oldin sodir bo‘lgan ish uchun <strong>to have + past participle</strong> qo‘llanadi.</p>\n<ul><li>Nodira is said to speak five languages.<br><em>Nodira beshta tilda gaplashadi, deyishadi.</em></li><li>The artist is said to have left the country.<br><em>Rassom mamlakatni tark etgan, deyishadi.</em></li></ul>\n<h3>Be supposed to</h3>\n<p><strong>Be supposed to + fe’l</strong> qoida, vazifa, kelishuv yoki kutilayotgan holatni bildiradi. <strong>Be</strong> fe’li ega va zamonga moslashadi; bu shakl o‘z-o‘zidan ish albatta bajarilganini anglatmaydi.</p>\n<ul><li>We are supposed to wear visitor badges.<br><em>Biz tashrif buyuruvchi nishonlarini taqishimiz kerak.</em></li><li>The new café is supposed to open in May.<br><em>Yangi kafe may oyida ochilishi kutilmoqda.</em></li></ul>\n<h3>Kutilayotgan ish va passive infinitive</h3>\n<p>Xabar qilinayotgan ishning o‘zi passive bo‘lsa, <strong>to be + past participle</strong> ishlatiladi; ish oldin sodir bo‘lgan bo‘lsa, <strong>to have been + past participle</strong> keladi. <strong>Be expected to</strong> ham kutilayotgan ishni bildiradi, <strong>be supposed to</strong> esa qoida yoki kelishuv ma’nosida ham ishlatiladi.</p>\n<ul><li>The results are expected to arrive tomorrow.<br><em>Natijalar ertaga kelishi kutilmoqda.</em></li><li>The documents are believed to have been stolen.<br><em>Hujjatlar o‘g‘irlangan, deb taxmin qilinadi.</em></li></ul>\n<h3>Asosiy shakllar</h3>\n<table><thead><tr><th>Vazifa</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Xabarni butun gap bilan berish</td><td>It + be + past participle + that + gap</td><td>It is said that she is kind.</td></tr><tr><td>Xabar kim haqidaligini ko‘rsatish</td><td>Ega + be + past participle + to + fe’l</td><td>She is said to be kind.</td></tr><tr><td>Oldin sodir bo‘lgan ish</td><td>Ega + be + past participle + to have + past participle</td><td>She is said to have left.</td></tr><tr><td>Qoida yoki kutilayotgan ish</td><td>Ega + be + supposed to + fe’l</td><td>She is supposed to call.</td></tr><tr><td>Passive infinitive</td><td>Ega + be + past participle + to be + past participle</td><td>The room is expected to be cleaned.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Xabar qilinayotgan ish oldin sodir bo‘lgan bo‘lsa, <strong>to have + past participle</strong> ni tanlang.</li><li><strong>It is said that …</strong> va <strong>… is said to …</strong> ko‘pincha bir xil xabarni ikki xil tuzilmada beradi.</li><li><strong>Supposed to</strong> dan keyin fe’lning boshlang‘ich shakli keladi: <strong>to go</strong>, <strong>to wear</strong>.</li><li>Xabar qilinayotgan ishning o‘zi bajarilgan bo‘lsa, <strong>to be done</strong> yoki oldingi zamon uchun <strong>to have been done</strong> ishlating.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>It is said him to be very patient.</s><br>✓ <strong>He is said to be very patient.</strong><br>Kishi gap egasi bo‘lsa, <strong>It is said</strong> emas, <strong>He is said</strong> shakli ishlatiladi.</li><li>✗ <s>He is said that he owns a café.</s><br>✓ <strong>It is said that he owns a café.</strong><br><strong>That</strong> bilan boshlangan variantda gap boshida <strong>It</strong> keladi.</li><li>✗ <s>She is believed to won the race.</s><br>✓ <strong>She is believed to have won the race.</strong><br>Musobaqadagi g‘alaba oldin sodir bo‘lgan, shuning uchun <strong>to have won</strong> kerak.</li><li>✗ <s>We are supposed wear helmets here.</s><br>✓ <strong>We are supposed to wear helmets here.</strong><br><strong>Supposed</strong> dan keyin infinitive oldidan <strong>to</strong> keladi.</li><li>✗ <s>The paintings are thought to have stole.</s><br>✓ <strong>The paintings are thought to have been stolen.</strong><br>Rasmlar ishni bajarmaydi, ularga nisbatan passive infinitive ishlatiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ that the old bridge is unsafe.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "It is said to"
+       },
+       {
+        "key": "B",
+        "text": "It is said"
+       },
+       {
+        "key": "C",
+        "text": "It says"
+       },
+       {
+        "key": "D",
+        "text": "It said to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "It is said that shaklidan keyin to‘liq gap keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Maya ___ to know the answer.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "is believed that"
+       },
+       {
+        "key": "B",
+        "text": "believed"
+       },
+       {
+        "key": "C",
+        "text": "is believing"
+       },
+       {
+        "key": "D",
+        "text": "is believed"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Kishi haqidagi xabarda ega + is believed to ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The singer is reported ___ abroad last week.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to be move"
+       },
+       {
+        "key": "B",
+        "text": "to move"
+       },
+       {
+        "key": "C",
+        "text": "that moved"
+       },
+       {
+        "key": "D",
+        "text": "to have moved"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Ko‘chish oldin sodir bo‘lgan, shuning uchun perfect infinitive kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Our train ___ arrive at 6:10.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "supposed to"
+       },
+       {
+        "key": "B",
+        "text": "is supposed"
+       },
+       {
+        "key": "C",
+        "text": "is supposed to"
+       },
+       {
+        "key": "D",
+        "text": "is suppose to"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Be supposed to kutilgan jadvalni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The files are believed ___ by a former employee.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to delete"
+       },
+       {
+        "key": "B",
+        "text": "to have deleted"
+       },
+       {
+        "key": "C",
+        "text": "that they deleted"
+       },
+       {
+        "key": "D",
+        "text": "to have been deleted"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "D"
+     ],
+     "explanation": "Fayllarga nisbatan oldin bajarilgan ishni to have been deleted ifodalaydi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "___ that prices will rise this summer.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "It is expected to"
+       },
+       {
+        "key": "B",
+        "text": "It expected"
+       },
+       {
+        "key": "C",
+        "text": "It is expected"
+       },
+       {
+        "key": "D",
+        "text": "It is expecting"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "It is expected that dan keyin to‘liq gap keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He is said ___ three languages fluently.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to speak"
+       },
+       {
+        "key": "B",
+        "text": "speak"
+       },
+       {
+        "key": "C",
+        "text": "that speaks"
+       },
+       {
+        "key": "D",
+        "text": "to speaking"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Is said dan keyin infinitive to speak keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This painting is thought ___ in the 18th century.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to have been made"
+       },
+       {
+        "key": "B",
+        "text": "to make"
+       },
+       {
+        "key": "C",
+        "text": "that it made"
+       },
+       {
+        "key": "D",
+        "text": "to have made"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Rasm yaratilgan, demak oldingi zamondagi passive infinitive kerak."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It ___ (say) that the park is safe at night.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is said"
+     ],
+     "explanation": "Bu xabarni It is said that tuzilmasi beradi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The actor ___ (believe) to live in Rome.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "is believed"
+     ],
+     "explanation": "Hozirgi xabar uchun is believed to live ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The company is reported ___ (move) its office last month.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to have moved"
+     ],
+     "explanation": "Ofisni ko‘chirish oldin bo‘lgan, shuning uchun perfect infinitive kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "All visitors are supposed ___ (show) their tickets.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to show"
+     ],
+     "explanation": "Qoida yoki talab be supposed to + fe’l bilan ifodalanadi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The portrait is thought ___ (create) around 1900.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to have been created"
+     ],
+     "explanation": "Portret oldin yaratilgan va unga nisbatan passive shakl kerak."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The repairs are expected ___ (finish) by Friday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to be finished"
+     ],
+     "explanation": "Ta’mirlash ishlari bajarilishi kutilmoqda, shu bois passive infinitive ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "It is widely ___ (know) that the shop closes at six.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "known"
+     ],
+     "explanation": "Is dan keyin bu passive tuzilmada known keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Diyor is supposed ___ (work) from home today.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "to work"
+     ],
+     "explanation": "Is supposed dan keyin infinitive to work keladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "It",
+       "is",
+       "said",
+       "that",
+       "the",
+       "café",
+       "closes",
+       "early"
+      ],
+      "distractors": [
+       "to"
+      ]
+     },
+     "acceptedAnswers": [
+      "It is said that the café closes early."
+     ],
+     "explanation": "It is said that dan keyin ega va fe’lli gap keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Leila",
+       "is",
+       "believed",
+       "to",
+       "speak",
+       "four",
+       "languages"
+      ],
+      "distractors": [
+       "that"
+      ]
+     },
+     "acceptedAnswers": [
+      "Leila is believed to speak four languages."
+     ],
+     "explanation": "Kishi gap egasi bo‘lganda is believed to shaklini ishlating."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "missing",
+       "files",
+       "are",
+       "thought",
+       "to",
+       "have",
+       "been",
+       "deleted"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "The missing files are thought to have been deleted."
+     ],
+     "explanation": "Oldin bajarilgan passive ish to have been + past participle bilan tuziladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "new",
+       "library",
+       "is",
+       "supposed",
+       "to",
+       "open",
+       "in",
+       "June"
+      ],
+      "distractors": [
+       "that"
+      ]
+     },
+     "acceptedAnswers": [
+      "The new library is supposed to open in June."
+     ],
+     "explanation": "Supposed to dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "These",
+       "medicines",
+       "are",
+       "said",
+       "to",
+       "cause",
+       "fewer",
+       "side",
+       "effects"
+      ],
+      "distractors": [
+       "that"
+      ]
+     },
+     "acceptedAnswers": [
+      "These medicines are said to cause fewer side effects."
+     ],
+     "explanation": "Hozirgi holatni bildirish uchun are said to cause ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Arman",
+       "is",
+       "expected",
+       "to",
+       "arrive",
+       "before",
+       "noon"
+      ],
+      "distractors": [
+       "that"
+      ]
+     },
+     "acceptedAnswers": [
+      "Arman is expected to arrive before noon."
+     ],
+     "explanation": "Is expected to kimningdir kelishi kutilayotganini bildiradi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Mina is said to lives nearby.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "live"
+     ],
+     "explanation": "To dan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The team is expected to wins today.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "win"
+     ],
+     "explanation": "Infinitive tarkibida to dan keyin win ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "These coins are believed to be find in the river.",
+     "config": {
+      "errorIndex": 6,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "found"
+     ],
+     "explanation": "Passive infinitive tarkibida be dan keyin past participle keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The guests are supposed arrive at eight.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "supposed to"
+     ],
+     "explanation": "Be supposed to shaklida to tushib qolmasligi kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The pilot is reported to escaped yesterday.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "have escaped"
+     ],
+     "explanation": "Kecha sodir bo‘lgan ishni to have escaped ifodalaydi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "It is said that he own a café.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "owns"
+     ],
+     "explanation": "He bilan Present Simple fe’liga -s qo‘shiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Gaplarni ishlatilgan passive tuzilmasiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "It + passive + that"
+       },
+       {
+        "id": "c2",
+        "label": "Ega + passive infinitive"
+       },
+       {
+        "id": "c3",
+        "label": "Be supposed to"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "It is said that the beach is clean.",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "It was reported that the flight was delayed.",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "It is believed that the museum opens at nine.",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "Aziz is known to collect old maps.",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "The letters are thought to have been lost.",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "The chef is expected to arrive soon.",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "You are supposed to keep this receipt.",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "The children are supposed to be asleep by ten.",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "We were supposed to meet outside the station.",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Aytishlaricha, bu bino juda qadimiy.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It is said that this building is very old.",
+      "This building is said to be very old."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Malika besh tilda gaplashadi, deyishadi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Malika is said to speak five languages.",
+      "It is said that Malika speaks five languages."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular ertaga qaytishi kutilmoqda.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They are expected to return tomorrow."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U bu yerda ishlashi kerak.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He is supposed to work here.",
+      "She is supposed to work here."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Bu xatlar kecha yuborilgani aytilmoqda.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "It is said that these letters were sent yesterday.",
+      "These letters are said to have been sent yesterday."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

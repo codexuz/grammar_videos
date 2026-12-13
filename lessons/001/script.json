@@ -1,0 +1,335 @@
+{
+  "unit": 1,
+  "lessonNo": 1,
+  "title": "Present Continuous",
+  "subtitle": "Hozirgi davomiy zamon",
+  "pattern": "I am doing",
+  "next": "Present Simple (I do)",
+  "thumb": {"formula": [["am/is/are", "aux"], [" + ", "plain"], ["V-", "verb"], ["ing", "ing"]], "badge": "+ 10 TA MASHQ ✅"},
+  "voices": {
+    "uz": {"id": "rwtcHtZgYU6HN2zLNBlf", "model": "eleven_v4"},
+    "en": {"id": "XrExE9yKIg1WjnnlVkGX", "model": "eleven_multilingual_v2"},
+    "aziz": {"id": "TX3LPaxmHKxFdv7VOQHJ", "model": "eleven_multilingual_v2"},
+    "madina": {"id": "cgSgspJ2msm6clMCkdW9", "model": "eleven_multilingual_v2"}
+  },
+  "images": {
+    "hook": "A young Uzbek woman student sitting cozily on a sofa at home, holding a smartphone and watching an English lesson video, a cup of green tea on the table, warm evening light, Uzbek suzani pillow",
+    "story_aziz": "A cheerful young Uzbek man named Aziz, short black hair, casual blue jacket, standing on a sunny Tashkent street holding a smartphone to his ear and smiling, talking on the phone",
+    "story_madina": "A cheerful young Uzbek woman named Madina, long dark hair in a ponytail, wearing an apron, cooking plov in a big kazan in a bright home kitchen, holding a phone between ear and shoulder, steam rising",
+    "story_family": "A cozy Uzbek family living room: a teenage boy excitedly watching football on TV; through the open window, his parents are drinking tea from piyola cups at a table in a green garden",
+    "use_now": "Happy children playing with a ball in a green backyard garden with apricot trees, sunny afternoon, dynamic motion",
+    "use_temp": "A young Uzbek man, Aziz, short black hair, blue jacket, nervously but happily learning to drive a small white car, a driving instructor in the passenger seat giving advice",
+    "use_change": "The skyline of modern Tashkent being built: new glass towers, several construction cranes, spring trees blossoming, the sun shining, sense of growth and change",
+    "thumb": "A young Uzbek woman student, Madina, long dark hair, pointing excitedly at empty space on the right, surprised happy face, bright plain studio background"
+  },
+  "scenes": [
+    {
+      "id": "hook", "type": "hook", "img": "hook", "chapter": "Kirish",
+      "audio": [
+        {"v": "uz", "t": "Hozir nima qilyapsiz?"},
+        {"v": "uz", "t": "To‘g‘ri, siz shu videoni ko‘ryapsiz!"},
+        {"v": "en", "t": "You are watching this video."},
+        {"v": "uz", "t": "Shu gapni ingliz tilida qanday tuzamiz? Sakkiz daqiqada o‘rganasiz, oxirida esa o‘zingizni testda sinab ko‘rasiz."}
+      ],
+      "props": {
+        "question": "Hozir nima qilyapsiz?",
+        "confirm": "To‘g‘ri — siz shu videoni ko‘ryapsiz!",
+        "badges": ["⏱ 8 daqiqa", "🎯 10 ta mashq"],
+        "answer": {"at": 2, "en": "You are watching this video.", "uz": "Siz shu videoni ko‘ryapsiz."}
+      }
+    },
+    {
+      "id": "title", "type": "title",
+      "audio": [{"v": "uz", "t": "Birinchi dars. Present Continuous, ya’ni hozirgi davomiy zamon."}],
+      "props": {"kicker": "1-dars", "title": "Present Continuous", "sub": "Hozirgi davomiy zamon", "pattern": "I am doing"}
+    },
+    {
+      "id": "story", "type": "story", "chapter": "Hikoya",
+      "audio": [
+        {"v": "uz", "t": "Avval bitta suhbatni tinglaymiz. Aziz do‘sti Madinaga qo‘ng‘iroq qilyapti."},
+        {"v": "aziz", "t": "Hi Madina! What are you doing?"},
+        {"v": "madina", "t": "Hi Aziz! I'm cooking plov."},
+        {"v": "aziz", "t": "Wow! And what is your brother doing?"},
+        {"v": "madina", "t": "He's watching football on TV."},
+        {"v": "madina", "t": "And my parents are drinking tea in the garden."},
+        {"v": "uz", "t": "E’tibor bering: cooking, watching, drinking. Bu harakatlarning barchasi aynan hozir, gapirayotgan paytda davom etyapti. Ana shu Present Continuous!"}
+      ],
+      "props": {
+        "frames": [
+          {"at": 0, "img": "story_aziz"},
+          {"at": 2, "img": "story_madina"},
+          {"at": 4, "img": "story_family"}
+        ],
+        "lines": [
+          {"at": 1, "who": "Aziz", "en": "Hi Madina! What are you doing?", "uz": "Salom Madina! Nima qilyapsan?"},
+          {"at": 2, "who": "Madina", "en": "Hi Aziz! I'm cooking plov.", "uz": "Salom Aziz! Osh pishiryapman."},
+          {"at": 3, "who": "Aziz", "en": "Wow! And what is your brother doing?", "uz": "Voy! Ukang-chi, u nima qilyapti?"},
+          {"at": 4, "who": "Madina", "en": "He's watching football on TV.", "uz": "U televizorda futbol ko‘ryapti."},
+          {"at": 5, "who": "Madina", "en": "And my parents are drinking tea in the garden.", "uz": "Ota-onam esa bog‘da choy ichishyapti."}
+        ],
+        "notice": {"at": 6, "words": ["cooking", "watching", "drinking"]}
+      }
+    },
+    {
+      "id": "uses", "type": "section", "chapter": "Qachon ishlatiladi?",
+      "audio": [{"v": "uz", "t": "Present Continuous qachon ishlatiladi? Uchta asosiy holat bor."}],
+      "props": {"title": "Qachon ishlatamiz?", "sub": "3 ta asosiy holat", "icon": "🕒"}
+    },
+    {
+      "id": "use1", "type": "use", "img": "use_now",
+      "audio": [
+        {"v": "uz", "t": "Birinchi holat. Harakat aynan hozir, gapirayotgan paytimizda davom etyapti."},
+        {"v": "en", "t": "The children are playing in the garden now."},
+        {"v": "uz", "t": "Bolalar hozir bog‘da o‘ynashyapti."},
+        {"v": "en", "t": "I am waiting for the bus at the moment."},
+        {"v": "uz", "t": "Men ayni paytda avtobus kutyapman."},
+        {"v": "uz", "t": "Bunday gaplarda ko‘pincha now, right now, at the moment kabi so‘zlar keladi. Look va Listen so‘zlaridan keyin ham shu zamon ishlatiladi."}
+      ],
+      "props": {
+        "n": 1, "title": "Aynan hozir", "timeline": "now",
+        "examples": [
+          {"at": 1, "en": "The children are playing in the garden now.", "uz": "Bolalar hozir bog‘da o‘ynashyapti."},
+          {"at": 3, "en": "I am waiting for the bus at the moment.", "uz": "Men ayni paytda avtobus kutyapman."}
+        ],
+        "chips": {"at": 5, "items": ["now", "right now", "at the moment", "Look!", "Listen!"]}
+      }
+    },
+    {
+      "id": "use2", "type": "use", "img": "use_temp",
+      "audio": [
+        {"v": "uz", "t": "Ikkinchi holat. Harakat aynan shu soniyada bo‘lmasligi mumkin, lekin hozirgi davrda vaqtincha davom etyapti."},
+        {"v": "en", "t": "Aziz is staying with his cousin this week."},
+        {"v": "uz", "t": "Aziz bu hafta amakivachchasinikida turibdi."},
+        {"v": "en", "t": "I am learning to drive these days."},
+        {"v": "uz", "t": "Shu kunlarda mashina haydashni o‘rganyapman."},
+        {"v": "uz", "t": "Bu yerda this week, these days, this month kabi so‘zlar yordam beradi."}
+      ],
+      "props": {
+        "n": 2, "title": "Vaqtinchalik holat", "timeline": "temporary",
+        "examples": [
+          {"at": 1, "en": "Aziz is staying with his cousin this week.", "uz": "Aziz bu hafta amakivachchasinikida turibdi."},
+          {"at": 3, "en": "I am learning to drive these days.", "uz": "Shu kunlarda mashina haydashni o‘rganyapman."}
+        ],
+        "chips": {"at": 5, "items": ["this week", "these days", "this month"]}
+      }
+    },
+    {
+      "id": "use3", "type": "use", "img": "use_change",
+      "audio": [
+        {"v": "uz", "t": "Uchinchi holat. Asta-sekin o‘zgarib borayotgan vaziyatlar."},
+        {"v": "en", "t": "The days are getting warmer."},
+        {"v": "uz", "t": "Kunlar iliqlashib boryapti."},
+        {"v": "en", "t": "The city is changing quickly."},
+        {"v": "uz", "t": "Shahar tez o‘zgarib boryapti."},
+        {"v": "uz", "t": "Bunda getting, changing, growing kabi fe’llar ko‘p uchraydi."}
+      ],
+      "props": {
+        "n": 3, "title": "O‘zgarib borayotgan holat", "timeline": "change",
+        "examples": [
+          {"at": 1, "en": "The days are getting warmer.", "uz": "Kunlar iliqlashib boryapti."},
+          {"at": 3, "en": "The city is changing quickly.", "uz": "Shahar tez o‘zgarib boryapti."}
+        ],
+        "chips": {"at": 5, "items": ["getting", "changing", "growing"]}
+      }
+    },
+    {
+      "id": "formula", "type": "formula", "chapter": "Gap tuzilishi",
+      "audio": [
+        {"v": "uz", "t": "Endi gapni qanday tuzamiz? Formula juda oddiy."},
+        {"v": "uz", "t": "Avval ega, ya’ni harakatni kim bajaryapti."},
+        {"v": "uz", "t": "Keyin to be fe’li: am, is yoki are."},
+        {"v": "uz", "t": "Oxirida fe’l va unga -ing qo‘shimchasi."},
+        {"v": "en", "t": "She is reading."},
+        {"v": "uz", "t": "Yodda tuting: -ing qo‘shimchasi o‘zbek tilidagi -yapti, -yapman qo‘shimchasiga o‘xshaydi. Reading, ya’ni o‘qiyapti."},
+        {"v": "uz", "t": "Qaysi egaga qaysi to be? I bilan am. He, she, it bilan is. You, we, they bilan are."}
+      ],
+      "props": {
+        "blocks": [
+          {"at": 1, "label": "Ega", "en": "Subject", "kind": "subj"},
+          {"at": 2, "label": "am / is / are", "en": "to be", "kind": "aux"},
+          {"at": 3, "label": "fe’l + ing", "en": "verb-ing", "kind": "verb"}
+        ],
+        "example": {"at": 4, "parts": [["She", "subj"], ["is", "aux"], ["read", "verb"], ["ing", "ing"]]},
+        "uzmap": {"at": 5, "en": "reading", "uz": "o‘qi-yapti"},
+        "pronouns": {"at": 6, "rows": [["I", "am"], ["he / she / it", "is"], ["you / we / they", "are"]]}
+      }
+    },
+    {
+      "id": "forms", "type": "forms",
+      "audio": [
+        {"v": "uz", "t": "Darak gap:"},
+        {"v": "en", "t": "He is reading."},
+        {"v": "uz", "t": "Inkor gapda to be dan keyin not qo‘shamiz:"},
+        {"v": "en", "t": "He is not reading."},
+        {"v": "uz", "t": "So‘roq gapda esa to be ni ega oldiga chiqaramiz:"},
+        {"v": "en", "t": "Is he reading?"},
+        {"v": "uz", "t": "So‘zlashuvda qisqa shakllar ko‘p ishlatiladi: I’m, she’s, we’re, isn’t, aren’t."}
+      ],
+      "props": {
+        "rows": [
+          {"at": 0, "sign": "+", "label": "Darak", "parts": [["He", "subj"], ["is", "aux"], ["reading", "verb"]], "say": 1},
+          {"at": 2, "sign": "−", "label": "Inkor", "parts": [["He", "subj"], ["is", "aux"], ["not", "neg"], ["reading", "verb"]], "say": 3},
+          {"at": 4, "sign": "?", "label": "So‘roq", "parts": [["Is", "aux"], ["he", "subj"], ["reading", "verb"], ["?", "plain"]], "say": 5, "swap": true}
+        ],
+        "short": {"at": 6, "items": ["I’m", "she’s", "we’re", "isn’t", "aren’t"]}
+      }
+    },
+    {
+      "id": "spelling", "type": "spelling",
+      "audio": [
+        {"v": "uz", "t": "-ing qo‘shishning uchta oddiy qoidasi bor."},
+        {"v": "uz", "t": "Ko‘p fe’llarga shunchaki qo‘shamiz: work, working."},
+        {"v": "uz", "t": "Fe’l jim e harfi bilan tugasa, e tushib qoladi: make, making."},
+        {"v": "uz", "t": "Qisqa fe’l bitta unli va bitta undosh bilan tugasa, oxirgi harf ikkilanadi: run, running. Sit, sitting."}
+      ],
+      "props": {
+        "rules": [
+          {"at": 1, "title": "+ ing", "pairs": [["work", "working"], ["play", "playing"]]},
+          {"at": 2, "title": "e → ing", "pairs": [["make", "making"], ["write", "writing"]]},
+          {"at": 3, "title": "nn, tt + ing", "pairs": [["run", "running"], ["sit", "sitting"]]}
+        ]
+      }
+    },
+    {
+      "id": "mistakes", "type": "mistakes", "chapter": "Ko‘p uchraydigan xatolar",
+      "audio": [
+        {"v": "uz", "t": "Endi o‘quvchilar eng ko‘p qiladigan uchta xatoni ko‘ramiz."},
+        {"v": "uz", "t": "Birinchisi: to be fe’lini tushirib qoldirish."},
+        {"v": "en", "t": "She is working in the kitchen now."},
+        {"v": "uz", "t": "Ikkinchisi: inkorda doesn’t ishlatish. Present Continuous da faqat am, is, are va not."},
+        {"v": "en", "t": "He isn't working this week."},
+        {"v": "uz", "t": "Uchinchisi: so‘roq gapda -ing ni unutish."},
+        {"v": "en", "t": "Are you listening to the guide now?"}
+      ],
+      "props": {
+        "items": [
+          {"at": 1, "fixAt": 2, "wrong": "She working in the kitchen now.", "right": "She is working in the kitchen now.", "tip": "to be ni unutmang!"},
+          {"at": 3, "fixAt": 4, "wrong": "He doesn’t working this week.", "right": "He isn’t working this week.", "tip": "do / does emas → am / is / are + not"},
+          {"at": 5, "fixAt": 6, "wrong": "Are you listen to the guide now?", "right": "Are you listening to the guide now?", "tip": "so‘roqda ham fe’l + ing"}
+        ]
+      }
+    },
+    {
+      "id": "practice", "type": "section", "chapter": "Mashq vaqti",
+      "audio": [{"v": "uz", "t": "Mashq vaqti! Har bir savoldan keyin taymer chiqadi. Javobni ovoz chiqarib ayting yoki daftaringizga yozing. Kerak bo‘lsa, videoni pauza qiling."}],
+      "props": {"title": "Mashq vaqti!", "sub": "Javobni taymer tugashidan oldin ayting", "icon": "🎯"}
+    },
+    {
+      "id": "q1", "type": "quiz", "kind": "choice",
+      "audio": [
+        {"v": "uz", "t": "To‘g‘ri variantni tanlang."},
+        {"pause": 5},
+        {"v": "en", "t": "Look! The dog is running across the road."},
+        {"v": "uz", "t": "Look so‘zi harakat aynan hozir ko‘z oldimizda bo‘layotganini ko‘rsatadi."}
+      ],
+      "props": {"n": 1, "of": 10, "prompt": "Look! The dog ___ across the road.", "options": ["runs", "is running", "run"], "answer": 1, "reveal": 2}
+    },
+    {
+      "id": "q2", "type": "quiz", "kind": "choice",
+      "audio": [
+        {"v": "uz", "t": "Keyingisi."},
+        {"pause": 5},
+        {"v": "en", "t": "I am staying at my aunt's house this week."},
+        {"v": "uz", "t": "This week, ya’ni vaqtinchalik holat. Shuning uchun am staying."}
+      ],
+      "props": {"n": 2, "of": 10, "prompt": "I ___ at my aunt's house this week.", "options": ["stay", "staying", "am staying"], "answer": 2, "reveal": 2}
+    },
+    {
+      "id": "q3", "type": "quiz", "kind": "choice",
+      "audio": [
+        {"v": "uz", "t": "Inkor shaklini toping."},
+        {"pause": 5},
+        {"v": "en", "t": "Dilnoza isn't using her phone at the moment."},
+        {"v": "uz", "t": "Dilnoza birlik, demak is. Inkorda is not, qisqasi isn’t."}
+      ],
+      "props": {"n": 3, "of": 10, "prompt": "Dilnoza ___ her phone at the moment.", "options": ["doesn’t using", "isn’t using", "not is using"], "answer": 1, "reveal": 2}
+    },
+    {
+      "id": "q4", "type": "quiz", "kind": "fill",
+      "audio": [
+        {"v": "uz", "t": "Qavs ichidagi fe’lni to‘g‘ri shaklga qo‘ying."},
+        {"pause": 7},
+        {"v": "en", "t": "Nargiza is writing a message right now."},
+        {"v": "uz", "t": "Write so‘zida e tushib qoladi: writing."}
+      ],
+      "props": {"n": 4, "of": 10, "prompt": "Nargiza ___ (write) a message right now.", "answer": "is writing", "reveal": 2}
+    },
+    {
+      "id": "q5", "type": "quiz", "kind": "fill",
+      "audio": [
+        {"v": "uz", "t": "Yana bittasi."},
+        {"pause": 7},
+        {"v": "en", "t": "The children are making paper boats now."},
+        {"v": "uz", "t": "The children ko‘plik, shuning uchun are. Make esa making bo‘ladi."}
+      ],
+      "props": {"n": 5, "of": 10, "prompt": "The children ___ (make) paper boats now.", "answer": "are making", "reveal": 2}
+    },
+    {
+      "id": "q6", "type": "quiz", "kind": "error",
+      "audio": [
+        {"v": "uz", "t": "Gapda bitta xato bor. Toping!"},
+        {"pause": 6},
+        {"v": "en", "t": "He is speaking to the manager now."},
+        {"v": "uz", "t": "He bilan are emas, is ishlatiladi."}
+      ],
+      "props": {"n": 6, "of": 10, "words": ["He", "are", "speaking", "to", "the", "manager", "now."], "errorIndex": 1, "fix": "is", "reveal": 2}
+    },
+    {
+      "id": "q7", "type": "quiz", "kind": "error",
+      "audio": [
+        {"v": "uz", "t": "Bu gapda-chi?"},
+        {"pause": 6},
+        {"v": "en", "t": "What are you doing at the moment?"},
+        {"v": "uz", "t": "So‘roq gapda ham asosiy fe’lga -ing qo‘shiladi: doing."}
+      ],
+      "props": {"n": 7, "of": 10, "words": ["What", "are", "you", "do", "at", "the", "moment?"], "errorIndex": 3, "fix": "doing", "reveal": 2}
+    },
+    {
+      "id": "q8", "type": "quiz", "kind": "build",
+      "audio": [
+        {"v": "uz", "t": "So‘zlardan so‘roq gap tuzing. Diqqat, bitta so‘z ortiqcha!"},
+        {"pause": 8},
+        {"v": "en", "t": "Are the students working on their project?"},
+        {"v": "uz", "t": "So‘roqda are ega oldiga chiqadi. Do so‘zi bu yerda kerak emas."}
+      ],
+      "props": {"n": 8, "of": 10, "tiles": ["working", "the", "do", "Are", "project", "students", "their", "on"], "answer": ["Are", "the", "students", "working", "on", "their", "project?"], "extra": "do", "reveal": 2}
+    },
+    {
+      "id": "q9", "type": "quiz", "kind": "translate",
+      "audio": [
+        {"v": "uz", "t": "Ingliz tiliga tarjima qiling: Men hozir choy damlayapman."},
+        {"pause": 8},
+        {"v": "en", "t": "I am making tea now."},
+        {"v": "uz", "t": "Qisqa shakli ham to‘g‘ri: I’m making tea now."}
+      ],
+      "props": {"n": 9, "of": 10, "uz": "Men hozir choy damlayapman.", "answer": "I am making tea now.", "alt": "I’m making tea now.", "reveal": 2}
+    },
+    {
+      "id": "q10", "type": "quiz", "kind": "translate",
+      "audio": [
+        {"v": "uz", "t": "Oxirgisi: Ular shu hafta Buxoroda turishyapti."},
+        {"pause": 8},
+        {"v": "en", "t": "They are staying in Bukhara this week."},
+        {"v": "uz", "t": "This week, vaqtinchalik holat. Barakalla!"}
+      ],
+      "props": {"n": 10, "of": 10, "uz": "Ular shu hafta Buxoroda turishyapti.", "answer": "They are staying in Bukhara this week.", "alt": "They’re staying in Bukhara this week.", "reveal": 2}
+    },
+    {
+      "id": "recap", "type": "recap", "chapter": "Xulosa",
+      "audio": [
+        {"v": "uz", "t": "Qisqacha takrorlaymiz. Present Continuous: hozir yoki shu kunlarda davom etayotgan harakat."},
+        {"v": "uz", "t": "Formula: ega, keyin am, is yoki are, keyin fe’l va -ing. Inkorda not qo‘shiladi, so‘roqda to be oldinga chiqadi."},
+        {"v": "uz", "t": "Bu sahifani skrinshot qilib oling!"}
+      ],
+      "props": {}
+    },
+    {
+      "id": "outro", "type": "outro",
+      "audio": [
+        {"v": "uz", "t": "Uyga vazifa: siz hozir nima qilyapsiz? Present Continuous da uchta gap yozib, izohlarda qoldiring."},
+        {"v": "uz", "t": "Keyingi darsda Present Simple ni o‘rganamiz. Kanalga obuna bo‘ling, ko‘rishguncha!"}
+      ],
+      "props": {"task": "Hozir nima qilyapsiz? Present Continuous’da 3 ta gap yozing 👇", "example": "I am learning English right now.", "next": "Present Simple (I do)"}
+    }
+  ]
+}

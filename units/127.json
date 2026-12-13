@@ -1,0 +1,676 @@
+{
+ "unit": 127,
+ "section": "Prepositions",
+ "sectionUz": "Predloglar",
+ "title": "In/on/at (other uses)",
+ "level": "B2",
+ "summary": "In, on va at predloglarini turli joy va vaziyatlarni tasvirlashda to‘g‘ri tanlaysiz.",
+ "explanation": "<p>In, on va at joyni ko‘rsatishdan tashqari, matn yoki tasvirdagi ma’lumot, ommaviy axborot vositalari va tadbirlar bilan ham ishlatiladi. Ularni ayrim birikmalar bilan birga eslab qolish tabiiyroq gapirishga yordam beradi.</p>\n<h3>In: tasvir, matn va ichki qism</h3>\n<p>Biror narsa tasvir, kitob, hujjat yoki matnning ichida bo‘lsa, ko‘pincha <strong>in</strong> ishlatiladi. Bu predlog rasm yoki matnni ma’lumot joylashgan makon sifatida ko‘rsatadi.</p>\n<ul><li>There’s a small village in this photograph.<br><em>Bu suratda kichik bir qishloq bor.</em></li><li>The answer is in the final paragraph.<br><em>Javob oxirgi xatboshida.</em></li></ul>\n<h3>On: sirt, sahifa va aloqa vositalari</h3>\n<p>Biror narsa sirt ustida turganda <strong>on</strong> ishlatiladi. Shuningdek, sahifa yoki aloqa vositasini aytganda ham bu predlog qo‘llanadi: masalan, telefonda gaplashish yoki televizorda ko‘rish.</p>\n<ul><li>Your keys are on the kitchen table.<br><em>Kalitlaring oshxona stolida.</em></li><li>I heard the news on the radio.<br><em>Yangilikni radioda eshitdim.</em></li></ul>\n<h3>At: tadbir va mashg‘ulotlar</h3>\n<p>Biror tadbirda qatnashish yoki muayyan mashg‘ulot bilan band bo‘lishni bildirish uchun ko‘pincha <strong>at</strong> ishlatiladi. Bu yerda e’tibor ichki makonga emas, tadbir yoki faoliyatga qaratiladi.</p>\n<ul><li>I met Dilnoza at a conference.<br><em>Dilnoza bilan konferensiyada uchrashdim.</em></li><li>My brother is at work today.<br><em>Akam bugun ishda.</em></li></ul>\n<h3>Joyning qismi va yo‘nalishi</h3>\n<p>Joyning aniq qismi haqida gapirganda <strong>at the top</strong>, <strong>at the end</strong> kabi birikmalar ishlatiladi. Chap yoki o‘ng tomonni aytganda esa odatda <strong>on the left</strong> va <strong>on the right</strong> deyiladi.</p>\n<ul><li>There’s a notice at the top of the page.<br><em>Sahifaning tepasida e’lon bor.</em></li><li>The café is on the left.<br><em>Kafe chap tomonda.</em></li></ul>\n<h3>Ko‘p ishlatiladigan birikmalar</h3>\n<table><thead><tr><th>Predlog</th><th>Odatdagi birikmalar</th></tr></thead><tbody><tr><td>in</td><td>in a photo, in a book, in a paragraph</td></tr><tr><td>on</td><td>on the table, on page 10, on TV</td></tr><tr><td>at</td><td>at work, at a meeting, at the top</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Surat yoki matn ichidagi ma’lumot uchun odatda in ishlating.</li><li>Sirt va sahifa bilan ko‘pincha on keladi.</li><li>Tadbir yoki faoliyatni nazarda tutsangiz, at ko‘p hollarda mos keladi.</li><li>At the top, on the left kabi birikmalarni tayyor qolip sifatida yodlang.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>There’s a dog on the photograph.</s><br>✓ <strong>There’s a dog in the photograph.</strong><br>Surat ichida ko‘rinayotgan narsa uchun odatda in ishlatiladi.</li><li>✗ <s>The title is in the top of the page.</s><br>✓ <strong>The title is at the top of the page.</strong><br>Joyning eng yuqori qismini aytishda at the top birikmasi ishlatiladi.</li><li>✗ <s>We watched the interview in TV.</s><br>✓ <strong>We watched the interview on TV.</strong><br>Televideniyeda ko‘rsatiladigan narsalar bilan on ishlatiladi.</li><li>✗ <s>I saw her on a conference.</s><br>✓ <strong>I saw her at a conference.</strong><br>Tadbirda bo‘lish yoki kimnidir u yerda ko‘rish uchun at ishlatiladi.</li><li>✗ <s>The café is at the left.</s><br>✓ <strong>The café is on the left.</strong><br>Chap yoki o‘ng tomonni ko‘rsatishda on the left yoki on the right deyiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There’s a spelling mistake ___ the report.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in"
+       },
+       {
+        "key": "B",
+        "text": "at"
+       },
+       {
+        "key": "C",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Hisobot ichidagi matn yoki ma’lumot uchun in ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Your glasses are ___ the desk.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "in"
+       },
+       {
+        "key": "B",
+        "text": "at"
+       },
+       {
+        "key": "C",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Stol sirtida turgan narsa uchun on ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We met several designers ___ the exhibition.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Ko‘rgazma tadbir sifatida qaralib, u bilan at ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The photograph on page 12 is ___ colour.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "on"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Rangli tasvirni aytishda in colour deyiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I saw your interview ___ the news.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "at"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Yangiliklar dasturida ko‘rsatilgan narsalar uchun on ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "There’s a useful index ___ the end of the book.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "at"
+       },
+       {
+        "key": "B",
+        "text": "on"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Biror narsaning oxirgi nuqtasini aytishda at the end ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Our table is ___ the right of the entrance.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "in"
+       },
+       {
+        "key": "C",
+        "text": "at"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Tomonni ko‘rsatadigan qolip on the right hisoblanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The team discussed the plan ___ a meeting.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "on"
+       },
+       {
+        "key": "B",
+        "text": "at"
+       },
+       {
+        "key": "C",
+        "text": "in"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Uchrashuv tadbir sifatida nazarda tutilgani uchun at ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There’s a typo ___ (the final paragraph).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Xatboshi matnning ichki qismi sifatida qaraladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Put the folder ___ (the shelf).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Javon sirtiga qo‘yiladigan buyum bilan on ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I met my old teacher ___ (a concert).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Konsert tadbir bo‘lgani uchun at ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The photo is ___ (page 8).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Sahifadagi narsa uchun on ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "There’s a small logo ___ (the bottom of the screen).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Ekranning quyi qismiga ishora qilishda at the bottom deyiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I saw the match ___ (TV).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Televizorda ko‘rsatilgan dastur yoki o‘yin bilan on ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The children are ___ (school) right now.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Faoliyat yoki muassasada bo‘lish ma’nosida at school ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Her signature is ___ (the last page).",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Sahifa yuzasidagi yozuv uchun on ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "found",
+       "your",
+       "address",
+       "in",
+       "the",
+       "email"
+      ],
+      "distractors": [
+       "on"
+      ]
+     },
+     "acceptedAnswers": [
+      "I found your address in the email."
+     ],
+     "explanation": "Elektron xat ichidagi ma’lumot uchun in ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "The",
+       "menu",
+       "is",
+       "on",
+       "the",
+       "small",
+       "table"
+      ],
+      "distractors": [
+       "at"
+      ]
+     },
+     "acceptedAnswers": [
+      "The menu is on the small table."
+     ],
+     "explanation": "Menyu stol sirtida turgani uchun on ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Murod",
+       "spoke",
+       "at",
+       "the",
+       "morning",
+       "meeting"
+      ],
+      "distractors": [
+       "in"
+      ]
+     },
+     "acceptedAnswers": [
+      "Murod spoke at the morning meeting."
+     ],
+     "explanation": "Yig‘ilishda qatnashishni at the meeting deb ifodalash mumkin."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Her",
+       "name",
+       "appears",
+       "on",
+       "the",
+       "first",
+       "page"
+      ],
+      "distractors": [
+       "in"
+      ]
+     },
+     "acceptedAnswers": [
+      "Her name appears on the first page."
+     ],
+     "explanation": "Sahifa yuzasidagi yozuv uchun on ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "There’s",
+       "a",
+       "map",
+       "at",
+       "the",
+       "back",
+       "of",
+       "the",
+       "guide"
+      ],
+      "distractors": [
+       "in"
+      ]
+     },
+     "acceptedAnswers": [
+      "There’s a map at the back of the guide."
+     ],
+     "explanation": "Narsaning orqa qismidagi joyni at the back deb aytamiz."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "heard",
+       "the",
+       "announcement",
+       "on",
+       "the",
+       "radio"
+      ],
+      "distractors": [
+       "in"
+      ]
+     },
+     "acceptedAnswers": [
+      "We heard the announcement on the radio."
+     ],
+     "explanation": "Radio orqali eshitilgan xabar uchun on ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The photo is on the first page.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Sahifaning ichida joylashgan surat uchun in the page ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The café is at the right of the bank.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Tomonni ko‘rsatadigan birikma on the right bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I heard that song in the radio.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "on"
+     ],
+     "explanation": "Radio orqali eshitilgan narsalar bilan on ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We talked about it on the conference.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Konferensiya tadbir bo‘lgani uchun at ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The instructions are in the bottom of the screen.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "at"
+     ],
+     "explanation": "Joyning quyi qismini aytishda at the bottom deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I found her number at the document.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "in"
+     ],
+     "explanation": "Hujjat ichidagi ma’lumot uchun in ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni mos predlog guruhiga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "in"
+       },
+       {
+        "id": "c2",
+        "label": "on"
+       },
+       {
+        "id": "c3",
+        "label": "at"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "in a photograph",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "in the report",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "in colour",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "on the wall",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "on page 20",
+        "category": "c2"
+       },
+       {
+        "id": "i6",
+        "text": "on the internet",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "at a wedding",
+        "category": "c3"
+       },
+       {
+        "id": "i8",
+        "text": "at the back",
+        "category": "c3"
+       },
+       {
+        "id": "i9",
+        "text": "at university",
+        "category": "c3"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Javob oxirgi xatboshida yozilgan.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The answer is in the final paragraph."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Daftar stol ustida turibdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The notebook is on the desk.",
+      "The notebook is on the table."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular ko‘rgazmada uchrashishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They met at the exhibition."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "E’lon sahifaning tepasida turibdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "The notice is at the top of the page."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men bu xabarni radioda eshitdim.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I heard this news on the radio."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

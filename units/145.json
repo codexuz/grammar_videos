@@ -1,0 +1,673 @@
+{
+ "unit": 145,
+ "section": "Phrasal verbs",
+ "sectionUz": "Frazali fe’llar",
+ "title": "Phrasal verbs 9: away/back",
+ "level": "B2",
+ "summary": "Away va back qatnashgan phrasal verblarning asosiy ma’nolari va so‘z tartibini tushunasiz.",
+ "explanation": "<p>Phrasal verb fe’l va undan keyin keladigan qisqa so‘zdan tuziladi; bu birlikning ma’nosi ko‘pincha fe’lning o‘zidan farq qiladi. Away odatda uzoqlashish, olib tashlash yoki tarqatishni, back esa qaytish, javob berish yoki biror narsani qaytarishni bildiradi.</p> <h3>Away: uzoqlashish yoki ketib qolish</h3> <p><strong>Go away</strong> va <strong>run away</strong> kabi birikmalar kimdir yoki nimadir uzoqlashib ketishini bildiradi. Bu ma’noda ular odatda to‘ldiruvchisiz ishlatiladi.</p>\n<ul><li>The dog ran away when it heard the fireworks.<br><em>Mushak ovozini eshitgach, it qochib ketdi.</em></li><li>We drove away before the traffic got worse.<br><em>Yo‘l tirbandligi kuchayishidan oldin jo‘nab ketdik.</em></li></ul>\n<h3>Away: olib tashlash yoki tarqatib yuborish</h3>\n<p><strong>Throw away</strong> biror narsani tashlab yuborishni, <strong>give away</strong> esa uni bepul berish yoki tarqatishni anglatadi. <strong>Put away</strong> narsani joyiga qo‘yish ma’nosida ham keladi.</p>\n<ul><li>Please throw those old magazines away.<br><em>Iltimos, o‘sha eski jurnallarni tashlab yuboring.</em></li><li>Her aunt gave away warm coats every winter.<br><em>Xolasi har qish issiq paltolarni muhtojlarga tarqatardi.</em></li></ul>\n<h3>Back: qaytish yoki javob berish</h3>\n<p><strong>Come back</strong> va <strong>get back</strong> qaytishni, <strong>call back</strong> esa qo‘ng‘iroqqa javob tariqasida qayta qo‘ng‘iroq qilishni bildiradi. Qayerga qaytishni aytganda, <strong>back</strong>dan keyin joy kelishi mumkin.</p>\n<ul><li>We got back from Bukhara late on Sunday.<br><em>Yakshanba kuni Buxorodan kech qaytdik.</em></li><li>I’ll call you back after my meeting.<br><em>Uchrashuvimdan keyin sizga qayta qo‘ng‘iroq qilaman.</em></li></ul>\n<h3>Back: narsani qaytarish</h3>\n<p><strong>Give back</strong>, <strong>bring back</strong> va <strong>pay back</strong> biror narsani yoki pulni qaytarishni anglatadi. Otlardan iborat to‘ldiruvchi fe’l bilan particle orasida yoki undan keyin kelishi mumkin; olmosh esa odatda fe’l bilan particle orasiga qo‘yiladi.</p>\n<ul><li>Could you give my headphones back after class?<br><em>Darsdan keyin quloqchinlarimni qaytarib bera olasizmi?</em></li><li>Nodira brought the library books back this morning.<br><em>Nodira bugun ertalab kutubxona kitoblarini qaytardi.</em></li></ul>\n<h3>Away va back bilan so‘z tartibi</h3>\n<table><thead><tr><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Ajralmaydigan to‘ldiruvchi</td><td>go away; come back</td></tr><tr><td>Ot to‘ldiruvchi: fe’l + ot + particle</td><td>throw the box away; give the book back</td></tr><tr><td>Ot to‘ldiruvchi: fe’l + particle + ot</td><td>throw away the box; give back the book</td></tr><tr><td>Olmosh to‘ldiruvchi: fe’l + olmosh + particle</td><td>throw it away; give it back</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Away har doim “tashlab yuborish” degani emas: go away kabi birikmalarda “ketmoq” ma’nosini beradi.</li><li>Call someone back — o‘sha kishiga qayta qo‘ng‘iroq qilmoq.</li><li>Ot to‘ldiruvchi bilan ikki tartib ko‘pincha mumkin, ammo olmosh odatda fe’ldan keyin keladi: give it back.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>I threw away it after lunch.</s><br>✓ <strong>I threw it away after lunch.</strong><br>Olmosh to‘ldiruvchi ajraladigan phrasal verbda fe’l va particle orasida keladi.</li><li>✗ <s>Can you call back me tonight?</s><br>✓ <strong>Can you call me back tonight?</strong><br>Olmosh <strong>call back</strong> birikmasida fe’ldan keyin keladi.</li><li>✗ <s>We came back to home at ten.</s><br>✓ <strong>We came back home at ten.</strong><br><strong>Home</strong> bu ma’noda <strong>to</strong> predlogisiz ishlatiladi.</li><li>✗ <s>She gave back to me the charger.</s><br>✓ <strong>She gave me back the charger.</strong><br>Bu gapda oluvchi <strong>me</strong> fe’ldan keyin keladi.</li><li>✗ <s>He paid back me for lunch.</s><br>✓ <strong>He paid me back for lunch.</strong><br>Olmosh to‘ldiruvchi <strong>pay back</strong> orasiga qo‘yiladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The cat ___ when the door opened.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "ran back"
+       },
+       {
+        "key": "B",
+        "text": "called away"
+       },
+       {
+        "key": "C",
+        "text": "ran away"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Run away bu yerda qochib ketishni bildiradi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Please ___ those empty boxes.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "throw back"
+       },
+       {
+        "key": "B",
+        "text": "throw away"
+       },
+       {
+        "key": "C",
+        "text": "go away"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Keraksiz qutilarni tashlash uchun throw away ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We ___ from our trip on Monday.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "gave back"
+       },
+       {
+        "key": "B",
+        "text": "got back"
+       },
+       {
+        "key": "C",
+        "text": "got away"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Safardan qaytish get back bilan ifodalanadi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I missed your call, so I’ll ___ tonight.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "call back you"
+       },
+       {
+        "key": "B",
+        "text": "call you back"
+       },
+       {
+        "key": "C",
+        "text": "call you away"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Olmosh call back orasiga qo‘yiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Can you ___ my notebook after class?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "go back"
+       },
+       {
+        "key": "B",
+        "text": "give back"
+       },
+       {
+        "key": "C",
+        "text": "run away"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Daftarni egasiga qaytarish uchun give back kerak."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "The children ___ their toys before dinner.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "put back away"
+       },
+       {
+        "key": "B",
+        "text": "put away them"
+       },
+       {
+        "key": "C",
+        "text": "put away"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Narsani joyiga qo‘yish uchun put away ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Murod borrowed some money and ___ next week.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "went it back"
+       },
+       {
+        "key": "B",
+        "text": "paid it away"
+       },
+       {
+        "key": "C",
+        "text": "paid it back"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "C"
+     ],
+     "explanation": "Qarz pulni qaytarish pay back bilan aytiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Could you ___ the shop and ask about my order?",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "call back"
+       },
+       {
+        "key": "B",
+        "text": "give away"
+       },
+       {
+        "key": "C",
+        "text": "go away"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Do‘konga qayta qo‘ng‘iroq qilish call back bo‘ladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The hikers ___ (walk) away before sunset.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "walked"
+     ],
+     "explanation": "O‘tgan zamonda walk fe’li walked bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Please ___ (put) your books away after class.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "put"
+     ],
+     "explanation": "Put fe’lining hozirgi zamon shakli ham shu ko‘rinishda bo‘ladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The bus ___ (go) away before we reached the stop.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "went"
+     ],
+     "explanation": "Go fe’lining o‘tgan zamon shakli went."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "The clinic left a message, so I ___ (call) back after lunch.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "called"
+     ],
+     "explanation": "O‘tgan zamon uchun call fe’liga -ed qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Sam ___ (give) his old bike away last month.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "gave"
+     ],
+     "explanation": "Give fe’lining o‘tgan zamon shakli gave."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Could you ___ (bring) my charger back tomorrow?",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "bring"
+     ],
+     "explanation": "Coulddan keyin fe’lning boshlang‘ich shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She ___ (take) the shoes back to the shop yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "took"
+     ],
+     "explanation": "Take fe’lining o‘tgan zamon shakli took."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He ___ (pay) me back for lunch yesterday.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "paid"
+     ],
+     "explanation": "Pay fe’lining o‘tgan zamon shakli paid."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Please",
+       "put",
+       "your",
+       "muddy",
+       "boots",
+       "away",
+       "by",
+       "the",
+       "door"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Please put your muddy boots away by the door."
+     ],
+     "explanation": "Ot to‘ldiruvchi boots particle’dan oldin kelgan."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Rashid",
+       "came",
+       "back",
+       "from",
+       "Tashkent",
+       "this",
+       "morning"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Rashid came back from Tashkent this morning."
+     ],
+     "explanation": "Come back qaytishni bildiradi; joy backdan keyin keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Could",
+       "you",
+       "give",
+       "my",
+       "headphones",
+       "back",
+       "after",
+       "class"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Could you give my headphones back after class?"
+     ],
+     "explanation": "Ot to‘ldiruvchi headphones particle’dan oldin turibdi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "threw",
+       "the",
+       "broken",
+       "chair",
+       "away",
+       "last",
+       "week"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They threw the broken chair away last week."
+     ],
+     "explanation": "Throw away keraksiz narsani tashlashni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I’ll",
+       "call",
+       "the",
+       "dentist",
+       "back",
+       "after",
+       "lunch"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I’ll call the dentist back after lunch."
+     ],
+     "explanation": "Call back qayta qo‘ng‘iroq qilishni bildiradi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "Her",
+       "grandmother",
+       "gave",
+       "away",
+       "warm",
+       "coats",
+       "every",
+       "winter"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "Her grandmother gave away warm coats every winter."
+     ],
+     "explanation": "Give away narsalarni bepul tarqatishni anglatadi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Mina threw the empty box back.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "away"
+     ],
+     "explanation": "Qutini tashlab yuborish uchun throw away ishlatiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "After the trip, we got away home on Sunday.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "back"
+     ],
+     "explanation": "Safardan uyga qaytish get back bilan ifodalanadi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I’ll call you away after the lesson.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "back"
+     ],
+     "explanation": "Qayta qo‘ng‘iroq qilish uchun call back kerak."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "You left your keys here, so I gave them away to you.",
+     "config": {
+      "errorIndex": 9,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "back"
+     ],
+     "explanation": "Egasi qoldirgan narsani unga qaytarish give back bilan aytiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "The shop refunded me, so I paid them away.",
+     "config": {
+      "errorIndex": 8,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "back"
+     ],
+     "explanation": "Qarz yoki pulni qaytarish pay back deyiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We put the clean dishes back in the cupboard to store them.",
+     "config": {
+      "errorIndex": 5,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "away"
+     ],
+     "explanation": "Bu gapda idishlarni joyiga saqlab qo‘yish ma’nosi uchun put away mos."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birikmalarni ma’nosiga ko‘ra guruhlarga ajrating.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Away: ketish, olib tashlash yoki tarqatish"
+       },
+       {
+        "id": "c2",
+        "label": "Back: qaytish, javob berish yoki qaytarish"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "run away",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "put the toys away",
+        "category": "c1"
+       },
+       {
+        "id": "i3",
+        "text": "throw away the receipt",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "give away old coats",
+        "category": "c1"
+       },
+       {
+        "id": "i5",
+        "text": "go away",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "come back",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "call me back",
+        "category": "c2"
+       },
+       {
+        "id": "i8",
+        "text": "pay her back",
+        "category": "c2"
+       },
+       {
+        "id": "i9",
+        "text": "bring the books back",
+        "category": "c2"
+       },
+       {
+        "id": "i10",
+        "text": "get back from work",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Unga keyinroq qayta qo‘ng‘iroq qilaman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’ll call him back later.",
+      "I will call him back later."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U eski kiyimlarini muhtojlarga tarqatdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "She gave away her old clothes to people in need.",
+      "She gave her old clothes away to people in need."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Biz yakshanba kuni uyga qaytdik.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "We came back home on Sunday.",
+      "We got back home on Sunday."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Iltimos, bu qog‘ozlarni tashlab yuboring.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Please throw these papers away.",
+      "Please throw away these papers."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U tushlik pulini menga qaytardi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He paid me back for lunch.",
+      "He paid back the money he owed me for lunch."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}

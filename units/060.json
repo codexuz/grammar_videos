@@ -1,0 +1,658 @@
+{
+ "unit": 60,
+ "section": "-ing and to …",
+ "sectionUz": "-ing va to …",
+ "title": "Preposition (in/for/about etc.) + -ing",
+ "level": "B2",
+ "summary": "Predlogdan keyin fe’lga -ing qo‘shib, bu tuzilmani gaplarda to‘g‘ri ishlatasiz.",
+ "explanation": "<p>Ingliz tilida predlogdan keyin fe’l kelsa, odatda fe’lga -ing qo‘shiladi. Bu qoida turli fe’l va sifat birikmalaridan keyin ham, gapda harakatni ifodalovchi predloglardan keyin ham qo‘llanadi.</p>\n<h3>Fe’l va sifatdan keyingi predloglar</h3>\n<p>Ayrim fe’l va sifatlar ortidan muayyan predlog keladi; shu predlogdan keyin fe’l kelsa, unga -ing qo‘shiladi. Masalan, <strong>good at</strong> va <strong>talk about</strong> birikmalarida keyingi fe’l -ing shaklida bo‘ladi.</p>\n<ul><li>Laylo is good at solving puzzles.<br><em>Laylo boshqotirmalarni yechishga usta.</em></li><li>We talked about visiting Bukhara.<br><em>Biz Buxoroga borish haqida gaplashdik.</em></li></ul>\n<h3>Predlogdan keyin harakatni ifodalash</h3>\n<p>Predlogdan keyin harakatni fe’l bilan ifodalamoqchi bo‘lsangiz, fe’lni -ing shaklida ishlating. Bu qoida <strong>without</strong> va <strong>after</strong> kabi predloglardan keyin ham amal qiladi.</p>\n<ul><li>He left without saying goodbye.<br><em>U xayrlashmasdan chiqib ketdi.</em></li><li>After finishing work, I called my sister.<br><em>Ishni tugatgach, singlimga qo‘ng‘iroq qildim.</em></li></ul>\n<h3>To predlog bo‘lib kelganda</h3>\n<p>Ba’zi birikmalarda <strong>to</strong> infinitive belgisi emas, predlog bo‘ladi. Shunday <strong>to</strong> dan keyin fe’lning -ing shakli keladi; <strong>look forward to</strong> va <strong>object to</strong> shunday birikmalardir.</p>\n<ul><li>I’m looking forward to seeing you.<br><em>Siz bilan uchrashishni intiqlik bilan kutyapman.</em></li><li>Nodira objects to working late.<br><em>Nodira kechgacha ishlashga qarshi.</em></li></ul>\n<h3>Inkor ma’nosi</h3>\n<p>Predlogdan keyingi -ing shaklini inkor qilish uchun uning oldiga <strong>not</strong> qo‘ying. <strong>Without</strong> bilan kelganda bu shakl biror ish bajarilmaganini bildiradi.</p>\n<ul><li>She solved it without asking for help.<br><em>U yordam so‘ramasdan buni hal qildi.</em></li><li>They left without telling anyone.<br><em>Ular hech kimga aytmasdan ketishdi.</em></li></ul>\n<h3>Predlogdan keyingi shakl</h3>\n<table><thead><tr><th>Vaziyat</th><th>Tuzilishi</th><th>Misol</th></tr></thead><tbody><tr><td>Ijobiy</td><td>predlog + fe’l-ing</td><td>She left without saying goodbye.</td></tr><tr><td>Inkor</td><td>predlog + not + fe’l-ing</td><td>He left without saying anything.</td></tr><tr><td>To predlog bo‘lganda</td><td>to + fe’l-ing</td><td>We look forward to meeting you.</td></tr></tbody></table>\n<h3>Esda tuting</h3>\n<ul><li>Fe’ldan oldin predlog tursa, undan keyin fe’lni -ing shaklida ishlating.</li><li>Birikmani yaxlit eslab qoling: masalan, <strong>interested in</strong> va <strong>look forward to</strong>.</li><li><strong>To</strong> dan keyin -ing kelishi mumkin: avval u predlogmi yoki infinitive belgisimi, shuni tekshiring.</li></ul>",
+ "mistakes": "<ul><li>✗ <s>He apologized for arrive late.</s><br>✓ <strong>He apologized for arriving late.</strong><br>Bu yerda <strong>for</strong> predlogidan keyin fe’l -ing shaklida keladi.</li><li>✗ <s>We talked about to move house.</s><br>✓ <strong>We talked about moving house.</strong><br><strong>About</strong> dan keyin bu ma’noda fe’lning -ing shakli ishlatiladi.</li><li>✗ <s>She left without say goodbye.</s><br>✓ <strong>She left without saying goodbye.</strong><br><strong>Without</strong> predlogidan keyin fe’lga -ing qo‘shiladi.</li><li>✗ <s>I look forward to meet you.</s><br>✓ <strong>I look forward to meeting you.</strong><br><strong>Look forward to</strong> birikmasidagi <strong>to</strong> predlog bo‘lgani uchun undan keyin -ing keladi.</li><li>✗ <s>He is good at to draw.</s><br>✓ <strong>He is good at drawing.</strong><br><strong>At</strong> predlogidan keyin fe’l -ing shaklida keladi.</li></ul>",
+ "games": [
+  {
+   "title": "To‘g‘ri shaklni tanlang",
+   "questions": [
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "She apologized for ___ late.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "being"
+       },
+       {
+        "key": "B",
+        "text": "be"
+       },
+       {
+        "key": "C",
+        "text": "to be"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "For predlogidan keyin fe’lga -ing qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "We talked about ___ the flat.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "renting"
+       },
+       {
+        "key": "B",
+        "text": "to rent"
+       },
+       {
+        "key": "C",
+        "text": "rent"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "About dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "He left without ___ goodbye.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to say"
+       },
+       {
+        "key": "B",
+        "text": "saying"
+       },
+       {
+        "key": "C",
+        "text": "say"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Without predlogidan keyin -ing shakli ishlatiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "I’m looking forward to ___ you.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to see"
+       },
+       {
+        "key": "B",
+        "text": "seeing"
+       },
+       {
+        "key": "C",
+        "text": "see"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "Bu birikmadagi to predlog, shuning uchun undan keyin -ing keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "Maya is interested in ___ Japanese.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "to learn"
+       },
+       {
+        "key": "B",
+        "text": "learning"
+       },
+       {
+        "key": "C",
+        "text": "learn"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "In predlogidan keyin fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "After ___ the bus, walk to the station.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "take"
+       },
+       {
+        "key": "B",
+        "text": "taking"
+       },
+       {
+        "key": "C",
+        "text": "to take"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "B"
+     ],
+     "explanation": "After predlogidan keyingi fe’lga -ing qo‘shiladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "They succeeded in ___ the deadline.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "meeting"
+       },
+       {
+        "key": "B",
+        "text": "meet"
+       },
+       {
+        "key": "C",
+        "text": "to meet"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "Succeed in birikmasidan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SINGLE_CHOICE",
+     "prompt": "This tool is useful for ___ small items.",
+     "config": {
+      "options": [
+       {
+        "key": "A",
+        "text": "organizing"
+       },
+       {
+        "key": "B",
+        "text": "to organize"
+       },
+       {
+        "key": "C",
+        "text": "organize"
+       }
+      ]
+     },
+     "acceptedAnswers": [
+      "A"
+     ],
+     "explanation": "For predlogidan keyingi fe’l -ing shaklida ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Bo‘shliqni to‘ldiring",
+   "questions": [
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Aziz is excited about ___ (visit) Khiva.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "visiting"
+     ],
+     "explanation": "About predlogidan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "She left without ___ (lock) the door.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "locking"
+     ],
+     "explanation": "Without dan keyin fe’lga -ing qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "We succeeded in ___ (find) the right address.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "finding"
+     ],
+     "explanation": "Succeed in birikmasidan keyin -ing shakli ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "I’m looking forward to ___ (hear) your news.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "hearing"
+     ],
+     "explanation": "Look forward to birikmasidagi predlogdan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "He improved by ___ (practise) every morning.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "practising"
+     ],
+     "explanation": "By predlogidan keyin fe’l -ing shaklida ishlatiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "After ___ (finish) lunch, we went outside.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "finishing"
+     ],
+     "explanation": "After predlogidan keyin fe’lga -ing qo‘shiladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "Nodira is interested in ___ (study) architecture.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "studying"
+     ],
+     "explanation": "Interested in birikmasidan keyin -ing shakli keladi."
+    },
+    {
+     "type": "SHORT_ANSWER",
+     "prompt": "They apologized for not ___ (call) sooner.",
+     "config": {
+      "wordLimit": 5,
+      "placeholder": ""
+     },
+     "acceptedAnswers": [
+      "calling"
+     ],
+     "explanation": "Inkor shakli predlogdan keyin not va -ing bilan tuziladi."
+    }
+   ]
+  },
+  {
+   "title": "Gap tuzing",
+   "questions": [
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I",
+       "apologized",
+       "for",
+       "arriving",
+       "ten",
+       "minutes",
+       "late"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I apologized for arriving ten minutes late."
+     ],
+     "explanation": "For predlogidan keyin arriving keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "She",
+       "is",
+       "interested",
+       "in",
+       "learning",
+       "Korean",
+       "online"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "She is interested in learning Korean online."
+     ],
+     "explanation": "In predlogidan keyin learning ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "They",
+       "left",
+       "without",
+       "saying",
+       "a",
+       "word"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "They left without saying a word."
+     ],
+     "explanation": "Without dan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "We",
+       "talked",
+       "about",
+       "moving",
+       "to",
+       "Samarkand",
+       "last",
+       "week"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "We talked about moving to Samarkand last week."
+     ],
+     "explanation": "About predlogidan keyin moving keladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "He",
+       "improved",
+       "his",
+       "writing",
+       "by",
+       "reading",
+       "every",
+       "day"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "He improved his writing by reading every day."
+     ],
+     "explanation": "By predlogidan keyin reading ishlatiladi."
+    },
+    {
+     "type": "SENTENCE_BUILD",
+     "prompt": "So‘zlarni to‘g‘ri tartibda joylashtiring.",
+     "config": {
+      "words": [
+       "I’m",
+       "looking",
+       "forward",
+       "to",
+       "seeing",
+       "your",
+       "new",
+       "studio"
+      ],
+      "distractors": []
+     },
+     "acceptedAnswers": [
+      "I’m looking forward to seeing your new studio."
+     ],
+     "explanation": "Look forward to birikmasidagi predlogdan keyin seeing keladi."
+    }
+   ]
+  },
+  {
+   "title": "Xatoni toping",
+   "questions": [
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "She is good at cook dinner.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "cooking"
+     ],
+     "explanation": "At predlogidan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "They left without say goodbye.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "saying"
+     ],
+     "explanation": "Without dan keyin fe’lga -ing qo‘shiladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "He apologized for arrive late.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "arriving"
+     ],
+     "explanation": "For predlogidan keyin fe’l -ing shaklida bo‘ladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "Mina is interested in study art.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "studying"
+     ],
+     "explanation": "In predlogidan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "We succeeded in finish early.",
+     "config": {
+      "errorIndex": 3,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "finishing"
+     ],
+     "explanation": "Succeed in birikmasidan keyin fe’l -ing shaklida keladi."
+    },
+    {
+     "type": "ERROR_SPOT",
+     "prompt": "Xatoni toping va to‘g‘rilang.",
+     "context": "I’m looking forward to meet your parents.",
+     "config": {
+      "errorIndex": 4,
+      "requireCorrection": true
+     },
+     "acceptedAnswers": [
+      "meeting"
+     ],
+     "explanation": "Bu birikmada to predlog bo‘lgani uchun undan keyin -ing ishlatiladi."
+    }
+   ]
+  },
+  {
+   "title": "Guruhlarga ajrating",
+   "questions": [
+    {
+     "type": "CATEGORIZE",
+     "prompt": "Birliklarni predlogdan keyin nima kelishiga qarab guruhlang.",
+     "config": {
+      "categories": [
+       {
+        "id": "c1",
+        "label": "Predlog + -ing"
+       },
+       {
+        "id": "c2",
+        "label": "Predlog + ot yoki olmosh"
+       }
+      ],
+      "sortItems": [
+       {
+        "id": "i1",
+        "text": "interested in taking photos",
+        "category": "c1"
+       },
+       {
+        "id": "i2",
+        "text": "without a map",
+        "category": "c2"
+       },
+       {
+        "id": "i3",
+        "text": "good at solving puzzles",
+        "category": "c1"
+       },
+       {
+        "id": "i4",
+        "text": "after lunch",
+        "category": "c2"
+       },
+       {
+        "id": "i5",
+        "text": "without asking for help",
+        "category": "c1"
+       },
+       {
+        "id": "i6",
+        "text": "interested in photography",
+        "category": "c2"
+       },
+       {
+        "id": "i7",
+        "text": "after finishing work",
+        "category": "c1"
+       },
+       {
+        "id": "i8",
+        "text": "good at chess",
+        "category": "c2"
+       }
+      ]
+     },
+     "acceptedAnswers": []
+    }
+   ]
+  },
+  {
+   "title": "Ingliz tiliga tarjima qiling",
+   "questions": [
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "U kechikkanidan uzr so‘radi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "He apologized for being late.",
+      "She apologized for being late."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Men yangi ish topish haqida o‘ylayapman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’m thinking about finding a new job.",
+      "I am thinking about finding a new job."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Ular xayrlashmasdan chiqib ketishdi.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "They left without saying goodbye."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Dilorom og‘zaki inglizchasini yaxshilash ustida ishlayapti.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "Dilorom is working on improving her spoken English."
+     ]
+    },
+    {
+     "type": "TRANSLATION",
+     "prompt": "Gapni ingliz tiliga tarjima qiling.",
+     "context": "Siz bilan yana uchrashishni intiqlik bilan kutyapman.",
+     "config": {
+      "sourceLang": "UZ",
+      "targetLang": "EN",
+      "hint": ""
+     },
+     "acceptedAnswers": [
+      "I’m looking forward to seeing you again.",
+      "I am looking forward to seeing you again."
+     ]
+    }
+   ]
+  }
+ ],
+ "model": "gpt-6-luna"
+}
