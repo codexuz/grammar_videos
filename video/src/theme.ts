@@ -1,8 +1,22 @@
-import { loadFont as loadMont } from "@remotion/google-fonts/Montserrat";
-import { loadFont as loadNunito } from "@remotion/google-fonts/Nunito";
+import { continueRender, delayRender, staticFile } from "remotion";
+import fonts from "./fonts.json";
 
-export const fontHead = loadMont("normal", { weights: ["600", "700", "800", "900"], subsets: ["latin", "latin-ext"] }).fontFamily;
-export const fontBody = loadNunito("normal", { weights: ["500", "600", "700", "800"], subsets: ["latin", "latin-ext"] }).fontFamily;
+// Fonts are bundled in public/fonts (variable woff2, latin + latin-ext) so renders
+// work offline and behind proxies; nothing is fetched from Google at render time.
+const handle = delayRender("Loading bundled fonts");
+Promise.all(
+  fonts.map((f) => {
+    const face = new FontFace(f.fam, `url(${staticFile(`fonts/${f.file}`)}) format('woff2')`, {
+      weight: f.weight,
+      unicodeRange: f.range,
+    });
+    document.fonts.add(face);
+    return face.load();
+  }),
+).then(() => continueRender(handle));
+
+export const fontHead = "Montserrat";
+export const fontBody = "Nunito";
 
 export const C = {
   bg: "#FFF7EC",
