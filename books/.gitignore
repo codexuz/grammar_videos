@@ -1,2 +1,3 @@
 units/*/build/
 *.tmp
+units/*.zip
