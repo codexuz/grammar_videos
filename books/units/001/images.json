@@ -1,0 +1,124 @@
+{
+ "images": [
+  {
+   "key": "hook",
+   "bg": "scene",
+   "ar": "16:9",
+   "p": "Open-air Uzbek courtyard kitchen on a sunny day. In the CENTRE of the picture ZUHRA stands facing the viewer, happily talking on her smartphone, completely unaware. Directly behind her on the RIGHT, a huge black kazan full of orange plov with carrots steams on a brick hearth, and LAYLAK has pushed his whole beak deep into the plov, eyes wide, caught in the act, rice grains flying. The entire LEFT THIRD of the picture is a plain empty flat turquoise courtyard wall with nothing on it."
+  },
+  {
+   "key": "temur_phone",
+   "bg": "white",
+   "ar": "1:1",
+   "p": "TEMUR alone from the waist up, holding a smartphone to his ear, talking with a curious smile, other hand open in a questioning gesture, turned to the right."
+  },
+  {
+   "key": "zuhra_cooking",
+   "bg": "white",
+   "ar": "1:1",
+   "p": "ZUHRA alone, stirring a huge black kazan full of orange plov with a long ladle in one hand and holding a smartphone to her ear with the other, proud smile, turned to the left, big flat steam swirls."
+  },
+  {
+   "key": "laylak_eating",
+   "bg": "white",
+   "ar": "1:1",
+   "p": "LAYLAK alone beside a huge black kazan of orange plov, his beak full of rice and carrots, cheeks bulging, rice grains flying, looking sideways very guiltily."
+  },
+  {
+   "key": "laylak_sleeping",
+   "bg": "white",
+   "ar": "1:1",
+   "p": "LAYLAK alone standing on one leg, asleep: BOTH eyes completely closed, each drawn as a simple downward curved line with no pupil visible, head drooping a little, peaceful guilty smile, one grain of rice stuck on his beak."
+  },
+  {
+   "key": "talking",
+   "bg": "white",
+   "ar": "16:9",
+   "p": "TEMUR on the far left and ZUHRA on the far right, both from the waist up, each talking happily on a smartphone and facing each other, a wide empty white gap between them."
+  },
+  {
+   "key": "use_now",
+   "bg": "scene",
+   "ar": "4:3",
+   "p": "Three laughing Uzbek children aged 7 to 9 are running after a ball in a green garden with an apricot tree, while LAYLAK stands as goalkeeper between two stones, wings spread wide, terrified."
+  },
+  {
+   "key": "use_temp",
+   "bg": "scene",
+   "ar": "4:3",
+   "p": "Front view through the windscreen of a small white car. There is exactly ONE steering wheel in the car. TEMUR sits on the RIGHT side of the picture holding that only steering wheel, learning to drive, very nervous, sweating, teeth clenched. On the LEFT side of the picture sits a calm older woman driving instructor with a grey bun and a seat belt, with NO steering wheel in front of her, calmly holding a small blank clipboard and pointing ahead. Between them in the back seat LAYLAK wears a seat belt and covers his eyes with his wings."
+  },
+  {
+   "key": "use_change",
+   "bg": "scene",
+   "ar": "16:9",
+   "p": "One wide picture divided smoothly into three equal parts from left to right, with the same single apricot tree and LAYLAK repeated in each part: LEFT, snow and bare branches, LAYLAK shivering wrapped tightly in his scarf; MIDDLE, melting snow, first pink blossom, LAYLAK loosening his scarf; RIGHT, hot sun, green leaves and orange apricots, LAYLAK without a scarf wearing sunglasses and fanning himself."
+  },
+  {
+   "key": "bus",
+   "bg": "white",
+   "ar": "1:1",
+   "p": "ZUHRA alone waiting at a simple bus stop pole with a blank sign, checking her wristwatch impatiently, a backpack on one shoulder."
+  },
+  {
+   "key": "detective",
+   "bg": "white",
+   "ar": "1:1",
+   "p": "ZUHRA as a detective leaning forward, looking through a big magnifying glass that makes one eye huge, suspicious and funny, turned to the right."
+  },
+  {
+   "key": "running",
+   "bg": "white",
+   "ar": "1:1",
+   "p": "LAYLAK alone running away very fast to the right, long legs in a big funny stride, scarf flying behind him, holding a silver ladle in his beak."
+  },
+  {
+   "key": "thinking",
+   "bg": "white",
+   "ar": "1:1",
+   "p": "TEMUR alone from the waist up, scratching his head under the doppi, one eyebrow up, puzzled, looking down to the left, holding a red pencil."
+  },
+  {
+   "key": "clock",
+   "bg": "white",
+   "ar": "1:1",
+   "p": "LAYLAK alone carrying a big round red alarm clock under one wing, the clock face is plain white with two black hands and no numbers, the other wing raised like a stop sign, strict teacher face."
+  },
+  {
+   "key": "yard",
+   "bg": "scene",
+   "ar": "16:9",
+   "p": "A wide busy Uzbek family courtyard seen straight from the front, with seven clearly separated small groups and empty space between them, every action very easy to recognise. From left to right: a grandfather in a doppi sits on a wooden tapchan reading a newspaper with blank pages; next to him a grandmother in a headscarf is drinking tea from a blue and white bowl; ZUHRA is watering red flowers with a green watering can; a small girl is eating a big slice of watermelon; TEMUR is washing a small white car with a sponge and foam; two boys are playing football; an orange cat is sleeping on the roof edge above; LAYLAK is dancing with headphones on."
+  },
+  {
+   "key": "payoff",
+   "bg": "scene",
+   "ar": "16:9",
+   "p": "Courtyard kitchen. The entire LEFT 45 percent of the picture is a plain empty flat turquoise wall and empty sandy ground with nothing on it at all. All characters and objects are in the RIGHT 55 percent: a huge black kazan on a brick hearth is completely empty and shiny clean; in front of it LAYLAK lies on his back on the ground with an enormous round full belly, really asleep, smiling, legs up in the air; behind him TEMUR and ZUHRA stand with empty plates and spoons, mouths open in shock."
+  },
+  {
+   "key": "selfie",
+   "bg": "white",
+   "ar": "1:1",
+   "p": "ZUHRA alone from the waist up holding her smartphone forward with both hands as if taking a photo of a page, one eye closed, cheerful, turned to the left."
+  },
+  {
+   "key": "writing",
+   "bg": "white",
+   "ar": "1:1",
+   "p": "TEMUR sitting at a small desk writing in an open blank notebook with a pencil, concentrated, tongue sticking out a little, LAYLAK looks over his shoulder."
+  },
+  {
+   "key": "everyday",
+   "bg": "white",
+   "ar": "1:1",
+   "p": "LAYLAK sitting politely at a small table with a napkin tied over his scarf, a fork in one wing, one silver fish on a plate in front of him, very pleased."
+  },
+  {
+   "key": "quiz_host",
+   "ar": "1:1",
+   "bg": "white",
+   "p": "LAYLAK as a cheerful quiz show host standing tall, wearing a small shiny gold bow tie over his scarf, one wing raised high ringing a small golden hand bell, the other wing holding a few blank white cards, excited open-beak smile."
+  }
+ ]
+}

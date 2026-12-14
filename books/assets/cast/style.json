@@ -1,0 +1,10 @@
+{
+ "style": "Flat vector illustration for a modern English coursebook, in exactly the same drawing style, colours and character designs as the reference images: bold simple shapes, smooth solid colours, no outlines, one subtle darker shade per shape, expressive funny faces. NOT 3D, NOT photorealistic. Characters must match their reference images exactly: {cast}. No text, no letters, no numbers, no speech bubbles anywhere.",
+ "white": "Isolated on a pure flat white background #FFFFFF, no scenery, no frame, no ground shadow, nothing cropped, generous white margin all around. Draw ONLY the character(s) described above; nobody else appears.",
+ "scene": "Full scene filling the frame edge to edge, simple flat background shapes, calm palette of turquoise, white, butter yellow and coral. Draw ONLY the people and animals described above; nobody else appears.",
+ "cast": {
+  "ZUHRA": "ZUHRA (young woman, short black bob with fringe, big round red glasses, marigold yellow jacket, white t-shirt, teal trousers)",
+  "TEMUR": "TEMUR (tall thin young man, curly dark brown hair, thick eyebrows, coral orange hoodie, navy trousers, small black-and-white doppi skullcap sitting crooked)",
+  "LAYLAK": "LAYLAK (tall white stork, black wing tips, long coral red beak, long thin coral red legs, turquoise knitted scarf)"
+ }
+}

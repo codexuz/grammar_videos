@@ -1,0 +1,1402 @@
+{
+ "unit": 1,
+ "topic": "Present Continuous",
+ "topicUz": "hozirgi davomiy zamon",
+ "lead": "firuza",
+ "next": "Present Simple",
+ "youtube": {
+  "titles": [
+   "Laylak nima qilyapti? Present Continuous 13 daqiqada | 1-dars",
+   "Present Continuous: ikkita formula, uchta holat | 1-dars",
+   "“She cooking” demang! Present Continuous va eng ko‘p uchraydigan xatolar | 1-dars"
+  ],
+  "thumbnail": [
+   {
+    "text": "NIMA QILYAPTI?",
+    "image": "hook",
+    "note": "Laylakning tumshug‘i qozonda, Zuhra bexabar. Matn chap tomonda."
+   },
+   {
+    "text": "SHE COOKING ✗",
+    "image": "thinking",
+    "note": "Temur boshini qashlayapti. “cooking” so‘zi oldida qizil belgi."
+   },
+   {
+    "text": "-ING",
+    "image": "running",
+    "note": "Laylak cho‘mich bilan qochyapti, harflar uning ortida."
+   }
+  ],
+  "description": [
+   "Zuhra telefonda gaplashyapti. Uning orqasida laylak nima qilyapti? Shu savolga inglizcha javob bera olsangiz, Present Continuous’ni bilasiz.",
+   "",
+   "Bu darsda:",
+   "• darak gap formulasi: ega + am/is/are + V-ing",
+   "• inkor gap formulasi: ega + am/is/are + not + V-ing",
+   "• bu zamon ishlatiladigan uchta holat",
+   "• inkor va so‘roq gaplar",
+   "• ko‘p uchraydigan uchta xato",
+   "• besh marta o‘zingizni sinash, javoblari bilan",
+   "",
+   "Uyga vazifa: siz hozir nima qilyapsiz? Izohga inglizcha uchta gap yozing."
+  ],
+  "pinned": "Siz HOZIR nima qilyapsiz? Inglizcha bitta gap yozing. Xatosi bo‘lsa, birga tuzatamiz.",
+  "tags": [
+   "ingliz tili",
+   "ingliz tili grammatikasi",
+   "present continuous",
+   "hozirgi davomiy zamon",
+   "ingliz tili darslari",
+   "am is are ing",
+   "ingliz tili noldan",
+   "english grammar uzbek"
+  ]
+ },
+ "pages": [
+  {
+   "type": "hook",
+   "label": "Kirish: laylak",
+   "chapter": "Laylak nima qilyapti?",
+   "img": "hook",
+   "title": [
+    "Laylak",
+    "nima",
+    "qilyapti?"
+   ],
+   "pen": "Laylakning tumshug‘ini aylana bilan belgilang.",
+   "script": [
+    "To‘xtang!",
+    "Zuhraning orqasiga qarang.",
+    "Zuhra telefonda gaplashyapti.",
+    "Hech narsadan xabari yo‘q.",
+    "Laylak esa… nima qilyapti?",
+    "[KUTING 2 s]",
+    "Ha, oshni yeyapti!",
+    "Xo‘sh, shu gapni",
+    "inglizcha ayta olasizmi?",
+    "Hozir bo‘layotgan ishni",
+    "ingliz tilida qanday aytamiz?",
+    "Bugun shuni o‘rganasiz.",
+    "Osh qutulib qoladimi?",
+    "Buni dars oxirida bilasiz."
+   ],
+   "bg": "kitchen",
+   "fx": [
+    [
+     "laylak-munch",
+     "Laylak esa"
+    ],
+    [
+     "laylak-beak",
+     "Osh qutulib"
+    ]
+   ]
+  },
+  {
+   "type": "title",
+   "label": "Mavzu",
+   "img": "clock",
+   "title": "Present Continuous",
+   "sub": "hozirgi davomiy zamon",
+   "promise": [
+    "ikkita formula",
+    "uchta holat",
+    "beshta sinov"
+   ],
+   "pen": "Har bir va’dani aytganda tagiga chizing.",
+   "script": [
+    "Mavzu: Present Continuous.",
+    "O‘zbekchasi: hozirgi davomiy zamon.",
+    "Sizga ikkita formula beraman:",
+    "biri darak, biri inkor gap uchun.",
+    "Uchta holatni ko‘rsataman.",
+    "Va besh marta sinayman.",
+    "Dars oxirida rasmga qaraysiz",
+    "va o‘zingiz inglizcha gapirasiz.",
+    "Daftar, ruchka tayyormi?",
+    "Ketdik!"
+   ],
+   "bg": "music-story",
+   "fx": [
+    [
+     "intro-sting",
+     "start"
+    ],
+    [
+     "star",
+     "Sizga ikkita formula"
+    ],
+    [
+     "star",
+     "Uchta holatni"
+    ],
+    [
+     "star",
+     "Va besh marta"
+    ]
+   ]
+  },
+  {
+   "type": "dialogue",
+   "label": "Suhbat 1",
+   "chapter": "Hikoya",
+   "title": "Temur Zuhraga qo‘ng‘iroq qildi",
+   "left": {
+    "img": "temur_phone",
+    "en": "Hi, Zuhra! What are you doing?",
+    "uz": "Salom, Zuhra! Nima qilyapsan?"
+   },
+   "right": {
+    "img": "zuhra_cooking",
+    "en": "I’m cooking plov!",
+    "uz": "Osh pishiryapman!"
+   },
+   "pen": "doing va cooking so‘zlarini aylana bilan belgilang.",
+   "script": [
+    "Temur Zuhraga qo‘ng‘iroq qildi.",
+    "Suhbatni tinglang.",
+    "▸ Hi, Zuhra! What are you doing?",
+    "Ya’ni: nima qilyapsan?",
+    "Zuhra javob beradi:",
+    "▸ I’m cooking plov!",
+    "Osh pishiryapman.",
+    "Ikkita so‘zga e’tibor bering.",
+    "[QALAM: doing, cooking]",
+    "doing. cooking.",
+    "Oxiri bir xil, to‘g‘rimi?",
+    "Eslab qoling, hozir kerak bo‘ladi."
+   ],
+   "bg": "kitchen",
+   "fx": [
+    [
+     "phone-ring",
+     "start"
+    ],
+    [
+     "pop",
+     "▸"
+    ]
+   ]
+  },
+  {
+   "type": "contrast",
+   "label": "Suhbat 2",
+   "title": "“Laylak qani?”",
+   "left": {
+    "img": "laylak_sleeping",
+    "tag": "Zuhra aytdi",
+    "en": "He is sleeping.",
+    "uz": "U uxlayapti."
+   },
+   "right": {
+    "img": "laylak_eating",
+    "tag": "Aslida",
+    "en": "He is eating!",
+    "uz": "U ovqat yeyapti!"
+   },
+   "pen": "Chapdagi gapga katta X qo‘ying, o‘ngdagisiga ✓.",
+   "script": [
+    "Temur so‘raydi: Laylak qani?",
+    "Zuhra bamaylixotir aytadi:",
+    "▸ He is sleeping.",
+    "U uxlayapti.",
+    "Rostdanmi?",
+    "Ko‘ziga qarang: bittasi ochiq!",
+    "[QALAM: X]",
+    "Aslida-chi?",
+    "▸ He is eating!",
+    "U ovqat yeyapti!",
+    "[QALAM: ✓]",
+    "Bechora Zuhra hali bilmaydi."
+   ],
+   "bg": "kitchen",
+   "fx": [
+    [
+     "laylak-snore",
+     "▸ He is sleeping"
+    ],
+    [
+     "wrong",
+     "[QALAM: X]"
+    ],
+    [
+     "laylak-munch",
+     "▸ He is eating"
+    ],
+    [
+     "correct",
+     "[QALAM: ✓]"
+    ]
+   ]
+  },
+  {
+   "type": "notice",
+   "label": "Nima bir xil?",
+   "title": "Uchta gapda nima bir xil?",
+   "rows": [
+    {
+     "img": "zuhra_cooking",
+     "en": "I am cooking plov."
+    },
+    {
+     "img": "laylak_eating",
+     "en": "Laylak is eating."
+    },
+    {
+     "img": "talking",
+     "en": "They are talking."
+    }
+   ],
+   "pen": "am, is, are so‘zlarini ramkaga oling. -ing tagiga chizing.",
+   "script": [
+    "Uchta gap. Diqqat bilan qarang.",
+    "▸ I am cooking plov.",
+    "▸ Laylak is eating.",
+    "▸ They are talking.",
+    "Uchalasida nima bir xil?",
+    "Menga aytib bering!",
+    "[KUTING 5 s]",
+    "Birinchisi: -ing.",
+    "[QALAM: uchta -ing]",
+    "Ikkinchisi: kichkina so‘z.",
+    "am, is, are.",
+    "[QALAM: am, is, are]",
+    "Ikkalasi doim birga yuradi.",
+    "Biri bo‘lmasa, gap buziladi."
+   ],
+   "bg": null,
+   "fx": [
+    [
+     "star",
+     "Birinchisi: -ing"
+    ],
+    [
+     "star",
+     "Ikkinchisi: kichkina"
+    ]
+   ]
+  },
+  {
+   "type": "formula",
+   "label": "Formula",
+   "chapter": "Formula",
+   "title": "Darak gap formulasi",
+   "blocks": [
+    {
+     "k": "s",
+     "f": "Ega",
+     "uz": "kim? nima?",
+     "en": "Laylak"
+    },
+    {
+     "k": "a",
+     "f": "am / is / are",
+     "uz": "yordamchi fe’l",
+     "en": "is"
+    },
+    {
+     "k": "v",
+     "f": "V{i:ing}",
+     "uz": "fe’l + ing",
+     "en": "eat{i:ing}"
+    }
+   ],
+   "uz": "Laylak ovqat yeyapti.",
+   "map": {
+    "en": "{v:eat}{i:ing}",
+    "uz": "{v:ye}{i:yap}ti"
+   },
+   "pen": "Har bir qutidan pastdagi so‘zga strelka chizing.",
+   "script": [
+    "Mana o‘sha formula.",
+    "Ega,",
+    "am, is yoki are,",
+    "va fe’l, oxirida -ing.",
+    "Endi so‘zlarni qo‘yamiz.",
+    "Ega kim? Laylak.",
+    "Laylak bitta, demak: is.",
+    "Fe’l: eat. -ing qo‘shamiz: eating.",
+    "[QALAM: uchta strelka]",
+    "▸ Laylak is eating.",
+    "Endi siri:",
+    "-ing bizdagi -yap qo‘shimchasi.",
+    "ye-yap-ti. eat-ing.",
+    "Sizda -yap bormi?",
+    "Ko‘pincha inglizchada -ing bo‘ladi."
+   ],
+   "bg": null,
+   "fx": [
+    [
+     "pop",
+     "Ega,"
+    ],
+    [
+     "pop",
+     "am, is yoki"
+    ],
+    [
+     "pop",
+     "va fe’l"
+    ],
+    [
+     "star",
+     "▸"
+    ]
+   ]
+  },
+  {
+   "type": "be",
+   "label": "am, is, are",
+   "title": "Kim bilan qaysi biri?",
+   "rows": [
+    [
+     "I",
+     "men",
+     "am"
+    ],
+    [
+     "You / We / They",
+     "siz, biz, ular",
+     "are"
+    ],
+    [
+     "He / She / It",
+     "u (bitta)",
+     "is"
+    ]
+   ],
+   "pen": "Har bir qatorni aytganda am, are, is atrofini aylantiring.",
+   "script": [
+    "Formulada uchta variant bor:",
+    "am, is, are. Qaysi birini olamiz?",
+    "Egaga qaraymiz.",
+    "I bilan doim am.",
+    "▸ I am.",
+    "[QALAM: am]",
+    "You, we, they bilan: are.",
+    "▸ You are. We are. They are.",
+    "[QALAM: are]",
+    "He, she, it bilan: is.",
+    "▸ He is. She is. It is.",
+    "[QALAM: is]",
+    "Endi siz ayting. Laylak?",
+    "[KUTING 3 s]",
+    "Laylak bitta, u. Demak: is.",
+    "Zuhra va Temur?",
+    "[KUTING 3 s]",
+    "Ikkita, ular. Demak: are."
+   ],
+   "bg": null
+  },
+  {
+   "type": "when",
+   "label": "Qachon ishlatamiz?",
+   "chapter": "Qachon ishlatamiz?",
+   "title": "Qachon ishlatamiz?",
+   "sub": "Uchta holatda:",
+   "cards": [
+    [
+     "use_now",
+     "Aynan hozir",
+     "shu daqiqada",
+     "now"
+    ],
+    [
+     "use_temp",
+     "Vaqtincha",
+     "shu kunlarda",
+     "this month"
+    ],
+    [
+     "use_change",
+     "O‘zgarib boryapti",
+     "asta-sekin",
+     "getting"
+    ]
+   ],
+   "pen": "Har bir holatni aytganda raqamini aylantiring.",
+   "script": [
+    "Formulani bildik.",
+    "Endi savol: qachon ishlatamiz?",
+    "Uchta holatda.",
+    "Bir: ish aynan hozir bo‘lyapti.",
+    "Ikki: ish vaqtincha,",
+    "shu kunlarda davom etyapti.",
+    "Uch: nimadir asta-sekin",
+    "o‘zgarib boryapti.",
+    "[QALAM: 1, 2, 3]",
+    "Barmog‘ingiz bilan sanang:",
+    "hozir, vaqtincha, o‘zgaryapti.",
+    "Endi har birini ko‘ramiz."
+   ],
+   "bg": null,
+   "fx": [
+    [
+     "pop",
+     "Bir: ish"
+    ],
+    [
+     "pop",
+     "Ikki: ish"
+    ],
+    [
+     "pop",
+     "Uch: nimadir"
+    ],
+    [
+     "star",
+     "Barmog‘ingiz"
+    ]
+   ]
+  },
+  {
+   "type": "use",
+   "label": "Holat 1: hozir",
+   "img": "use_now",
+   "n": 1,
+   "title": "Aynan hozir",
+   "timeline": "now",
+   "en": "{s:The children} {a:are} {v:play}{i:ing} {t:now}.",
+   "uz": "Bolalar hozir o‘ynashyapti.",
+   "words": [
+    "now",
+    "right now",
+    "at the moment"
+   ],
+   "pen": "Vaqt chizig‘ida HOZIR nuqtasini bo‘yang.",
+   "script": [
+    "Birinchi holat: aynan hozir.",
+    "Siz gapiryapsiz,",
+    "ish esa ko‘z oldingizda ketyapti.",
+    "▸ The children are playing now.",
+    "Bolalar hozir o‘ynashyapti.",
+    "Darvozabonga qarang!",
+    "[QALAM: HOZIR nuqtasi]",
+    "Belgi so‘zlari:",
+    "now, right now, at the moment.",
+    "Gapda Look! yoki Listen! bo‘lsa,",
+    "ko‘pincha shu zamon keladi."
+   ],
+   "bg": "yard"
+  },
+  {
+   "type": "use",
+   "label": "Holat 2: vaqtincha",
+   "img": "use_temp",
+   "n": 2,
+   "title": "Vaqtincha",
+   "timeline": "temp",
+   "en": "{s:Temur} {a:is} {v:learn}{i:ing} to drive {t:this month}.",
+   "uz": "Temur shu oy mashina haydashni o‘rganyapti.",
+   "words": [
+    "this week",
+    "this month",
+    "these days"
+   ],
+   "pen": "Vaqt chizig‘idagi oraliqni bo‘yang.",
+   "script": [
+    "Ikkinchisi: vaqtincha.",
+    "Bu yerda nozik joyi bor.",
+    "Temur mana shu soniyada",
+    "choy ichayotgan bo‘lishi mumkin.",
+    "Lekin shu oy kursga qatnayapti.",
+    "▸ Temur is learning to drive",
+    "this month.",
+    "[QALAM: oraliqni bo‘yang]",
+    "Boshi bor, oxiri ham bor.",
+    "Doimiy emas, vaqtincha.",
+    "Belgi so‘zlari: this week,",
+    "this month, these days.",
+    "Laylakning ahvoliga qarang!"
+   ],
+   "bg": "car"
+  },
+  {
+   "type": "use_wide",
+   "label": "Holat 3: o‘zgaryapti",
+   "img": "use_change",
+   "n": 3,
+   "title": "O‘zgarib boryapti",
+   "en": "{s:The days} {a:are} {v:gett}{i:ing} warmer.",
+   "uz": "Kunlar isib boryapti.",
+   "words": [
+    "getting",
+    "changing",
+    "growing"
+   ],
+   "pen": "Rasm ostidan chapdan o‘ngga uzun strelka torting.",
+   "script": [
+    "Uchinchisi: o‘zgarib boryapti.",
+    "Birdaniga emas, asta-sekin.",
+    "Laylakka qarang: muzlayapti,",
+    "keyin yengil tortyapti,",
+    "oxirida esa terlayapti.",
+    "[QALAM: uzun strelka]",
+    "▸ The days are getting warmer.",
+    "Kunlar isib boryapti.",
+    "O‘zbekchada -ib boryapti desak,",
+    "ko‘pincha shu holat bo‘ladi.",
+    "getting, changing, growing",
+    "fe’llari shu yerda ko‘p keladi."
+   ],
+   "bg": "yard"
+  },
+  {
+   "type": "sort",
+   "label": "1-sinov",
+   "chapter": "1-sinov",
+   "n": 1,
+   "title": "Bu qaysi holat?",
+   "key": [
+    "Hozir",
+    "Vaqtincha",
+    "O‘zgaryapti"
+   ],
+   "items": [
+    "My English is getting better.",
+    "I am waiting for the bus at the moment.",
+    "Zuhra is staying with her aunt this week."
+   ],
+   "answers": [
+    3,
+    1,
+    2
+   ],
+   "why": [
+    "getting better: asta-sekin",
+    "at the moment: aynan hozir",
+    "this week: vaqtincha"
+   ],
+   "img": "bus",
+   "pen": "Javobni hali yozmang. Tomoshabin o‘ylasin.",
+   "script": [
+    "Birinchi sinov!",
+    "Uchta gap bor.",
+    "Har biri qaysi holat?",
+    "Bir, ikki yoki uch?",
+    "▸ My English is getting better.",
+    "▸ I am waiting for the bus",
+    "at the moment.",
+    "▸ Zuhra is staying with her aunt",
+    "this week.",
+    "Javobni daftarga yozing.",
+    "Kerak bo‘lsa, pauza qiling.",
+    "[KUTING 8 s]"
+   ],
+   "bg": "music-quiz"
+  },
+  {
+   "type": "sort_answers",
+   "label": "1-sinov: javob",
+   "of": 1,
+   "pen": "To‘g‘ri topganlarga ✓ qo‘ying.",
+   "script": [
+    "Tekshiramiz.",
+    "Birinchi gap: uch.",
+    "Getting better, yaxshilanyapti.",
+    "Ikkinchi gap: bir.",
+    "At the moment, ayni paytda.",
+    "Uchinchi gap: ikki.",
+    "This week. Bir hafta turadi,",
+    "keyin uyiga qaytadi.",
+    "Nechta topdingiz?",
+    "Uchtadan uch bo‘lsa, zo‘r!"
+   ],
+   "bg": null,
+   "fx": [
+    [
+     "correct",
+     "Birinchi gap"
+    ],
+    [
+     "correct",
+     "Ikkinchi gap"
+    ],
+    [
+     "correct",
+     "Uchinchi gap"
+    ]
+   ]
+  },
+  {
+   "type": "formula",
+   "label": "Inkor formula",
+   "chapter": "Inkor va so‘roq",
+   "title": "Inkor gap formulasi",
+   "blocks": [
+    {
+     "k": "s",
+     "f": "Ega",
+     "uz": "kim? nima?",
+     "en": "Laylak"
+    },
+    {
+     "k": "a",
+     "f": "am / is / are",
+     "uz": "yordamchi fe’l",
+     "en": "is"
+    },
+    {
+     "k": "n",
+     "f": "not",
+     "uz": "inkor",
+     "en": "not"
+    },
+    {
+     "k": "v",
+     "f": "V{i:ing}",
+     "uz": "fe’l + ing",
+     "en": "sleep{i:ing}"
+    }
+   ],
+   "uz": "Laylak uxlamayapti.",
+   "map": {
+    "en": "{n:not}",
+    "uz": "uxla{n:ma}{i:yap}ti"
+   },
+   "pen": "not qutisini aylantiring va pastdagi not so‘ziga strelka chizing.",
+   "script": [
+    "Zuhra orqasiga o‘girildi.",
+    "Voy! Laylak uxlamayapti-ku!",
+    "Buni inglizcha qanday aytamiz?",
+    "Formula deyarli o‘sha.",
+    "Ega, am/is/are, keyin not,",
+    "va fe’l, oxirida -ing.",
+    "Yangi so‘z bitta: not.",
+    "[QALAM: not]",
+    "Joyi: am, is, are dan keyin.",
+    "▸ Laylak is not sleeping.",
+    "not bizdagi -ma qo‘shimchasi.",
+    "uxla-ma-yapti.",
+    "Endi siz inkor qiling:",
+    "▸ Laylak is eating.",
+    "[KUTING 5 s]",
+    "▸ Laylak is not eating."
+   ],
+   "bg": null,
+   "fx": [
+    [
+     "pop",
+     "Ega, am/is"
+    ],
+    [
+     "star",
+     "Yangi so‘z"
+    ],
+    [
+     "correct",
+     "▸ Laylak is not eating"
+    ]
+   ]
+  },
+  {
+   "type": "negative",
+   "label": "Qisqa inkor",
+   "img": "laylak_eating",
+   "title": "Qisqa aytilishi",
+   "en": "{s:He} {a:is}{n:n’t} {v:sleep}{i:ing}.",
+   "uz": "U uxlamayapti.",
+   "short": [
+    [
+     "I am not",
+     "I’m not"
+    ],
+    [
+     "is not",
+     "isn’t"
+    ],
+    [
+     "are not",
+     "aren’t"
+    ]
+   ],
+   "pen": "is not so‘zlarini aylantirib, isn’t ga strelka chizing.",
+   "script": [
+    "Og‘zaki nutqda not qisqaradi.",
+    "is not — isn’t.",
+    "▸ He isn’t sleeping.",
+    "[QALAM: isn’t]",
+    "are not — aren’t.",
+    "▸ They aren’t sleeping.",
+    "I bilan esa boshqacha: I’m not.",
+    "▸ I’m not sleeping.",
+    "Siz ham ayting: U uxlamayapti.",
+    "[KUTING 3 s]",
+    "▸ He isn’t sleeping.",
+    "Barakalla!"
+   ],
+   "bg": null,
+   "fx": [
+    [
+     "correct",
+     "Barakalla!"
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "label": "So‘roq gap",
+   "img": "detective",
+   "title": "So‘roqda joy almashadi",
+   "from": "{s:Laylak} {a:is} {v:eat}{i:ing}.",
+   "to": "{a:Is} {s:Laylak} {v:eat}{i:ing}?",
+   "wh": "{t:What} {a:is} {s:he} {v:do}{i:ing}?",
+   "whUz": "U nima qilyapti?",
+   "pen": "Laylak va is orasiga ikki strelka chizing: joy almashdi.",
+   "script": [
+    "Zuhra tergov boshladi.",
+    "Savol berish uchun",
+    "yangi so‘z kerak emas.",
+    "Ikkita so‘z joy almashadi.",
+    "[QALAM: ikki strelka]",
+    "▸ Laylak is eating.",
+    "▸ Is Laylak eating?",
+    "Bo‘ldi, savol tayyor!",
+    "Nima qilyapti, demoqchimisiz?",
+    "Oldiga What qo‘shing:",
+    "▸ What is he doing?",
+    "Video boshidagi savol shu edi.",
+    "Endi uni inglizcha bera olasiz."
+   ],
+   "bg": null,
+   "fx": [
+    [
+     "swap",
+     "[QALAM: ikki strelka]"
+    ]
+   ]
+  },
+  {
+   "type": "spelling",
+   "label": "-ing imlosi",
+   "chapter": "-ing qanday yoziladi?",
+   "img": "running",
+   "title": "-ing qanday qo‘shiladi?",
+   "rows": [
+    {
+     "rule": "ko‘pincha",
+     "from": "cook",
+     "to": "cook{i:ing}",
+     "try": "play"
+    },
+    {
+     "rule": "jim e tushadi",
+     "from": "mak{x:e}",
+     "to": "mak{i:ing}",
+     "try": "write"
+    },
+    {
+     "rule": "oxirgi harf ikkita",
+     "from": "run",
+     "to": "run{d:n}{i:ing}",
+     "try": "swim"
+    }
+   ],
+   "pen": "O‘ng ustunga yozing: playing, writing, swimming.",
+   "script": [
+    "-ing qanday qo‘shiladi?",
+    "Ko‘pincha shunchaki qo‘shamiz.",
+    "▸ cook — cooking.",
+    "Oxirida jim e bo‘lsa, tushadi.",
+    "▸ make — making.",
+    "Qisqa fe’llarda esa",
+    "oxirgi harf ikkita bo‘ladi.",
+    "▸ run — running.",
+    "Laylak qochyapti: He is running!",
+    "Endi siz: play?",
+    "[KUTING 3 s] [QALAM: playing]",
+    "write?",
+    "[KUTING 3 s] [QALAM: writing]",
+    "swim?",
+    "[KUTING 3 s] [QALAM: swimming]"
+   ],
+   "bg": null
+  },
+  {
+   "type": "quiz",
+   "label": "Sinov boshlanadi",
+   "chapter": "Bilimingizni sinang",
+   "img": "quiz_host",
+   "title": "Keling, endi bilimingizni sinab ko‘ramiz!",
+   "list": [
+    "Xatoni toping",
+    "To‘g‘risini tanlang",
+    "Kim nima qilyapti?",
+    "Inglizcha ayting"
+   ],
+   "pen": "Har bir sinov nomini aytganda yulduzchasini aylantiring.",
+   "script": [
+    "Qoidalar tugadi!",
+    "Keling, endi bilimingizni",
+    "sinab ko‘ramiz!",
+    "Oldinda to‘rtta sinov bor.",
+    "Xatoni topasiz,",
+    "to‘g‘risini tanlaysiz,",
+    "rasmga qarab gapirasiz,",
+    "oxirida tarjima qilasiz.",
+    "Daftarga ball yozib boring:",
+    "har to‘g‘ri javob, bir ball.",
+    "Tayyormisiz? Boshladik!"
+   ],
+   "bg": "music-quiz",
+   "fx": [
+    [
+     "win",
+     "start"
+    ],
+    [
+     "star",
+     "Xatoni topasiz"
+    ],
+    [
+     "star",
+     "to‘g‘risini tanlaysiz"
+    ],
+    [
+     "star",
+     "rasmga qarab"
+    ],
+    [
+     "star",
+     "oxirida tarjima"
+    ],
+    [
+     "whoosh",
+     "Tayyormisiz"
+    ]
+   ]
+  },
+  {
+   "type": "mistakes",
+   "label": "2-sinov: xatolar",
+   "chapter": "2-sinov: xatoni toping",
+   "n": 2,
+   "img": "thinking",
+   "title": "Xatoni toping",
+   "items": [
+    "Zuhra cooking plov now.",
+    "He doesn’t sleeping.",
+    "Are you listen to me?"
+   ],
+   "fixed": [
+    "{s:Zuhra} {a:is} {v:cook}{i:ing} plov {t:now}.",
+    "{s:He} {a:is}{n:n’t} {v:sleep}{i:ing}.",
+    "{a:Are} {s:you} {v:listen}{i:ing} to me?"
+   ],
+   "why": [
+    "is tushib qolgan",
+    "doesn’t emas, isn’t",
+    "-ing tushib qolgan"
+   ],
+   "pen": "Hozircha faqat savol belgisi qo‘ying.",
+   "script": [
+    "Temur uchta gap yozdi.",
+    "Uchalasi ham xato!",
+    "Bu eng ko‘p uchraydigan xatolar.",
+    "Balki siz ham shunday yozgansiz.",
+    "▸ Zuhra cooking plov now.",
+    "▸ He doesn’t sleeping.",
+    "▸ Are you listen to me?",
+    "Har birida bitta xato bor.",
+    "Toping va to‘g‘rilang.",
+    "[KUTING 10 s]",
+    "Tayyormisiz?"
+   ],
+   "bg": "music-quiz"
+  },
+  {
+   "type": "mistakes_answers",
+   "label": "2-sinov: javob",
+   "of": 2,
+   "pen": "Tuzatilgan joyni aylana bilan belgilang.",
+   "script": [
+    "Birinchisi. Nima yo‘q? is!",
+    "▸ Zuhra is cooking plov now.",
+    "is bo‘lmasa, formula buziladi.",
+    "[QALAM: is]",
+    "Ikkinchisi. doesn’t kerak emas.",
+    "Bu zamonda do va does yo‘q.",
+    "▸ He isn’t sleeping.",
+    "[QALAM: isn’t]",
+    "Uchinchisi. Savolda ham",
+    "-ing joyida qoladi.",
+    "▸ Are you listening to me?",
+    "[QALAM: -ing]",
+    "Shu uchtasini bilsangiz,",
+    "ko‘pchilikdan oldindasiz."
+   ],
+   "bg": null,
+   "fx": [
+    [
+     "correct",
+     "▸"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "label": "3-sinov",
+   "chapter": "3-sinov: to‘g‘ri variant",
+   "n": 3,
+   "title": "To‘g‘risini tanlang",
+   "items": [
+    {
+     "q": "Look! Laylak ___ away.",
+     "o": [
+      "runs",
+      "is running",
+      "running"
+     ],
+     "a": 1,
+     "why": "Look! Aynan hozir."
+    },
+    {
+     "q": "We ___ a small classroom this month.",
+     "o": [
+      "are using",
+      "is using",
+      "using"
+     ],
+     "a": 0,
+     "why": "we bilan are"
+    },
+    {
+     "q": "___ your friends waiting for you now?",
+     "o": [
+      "Do",
+      "Is",
+      "Are"
+     ],
+     "a": 2,
+     "why": "friends ko‘plik: are"
+    },
+    {
+     "q": "Zuhra ___ her phone at the moment.",
+     "o": [
+      "doesn’t using",
+      "isn’t using",
+      "not using"
+     ],
+     "a": 1,
+     "why": "inkor: is + not"
+    }
+   ],
+   "pen": "Savolni o‘qiyotganda bo‘sh joyni ko‘rsating.",
+   "script": [
+    "Uchinchi sinov. To‘rtta savol.",
+    "Javobni ovoz chiqarib ayting.",
+    "Birinchi savol. Look so‘ziga qarang!",
+    "[KUTING 5 s]",
+    "Ikkinchi savol. Kim? We.",
+    "[KUTING 5 s]",
+    "Uchinchi savol. Nechta do‘st?",
+    "[KUTING 5 s]",
+    "To‘rtinchisi: inkor gap.",
+    "[KUTING 5 s]",
+    "Javoblar keyingi betda."
+   ],
+   "bg": "music-quiz"
+  },
+  {
+   "type": "choice_answers",
+   "label": "3-sinov: javob",
+   "of": 3,
+   "pen": "To‘g‘ri javoblarga ✓ qo‘ying.",
+   "script": [
+    "Birinchi: is running.",
+    "▸ Look! Laylak is running away.",
+    "Look! Demak, aynan hozir.",
+    "Ikkinchi: are using.",
+    "we bilan doim are.",
+    "Uchinchi: Are.",
+    "friends, ya’ni bir nechta do‘st.",
+    "To‘rtinchi: isn’t using.",
+    "doesn’t emas, isn’t!",
+    "To‘rttadan nechta?",
+    "Izohga yozib qo‘ying."
+   ],
+   "bg": null,
+   "fx": [
+    [
+     "correct",
+     "Birinchi: is"
+    ],
+    [
+     "laylak-run",
+     "▸ Look!"
+    ],
+    [
+     "correct",
+     "Ikkinchi: are"
+    ],
+    [
+     "correct",
+     "Uchinchi: Are"
+    ],
+    [
+     "correct",
+     "To‘rtinchi: isn’t"
+    ]
+   ]
+  },
+  {
+   "type": "picture",
+   "label": "4-sinov: rasm",
+   "chapter": "4-sinov: rasmga qarab gapiring",
+   "n": 4,
+   "img": "yard",
+   "title": "Kim nima qilyapti?",
+   "pen": "Raqamlarni birma-bir ko‘rsating, javobni aytmang.",
+   "script": [
+    "To‘rtinchi sinov, eng qizig‘i.",
+    "Katta hovli. Hamma band.",
+    "Kim nima qilyapti?",
+    "Raqam bo‘yicha inglizcha ayting.",
+    "Birinchisini birga qilamiz.",
+    "Bobo nima qilyapti?",
+    "▸ He is reading.",
+    "Endi o‘zingiz davom eting!",
+    "Videoni pauza qiling.",
+    "[KUTING 12 s]",
+    "Bitta gapingizni",
+    "izohga yozib qoldiring."
+   ],
+   "spots": [
+    {
+     "x": 10.8,
+     "y": 45.5,
+     "lx": 17,
+     "ly": 42,
+     "en": "{s:He} {a:is} {v:read}{i:ing}."
+    },
+    {
+     "x": 29.3,
+     "y": 41.0,
+     "lx": 22,
+     "ly": 87,
+     "en": "{s:She} {a:is} {v:drink}{i:ing} tea."
+    },
+    {
+     "x": 42.3,
+     "y": 40.5,
+     "lx": 38,
+     "ly": 32,
+     "en": "{s:Zuhra} {a:is} {v:water}{i:ing} the flowers."
+    },
+    {
+     "x": 56.3,
+     "y": 56.5,
+     "lx": 48.5,
+     "ly": 95,
+     "en": "{s:She} {a:is} {v:eat}{i:ing} watermelon."
+    },
+    {
+     "x": 63.8,
+     "y": 29.5,
+     "lx": 74,
+     "ly": 26,
+     "en": "{s:Temur} {a:is} {v:wash}{i:ing} the car."
+    },
+    {
+     "x": 79.8,
+     "y": 75.5,
+     "lx": 82.5,
+     "ly": 95,
+     "en": "{s:They} {a:are} {v:play}{i:ing} football."
+    },
+    {
+     "x": 74.3,
+     "y": 10.0,
+     "lx": 62,
+     "ly": 10,
+     "en": "{s:The cat} {a:is} {v:sleep}{i:ing}."
+    },
+    {
+     "x": 94.3,
+     "y": 42.0,
+     "lx": 86,
+     "ly": 42,
+     "en": "{s:Laylak} {a:is} {v:danc}{i:ing}."
+    }
+   ],
+   "bg": "yard"
+  },
+  {
+   "type": "picture_answers",
+   "label": "4-sinov: javob",
+   "of": 4,
+   "pen": "Har bir gapni o‘qiganda odamiga strelka chizing.",
+   "script": [
+    "Tekshiramiz!",
+    "▸ He is reading.",
+    "▸ She is drinking tea.",
+    "▸ Zuhra is watering the flowers.",
+    "▸ She is eating watermelon.",
+    "▸ Temur is washing the car.",
+    "▸ They are playing football.",
+    "Ikkita bola: are!",
+    "[QALAM: are]",
+    "▸ The cat is sleeping.",
+    "▸ Laylak is dancing.",
+    "dance: e tushdi, dancing.",
+    "Ko‘rdingizmi, rasmga qarab",
+    "inglizcha gapirdingiz!"
+   ],
+   "bg": "yard",
+   "fx": [
+    [
+     "pop",
+     "▸"
+    ],
+    [
+     "win",
+     "Ko‘rdingizmi"
+    ]
+   ]
+  },
+  {
+   "type": "translate",
+   "label": "5-sinov: tarjima",
+   "chapter": "5-sinov: tarjima",
+   "n": 5,
+   "title": "Inglizcha ayting",
+   "items": [
+    {
+     "uz": "Men hozir choy damlayapman.",
+     "en": "{s:I} {a:am} {v:mak}{i:ing} tea {t:now}."
+    },
+    {
+     "uz": "Ular shu hafta Buxoroda turishyapti.",
+     "en": "{s:They} {a:are} {v:stay}{i:ing} in Bukhara {t:this week}."
+    },
+    {
+     "uz": "Akang hozir ishlayaptimi?",
+     "en": "{a:Is} {s:your brother} {v:work}{i:ing} {t:now}?"
+    }
+   ],
+   "pen": "Faqat birinchi so‘zni yozib yordam bering.",
+   "script": [
+    "Oxirgi sinov. Tarjima.",
+    "Men o‘zbekcha aytaman,",
+    "siz inglizcha.",
+    "Men hozir choy damlayapman.",
+    "[KUTING 6 s]",
+    "Ular shu hafta",
+    "Buxoroda turishyapti.",
+    "[KUTING 6 s]",
+    "Oxirgisi savol:",
+    "Akang hozir ishlayaptimi?",
+    "[KUTING 6 s]"
+   ],
+   "bg": "music-quiz"
+  },
+  {
+   "type": "translate_answers",
+   "label": "5-sinov: javob",
+   "of": 5,
+   "pen": "-yap va -ing juftliklarini ko‘rsating.",
+   "script": [
+    "Tekshiramiz.",
+    "▸ I am making tea now.",
+    "make: e tushdi, making.",
+    "▸ They are staying in Bukhara",
+    "this week.",
+    "Vaqtincha, esladingizmi?",
+    "▸ Is your brother working now?",
+    "Savol: is oldinga chiqdi.",
+    "Uchalasi to‘g‘ri bo‘lsa,",
+    "formula endi sizniki!"
+   ],
+   "bg": null,
+   "fx": [
+    [
+     "correct",
+     "▸"
+    ]
+   ]
+  },
+  {
+   "type": "payoff",
+   "label": "Osh nima bo‘ldi?",
+   "chapter": "Osh nima bo‘ldi?",
+   "img": "payoff",
+   "title": "Osh qani?",
+   "lines": [
+    "Laylak is sleeping.",
+    "Zuhra and Temur",
+    "are not eating plov."
+   ],
+   "pen": "Laylakning qornini aylana bilan belgilang.",
+   "script": [
+    "Xo‘sh, osh nima bo‘ldi?",
+    "Mana! Qozon bo‘m-bo‘sh.",
+    "Laylak endi rostdan uxlayapti.",
+    "▸ Laylak is sleeping.",
+    "Zuhra va Temur esa",
+    "osh yemayapti.",
+    "▸ They are not eating plov.",
+    "Bitta rasm, ikkita gap,",
+    "va ikkalasini ham tushundingiz!"
+   ],
+   "bg": "kitchen",
+   "fx": [
+    [
+     "kazan-empty",
+     "Mana! Qozon"
+    ],
+    [
+     "laylak-snore",
+     "▸ Laylak is sleeping"
+    ]
+   ]
+  },
+  {
+   "type": "recap",
+   "label": "Xulosa",
+   "chapter": "Xulosa",
+   "img": "selfie",
+   "title": "Skrinshot qiling",
+   "forms": [
+    [
+     "+",
+     "{s:He} {a:is} {v:eat}{i:ing}."
+    ],
+    [
+     "−",
+     "{s:He} {a:is} {n:not} {v:eat}{i:ing}."
+    ],
+    [
+     "?",
+     "{a:Is} {s:he} {v:eat}{i:ing}?"
+    ]
+   ],
+   "be": [
+    [
+     "I",
+     "am"
+    ],
+    [
+     "you, we, they",
+     "are"
+    ],
+    [
+     "he, she, it",
+     "is"
+    ]
+   ],
+   "uses": [
+    "Aynan hozir",
+    "Vaqtincha",
+    "O‘zgarib boryapti"
+   ],
+   "spell": [
+    "playing",
+    "writing",
+    "swimming"
+   ],
+   "pen": "Aytgan sari har bir qatorga ✓ qo‘ying.",
+   "script": [
+    "Bitta betda butun dars.",
+    "Skrinshot qilib oling.",
+    "[KUTING 3 s]",
+    "Darak: He is eating.",
+    "Inkor: not qo‘shamiz.",
+    "So‘roq: is oldinga chiqadi.",
+    "Uchta holat:",
+    "aynan hozir, vaqtincha,",
+    "va o‘zgarib boryapti.",
+    "-yap eshitsangiz, -ing’ni eslang."
+   ],
+   "bg": "music-lesson",
+   "fx": [
+    [
+     "shutter",
+     "Skrinshot"
+    ]
+   ]
+  },
+  {
+   "type": "homework",
+   "label": "Uyga vazifa",
+   "chapter": "Uyga vazifa",
+   "img": "writing",
+   "title": "Siz hozir nima qilyapsiz?",
+   "task": "Izohga 3 ta gap yozing",
+   "prompts": [
+    [
+     "+",
+     "I am"
+    ],
+    [
+     "−",
+     "I am not"
+    ],
+    [
+     "?",
+     "Are you"
+    ]
+   ],
+   "pen": "Birinchi gapni o‘zingiz haqingizda to‘ldiring.",
+   "script": [
+    "Uyga vazifa.",
+    "Siz hozir nima qilyapsiz?",
+    "Izohga uchta gap yozing.",
+    "Bitta darak, bitta inkor,",
+    "bitta savol.",
+    "Masalan, men:",
+    "▸ I am teaching English.",
+    "▸ I am not sleeping!",
+    "Savolingizni boshqalarga bering.",
+    "Izohlarni o‘zim o‘qiyman."
+   ],
+   "bg": "music-lesson",
+   "fx": [
+    [
+     "comment",
+     "Izohga uchta"
+    ]
+   ]
+  },
+  {
+   "type": "next",
+   "label": "Keyingi dars",
+   "img": "everyday",
+   "title": "Farqi nimada?",
+   "a": {
+    "en": "{s:Laylak} {a:is} {v:eat}{i:ing} fish.",
+    "uz": "hozir"
+   },
+   "b": {
+    "en": "{s:Laylak} {v:eats} fish {t:every day}.",
+    "uz": "har kuni"
+   },
+   "next": "Keyingi dars: Present Simple",
+   "pen": "is eating va eats orasiga ≠ belgisini qo‘ying.",
+   "script": [
+    "Ketishdan oldin bitta savol.",
+    "▸ Laylak is eating fish.",
+    "▸ Laylak eats fish every day.",
+    "Ikkalasi ham to‘g‘ri gap.",
+    "Farqi nimada?",
+    "[QALAM: ≠]",
+    "Nega ikkinchisida is yo‘q?",
+    "Va -s qayerdan keldi?",
+    "Javobi keyingi darsda:",
+    "Present Simple.",
+    "Obuna bo‘ling, ko‘rishguncha!",
+    "▸ Laylak is waiting for you!"
+   ],
+   "bg": "music-story",
+   "fx": [
+    [
+     "whoosh",
+     "Javobi keyingi"
+    ],
+    [
+     "laylak-beak",
+     "▸ Laylak is waiting"
+    ]
+   ]
+  }
+ ]
+}
