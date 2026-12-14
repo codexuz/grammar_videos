@@ -41,7 +41,8 @@ public sealed partial class MainWindow
         }
         StageFrameBorder.Width = Math.Floor(w);
         StageFrameBorder.Height = Math.Floor(h);
-        if (_editingItemId is not null && ActivePage.Items.FirstOrDefault(i => i.Id == _editingItemId) is { } it) PositionInlineEditor(it);
+        // The canvas gets its new size after this event, so wait for layout before lining the editor up with it.
+        DispatcherQueue.TryEnqueue(RepositionInlineEditor);
     }
 
     private void StageCanvas_CreateResources(CanvasControl sender, CanvasCreateResourcesEventArgs args)
@@ -119,7 +120,7 @@ public sealed partial class MainWindow
                 : _lowerThird,
             ShowClickRipples = _recSettings.ShowClickRipples,
             ShowCursorInStudio = _recSettings.ShowCursorInStudio,
-            Webcam = pageOverride is null ? _webcam.Frame : null,
+
             WebcamOptions = pageOverride is null && _webcam.IsRunning ? (snapshot ? CloneWebcamOptions() : _settings.Webcam) : null,
             IsExportFrame = isExportFrame,
             NowMs = _clock.ElapsedMilliseconds,
@@ -136,10 +137,10 @@ public sealed partial class MainWindow
     {
         if (_pages.Count == 0) return;
         Win2DStudioRenderer.Render(args.DrawingSession, sender, (float)sender.ActualWidth, (float)sender.ActualHeight,
-            BuildRenderContext(isExportFrame: false));
+            BuildRenderContext(isExportFrame: false) with { Webcam = _webcamPicture.Update(sender.Device, _webcam.Feed) });
 
         // Hand the recorder a frozen copy of what is now on screen.
-        if (_recorder.IsRecording && _recSettings.Mode == CaptureMode.StudioCanvas)
+        if (_recorder.IsRecording)
         {
             _recorder.PublishFrame(BuildRenderContext(isExportFrame: true, snapshot: true));
         }
@@ -201,6 +202,8 @@ public sealed partial class MainWindow
         bool middle = pp.Properties.IsMiddleButtonPressed;
         bool penEraser = pp.Properties.IsEraser;
         if (!left && !middle) return;
+        e.Handled = true; // otherwise the window moves keyboard focus after us and the text editor closes at once
+        bool wasEditing = _editingItemId is not null;
 
         // Take keyboard focus off text boxes / buttons so shortcuts work right after drawing.
         StageCanvas.Focus(FocusState.Pointer);
@@ -322,35 +325,15 @@ public sealed partial class MainWindow
         if (tool == ToolType.Text)
         {
             // Clicking an existing text box edits it instead of stacking a new one on top.
-            if (HitTestHelper.FindTopmostHit(ActivePage.Items, worldPt) is TextItem existing)
-            {
-                _selectedId = existing.Id;
-                OpenInlineEditor(existing);
-                StageCanvas.Invalidate();
-                return;
-            }
-            var txt = new TextItem
-            {
-                X = worldPt.X,
-                Y = worldPt.Y,
-                Width = 640f,
-                Text = string.Empty,
-                FontSize = _style.FontSize,
-                FontFamily = _style.FontFamily,
-                Bold = _style.Bold,
-                ColorHex = _style.ColorHex,
-                BgEnabled = _style.TextBgEnabled,
-                BgColorHex = _style.TextBgColorHex,
-            };
-            ActivePage.Items.Add(txt);
-            _selectedId = txt.Id;
-            OpenInlineEditor(txt, isNew: true);
-            StageCanvas.Invalidate();
+            var existing = HitTestHelper.FindTopmostHit(ActivePage.Items, worldPt) as TextItem;
+            if (existing is null && wasEditing) { SyncPropertiesVisibility(); return; } // this click only finished the last text
+            OpenInlineEditorFromClick(existing ?? AddTextItemAt(worldPt), isNew: existing is null);
             return;
         }
 
         if (tool == ToolType.Sticky)
         {
+            if (wasEditing) { SyncPropertiesVisibility(); return; }
             var sticky = new StickyNoteItem
             {
                 X = MathF.Max(20f, worldPt.X - 150f),
@@ -362,9 +345,7 @@ public sealed partial class MainWindow
                 Theme = _style.StickyTheme,
             };
             ActivePage.Items.Add(sticky);
-            _selectedId = sticky.Id;
-            OpenInlineEditor(sticky, isNew: true);
-            StageCanvas.Invalidate();
+            OpenInlineEditorFromClick(sticky, isNew: true);
             return;
         }
 
@@ -400,7 +381,8 @@ public sealed partial class MainWindow
             _laserTrail.Add(new LaserTrailPoint(stagePt.X, stagePt.Y, _clock.ElapsedMilliseconds));
             StageCanvas.Invalidate();
         }
-        else if (_activeTool == ToolType.Spotlight || (_recorder.IsRecording && _recSettings.ShowCursorInStudio))
+        else if (_activeTool == ToolType.Spotlight
+            || (_recorder.IsRecording && _recSettings.RecordsBoard && (_recSettings.ShowCursorInStudio || _recSettings.Mode == CaptureMode.FollowCursor)))
         {
             StageCanvas.Invalidate();
         }
@@ -433,6 +415,7 @@ public sealed partial class MainWindow
                 float scaleY = StudioConstants.StageHeight / (float)Math.Max(1.0, StageCanvas.ActualHeight);
                 _camera.PanX = _panStartX + (float)(pp.Position.X - _panStartClient.X) * scaleX;
                 _camera.PanY = _panStartY + (float)(pp.Position.Y - _panStartClient.Y) * scaleY;
+                RepositionInlineEditor();
                 StageCanvas.Invalidate();
                 break;
 
@@ -497,6 +480,7 @@ public sealed partial class MainWindow
                 float rdx = worldPt.X - _lastWorldPt.X, rdy = worldPt.Y - _lastWorldPt.Y;
                 if (ActivePage.Items.FirstOrDefault(i => i.Id == _selectedId) is { } rsel && (MathF.Abs(rdx) > 0.2f || MathF.Abs(rdy) > 0.2f))
                 {
+                    if (!_dragMutated && rsel is TextItem snap) TextItemLayout.SnapWidthToText(snap);
                     HitTestHelper.ResizeItem(rsel, _activeResizeHandle, rdx, rdy);
                     _lastWorldPt = worldPt;
                     _dragMutated = true;
@@ -580,6 +564,7 @@ public sealed partial class MainWindow
             float step = delta * 0.6f;
             if (IsKeyDown(VirtualKey.Shift) || pt.Properties.IsHorizontalMouseWheel) _camera.PanX += step;
             else _camera.PanY += step;
+            RepositionInlineEditor();
             StageCanvas.Invalidate();
         }
         else
@@ -605,6 +590,7 @@ public sealed partial class MainWindow
         _camera.PanY = anchorStage.Y - cy - wy * newZoom;
         if (MathF.Abs(newZoom - 1f) < 0.02f) { _camera.Zoom = 1f; _camera.PanX = 0; _camera.PanY = 0; }
         TxtZoomPct.Text = $"{(int)MathF.Round(_camera.Zoom * 100f)}%";
+        RepositionInlineEditor();
         StageCanvas.Invalidate();
     }
 
@@ -620,6 +606,7 @@ public sealed partial class MainWindow
         _camera.PanX = 0f;
         _camera.PanY = 0f;
         TxtZoomPct.Text = "100%";
+        RepositionInlineEditor();
         StageCanvas.Invalidate();
     }
 
@@ -627,38 +614,96 @@ public sealed partial class MainWindow
     {
         var worldPt = StageToWorld(ClientToStage(e.GetPosition(StageCanvas)));
         var hit = HitTestHelper.FindTopmostHit(ActivePage.Items, worldPt);
-        if (hit is TextItem or StickyNoteItem)
-        {
-            _selectedId = hit.Id;
-            OpenInlineEditor(hit);
-            StageCanvas.Invalidate();
-        }
+        if (hit is TextItem or StickyNoteItem && hit.Id != _editingItemId) OpenInlineEditorFromClick(hit);
     }
 
     // ==================== INLINE TEXT / STICKY EDITOR ====================
 
     private bool _editingIsNew;
+    private string _editingBefore = string.Empty; // the item as it was, to tell a real edit from a look
 
+    // The TextBox template swaps its own colours in on hover and focus. These brushes replace every
+    // one of those states; changing their Color restyles the editor live.
+    private readonly SolidColorBrush _inlineText = new(Colors.Black);
+    private readonly SolidColorBrush _inlineHint = new(Colors.Gray);
+    private readonly SolidColorBrush _inlineFill = new(Colors.Transparent);
+    private readonly SolidColorBrush _inlineEdge = new(StudioConstants.ParseHex("#993B82F6"));
+    private const double InlineEdge = 1;
+
+    private void InitInlineEditor()
+    {
+        var r = InlineTextBox.Resources;
+        foreach (string state in new[] { "", "PointerOver", "Focused" })
+        {
+            r["TextControlForeground" + state] = _inlineText;
+            r["TextControlPlaceholderForeground" + state] = _inlineHint;
+            r["TextControlBackground" + state] = _inlineFill;
+            r["TextControlBorderBrush" + state] = _inlineEdge;
+        }
+        r["TextControlBorderThemeThickness"] = new Thickness(InlineEdge);
+        r["TextControlBorderThemeThicknessFocused"] = new Thickness(InlineEdge);
+        InlineTextBox.Foreground = _inlineText;
+        InlineTextBox.Background = _inlineFill;
+        InlineTextBox.BorderBrush = _inlineEdge;
+        CmbFontFamily.DropDownClosed += (_, _) => RefocusInlineText();
+    }
+
+    private AnnotationItem? EditingItem => _editingItemId is null ? null : ActivePage.Items.FirstOrDefault(i => i.Id == _editingItemId);
+
+    /// <summary>Selected or being edited: the text the font controls act on.</summary>
+    private TextItem? CurrentTextItem => (EditingItem ?? ActivePage.Items.FirstOrDefault(i => i.Id == _selectedId)) as TextItem;
+
+    private static string Snapshot(AnnotationItem item) => System.Text.Json.JsonSerializer.Serialize(item);
+
+    /// <summary>Start a text box under the pointer, kept inside the visible board.</summary>
+    private TextItem AddTextItemAt(StagePoint at)
+    {
+        var min = StageToWorld(new StagePoint(12f, 12f));
+        var max = StageToWorld(new StagePoint(StudioConstants.StageWidth - 12f, StudioConstants.StageHeight - 12f));
+        float lineH = _style.FontSize * 1.4f;
+        float x = MathF.Max(min.X, MathF.Min(at.X, max.X - 260f));
+        // The click marks the middle of the first line, where the I-beam was.
+        float y = Math.Clamp(at.Y - lineH / 2f, min.Y, MathF.Max(min.Y, max.Y - lineH));
+        var txt = new TextItem
+        {
+            X = x,
+            Y = y,
+            Width = Math.Clamp(max.X - x - 28f, 240f, 1100f),
+            Text = string.Empty,
+            FontSize = _style.FontSize,
+            FontFamily = _style.FontFamily,
+            Bold = _style.Bold,
+            ColorHex = _style.ColorHex,
+            BgEnabled = _style.TextBgEnabled,
+            BgColorHex = _style.TextBgColorHex,
+        };
+        ActivePage.Items.Add(txt);
+        return txt;
+    }
+
+    private void RepositionInlineEditor()
+    {
+        if (EditingItem is { } item) PositionInlineEditor(item);
+    }
+
+    /// <summary>Put the editor exactly where the finished item is drawn: same spot, font size and wrap width.</summary>
     private void PositionInlineEditor(AnnotationItem item)
     {
         if (item is TextItem t)
         {
             var px = WorldToCanvasPx(new StagePoint(t.X, t.Y));
             double scale = StageCanvas.ActualWidth / StudioConstants.StageWidth * _camera.Zoom;
-            double scaledFont = Math.Clamp(t.FontSize * scale, 11, 120);
-            double left = Math.Clamp(px.X, 4, Math.Max(4, StageCanvas.ActualWidth - 90));
-            double top = Math.Clamp(px.Y, 4, Math.Max(4, StageCanvas.ActualHeight - scaledFont - 12));
-            InlineTextBox.Margin = new Thickness(left, top, 0, 0);
-            InlineTextBox.MaxWidth = Math.Max(120, StageCanvas.ActualWidth - left - 12);
-            InlineTextBox.FontSize = scaledFont;
+            var (padX, padY) = TextItemLayout.Padding(t);
+            double left = Math.Max(0, padX * scale - InlineEdge), top = Math.Max(0, padY * scale - InlineEdge);
+            InlineTextBox.Margin = new Thickness(px.X, px.Y, 0, 0);
+            InlineTextBox.Padding = new Thickness(left, top, left, top);
+            InlineTextBox.MaxWidth = TextItemLayout.WrapWidth(t) * scale + (left + InlineEdge) * 2;
+            InlineTextBox.FontSize = Math.Max(1, t.FontSize * scale);
             InlineTextBox.FontFamily = new FontFamily(t.FontFamily);
-            InlineTextBox.FontWeight = t.Bold ? Microsoft.UI.Text.FontWeights.Bold : Microsoft.UI.Text.FontWeights.Medium;
-            var fg = new SolidColorBrush(StudioConstants.ParseHex(t.ColorHex));
-            InlineTextBox.Foreground = fg;
-            InlineTextBox.Background = t.BgEnabled
-                ? new SolidColorBrush(StudioConstants.ParseHex(t.BgColorHex))
-                : new SolidColorBrush(Colors.Transparent);
-            InlineTextBox.Padding = t.BgEnabled ? new Thickness(8, 4, 8, 4) : new Thickness(3, 1, 3, 1);
+            InlineTextBox.FontWeight = TextItemLayout.Weight(t);
+            _inlineText.Color = StudioConstants.ParseHex(t.ColorHex);
+            _inlineHint.Color = StudioConstants.ParseHex(t.ColorHex, 110);
+            _inlineFill.Color = t.BgEnabled ? StudioConstants.ParseHex(t.BgColorHex) : Colors.Transparent;
             return;
         }
 
@@ -671,10 +716,32 @@ public sealed partial class MainWindow
         }
     }
 
+    private bool _openingFromClick;
+
+    /// <summary>
+    /// Open during the click itself, so the first keys typed always land in the new box. Waiting for an
+    /// idle moment isn't an option: while recording, the interface may not have one for seconds.
+    /// </summary>
+    private void OpenInlineEditorFromClick(AnnotationItem item, bool isNew = false)
+    {
+        _openingFromClick = true;
+        OpenInlineEditor(item, isNew);
+        DispatcherQueue.TryEnqueue(() =>
+        {
+            // The rest of the click can still move focus away; take it back once.
+            _openingFromClick = false;
+            if (_editingItemId != item.Id || IsTypingFocus()) return;
+            if (item is TextItem) InlineTextBox.Focus(FocusState.Programmatic);
+            else TxtInlineBody.Focus(FocusState.Programmatic);
+        });
+    }
+
     private void OpenInlineEditor(AnnotationItem item, bool isNew = false)
     {
+        _selectedId = item.Id;
         _editingItemId = item.Id;
         _editingIsNew = isNew;
+        _editingBefore = Snapshot(item);
         bool prev = _suppressUiEvents;
         _suppressUiEvents = true;
         PositionInlineEditor(item);
@@ -687,8 +754,6 @@ public sealed partial class MainWindow
             _suppressUiEvents = prev;
             InlineTextBox.Focus(FocusState.Programmatic);
             InlineTextBox.SelectionStart = InlineTextBox.Text.Length;
-            StageCanvas.Invalidate();
-            return;
         }
 
         if (item is StickyNoteItem sticky)
@@ -702,77 +767,99 @@ public sealed partial class MainWindow
             _suppressUiEvents = prev;
             TxtInlineBody.Focus(FocusState.Programmatic);
             TxtInlineBody.SelectAll();
-            StageCanvas.Invalidate();
         }
+        SyncPropertiesVisibility();
+        StageCanvas.Invalidate();
     }
 
-    private void CloseInlineEditor(bool commit)
+    private void CloseInlineEditor(bool commit, bool focusBoard = true)
     {
         if (string.IsNullOrEmpty(_editingItemId)) return;
-        var id = _editingItemId;
+        var item = EditingItem;
+        bool isNew = _editingIsNew;
+        _editingItemId = null; // first: hiding the editor raises LostFocus, which lands here again
         InlineEditorCard.Visibility = Visibility.Collapsed;
         InlineTextBox.Visibility = Visibility.Collapsed;
-        _editingItemId = null;
 
-        var item = ActivePage.Items.FirstOrDefault(i => i.Id == id);
-        // An empty new text box is simply discarded.
         if (item is TextItem t && string.IsNullOrWhiteSpace(t.Text))
         {
+            // An empty new text box is simply discarded; emptying an old one deletes it.
             ActivePage.Items.Remove(t);
             _selectedId = null;
-            if (!_editingIsNew) CommitChange();
+            if (!isNew) CommitChange();
         }
-        else if (commit || _editingIsNew)
+        else if (item is not null && (isNew || (commit && Snapshot(item) != _editingBefore)))
         {
-            if (item is StickyNoteItem s && string.IsNullOrWhiteSpace(s.Text) && _editingIsNew) s.Text = "";
             CommitChange();
         }
-        StageCanvas.Focus(FocusState.Programmatic);
+        if (focusBoard) StageCanvas.Focus(FocusState.Programmatic);
+        SyncPropertiesVisibility();
         StageCanvas.Invalidate();
     }
 
     private void InlineTextBox_TextChanged(object sender, TextChangedEventArgs e)
     {
-        if (_suppressUiEvents || string.IsNullOrEmpty(_editingItemId)) return;
-        if (ActivePage.Items.FirstOrDefault(i => i.Id == _editingItemId) is TextItem txt)
-        {
-            txt.Text = InlineTextBox.Text;
-        }
+        if (_suppressUiEvents || EditingItem is not TextItem txt) return;
+        txt.Text = TextItemLayout.NormalizeLines(InlineTextBox.Text);
+        StageCanvas.Invalidate(); // the video shows the text while it is typed
     }
 
     private void InlineTextBox_LostFocus(object sender, RoutedEventArgs e)
     {
-        // Keep editing open if focus moved to a toolbar control (e.g., changing color/size/font while typing)
-        var focused = FocusManager.GetFocusedElement(RootGrid.XamlRoot);
-        if (focused is ComboBox or Slider or CheckBox or Button) return;
-        if (!string.IsNullOrEmpty(_editingItemId) && InlineTextBox.Visibility == Visibility.Visible)
+        if (_openingFromClick || _editingItemId is null || InlineTextBox.Visibility != Visibility.Visible) return;
+        // Stay open while the font, size or colour is changed, and when the whole window loses focus.
+        var focused = FocusManager.GetFocusedElement(RootGrid.XamlRoot) as DependencyObject;
+        if (focused is null or ComboBoxItem || ReferenceEquals(focused, InlineTextBox)) return;
+        for (var el = focused; el is not null; el = VisualTreeHelper.GetParent(el))
         {
-            CloseInlineEditor(commit: true);
+            if (ReferenceEquals(el, PropertiesBar)) return;
         }
+        CloseInlineEditor(commit: true, focusBoard: false); // the user clicked somewhere else; leave focus there
     }
 
-    private void InlineTextBox_KeyDown(object sender, KeyRoutedEventArgs e)
+    // Preview: the TextBox would otherwise turn Ctrl+Enter into a line break before we see it.
+    private void InlineTextBox_PreviewKeyDown(object sender, KeyRoutedEventArgs e)
     {
-        if (e.Key == VirtualKey.Escape || (e.Key == VirtualKey.Enter && IsKeyDown(VirtualKey.Control)))
+        if (!IsKeyDown(VirtualKey.Control)) return;
+        if (e.Key == VirtualKey.Enter)
         {
             CloseInlineEditor(commit: true);
             e.Handled = true;
         }
+        else if (e.Key == VirtualKey.B && !IsKeyDown(VirtualKey.Shift) && !IsKeyDown(VirtualKey.Menu))
+        {
+            ToggleBold();
+            e.Handled = true;
+        }
     }
 
+    /// <summary>A style control changed the text being edited: restyle the editor and go back to typing.</summary>
     private void SyncActiveInlineTextStyle()
     {
-        if (string.IsNullOrEmpty(_editingItemId) || InlineTextBox.Visibility != Visibility.Visible) return;
-        if (ActivePage.Items.FirstOrDefault(i => i.Id == _editingItemId) is TextItem txt)
+        if (EditingItem is not TextItem) return;
+        RepositionInlineEditor();
+        if (!CmbFontFamily.IsDropDownOpen) RefocusInlineText();
+        StageCanvas.Invalidate();
+    }
+
+    private void RefocusInlineText()
+    {
+        if (EditingItem is TextItem) InlineTextBox.Focus(FocusState.Programmatic);
+    }
+
+    private void BtnBold_Click(object sender, RoutedEventArgs e) => ToggleBold();
+
+    private void ToggleBold()
+    {
+        _style.Bold = !(CurrentTextItem?.Bold ?? _style.Bold);
+        if (CurrentTextItem is { } t)
         {
-            txt.ColorHex = _style.ColorHex;
-            txt.FontSize = _style.FontSize;
-            txt.FontFamily = _style.FontFamily;
-            txt.Bold = _style.Bold;
-            txt.BgEnabled = _style.TextBgEnabled;
-            txt.BgColorHex = _style.TextBgColorHex;
-            PositionInlineEditor(txt);
+            t.Bold = _style.Bold;
+            QueueStyleCommit();
+            StageCanvas.Invalidate();
         }
+        SyncPropertiesVisibility();
+        SyncActiveInlineTextStyle();
     }
 
     private void InlineEditor_Changed(object sender, TextChangedEventArgs e)
@@ -815,16 +902,17 @@ public sealed partial class MainWindow
 
     private void DoUndo()
     {
+        CommitQueuedStyle();
+        CloseInlineEditor(commit: true); // text being typed becomes a step of its own, and that is what gets undone
         if (!ActivePage.CanUndo) { ShowToast("Nothing to undo on this page"); return; }
-        CloseInlineEditor(commit: false);
         ActivePage.Undo();
         AfterHistoryJump();
     }
 
     private void DoRedo()
     {
+        CloseInlineEditor(commit: true);
         if (!ActivePage.CanRedo) return;
-        CloseInlineEditor(commit: false);
         ActivePage.Redo();
         AfterHistoryJump();
     }

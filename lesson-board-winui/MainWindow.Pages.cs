@@ -104,7 +104,10 @@ public sealed partial class MainWindow
         });
         if (!string.IsNullOrWhiteSpace(page.SpeakerNotes))
         {
-            var noteIcon = new FontIcon { Glyph = "", FontSize = 11, Foreground = TB("StudioTextMuted"), HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(0, 0, 4, 0) };
+            var noteIcon = new Ico("Notes", 13) { HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(0, 0, 4, 0) };
+            noteIcon.Opacity = 0.6;
+            noteIcon.IsHitTestVisible = true;
+            noteIcon.Background = new SolidColorBrush(Colors.Transparent);
             ToolTipService.SetToolTip(noteIcon, "Has script notes");
             footer.Children.Add(noteIcon);
         }
@@ -172,21 +175,21 @@ public sealed partial class MainWindow
     private MenuFlyout BuildPageMenu(LessonPage page)
     {
         var menu = new MenuFlyout();
-        MenuFlyoutItem Item(string text, string glyph, Action act)
+        MenuFlyoutItem Item(string text, string icon, Action act)
         {
-            var it = new MenuFlyoutItem { Text = text, Icon = new FontIcon { Glyph = glyph } };
+            var it = new MenuFlyoutItem { Text = text, Icon = Ico.Element(icon) };
             it.Click += (_, _) => act();
             menu.Items.Add(it);
             return it;
         }
-        Item("Insert blank board after", "", () => InsertBlankAfter(IndexOfPage(page.Id)));
-        Item("Duplicate", "", () => DuplicatePage(IndexOfPage(page.Id)));
-        Item("Rename…", "", () => _ = RenamePageAsync(page));
+        Item("Insert blank board after", "Plus", () => InsertBlankAfter(IndexOfPage(page.Id)));
+        Item("Duplicate", "Duplicate", () => DuplicatePage(IndexOfPage(page.Id)));
+        Item("Rename…", "Pen", () => _ = RenamePageAsync(page));
         menu.Items.Add(new MenuFlyoutSeparator());
-        Item("Move up", "", () => MovePageTo(IndexOfPage(page.Id), IndexOfPage(page.Id) - 1)).IsEnabled = IndexOfPage(page.Id) > 0;
-        Item("Move down", "", () => MovePageTo(IndexOfPage(page.Id), IndexOfPage(page.Id) + 2)).IsEnabled = IndexOfPage(page.Id) < _pages.Count - 1;
+        Item("Move up", "ChevronUp", () => MovePageTo(IndexOfPage(page.Id), IndexOfPage(page.Id) - 1)).IsEnabled = IndexOfPage(page.Id) > 0;
+        Item("Move down", "ChevronDown", () => MovePageTo(IndexOfPage(page.Id), IndexOfPage(page.Id) + 2)).IsEnabled = IndexOfPage(page.Id) < _pages.Count - 1;
         menu.Items.Add(new MenuFlyoutSeparator());
-        var del = Item("Delete page", "", () => _ = DeletePageAsync(IndexOfPage(page.Id)));
+        var del = Item("Delete page", "Trash", () => _ = DeletePageAsync(IndexOfPage(page.Id)));
         del.IsEnabled = _pages.Count > 1;
         return menu;
     }
@@ -264,6 +267,7 @@ public sealed partial class MainWindow
     {
         if (index < 0 || index >= _pages.Count) return Task.CompletedTask;
         CloseInlineEditor(commit: true);
+        CommitQueuedStyle();
         if (_dragKind != DragKind.None) FinishDrag();
         bool changed = index != _activePageIndex;
         if (changed) RefreshThumbnail(_activePageIndex);
@@ -274,6 +278,7 @@ public sealed partial class MainWindow
 
         EnsureActivePdfLoaded();
         SyncPageFooterAndNotes();
+        if (changed) ScriptToTop();
         SyncPropertiesVisibility();
         UpdateActiveCardHighlight();
         StageCanvas.Invalidate();

@@ -40,14 +40,8 @@ public static class HitTestHelper
                 return new Rect(sx - spad, sy - spad, MathF.Max(24f, sw + spad * 2), MathF.Max(24f, sh + spad * 2));
 
             case TextItem txt:
-                var lines = (string.IsNullOrEmpty(txt.Text) ? "A" : txt.Text).Split('\n');
-                float lineH = txt.FontSize * 1.32f;
-                float textW = lines.Max(l => l.Length * txt.FontSize * 0.56f);
-                float padX = txt.BgEnabled ? 28f : 12f;
-                float padY = txt.BgEnabled ? 18f : 8f;
-                float estW = MathF.Min(MathF.Max(txt.Width, 60f), MathF.Max(60f, textW + padX));
-                float estH = MathF.Max(lineH + padY, lines.Length * lineH + padY);
-                return new Rect(txt.X, txt.Y, estW, estH);
+                var (boxW, boxH) = TextItemLayout.Measure(txt);
+                return new Rect(txt.X, txt.Y, boxW, boxH);
 
             case StickyNoteItem sticky:
                 return new Rect(sticky.X, sticky.Y, sticky.Width, sticky.Height);
@@ -199,8 +193,10 @@ public static class HitTestHelper
                 else if (handle == ResizeHandle.SW) { shape.X1 += dx; shape.Y2 += dy; }
                 break;
             case TextItem txt:
-                float delta = (handle is ResizeHandle.SE or ResizeHandle.NE) ? dx : -dx;
-                txt.Width = MathF.Max(140f, txt.Width + delta);
+                bool rightSide = handle is ResizeHandle.SE or ResizeHandle.NE;
+                float nextW = MathF.Max(TextItemLayout.MinWidth, txt.Width + (rightSide ? dx : -dx));
+                if (!rightSide) txt.X += txt.Width - nextW; // the opposite edge stays put
+                txt.Width = nextW;
                 break;
             case BadgeItem badge:
                 float bDelta = ((handle is ResizeHandle.SE or ResizeHandle.NE) ? dx : -dx) * 0.45f;

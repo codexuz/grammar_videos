@@ -8,9 +8,9 @@ using Microsoft.Graphics.Canvas;
 namespace LessonBoardWinUI.Services;
 
 /// <summary>
-/// Records the 16:9 studio stage (or the whole desktop) to MP4 with FFmpeg.
+/// Records the 16:9 studio stage, or a live window / screen, to MP4 with FFmpeg.
 ///
-/// Studio frames are rendered, read back from the GPU and piped to FFmpeg on a
+/// Frames are rendered, read back from the GPU and piped to FFmpeg on a
 /// dedicated background thread at a constant frame rate. The UI thread only
 /// publishes a cheap scene snapshot, so drawing, page turns and dialogs never
 /// stall while recording, and video length always matches wall-clock time
@@ -37,10 +37,15 @@ public sealed partial class NativeRecorderService : IDisposable
     private volatile bool _workerRun;
     private volatile RenderContext? _latest;
     private CanvasDevice? _device;
+    private ScreenCaptureSource? _source;
+    private CursorFollower? _boardFollower;
+    private readonly WebcamFeed _cameraFeed;
     private Func<long>? _clockMs;
     private readonly AutoResetEvent _wake = new(false);
     private long _segmentFrames;
     private long _segmentTicksStart;
+
+    public NativeRecorderService(WebcamFeed cameraFeed) => _cameraFeed = cameraFeed;
 
     public bool IsRecording => _isRecording;
     public bool IsPaused => _isPaused;
@@ -189,9 +194,11 @@ public sealed partial class NativeRecorderService : IDisposable
 
     /// <param name="device">The Win2D device that owns the stage's bitmaps (PDF pages, images, webcam).</param>
     /// <param name="clockMs">Shared animation clock (laser trails / ripples fade by it).</param>
-    public async Task StartAsync(string lessonTitle, RecordingSettings settings, CanvasDevice? device, Func<long> clockMs)
+    /// <param name="source">Window or screen to record; null records the studio board. The recorder disposes it.</param>
+    public async Task StartAsync(string lessonTitle, RecordingSettings settings, CanvasDevice? device, Func<long> clockMs, ScreenCaptureSource? source = null)
     {
         if (_isRecording) return;
+        if (device is null) throw new InvalidOperationException("Graphics device not ready.");
         var ffmpeg = FindFfmpegPath()
             ?? throw new InvalidOperationException("FFmpeg was not found. Reinstall LessonBoard Studio or run: winget install Gyan.FFmpeg.Essentials");
 
@@ -201,7 +208,7 @@ public sealed partial class NativeRecorderService : IDisposable
         _accumulated = TimeSpan.Zero;
         _lastStderr = string.Empty;
         DroppedFrames = DuplicatedFrames = FramesWritten = 0;
-        _device = device;
+        _device = source?.Device ?? device;
         _clockMs = clockMs;
 
         _encoderName = "libx264";
@@ -218,16 +225,20 @@ public sealed partial class NativeRecorderService : IDisposable
         _finalOutputPath = Path.Combine(settings.OutputFolder, $"{safeTitle}_{DateTime.Now:yyyy-MM-dd_HH-mm-ss}.mp4");
 
         await Task.Run(() => StartSegment(ffmpeg));
+        _source = source;
+        _boardFollower = source is null && settings.Mode == CaptureMode.FollowCursor
+            ? new CursorFollower(StudioConstants.StageWidth, StudioConstants.StageHeight, settings.FollowZoom) : null;
+        if (source is not null) source.Closed += OnSourceClosed;
         _isRecording = true;
         _isPaused = false;
+        _workerRun = true;
+        _worker = new Thread(WorkerLoop) { IsBackground = true, Name = "LessonBoard frame encoder", Priority = ThreadPriority.AboveNormal };
+        _worker.Start();
+    }
 
-        if (settings.Mode == CaptureMode.StudioCanvas)
-        {
-            if (device is null) throw new InvalidOperationException("Graphics device not ready.");
-            _workerRun = true;
-            _worker = new Thread(WorkerLoop) { IsBackground = true, Name = "LessonBoard frame encoder", Priority = ThreadPriority.AboveNormal };
-            _worker.Start();
-        }
+    private void OnSourceClosed()
+    {
+        if (_isRecording) Faulted?.Invoke("the window or screen being recorded was closed. The video up to here is saved.");
     }
 
     [GeneratedRegex(@"[^\p{L}\p{N}_\-]+")]
@@ -248,18 +259,8 @@ public sealed partial class NativeRecorderService : IDisposable
         _segments.Add(output);
 
         var args = new List<string> { "-y", "-hide_banner", "-loglevel", "error", "-nostats" };
-        bool pipeVideo = _settings.Mode == CaptureMode.StudioCanvas;
-        string fps = _settings.Fps.ToString();
-
-        if (pipeVideo)
-        {
-            args.AddRange(["-thread_queue_size", "64", "-f", "rawvideo", "-pix_fmt", "bgra",
-                "-s", $"{_w}x{_h}", "-framerate", fps, "-i", "pipe:0"]);
-        }
-        else
-        {
-            args.AddRange(["-thread_queue_size", "64", "-f", "gdigrab", "-framerate", fps, "-draw_mouse", "1", "-i", "desktop"]);
-        }
+        args.AddRange(["-thread_queue_size", "64", "-f", "rawvideo", "-pix_fmt", "bgra",
+            "-s", $"{_w}x{_h}", "-framerate", _settings.Fps.ToString(), "-i", "pipe:0"]);
 
         bool useMic = _settings.MicEnabled && !string.IsNullOrWhiteSpace(_settings.MicDeviceName);
         if (useMic)
@@ -339,12 +340,14 @@ public sealed partial class NativeRecorderService : IDisposable
     {
         timeBeginPeriod(1);
         CanvasRenderTarget? rt = null;
+        using var webcam = new WebcamPicture();
         try
         {
             rt = new CanvasRenderTarget(_device!, _w, _h, 96f);
             var frame = new byte[_w * _h * 4];
             var frameBuffer = frame.AsBuffer();
             bool haveFrame = false;
+            long lastFollowMs = -1;
             RenderContext? lastRendered = null;
             long ticksPerFrame = Stopwatch.Frequency / Math.Max(1, _settings.Fps);
             long maxBacklog = _settings.Fps * 2L;
@@ -384,20 +387,39 @@ public sealed partial class NativeRecorderService : IDisposable
 
                 // Render only when the scene changed or something is animating.
                 var ctx = _latest;
-                bool animating = ctx is not null && (ctx.LaserTrail.Count > 0 || ctx.ClickRipples.Count > 0
-                    || ctx.WebcamOptions is { Enabled: true });
-                if (ctx is not null && (!haveFrame || !ReferenceEquals(ctx, lastRendered) || animating))
+                long nowMs = _clockMs?.Invoke() ?? 0;
+                bool animating = ctx is not null && (ctx.WebcamOptions is { Enabled: true }
+                    || (_source is null && (ctx.LaserTrail.Count > 0 || ctx.ClickRipples.Count > 0)));
+                bool sourceMoved = _source is not null && _source.Advance(nowMs);
+                if (_boardFollower is not null && ctx is not null)
+                {
+                    // Off the board the pointer has no position; hold the shot until it comes back.
+                    if (ctx.PointerStagePos is StagePoint p)
+                        sourceMoved = _boardFollower.Step(p.X, p.Y, lastFollowMs < 0 ? 0 : (nowMs - lastFollowMs) / 1000.0);
+                    lastFollowMs = nowMs;
+                }
+                if (ctx is not null && (!haveFrame || !ReferenceEquals(ctx, lastRendered) || animating || sourceMoved))
                 {
                     try
                     {
-                        var frameCtx = ctx with { NowMs = _clockMs?.Invoke() ?? ctx.NowMs, IsExportFrame = true, SelectedId = null };
-                        using (var ds = rt.CreateDrawingSession())
+                        bool drawn = true;
+                        var published = ctx;
+                        if (ctx.WebcamOptions is { Enabled: true }) ctx = ctx with { Webcam = webcam.Update(_device!, _cameraFeed) };
+                        if (_source is null)
                         {
-                            Win2DStudioRenderer.Render(ds, rt, _w, _h, frameCtx);
+                            using var ds = rt.CreateDrawingSession();
+                            Win2DStudioRenderer.Render(ds, rt, _w, _h, ctx with { NowMs = nowMs, IsExportFrame = true, SelectedId = null, View = _boardFollower?.View });
                         }
-                        rt.GetPixelBytes(frameBuffer);
-                        haveFrame = true;
-                        lastRendered = ctx;
+                        else
+                        {
+                            drawn = _source.Draw(rt, _w, _h, nowMs, ds => Win2DStudioRenderer.RenderPresenterOverlays(ds, rt, _w, _h, ctx));
+                        }
+                        if (drawn)
+                        {
+                            rt.GetPixelBytes(frameBuffer);
+                            haveFrame = true;
+                            lastRendered = published;
+                        }
                     }
                     catch (Exception ex) when (ex is not OutOfMemoryException)
                     {
@@ -495,17 +517,8 @@ public sealed partial class NativeRecorderService : IDisposable
 
         try
         {
-            if (_settings.Mode == CaptureMode.StudioCanvas)
-            {
-                stdin?.Flush();
-                stdin?.Close();
-            }
-            else
-            {
-                // gdigrab: ask FFmpeg to quit so the MP4 index is written.
-                proc.StandardInput.Write("q");
-                proc.StandardInput.Flush();
-            }
+            stdin?.Flush();
+            stdin?.Close();
         }
         catch { }
 
@@ -527,10 +540,17 @@ public sealed partial class NativeRecorderService : IDisposable
         var worker = _worker;
         _worker = null;
         _isPaused = false;
+        var source = _source;
 
         return await Task.Run(async () =>
         {
             worker?.Join(3000);
+            if (source is not null)
+            {
+                source.Closed -= OnSourceClosed;
+                source.Dispose();
+                _source = null;
+            }
             FinalizeCurrentSegment();
             _latest = null;
 
@@ -548,7 +568,7 @@ public sealed partial class NativeRecorderService : IDisposable
                 FilePath = info.FullName,
                 Duration = _accumulated < TimeSpan.FromSeconds(1) ? TimeSpan.FromSeconds(1) : _accumulated,
                 SizeBytes = info.Length,
-                Resolution = _settings.Mode == CaptureMode.FullScreen ? "Screen" : $"{_w}x{_h}",
+                Resolution = $"{_w}x{_h}",
                 Fps = _settings.Fps,
                 CreatedAt = DateTime.Now,
             };
@@ -585,8 +605,8 @@ public sealed partial class NativeRecorderService : IDisposable
     {
         if (bytes < 1024) return $"{bytes} B";
         if (bytes < 1024 * 1024) return $"{bytes / 1024.0:0.0} KB";
-        if (bytes < 1024L * 1024 * 1024) return $"{bytes / (1024.0 * 1024.0):0.1} MB";
-        return $"{bytes / (1024.0 * 1024.0 * 1024.0):0.2} GB";
+        if (bytes < 1024L * 1024 * 1024) return $"{bytes / (1024.0 * 1024.0):0.0} MB";
+        return $"{bytes / (1024.0 * 1024.0 * 1024.0):0.00} GB";
     }
 
     public static string EncoderLabel(string encoder) => encoder switch
@@ -601,6 +621,9 @@ public sealed partial class NativeRecorderService : IDisposable
     {
         _workerRun = false;
         _wake.Set();
+        _worker?.Join(1000);
+        _source?.Dispose();
+        _source = null;
         lock (_pipeGate)
         {
             try { _ffmpeg?.Kill(entireProcessTree: true); } catch { }

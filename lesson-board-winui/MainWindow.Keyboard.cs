@@ -142,6 +142,11 @@ public sealed partial class MainWindow
                 else ShowToast($"Not recording — {_shortcuts.Primary(ShortcutAction.RecToggle)} starts a recording");
                 break;
             case ShortcutAction.MicToggle: ToggleMic(); break;
+            case ShortcutAction.RecSource: await ChangeSourceAsync(); break;
+
+            case ShortcutAction.ScriptScroll: ToggleAutoScroll(); break;
+            case ShortcutAction.ScriptSlower: ChangeScrollSpeed(-2); break;
+            case ShortcutAction.ScriptFaster: ChangeScrollSpeed(2); break;
 
             case ShortcutAction.PagePrev: await SelectPageAsync(_activePageIndex - 1); break;
             case ShortcutAction.PageNext: await SelectPageAsync(_activePageIndex + 1); break;
@@ -222,6 +227,9 @@ public sealed partial class MainWindow
         Tip(BtnStopRec, ShortcutAction.RecToggle, "Stop and save the video");
         Tip(BtnPauseResume, ShortcutAction.RecPause, "Pause / resume");
         Tip(BtnRecSettings, ShortcutAction.Settings, "Recording settings");
+        Tip(BtnRecSource, ShortcutAction.RecSource, "Choose what to record: board, window, screen or follow the pointer");
+        Tip(BtnAutoScroll, ShortcutAction.ScriptScroll, "Scroll the script by itself");
+        ToolTipService.SetToolTip(SliderScrollSpeed, $"Script speed  ({K(ShortcutAction.ScriptSlower)} slower, {K(ShortcutAction.ScriptFaster)} faster)");
         Tip(BtnShortcuts, ShortcutAction.Shortcuts, "Keyboard shortcuts — change any key");
         Tip(BtnPrevPage, ShortcutAction.PagePrev, "Previous page");
         Tip(BtnNextPage, ShortcutAction.PageNext, "Next page");
@@ -245,7 +253,7 @@ public sealed partial class MainWindow
         MnuSettings.KeyboardAcceleratorTextOverride = K(ShortcutAction.Settings);
 
         TxtHint.Text = $"Hold Space to pan · {K(ShortcutAction.RecToggle)} record · {K(ShortcutAction.PagePrev)} {K(ShortcutAction.PageNext)} pages · {K(ShortcutAction.Shortcuts)} all shortcuts";
-        TxtEmptyClips.Text = $"Press Record or {K(ShortcutAction.RecToggle)} to capture the board as an MP4.";
+        TxtEmptyClips.Text = $"Press Record or {K(ShortcutAction.RecToggle)} to make an MP4.";
     }
 
     // ==================== SHORTCUTS DIALOG ====================
@@ -339,11 +347,11 @@ public sealed partial class MainWindow
         row.Children.Add(keys);
 
         var buttons = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 2 };
-        var add = new Button { Content = new FontIcon { Glyph = "", FontSize = 11 }, Height = 28, Width = 32, Padding = new Thickness(0) };
+        var add = new Button { Content = new Ico("Plus", 14), Height = 28, Width = 32, Padding = new Thickness(0) };
         ToolTipService.SetToolTip(add, "Add a key");
         add.Click += (_, _) => CaptureShortcut(d, add, rebuild, status);
         buttons.Children.Add(add);
-        var reset = new Button { Content = new FontIcon { Glyph = "", FontSize = 11 }, Height = 28, Width = 32, Padding = new Thickness(0) };
+        var reset = new Button { Content = new Ico("Reset", 14), Height = 28, Width = 32, Padding = new Thickness(0) };
         ToolTipService.SetToolTip(reset, "Reset to default: " + string.Join(", ", d.Defaults.Select(ShortcutService.Pretty)));
         reset.Click += (_, _) => { _shortcuts.ResetOne(d.Action); rebuild(); };
         buttons.Children.Add(reset);

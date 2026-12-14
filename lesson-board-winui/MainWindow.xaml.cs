@@ -33,7 +33,8 @@ public sealed partial class MainWindow : Window
     private readonly List<RecordedClip> _clips = [];
 
     private readonly PdfLibrary _pdfs = new();
-    private readonly NativeRecorderService _recorder = new();
+    private readonly WebcamPicture _webcamPicture = new();
+    private readonly NativeRecorderService _recorder;
     private readonly WebcamService _webcam = new();
     private readonly Dictionary<string, CanvasBitmap> _imageCache = [];
 
@@ -72,6 +73,7 @@ public sealed partial class MainWindow : Window
     {
         InitializeComponent();
 
+        _recorder = new NativeRecorderService(_webcam.Feed);
         _settings = ProjectStorageService.LoadSettings();
         _style = _settings.Style;
         _recSettings = _settings.Recording;
@@ -104,7 +106,7 @@ public sealed partial class MainWindow : Window
         _thumbTimer = DispatcherQueue.CreateTimer();
         _thumbTimer.Interval = TimeSpan.FromMilliseconds(350);
         _thumbTimer.IsRepeating = false;
-        _thumbTimer.Tick += (_, _) => RefreshThumbnail(_activePageIndex);
+        _thumbTimer.Tick += (_, _) => { CommitQueuedStyle(); RefreshThumbnail(_activePageIndex); };
 
         _recorder.Faulted += msg => DispatcherQueue.TryEnqueue(async () =>
         {
@@ -113,9 +115,11 @@ public sealed partial class MainWindow : Window
         });
         _webcam.FrameArrived += () => _webcamDirty = true;
 
+        InitInlineEditor();
         ApplyTheme();
         ApplyPanelLayout();
         RestoreUiFromSettings();
+        InitScript();
         BuildColorSwatches();
         SyncDrawerTabStyles();
         SyncToolRailHighlights();
@@ -130,6 +134,7 @@ public sealed partial class MainWindow : Window
         RootGrid.Loaded += async (_, _) =>
         {
             if (SelfTestMode) { await RunSelfTestAsync(); return; }
+            StageCanvas.Focus(FocusState.Programmatic); // shortcuts work at once; otherwise the title box has the keyboard
             await RestoreAutosaveAsync();
         };
         AppWindowClosingHook();
@@ -154,7 +159,11 @@ public sealed partial class MainWindow : Window
         try
         {
             var icon = Path.Combine(AppContext.BaseDirectory, "Assets", "app.ico");
-            if (File.Exists(icon)) _appWindow.SetIcon(icon);
+            if (File.Exists(icon))
+            {
+                _appWindow.SetIcon(icon);
+                ImgAppMark.Source = new Microsoft.UI.Xaml.Media.Imaging.BitmapImage(new Uri(icon)) { DecodePixelWidth = 64 };
+            }
         }
         catch { }
     }
@@ -207,6 +216,7 @@ public sealed partial class MainWindow : Window
                 Close();
                 return;
             }
+            CloseInlineEditor(commit: true, focusBoard: false);
             SaveSettingsNow();
             try { await AutosaveAsync(force: true); } catch { }
         };
@@ -217,9 +227,12 @@ public sealed partial class MainWindow : Window
         _animTimer.Stop();
         _recHudTimer.Stop();
         _autosaveTimer.Stop();
+        _scriptTimer?.Stop();
+        ReleaseSource();
         SaveSettingsNow();
         _recorder.Dispose();
         _webcam.Dispose();
+        _webcamPicture.Dispose();
         _pdfs.Dispose();
         foreach (var bmp in _imageCache.Values) bmp.Dispose();
         _imageCache.Clear();
@@ -273,6 +286,7 @@ public sealed partial class MainWindow : Window
         SyncToolRailHighlights();
         SyncDrawerTabStyles();
         SyncMicButton();
+        SyncScriptUi();
         RebuildPagesSidebar();
         RebuildClipsPanel();
     }
@@ -339,6 +353,23 @@ public sealed partial class MainWindow : Window
         _toastTimer.Start();
     }
 
+    private bool _styleCommitQueued;
+
+    /// <summary>Sliders fire many times; record one undo step when they settle.</summary>
+    private void QueueStyleCommit()
+    {
+        _styleCommitQueued = _editingItemId is null; // an open editor records its own step when it closes
+        MarkDirty();
+    }
+
+    private void CommitQueuedStyle()
+    {
+        if (!_styleCommitQueued) return;
+        _styleCommitQueued = false;
+        ActivePage.PushHistory();
+        SyncPageFooterAndNotes();
+    }
+
     private void MarkDirty()
     {
         _dirty = true;
@@ -351,7 +382,7 @@ public sealed partial class MainWindow : Window
     private void BuildColorSwatches()
     {
         ColorSwatchPanel.Children.Clear();
-        string currentHex = _activeTool == ToolType.Laser ? _style.LaserColorHex : _style.ColorHex;
+        string currentHex = _activeTool == ToolType.Laser ? _style.LaserColorHex : CurrentTextItem?.ColorHex ?? _style.ColorHex;
         var ring = TC("StudioTextPrimary");
 
         foreach (var hex in StudioConstants.ColorSwatches)
@@ -395,8 +426,7 @@ public sealed partial class MainWindow : Window
             case BadgeItem b: b.ColorHex = hex; break;
             default: return;
         }
-        ActivePage.PushHistory();
-        MarkDirty();
+        QueueStyleCommit();
     }
 
     private void SyncToolRailHighlights()
@@ -455,7 +485,13 @@ public sealed partial class MainWindow : Window
         }
 
         PanelShapeOpts.Visibility = isShape ? Visibility.Visible : Visibility.Collapsed;
-        PanelTextOpts.Visibility = _activeTool == ToolType.Text ? Visibility.Visible : Visibility.Collapsed;
+        var text = CurrentTextItem;
+        PanelTextOpts.Visibility = _activeTool == ToolType.Text || text is not null ? Visibility.Visible : Visibility.Collapsed;
+        SliderFontSize.Value = text?.FontSize ?? _style.FontSize;
+        ChkTextPill.IsChecked = text?.BgEnabled ?? _style.TextBgEnabled;
+        BtnBold.IsChecked = text?.Bold ?? _style.Bold;
+        string font = text?.FontFamily ?? _style.FontFamily;
+        CmbFontFamily.SelectedItem = CmbFontFamily.Items.OfType<ComboBoxItem>().FirstOrDefault(i => (string)i.Content == font);
         PanelStickyThemes.Visibility = _activeTool == ToolType.Sticky ? Visibility.Visible : Visibility.Collapsed;
         PanelBadgeOpts.Visibility = _activeTool == ToolType.Badge ? Visibility.Visible : Visibility.Collapsed;
         PanelSelectionActions.Visibility = !string.IsNullOrEmpty(_selectedId) ? Visibility.Visible : Visibility.Collapsed;
@@ -503,22 +539,23 @@ public sealed partial class MainWindow : Window
 
     private void SyncRecordingBadge()
     {
-        string res = _recSettings.Mode == CaptureMode.FullScreen
-            ? "Screen"
-            : _recSettings.Resolution switch
-            {
-                ResolutionPreset.Hd720p => "720p",
-                ResolutionPreset.Qhd1440p => "1440p",
-                ResolutionPreset.Uhd4K => "4K",
-                _ => "1080p",
-            };
+        string res = _recSettings.Resolution switch
+        {
+            ResolutionPreset.Hd720p => "720p",
+            ResolutionPreset.Qhd1440p => "1440p",
+            ResolutionPreset.Uhd4K => "4K",
+            _ => "1080p",
+        };
         TxtModeBadge.Text = $"{res} · {_recSettings.Fps}fps";
+        var (icon, name, _) = DescribeMode(_recSettings.Mode);
+        IcoRecSource.Kind = icon;
+        TxtRecSource.Text = name;
     }
 
     private void SyncMicButton()
     {
         bool on = _recSettings.MicEnabled && !string.IsNullOrWhiteSpace(_recSettings.MicDeviceName);
-        IconMic.Glyph = on ? "\uE720" : "\uEC54";
+        IconMic.Kind = on ? "Mic" : "MicOff";
         TxtMicStatus.Text = on ? "Mic" : "Muted";
         BtnMicToggle.Foreground = on ? TB("StudioTextSecondary") : TB("StudioDangerText");
         ToolTipService.SetToolTip(BtnMicToggle, _shortcuts.WithKey(ShortcutAction.MicToggle,
@@ -587,13 +624,13 @@ public sealed partial class MainWindow : Window
             btnPlay.Click += (_, _) => { if (File.Exists(clip.FilePath)) Process.Start(new ProcessStartInfo(clip.FilePath) { UseShellExecute = true }); };
             row.Children.Add(btnPlay);
 
-            var btnFolder = new Button { Height = 30, Padding = new Thickness(9, 0, 9, 0), Content = new FontIcon { Glyph = "", FontSize = 13 } };
+            var btnFolder = new Button { Height = 30, Padding = new Thickness(9, 0, 9, 0), Content = new Ico("Folder", 15) };
             ToolTipService.SetToolTip(btnFolder, "Show in File Explorer");
             btnFolder.Click += (_, _) => { if (File.Exists(clip.FilePath)) Process.Start("explorer.exe", $"/select,\"{clip.FilePath}\""); };
             Grid.SetColumn(btnFolder, 1);
             row.Children.Add(btnFolder);
 
-            var btnDel = new Button { Height = 30, Padding = new Thickness(9, 0, 9, 0), Foreground = TB("StudioDangerText"), Content = new FontIcon { Glyph = "", FontSize = 12 } };
+            var btnDel = new Button { Height = 30, Padding = new Thickness(9, 0, 9, 0), Foreground = TB("StudioDangerText"), Content = new Ico("Close", 14) };
             ToolTipService.SetToolTip(btnDel, "Remove from this list (the file stays on disk)");
             btnDel.Click += (_, _) => { _clips.Remove(clip); RebuildClipsPanel(); };
             Grid.SetColumn(btnDel, 2);
@@ -650,8 +687,7 @@ public sealed partial class MainWindow : Window
         if (ActivePage.Items.FirstOrDefault(i => i.Id == _selectedId) is TextItem t)
         {
             t.FontFamily = _style.FontFamily;
-            ActivePage.PushHistory();
-            MarkDirty();
+            QueueStyleCommit();
             StageCanvas.Invalidate();
         }
         SyncActiveInlineTextStyle();
@@ -664,7 +700,7 @@ public sealed partial class MainWindow : Window
         if (ActivePage.Items.FirstOrDefault(i => i.Id == _selectedId) is TextItem t)
         {
             t.FontSize = _style.FontSize;
-            MarkDirty();
+            QueueStyleCommit();
             StageCanvas.Invalidate();
         }
         SyncActiveInlineTextStyle();
@@ -677,7 +713,7 @@ public sealed partial class MainWindow : Window
         if (ActivePage.Items.FirstOrDefault(i => i.Id == _selectedId) is TextItem t)
         {
             t.BgEnabled = _style.TextBgEnabled;
-            MarkDirty();
+            QueueStyleCommit();
             StageCanvas.Invalidate();
         }
         SyncActiveInlineTextStyle();
@@ -718,18 +754,7 @@ public sealed partial class MainWindow : Window
         }
     }
 
-    private void SliderNotesSize_ValueChanged(object sender, Microsoft.UI.Xaml.Controls.Primitives.RangeBaseValueChangedEventArgs e)
-    {
-        if (TxtSpeakerNotes is null) return;
-        TxtSpeakerNotes.FontSize = e.NewValue;
-    }
 
-    private void TxtSpeakerNotes_TextChanged(object sender, TextChangedEventArgs e)
-    {
-        if (_suppressUiEvents || _pages.Count == 0) return;
-        ActivePage.SpeakerNotes = TxtSpeakerNotes.Text;
-        _dirty = true;
-    }
 
     private void LowerThird_Changed(object sender, RoutedEventArgs e)
     {

@@ -10,11 +10,88 @@ using Windows.UI;
 
 namespace LessonBoardWinUI.Services;
 
-public sealed class WebcamFrame
+/// <summary>
+/// Newest camera picture as plain BGRA bytes. The lock only ever covers a memory copy:
+/// touching Direct2D while holding it can deadlock with a thread that is busy drawing.
+/// </summary>
+public sealed class WebcamFeed
 {
-    public readonly object Gate = new();
-    public CanvasRenderTarget? Bitmap;
-    public bool HasFrame;
+    private readonly object _gate = new();
+    private byte[]? _pixels;
+    private int _width, _height;
+    private long _version;
+
+    public void Publish(int width, int height, Action<byte[]> fill)
+    {
+        lock (_gate)
+        {
+            int len = width * height * 4;
+            if (_pixels is null || _pixels.Length != len) _pixels = new byte[len];
+            fill(_pixels);
+            (_width, _height) = (width, height);
+            _version++;
+        }
+    }
+
+    public void Clear()
+    {
+        lock (_gate)
+        {
+            _pixels = null;
+            _version++;
+        }
+    }
+
+    /// <summary>Copy out the picture if it is newer than <paramref name="seen"/>. Width 0 means the camera is off or still starting.</summary>
+    public bool TryRead(ref long seen, ref byte[] buffer, out int width, out int height)
+    {
+        lock (_gate)
+        {
+            (width, height) = _pixels is null ? (0, 0) : (_width, _height);
+            if (_version == seen) return false;
+            seen = _version;
+            if (_pixels is null) return true;
+            if (buffer.Length != _pixels.Length) buffer = new byte[_pixels.Length];
+            _pixels.CopyTo(buffer, 0);
+            return true;
+        }
+    }
+}
+
+/// <summary>The camera picture as a bitmap. Each drawing thread keeps its own, on its own device.</summary>
+public sealed class WebcamPicture : IDisposable
+{
+    private CanvasBitmap? _bitmap;
+    private CanvasDevice? _device;
+    private byte[] _buffer = [];
+    private long _seen;
+
+    public CanvasBitmap? Update(CanvasDevice device, WebcamFeed feed)
+    {
+        if (!ReferenceEquals(device, _device))
+        {
+            Dispose();
+            _device = device;
+            _seen = -1;
+        }
+        if (!feed.TryRead(ref _seen, ref _buffer, out int w, out int h)) return _bitmap;
+        if (w == 0 || _bitmap is null || _bitmap.SizeInPixels.Width != w || _bitmap.SizeInPixels.Height != h)
+        {
+            _bitmap?.Dispose();
+            _bitmap = w == 0 ? null : CanvasBitmap.CreateFromBytes(device, _buffer, w, h, Windows.Graphics.DirectX.DirectXPixelFormat.B8G8R8A8UIntNormalized, 96f);
+        }
+        else
+        {
+            _bitmap.SetPixelBytes(_buffer);
+        }
+        return _bitmap;
+    }
+
+    public void Dispose()
+    {
+        _bitmap?.Dispose();
+        _bitmap = null;
+    }
 }
 
 public sealed record RenderContext
@@ -26,7 +103,8 @@ public sealed record RenderContext
     public Size PdfSize1 { get; init; }
     public Size? PdfSize2 { get; init; }
     public bool IsPdf { get; init; }
-    public WebcamFrame? Webcam { get; init; }
+    /// <summary>Camera picture on the device being drawn with; null while the camera starts.</summary>
+    public CanvasBitmap? Webcam { get; init; }
     public WebcamSettings? WebcamOptions { get; init; }
     public required IReadOnlyList<AnnotationItem> Items { get; init; }
     public AnnotationItem? DraftItem { get; init; }
@@ -44,6 +122,8 @@ public sealed record RenderContext
     public bool ShowClickRipples { get; init; }
     public bool ShowCursorInStudio { get; init; }
     public bool IsExportFrame { get; init; }
+    /// <summary>Part of the stage to fill the video with (cursor tracking). Null shows all of it.</summary>
+    public Rect? View { get; init; }
     public long NowMs { get; init; }
 }
 
@@ -85,7 +165,12 @@ public static class Win2DStudioRenderer
 
         float sx = targetWidth / StudioConstants.StageWidth;
         float sy = targetHeight / StudioConstants.StageHeight;
-        var baseTransform = Matrix3x2.CreateScale(sx, sy);
+        var frameTransform = Matrix3x2.CreateScale(sx, sy);
+        var baseTransform = ctx.View is Rect view
+            ? Matrix3x2.CreateTranslation(-(float)view.X, -(float)view.Y)
+                * Matrix3x2.CreateScale((float)(StudioConstants.StageWidth / view.Width), (float)(StudioConstants.StageHeight / view.Height))
+                * frameTransform
+            : frameTransform;
         ds.Transform = baseTransform;
 
         // 1. Board background
@@ -160,8 +245,11 @@ public static class Win2DStudioRenderer
             ds.DrawCircle(ptr.X, ptr.Y, 9f, Color.FromArgb(255, 15, 23, 42), 3f);
         }
 
+        // Camera and title belong to the video frame, so they stay put while the view moves.
+        ds.Transform = frameTransform;
+
         // 4. Webcam picture-in-picture
-        if (ctx.Webcam is not null && ctx.WebcamOptions is { Enabled: true } wopt)
+        if (ctx.WebcamOptions is { Enabled: true } wopt)
         {
             DrawWebcam(ds, creator, ctx.Webcam, wopt);
         }
@@ -171,6 +259,14 @@ public static class Win2DStudioRenderer
         {
             DrawLowerThird(ds, creator, ctx.LowerThird);
         }
+    }
+
+    /// <summary>Camera bubble and lower-third title on top of a window / screen recording.</summary>
+    public static void RenderPresenterOverlays(CanvasDrawingSession ds, ICanvasResourceCreator creator, float targetWidth, float targetHeight, RenderContext ctx)
+    {
+        ds.Transform = Matrix3x2.CreateScale(targetWidth / StudioConstants.StageWidth, targetHeight / StudioConstants.StageHeight);
+        if (ctx.WebcamOptions is { Enabled: true } wopt) DrawWebcam(ds, creator, ctx.Webcam, wopt);
+        if (ctx.LowerThird.Visible) DrawLowerThird(ds, creator, ctx.LowerThird);
     }
 
     private static void DrawBoardBackground(CanvasDrawingSession ds, BoardBackground bg)
@@ -272,7 +368,7 @@ public static class Win2DStudioRenderer
         return new Rect(x, y, w, h);
     }
 
-    private static void DrawWebcam(CanvasDrawingSession ds, ICanvasResourceCreator creator, WebcamFrame cam, WebcamSettings opt)
+    private static void DrawWebcam(CanvasDrawingSession ds, ICanvasResourceCreator creator, CanvasBitmap? bmp, WebcamSettings opt)
     {
         var r = GetWebcamRect(opt);
         float x = (float)r.X, y = (float)r.Y, w = (float)r.Width, h = (float)r.Height;
@@ -285,35 +381,32 @@ public static class Win2DStudioRenderer
         using (ds.CreateLayer(1f, clip))
         {
             ds.FillRectangle(x, y, w, h, Color.FromArgb(255, 30, 41, 59));
-            lock (cam.Gate)
+            if (bmp is not null)
             {
-                if (cam.Bitmap is { } bmp && cam.HasFrame)
-                {
-                    // Cover-fit: crop the camera image to the bubble's aspect ratio.
-                    double bw = bmp.Size.Width, bh = bmp.Size.Height;
-                    double target = w / h;
-                    Rect src = bw / bh > target
-                        ? new Rect((bw - bh * target) / 2, 0, bh * target, bh)
-                        : new Rect(0, (bh - bw / target) / 2, bw, bw / target);
+                // Cover-fit: crop the camera image to the bubble's aspect ratio.
+                double bw = bmp.Size.Width, bh = bmp.Size.Height;
+                double target = w / h;
+                Rect src = bw / bh > target
+                    ? new Rect((bw - bh * target) / 2, 0, bh * target, bh)
+                    : new Rect(0, (bh - bw / target) / 2, bw, bw / target);
 
-                    var old = ds.Transform;
-                    if (opt.Mirror)
-                    {
-                        ds.Transform = Matrix3x2.CreateScale(-1f, 1f, new Vector2(x + w / 2f, y + h / 2f)) * old;
-                    }
-                    ds.DrawImage(bmp, new Rect(x, y, w, h), src, 1f, CanvasImageInterpolation.Linear);
-                    ds.Transform = old;
-                }
-                else
+                var old = ds.Transform;
+                if (opt.Mirror)
                 {
-                    using var fmt = new CanvasTextFormat
-                    {
-                        FontSize = 22f,
-                        HorizontalAlignment = CanvasHorizontalAlignment.Center,
-                        VerticalAlignment = CanvasVerticalAlignment.Center,
-                    };
-                    ds.DrawText("Camera starting…", new Rect(x, y, w, h), Color.FromArgb(200, 226, 232, 240), fmt);
+                    ds.Transform = Matrix3x2.CreateScale(-1f, 1f, new Vector2(x + w / 2f, y + h / 2f)) * old;
                 }
+                ds.DrawImage(bmp, new Rect(x, y, w, h), src, 1f, CanvasImageInterpolation.Linear);
+                ds.Transform = old;
+            }
+            else
+            {
+                using var fmt = new CanvasTextFormat
+                {
+                    FontSize = 22f,
+                    HorizontalAlignment = CanvasHorizontalAlignment.Center,
+                    VerticalAlignment = CanvasVerticalAlignment.Center,
+                };
+                ds.DrawText("Camera starting…", new Rect(x, y, w, h), Color.FromArgb(200, 226, 232, 240), fmt);
             }
         }
         if (circle) ds.DrawCircle(x + w / 2f, y + h / 2f, w / 2f, Color.FromArgb(235, 255, 255, 255), 5f);
@@ -485,21 +578,9 @@ public static class Win2DStudioRenderer
     {
         if (string.IsNullOrEmpty(item.Text)) return;
 
-        using var format = new CanvasTextFormat
-        {
-            FontFamily = item.FontFamily,
-            FontSize = item.FontSize,
-            FontWeight = item.Bold ? FontWeights.Bold : FontWeights.Medium,
-            WordWrapping = CanvasWordWrapping.Wrap,
-        };
-
-        float maxW = MathF.Max(140f, item.Width);
-        using var layout = new CanvasTextLayout(creator, item.Text, format, maxW, 2000f);
-        var bounds = layout.LayoutBounds;
-        float padX = item.BgEnabled ? 14f : 4f;
-        float padY = item.BgEnabled ? 8f : 2f;
-        float boxW = MathF.Max((float)bounds.Width + padX * 2f, 44f);
-        float boxH = MathF.Max((float)bounds.Height + padY * 2f, item.FontSize + padY * 2f);
+        using var layout = TextItemLayout.Create(creator, item);
+        var (padX, padY) = TextItemLayout.Padding(item);
+        var (boxW, boxH) = TextItemLayout.BoxSize(layout, item);
 
         if (item.BgEnabled)
         {

@@ -6,8 +6,7 @@ public partial class App : Application
 {
     public static Window? MainAppWindow { get; private set; }
 
-    private static string CrashLogPath => Path.Combine(
-        Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "LessonBoardStudio", "crash.log");
+    private static string CrashLogPath => Path.Combine(Services.ProjectStorageService.AppDataDir, "crash.log");
 
     public App()
     {
@@ -38,12 +37,17 @@ public partial class App : Application
     protected override void OnLaunched(LaunchActivatedEventArgs args)
     {
         var argv = Environment.GetCommandLineArgs();
+        // --data-dir <folder>: keep settings and autosave somewhere else (testing, portable use).
+        int dd = Array.IndexOf(argv, "--data-dir");
+        if (dd >= 0 && argv.ElementAtOrDefault(dd + 1) is { Length: > 0 } dataDir) Services.ProjectStorageService.DataDirOverride = Path.GetFullPath(dataDir);
+
         int st = Array.IndexOf(argv, "--selftest");
         if (st >= 0)
         {
             MainWindow.SelfTestMode = true;
             MainWindow.SelfTestPdf = argv.ElementAtOrDefault(st + 1);
             MainWindow.SelfTestOut = argv.ElementAtOrDefault(st + 2);
+            Services.ProjectStorageService.DataDirOverride = Path.Combine(MainWindow.SelfTestOut ?? Path.Combine(Path.GetTempPath(), "lb_selftest"), "data");
         }
 
         try

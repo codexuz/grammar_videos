@@ -562,7 +562,8 @@ public sealed partial class MainWindow
         using var rt = new CanvasRenderTarget(StageCanvas, StudioConstants.StageWidth, StudioConstants.StageHeight, 96f);
         using (var ds = rt.CreateDrawingSession())
         {
-            Win2DStudioRenderer.Render(ds, rt, StudioConstants.StageWidth, StudioConstants.StageHeight, BuildRenderContext(isExportFrame: true));
+            Win2DStudioRenderer.Render(ds, rt, StudioConstants.StageWidth, StudioConstants.StageHeight,
+                BuildRenderContext(isExportFrame: true) with { Webcam = _webcamPicture.Update(StageCanvas.Device, _webcam.Feed) });
         }
         using var stream = await file.OpenAsync(FileAccessMode.ReadWrite);
         stream.Size = 0;
