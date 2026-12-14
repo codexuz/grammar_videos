@@ -1,5 +1,5 @@
 using System.Runtime.InteropServices.WindowsRuntime;
-using Microsoft.Graphics.Canvas;
+
 using Windows.Devices.Enumeration;
 using Windows.Graphics.Imaging;
 using Windows.Media.Capture;
@@ -12,18 +12,17 @@ public sealed record CameraInfo(string Id, string Name);
 
 /// <summary>
 /// Webcam picture-in-picture. Frames arrive on a MediaCapture worker thread and are
-/// copied into one reusable GPU texture (<see cref="WebcamFrame"/>), which the stage
-/// renderer and the recorder draw from under a lock.
+/// copied into <see cref="Feed"/> as plain pixels; the stage and the recorder each turn
+/// them into a bitmap on their own graphics device (<see cref="WebcamPicture"/>).
 /// </summary>
 public sealed class WebcamService : IDisposable
 {
     private MediaCapture? _capture;
     private MediaFrameReader? _reader;
-    private CanvasDevice? _device;
-    private byte[]? _scratch;
+
     private int _busy;
 
-    public WebcamFrame Frame { get; } = new();
+    public WebcamFeed Feed { get; } = new();
     public bool IsRunning => _reader is not null;
     public string? ActiveDeviceId { get; private set; }
 
@@ -42,10 +41,9 @@ public sealed class WebcamService : IDisposable
         return list;
     }
 
-    public async Task StartAsync(CanvasDevice device, string? deviceId)
+    public async Task StartAsync(string? deviceId)
     {
         await StopAsync();
-        _device = device;
 
         var cams = await ListCamerasAsync();
         if (cams.Count == 0) throw new InvalidOperationException("No camera was found.");
@@ -128,28 +126,14 @@ public sealed class WebcamService : IDisposable
         {
             using var mf = sender.TryAcquireLatestFrame();
             var sb = mf?.VideoMediaFrame?.SoftwareBitmap;
-            if (sb is null || _device is null) return;
+            if (sb is null) return;
 
             SoftwareBitmap bgra = sb.BitmapPixelFormat == BitmapPixelFormat.Bgra8 && sb.BitmapAlphaMode == BitmapAlphaMode.Premultiplied
                 ? sb
                 : SoftwareBitmap.Convert(sb, BitmapPixelFormat.Bgra8, BitmapAlphaMode.Premultiplied);
             try
             {
-                int w = bgra.PixelWidth, h = bgra.PixelHeight;
-                int len = w * h * 4;
-                if (_scratch is null || _scratch.Length != len) _scratch = new byte[len];
-                bgra.CopyToBuffer(_scratch.AsBuffer());
-
-                lock (Frame.Gate)
-                {
-                    if (Frame.Bitmap is null || Frame.Bitmap.SizeInPixels.Width != w || Frame.Bitmap.SizeInPixels.Height != h)
-                    {
-                        Frame.Bitmap?.Dispose();
-                        Frame.Bitmap = new CanvasRenderTarget(_device, w, h, 96f);
-                    }
-                    Frame.Bitmap.SetPixelBytes(_scratch);
-                    Frame.HasFrame = true;
-                }
+                Feed.Publish(bgra.PixelWidth, bgra.PixelHeight, px => bgra.CopyToBuffer(px.AsBuffer()));
             }
             finally
             {
@@ -182,12 +166,7 @@ public sealed class WebcamService : IDisposable
             reader.Dispose();
         }
         capture?.Dispose();
-        lock (Frame.Gate)
-        {
-            Frame.HasFrame = false;
-            Frame.Bitmap?.Dispose();
-            Frame.Bitmap = null;
-        }
+        Feed.Clear();
     }
 
     public void Dispose()

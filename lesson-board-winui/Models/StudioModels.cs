@@ -77,10 +77,13 @@ public enum WebcamShape
     Rounded,
 }
 
+/// <summary>What the video shows. Saved as a number, so only add new values at the end.</summary>
 public enum CaptureMode
 {
     StudioCanvas,
     FullScreen,
+    Window,
+    FollowCursor,
 }
 
 public enum ResolutionPreset
@@ -437,14 +440,37 @@ public sealed class AppSettings
     public bool ShowDrawer { get; set; } = true;
     public ToolStyle Style { get; set; } = new();
     public RecordingSettings Recording { get; set; } = new();
+    public ScriptSettings Script { get; set; } = new();
     public WebcamSettings Webcam { get; set; } = new();
     public Dictionary<string, List<string>> Shortcuts { get; set; } = [];
     public List<string> RecentFiles { get; set; } = [];
 }
 
+public sealed class ScriptSettings
+{
+    public const double MinSpeed = 2, MaxSpeed = 60;
+
+    public bool AutoScroll { get; set; }
+    /// <summary>Lines per minute, so the pace stays the same when the text size changes.</summary>
+    public double LinesPerMinute { get; set; } = 14;
+    public bool StartWithRecording { get; set; } = true;
+    public double FontSize { get; set; } = 16;
+}
+
 public sealed class RecordingSettings
 {
     public CaptureMode Mode { get; set; } = CaptureMode.StudioCanvas;
+    /// <summary>Show the source picker every time Record is pressed.</summary>
+    public bool AskSource { get; set; } = true;
+    /// <summary>Last chosen screen, e.g. \\.\DISPLAY1.</summary>
+    public string ScreenDevice { get; set; } = string.Empty;
+    /// <summary>Follow the pointer on the board itself instead of on a screen.</summary>
+    public bool FollowBoard { get; set; } = true;
+    public double FollowZoom { get; set; } = 2.0;
+    [JsonIgnore]
+    public bool RecordsBoard => Mode == CaptureMode.StudioCanvas || (Mode == CaptureMode.FollowCursor && FollowBoard);
+    /// <summary>Screen recordings leave out this app's own window, so the script stays private.</summary>
+    public bool HideStudio { get; set; } = true;
     public ResolutionPreset Resolution { get; set; } = ResolutionPreset.FullHd1080p;
     public int Fps { get; set; } = 30;
     public QualityPreset Quality { get; set; } = QualityPreset.High;

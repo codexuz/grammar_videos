@@ -24,11 +24,14 @@ public static class ProjectStorageService
         PropertyNameCaseInsensitive = true,
     };
 
+    /// <summary>The self-test keeps its settings and autosave away from the real ones.</summary>
+    public static string? DataDirOverride { get; set; }
+
     public static string AppDataDir
     {
         get
         {
-            var dir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "LessonBoardStudio");
+            var dir = DataDirOverride ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "LessonBoardStudio");
             Directory.CreateDirectory(dir);
             return dir;
         }
@@ -60,6 +63,8 @@ public static class ProjectStorageService
         foreach (var p in proj.Pages)
         {
             if (p.Kind == "pdf" && p.PdfId is null && proj.Pdfs.Count > 0) p.PdfId = proj.Pdfs[0].Id;
+            // Saved while a new text box was still open: nothing to see, but it would count and catch clicks.
+            p.Items.RemoveAll(i => i is TextItem t && string.IsNullOrWhiteSpace(t.Text));
             p.ResetHistory();
         }
         return proj;

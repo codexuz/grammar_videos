@@ -9,7 +9,8 @@ public enum ShortcutAction
     ToolSelect, ToolPan, ToolPen, ToolHighlighter, ToolEraser, ToolLine, ToolArrow, ToolDoubleArrow,
     ToolRect, ToolEllipse, ToolCallout, ToolText, ToolSticky, ToolBadge, ToolLaser, ToolSpotlight,
     InsertImage, PasteImage, ToggleCurtain, ToggleWebcam,
-    RecToggle, RecPause, MicToggle,
+    RecToggle, RecPause, MicToggle, RecSource,
+    ScriptScroll, ScriptSlower, ScriptFaster,
     PagePrev, PageNext, PageFirst, PageLast, NewBoard, MovePageUp, MovePageDown, ClearPage,
     Undo, Redo, Duplicate, Delete, BringFront, SendBack,
     ZoomIn, ZoomOut, ZoomReset, ToggleSpread, TogglePages, ToggleDrawer, FocusMode, Fullscreen,
@@ -57,6 +58,11 @@ public sealed class ShortcutService
         new(ShortcutAction.RecToggle, "Start / stop recording", "Recording", ["F9"], WhileTyping: true),
         new(ShortcutAction.RecPause, "Pause / resume recording", "Recording", ["F10"], WhileTyping: true),
         new(ShortcutAction.MicToggle, "Microphone on / off", "Recording", ["M"]),
+        new(ShortcutAction.RecSource, "Choose what to record…", "Recording", ["Shift+F9"], WhileTyping: true),
+
+        new(ShortcutAction.ScriptScroll, "Auto-scroll on / off", "Script", ["F8"], WhileTyping: true),
+        new(ShortcutAction.ScriptSlower, "Scroll slower", "Script", ["F6"], WhileTyping: true, Repeat: true),
+        new(ShortcutAction.ScriptFaster, "Scroll faster", "Script", ["F7"], WhileTyping: true, Repeat: true),
 
         new(ShortcutAction.PagePrev, "Previous page", "Pages", ["[", "PageUp"], Repeat: true),
         new(ShortcutAction.PageNext, "Next page", "Pages", ["]", "PageDown"], Repeat: true),
@@ -201,6 +207,22 @@ public sealed class ShortcutService
         >= 48 and <= 57 => ((int)k - 48).ToString(),
         _ => k.ToString(),
     };
+
+    /// <summary>Turn "Ctrl+F9" back into a virtual key and RegisterHotKey modifier flags. Null when the key has no name we know.</summary>
+    public static (uint Modifiers, uint Key)? ToHotKey(string combo)
+    {
+        uint mods = 0;
+        string key = combo;
+        foreach (var (name, flag) in new[] { ("Ctrl+", 0x2u), ("Alt+", 0x1u), ("Shift+", 0x4u) })
+        {
+            if (key.Length > name.Length && key.StartsWith(name, StringComparison.Ordinal)) { mods |= flag; key = key[name.Length..]; }
+        }
+        for (int vk = 8; vk < 255; vk++)
+        {
+            if (KeyName((VirtualKey)vk) == key) return (mods, (uint)vk);
+        }
+        return null;
+    }
 
     public static string Combo(VirtualKey key, bool ctrl, bool shift, bool alt)
     {

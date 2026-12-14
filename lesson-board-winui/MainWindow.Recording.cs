@@ -39,6 +39,8 @@ public sealed partial class MainWindow
         }
 
         CloseInlineEditor(commit: true);
+        if (!SourceIsReady() && !await ChooseSourceAsync(startAfter: true)) return;
+        if (_recorder.IsRecording || _isCountdownActive || _recordingBusy) return;
         if (_recSettings.Countdown)
         {
             _isCountdownActive = true;
@@ -66,6 +68,7 @@ public sealed partial class MainWindow
 
         _recordingBusy = true;
         BtnStartRec.IsEnabled = false;
+        ScreenCaptureSource? source = null;
         try
         {
             // Sharp page bitmaps (not thumbnails) for the video.
@@ -75,27 +78,36 @@ public sealed partial class MainWindow
                 if (ActivePage.PdfPageNumber2 is int n2) await _pdfs.RenderPageAsync(StageCanvas, ActivePage.PdfId, n2);
             }
             _recorder.PublishFrame(BuildRenderContext(isExportFrame: true, snapshot: true));
-            await _recorder.StartAsync(_lessonTitle, _recSettings, StageCanvas.Device, () => _clock.ElapsedMilliseconds);
+            source = await OpenSourceAsync();
+            await _recorder.StartAsync(_lessonTitle, _recSettings, StageCanvas.Device, () => _clock.ElapsedMilliseconds, source);
+            if (source is not null) HoldGlobalKeys();
 
             _recHudTimer.Start();
+            ScriptOnRecordingStarted();
+            if (!IsTypingFocus()) StageCanvas.Focus(FocusState.Programmatic); // or hiding the button sends focus to the title box
             BtnStartRec.Visibility = Visibility.Collapsed;
+            BtnRecSource.Visibility = Visibility.Collapsed; // makes room for the timer
             PanelRecLive.Visibility = Visibility.Visible;
-            BadgeOnAir.Visibility = Visibility.Visible;
             TxtOnAir.Text = "REC";
-            StageFrameBorder.BorderBrush = TB("StudioDangerBrush");
-            StageFrameBorder.BorderThickness = new Thickness(2);
-            IconPauseResume.Glyph = "";
+            if (_recSettings.RecordsBoard)
+            {
+                // The red frame means "this is in the video", so it only shows when the board is.
+                BadgeOnAir.Visibility = Visibility.Visible;
+                StageFrameBorder.BorderBrush = TB("StudioDangerBrush");
+                StageFrameBorder.BorderThickness = new Thickness(2);
+            }
+            IconPauseResume.Kind = "Pause";
             DotRecLive.Fill = TB("StudioDangerBrush");
             StageCanvas.Invalidate();
 
             var (_, _, label) = StudioConstants.GetResolutionSpec(_recSettings.Resolution);
             string mic = _recSettings.MicEnabled && !string.IsNullOrEmpty(_recSettings.MicDeviceName) ? "with microphone" : "no microphone";
-            ShowToast(_recSettings.Mode == CaptureMode.StudioCanvas
-                ? $"Recording {label}, {_recSettings.Fps} fps, {mic} · {NativeRecorderService.EncoderLabel(_recorder.EncoderName)}"
-                : $"Recording the whole screen, {mic}");
+            ShowToast($"Recording {SourceDescription()}, {label}, {_recSettings.Fps} fps, {mic} · {NativeRecorderService.EncoderLabel(_recorder.EncoderName)}");
         }
         catch (Exception ex)
         {
+            source?.Dispose();
+            ReleaseSource();
             ShowToast($"Recording couldn't start: {ex.Message}");
         }
         finally
@@ -113,7 +125,7 @@ public sealed partial class MainWindow
         TxtRecTimer.Text = NativeRecorderService.FormatDuration(_recorder.Elapsed);
         TxtRecSize.Text = NativeRecorderService.FormatBytes(_recorder.EstimatedBytes);
         // Keep pointer/animations flowing into the video even when nothing else redraws.
-        if (_recSettings.ShowCursorInStudio || _webcam.IsRunning) StageCanvas.Invalidate();
+        if (_recSettings.RecordsBoard && (_recSettings.ShowCursorInStudio || _webcam.IsRunning)) StageCanvas.Invalidate();
     }
 
     private async Task TogglePauseAsync()
@@ -125,7 +137,7 @@ public sealed partial class MainWindow
             if (_recorder.IsPaused)
             {
                 await _recorder.ResumeAsync();
-                IconPauseResume.Glyph = "";
+                IconPauseResume.Kind = "Pause";
                 DotRecLive.Fill = TB("StudioDangerBrush");
                 TxtOnAir.Text = "REC";
                 ShowToast("Recording resumed");
@@ -133,7 +145,7 @@ public sealed partial class MainWindow
             else
             {
                 await _recorder.PauseAsync();
-                IconPauseResume.Glyph = "";
+                IconPauseResume.Kind = "Play";
                 DotRecLive.Fill = TB("StudioWarnText");
                 TxtOnAir.Text = "PAUSED";
                 ShowToast($"Paused — {_shortcuts.Primary(ShortcutAction.RecPause)} to continue");
@@ -149,6 +161,10 @@ public sealed partial class MainWindow
     {
         if (!_recorder.IsRecording) return;
         _recHudTimer.Stop();
+        ScriptOnRecordingStopped();
+        bool wasElsewhere = !_recSettings.RecordsBoard;
+        if (!IsTypingFocus()) StageCanvas.Focus(FocusState.Programmatic);
+        BtnRecSource.Visibility = Visibility.Visible;
         BtnStartRec.Visibility = Visibility.Visible;
         BtnStartRec.IsEnabled = false;
         PanelRecLive.Visibility = Visibility.Collapsed;
@@ -168,9 +184,11 @@ public sealed partial class MainWindow
         }
         finally
         {
+            ReleaseSource(); // only now: the script must stay hidden until the last frame is written
             BtnStartRec.IsEnabled = true;
         }
 
+        if (wasElsewhere) Activate(); // stopped from another app: come back and show the video
         if (clip is not null)
         {
             _clips.Insert(0, clip);
@@ -221,9 +239,13 @@ public sealed partial class MainWindow
         string? hw = await NativeRecorderService.ProbeHardwareEncoderAsync();
 
         var modeCombo = new ComboBox { Header = "What to record", HorizontalAlignment = HorizontalAlignment.Stretch };
-        modeCombo.Items.Add("The board only (recommended — panels and notes stay private)");
-        modeCombo.Items.Add("The whole screen");
-        modeCombo.SelectedIndex = _recSettings.Mode == CaptureMode.StudioCanvas ? 0 : 1;
+        foreach (var m in ModeOrder)
+        {
+            var (_, name, detail) = DescribeMode(m);
+            modeCombo.Items.Add($"{name} — {char.ToLowerInvariant(detail[0])}{detail[1..]}");
+        }
+        modeCombo.SelectedIndex = Math.Max(0, Array.IndexOf(ModeOrder, _recSettings.Mode));
+        var chkAsk = new CheckBox { Content = "Ask what to record every time I press Record", IsChecked = _recSettings.AskSource };
 
         var resCombo = new ComboBox { Header = "Video size", HorizontalAlignment = HorizontalAlignment.Stretch };
         resCombo.Items.Add("720p — small files");
@@ -270,12 +292,13 @@ public sealed partial class MainWindow
         };
 
         var content = new StackPanel { Spacing = 12, Width = 460 };
-        foreach (var c in new UIElement[] { status, modeCombo, resCombo, fpsCombo, qualCombo, encCombo, micCombo, chkCountdown }) content.Children.Add(c);
+        foreach (var c in new UIElement[] { status, modeCombo, chkAsk, resCombo, fpsCombo, qualCombo, encCombo, micCombo, chkCountdown }) content.Children.Add(c);
 
         var dialog = NewDialog("Recording settings", new ScrollViewer { Content = content, MaxHeight = 560 }, "Save");
         if (await ShowDialogAsync(dialog) != ContentDialogResult.Primary) return;
 
-        _recSettings.Mode = modeCombo.SelectedIndex == 0 ? CaptureMode.StudioCanvas : CaptureMode.FullScreen;
+        _recSettings.Mode = ModeOrder[Math.Max(0, modeCombo.SelectedIndex)];
+        _recSettings.AskSource = chkAsk.IsChecked == true;
         _recSettings.Resolution = (ResolutionPreset)Math.Clamp(resCombo.SelectedIndex, 0, 3);
         _recSettings.Fps = fpsCombo.SelectedIndex == 1 ? 60 : 30;
         _recSettings.Quality = (QualityPreset)Math.Clamp(qualCombo.SelectedIndex, 0, 2);
@@ -335,7 +358,7 @@ public sealed partial class MainWindow
                 string? id = CmbCamera.SelectedIndex >= 0 ? _cameras[CmbCamera.SelectedIndex].Id : null;
                 _settings.Webcam.Enabled = true;
                 StageCanvas.Invalidate();
-                await _webcam.StartAsync(StageCanvas.Device, id);
+                await _webcam.StartAsync(id);
                 _settings.Webcam.DeviceId = _webcam.ActiveDeviceId ?? "";
                 ShowToast("Camera on — change corner, shape and size in Studio");
             }
