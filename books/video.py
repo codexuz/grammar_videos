@@ -1,10 +1,13 @@
 """Build a narrated MP4 of a unit from its book PDF, voice chunks and sounds.
 
-python books/video.py 001   ->  units/001/video/unit-001-....mp4
+python books/video.py 001            ->  units/001/video/unit-001-....mp4
+python books/video.py 001 --static   ->  ...-static.mp4: same sound, plain pages, no zoom or transitions
 
 Needs units/NNN/build/voice/chunks.json (from voice_chunks.py) and one audio
 file per spoken chunk, units/NNN/build/voice/pNN-K.mp3. Each page stays on
-screen for its narration and pauses. An effect lands on the script line its cue
+screen for its narration and pauses with a slow, eased zoom; pages dissolve
+into each other, and a new section opens with a soft wipe as its name slides
+in. An effect lands on the script line its cue
 names, timed by how much of the chunk's text comes before that line. The page
 turn plays as each page from 2 appears, a countdown fills each pause of 3 s or
 more, and each page's background plays quietly under the voice."""
@@ -23,6 +26,7 @@ chunks = json.loads((V / "chunks.json").read_text(encoding="utf8"))
 pdf = next(U.glob("unit-*.pdf"))
 OUT.mkdir(exist_ok=True)
 FR, LEAD, TAIL, COVER = 44100, 0.6, 0.7, 4.0            # sample rate; silence before and after each page's voice
+LEADC = __import__("build").LEADS[d["lead"]][0]            # the unit's lead colour, as in the book
 VOL = {"fx": 0.3, "turn": 0.3, "count": 0.25, "bg": 0.7}
 WAIT = re.compile(r"\[KUTING (\d+) (?:s|soniya)\]")
 
@@ -95,16 +99,30 @@ for pg in pages:
         if part["wait"] >= 3 and (SND / "fx" / f"{cd}.mp3").exists():
             cues.append((s + part["at"] + part["len"] + 0.1, cd, VOL["count"]))
 
-# 3. slides
+# 3. slides, rendered at twice the size so the slow zoom stays sharp
 doc = fitz.open(pdf)
 assert len(doc) == len(pages), f"PDF has {len(doc)} pages, lesson {len(pages)}"
-lst = OUT / "slides.txt"
-with open(lst, "w", encoding="utf8") as fh:
-    for pg, page in zip(pages, doc):
-        png = OUT / f"slide-{pg['i']:02d}.png"
-        page.get_pixmap(matrix=fitz.Matrix(1920 / page.rect.width, 1080 / page.rect.height)).save(png)
-        fh.write(f"file '{png.name}'\nduration {pg['len']:.3f}\n")
-    fh.write(f"file 'slide-{pages[-1]['i']:02d}.png'\n")
+for pg, page in zip(pages, doc):
+    pg["png"] = OUT / f"slide-{pg['i']:02d}.png"
+    page.get_pixmap(matrix=fitz.Matrix(3840 / page.rect.width, 2160 / page.rect.height)).save(pg["png"])
+
+
+def banner(text, out):
+    """A yellow tag with the section's name, slid in when a section starts."""
+    from PIL import Image, ImageDraw, ImageFilter, ImageFont
+    f = ImageFont.truetype(str(ROOT / "assets" / "fonts" / "Gabarito.ttf"), 54)
+    f.set_variation_by_axes([800])
+    tw = int(f.getlength(text))
+    w, h, pad = tw + 130, 96, 24
+    im = Image.new("RGBA", (w + 2 * pad, h + 2 * pad), (0, 0, 0, 0))
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((pad, pad + 8, pad + w, pad + h + 8), 48, fill=(0, 0, 0, 90))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+    dr = ImageDraw.Draw(im)
+    dr.rounded_rectangle((pad, pad, pad + w, pad + h), 48, fill="#FFC933")
+    dr.ellipse((pad + 30, pad + 33, pad + 60, pad + 63), fill=LEADC)
+    dr.text((pad + 84, pad + h / 2), text, font=f, fill="#0B2E38", anchor="lm")
+    im.save(out)
 
 # 4. audio, mixed in memory: voice (one gain to -16 LUFS), effects, background
 def pcm(f, af=None, secs=None):
@@ -145,11 +163,63 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ac", "2", "-ar",
 wav.unlink()
 print(f"voice was {lufs:.1f} LUFS, now -16")
 
-# 5. video
-mp4 = OUT / f"{pdf.stem}.mp4"
-cmd = ["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(mix),
-       "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-tune", "stillimage",
-       "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", f"{total:.3f}", str(mp4)]
-if subprocess.run(cmd).returncode: sys.exit("ffmpeg failed")
+# 5. video: each page is its own clip with a slow zoom, then the clips slide into each other
+T = 0.6                                                   # transition length; the next page starts to appear at its start time
+FOCUS = [(.5, .5), (.15, .25), (.85, .3), (.5, .15), (.2, .7), (.8, .75)]
+
+
+def clip(k, pg):
+    last = k == len(pages) - 1
+    D = pg["len"] + (0 if last else T)
+    n = max(1, round(D * 30))
+    fx, fy = FOCUS[k % len(FOCUS)]
+    out = OUT / f"clip-{pg['i']:02d}.mp4"
+    ease = f"(3*pow(on/{n},2)-2*pow(on/{n},3))"            # starts and stops softly, like a camera move
+    z = f"1+0.03*{ease}" if k % 2 == 0 else f"1.03-0.03*{ease}"   # in on one page, out on the next
+    zoom = f"zoompan=z='{z}':x='(iw-iw/zoom)*{fx}':y='(ih-ih/zoom)*{fy}':d=1:s=1920x1080:fps=30"
+    cmd = ["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-t", f"{D:.3f}", "-i", str(pg["png"])]
+    if k and "chapter" in pg["p"]:                         # a new section: its name slides in at the bottom right, then out
+        ban = OUT / f"banner-{pg['i']:02d}.png"
+        banner(pg["p"]["chapter"], ban)
+        ease_in, ease_out = "pow(max(0,1-(t-0.5)/0.5),3)", "pow(min(1,max(0,(t-4.2)/0.5)),3)"
+        x = f"W-w-40+(w+60)*if(lt(t,2),{ease_in},{ease_out})"
+        cmd += ["-loop", "1", "-framerate", "30", "-t", f"{D:.3f}", "-i", str(ban),
+                "-filter_complex", f"[0]{zoom}[z];[z][1]overlay=x='{x}':y=H-h-56:enable='lt(t,4.8)'"]
+    else:
+        cmd += ["-vf", zoom]
+    cmd += ["-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", str(out)]
+    subprocess.run(cmd, check=True)
+    return out
+
+
+if "--static" in sys.argv:                                # plain pages, cut on each page's start
+    lst = OUT / "slides.txt"
+    lst.write_text("".join(f"file '{pg['png'].name}'\nduration {pg['len']:.3f}\n" for pg in pages) + f"file '{pages[-1]['png'].name}'\n", encoding="utf8")
+    mp4 = OUT / f"{pdf.stem}-static.mp4"
+    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(mix),
+           "-vf", "scale=1920:1080:flags=lanczos,fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-tune", "stillimage",
+           "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", f"{total:.3f}", str(mp4)]
+    if subprocess.run(cmd).returncode: sys.exit("ffmpeg failed")
+    clips = []
+else:
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(4) as ex:
+        clips = list(ex.map(lambda a: clip(*a), enumerate(pages)))
+    print(f"{len(clips)} page clips made")
+
+    g, prev = [], "0:v"
+    for k in range(1, len(pages)):
+        kind = "smoothleft" if "chapter" in pages[k]["p"] else "fade"   # a soft wipe opens a section, other pages dissolve
+        g.append(f"[{prev}][{k}:v]xfade=transition={kind}:duration={T}:offset={pages[k]['start']:.3f}[x{k}]")
+        prev = f"x{k}"
+    g.append(f"[{prev}]format=yuv420p[v]")
+    fg = OUT / "graph.txt"
+    fg.write_text(";\n".join(g), encoding="utf8")
+    mp4 = OUT / f"{pdf.stem}.mp4"
+    cmd = ["ffmpeg", "-v", "error", "-y"] + sum([["-i", str(c)] for c in clips], []) + ["-i", str(mix), "-/filter_complex", str(fg),
+           "-map", "[v]", "-map", f"{len(clips)}:a", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+           "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", f"{total:.3f}", str(mp4)]
+    if subprocess.run(cmd).returncode: sys.exit("ffmpeg failed")
+    for c in clips: c.unlink()
 print(f"{mp4.name}: {dur(mp4) / 60:.1f} min, {mp4.stat().st_size / 1e6:.0f} MB, {len(cues)} sound cues")
 (OUT / "cues.txt").write_text("\n".join(f"{int(a // 60)}:{a % 60:05.2f}  {n}" for a, n, _ in sorted(cues)), encoding="utf8")
