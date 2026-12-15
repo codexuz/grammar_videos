@@ -1,0 +1,736 @@
+{
+  "topic": "Simple, compound and complex sentences",
+  "topicUz": "Sodda, bog‘langan va ergashgan qo‘shma gaplar",
+  "lead": "firuza",
+  "levels": [
+    "B1",
+    "B2"
+  ],
+  "youtube": {
+    "titles": [
+      "Simple, compound, complex sentences | CEFR Multilevel grammatikasi B1–B2",
+      "Writing’da gaplaringiz bir xilmi? Compound va complex sentence o‘zbek tilida",
+      "Although … but — xato! Ingliz tilida gaplarni to‘g‘ri bog‘lash"
+    ],
+    "description": [
+      "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika darsi, 1-mavzu.",
+      "Bu darsda gapning uch turini ajratishni, ikki gapni bog‘lovchi bilan to‘g‘ri ulashni va yozma ishda gaplaringizni xilma-xil qilishni o‘rganasiz.",
+      "Har bir mashqdan keyin videoni to‘xtatib, javobingizni yozing: javoblar keyingi sahifada."
+    ],
+    "pinned": "Shahringiz haqida uchta gap yozing: bitta simple, bitta compound, bitta complex. Xatosi bo‘lsa, birga tuzatamiz.",
+    "tags": [
+      "CEFR",
+      "Multilevel",
+      "ingliz tili grammatikasi",
+      "compound sentence",
+      "complex sentence",
+      "B1",
+      "B2",
+      "writing",
+      "milliy sertifikat"
+    ]
+  },
+  "pages": [
+    {
+      "type": "cover",
+      "label": "Muqova",
+      "chapter": "Kirish",
+      "outcomes": [
+        "Gapning uch turini ajratasiz",
+        "Ikki gapni xatosiz bog‘laysiz",
+        "Yozma ishda gaplarni xilma-xil qilasiz"
+      ],
+      "pen": "Arkdagi to‘rtta so‘zni ikki guruhga ajrating: teng va ergash bog‘lovchilar.",
+      "script": [
+        "Assalomu alaykum! Bu CEFR imtihoniga tayyorlanayotganlar uchun grammatika kursining birinchi darsi.",
+        "Mavzu: simple, compound va complex sentences, ya’ni sodda gap, bog‘langan qo‘shma gap va ergashgan qo‘shma gap.",
+        "O‘ngdagi to‘rtta so‘zga qarang: and, but, because, although. Hammasi gaplarni bog‘laydi, lekin ikki xil yo‘l bilan.",
+        "[QALAM: and, but ni bir guruhga, because, although ni ikkinchi guruhga ajrating]",
+        "Bu farqni bilsangiz, yozish va gapirishda gaplaringiz xilma-xil va to‘g‘ri bo‘ladi.",
+        "Dars grammatika kitobi kabi tuzilgan: avval jadval — qoida va misollar, keyin mashq. Javoblar mashqdan keyingi sahifada.",
+        "Daftaringizni oching. Boshladik."
+      ],
+      "words": [
+        "{c:and}",
+        "{c:but}",
+        "{c:because}",
+        "{c:although}"
+      ]
+    },
+    {
+      "type": "task",
+      "n": 1,
+      "kind": "classify",
+      "label": "1-mashq: warm-up",
+      "chapter": "Warm-up",
+      "title": "Warm-up: nechta clause?",
+      "instr": "Har bir gapda nechta clause bor: 1 yoki 2?",
+      "key": [
+        [
+          "1",
+          "bitta clause"
+        ],
+        [
+          "2",
+          "ikkita clause"
+        ]
+      ],
+      "example": {
+        "en": "The exam starts at nine.",
+        "a": "1"
+      },
+      "items": [
+        {
+          "en": "The exam starts at nine, so we must leave early.",
+          "a": "2"
+        },
+        {
+          "en": "Because the exam starts at nine, we must leave early.",
+          "a": "2"
+        },
+        {
+          "en": "My sister and I studied all night.",
+          "a": "1"
+        }
+      ],
+      "pen": "Har bir gapda kesimlarni (fe’llarni) tagiga chizib sanang.",
+      "script": [
+        "Birinchi mashq — warm-up. Qoidadan oldin o‘zingiz sezib ko‘ring.",
+        "Har bir gapda nechta clause bor: bitta yoki ikkita?",
+        "Maslahat: kesimlarni, ya’ni ega bilan kelgan fe’llarni sanang.",
+        "Misol: ▸ The exam starts at nine. Kesim bitta: starts. Demak, bitta clause.",
+        "Qolgan uchtasini o‘zingiz bajaring. [KUTING 5 s]",
+        "Javobni keyingi jadvalda ko‘rasiz."
+      ]
+    },
+    {
+      "type": "chart",
+      "n": "1.1",
+      "label": "Jadval 1.1: clause",
+      "chapter": "Clause va phrase",
+      "title": "Clause va phrase",
+      "rows": [
+        {
+          "ex": [
+            "{s:The exam} {v:starts} at nine.",
+            "{s:My sister and I} {v:studied} all night."
+          ],
+          "note": "Clause — egasi (subject) va kesimi (verb) bor so‘zlar guruhi. (a) va (b) mustaqil clause: yolg‘iz gap bo‘la oladi."
+        },
+        {
+          "ex": [
+            "{c:because} {s:it} {v:was} late",
+            "{c:when} {s:the bell} {v:rang}"
+          ],
+          "note": "Ergash clause ham ega va kesimga ega, lekin bog‘lovchi bilan boshlangani uchun yolg‘iz tura olmaydi."
+        },
+        {
+          "ex": [
+            "after the long exam",
+            "to pass the test"
+          ],
+          "note": "Phrase — clause emas: (e) da kesim yo‘q, (f) da ega yo‘q."
+        }
+      ],
+      "pen": "Har bir misolda egani bir chiziq, kesimni ikki chiziq bilan tagiga chizing.",
+      "script": [
+        "Birinchi jadval: clause va phrase.",
+        "Clause — egasi va kesimi bor so‘zlar guruhi. Ega — subject, kesim — verb.",
+        "▸ The exam starts at nine. Ega: the exam. Kesim: starts. Bu mustaqil clause, yolg‘iz gap bo‘la oladi.",
+        "[QALAM: the exam tagiga bir chiziq, starts tagiga ikki chiziq]",
+        "▸ because it was late. Bunda ham ega va kesim bor, lekin because tufayli u yolg‘iz tura olmaydi. Bu ergash clause.",
+        "▸ after the long exam. Bunda kesim yo‘q. ▸ to pass the test. Bunda ega yo‘q. Bular phrase, ya’ni so‘z birikmasi.",
+        "Endi warm-up javoblari: birinchi va oxirgi gapda bitta clause, o‘rtadagi ikkitasida ikkita."
+      ]
+    },
+    {
+      "type": "chart",
+      "n": "1.2",
+      "label": "Jadval 1.2: uch tur",
+      "chapter": "Gapning uch turi",
+      "title": "Simple, compound va complex sentences",
+      "level": [
+        "B1"
+      ],
+      "rows": [
+        {
+          "ex": [
+            "{m:The exam starts at nine}.",
+            "{s:My sister and I} {v:studied} and {v:passed}."
+          ],
+          "note": "{h:Simple sentence} (sodda gap): bitta mustaqil clause. Ega yoki fe’l ikkita bo‘lsa ham, clause bitta (b)."
+        },
+        {
+          "ex": [
+            "{m:The exam starts at nine}{p:,} {c:so} {m:we must leave early}."
+          ],
+          "note": "{h:Compound sentence} (bog‘langan qo‘shma gap): ikki mustaqil clause teng bog‘lovchi bilan ulanadi."
+        },
+        {
+          "ex": [
+            "{u:{c:Because} the exam starts at nine}{p:,} {m:we must leave early}."
+          ],
+          "note": "{h:Complex sentence} (ergashgan qo‘shma gap): mustaqil clause va ergash clause."
+        }
+      ],
+      "pen": "Har bir misolda clause’larni sanab, sonini chap tomonga yozing.",
+      "script": [
+        "Ikkinchi jadval: gapning uch turi.",
+        "Simple sentence — sodda gap. Bitta mustaqil clause. ▸ The exam starts at nine.",
+        "Diqqat: (b) misolda ega ikkita odam, fe’l ham ikkita, lekin clause baribir bitta.",
+        "Compound sentence — bog‘langan qo‘shma gap. Ikki teng clause bog‘lovchi bilan ulanadi: ▸ The exam starts at nine, so we must leave early.",
+        "Complex sentence — ergashgan qo‘shma gap: ▸ Because the exam starts at nine, we must leave early.",
+        "Belgilarga qarang: mustaqil clause ko‘k chiziq, ergash clause binafsha uzuq chiziq, bog‘lovchi to‘q sariq qutida.",
+        "[QALAM: har bir misolda clause’larni sanang]"
+      ]
+    },
+    {
+      "type": "task",
+      "n": 2,
+      "kind": "classify",
+      "label": "2-mashq",
+      "chapter": "2-mashq",
+      "title": "Gap turini aniqlang",
+      "ref": "Jadval 1.2",
+      "instr": "Aylanaga S, Cd yoki Cx deb yozing.",
+      "key": [
+        [
+          "S",
+          "simple"
+        ],
+        [
+          "Cd",
+          "compound"
+        ],
+        [
+          "Cx",
+          "complex"
+        ]
+      ],
+      "example": {
+        "en": "It was raining, so we stayed at home.",
+        "a": "Cd"
+      },
+      "items": [
+        {
+          "en": "We waited for an hour, but the bus never came.",
+          "a": "Cd",
+          "why": "but ikki teng clause’ni bog‘layapti."
+        },
+        {
+          "en": "Although the test was difficult, most students passed.",
+          "a": "Cx",
+          "why": "Although bilan boshlangan qism yolg‘iz tura olmaydi."
+        },
+        {
+          "en": "My parents and my teacher helped me a lot.",
+          "a": "S",
+          "why": "Ega ikkita odam, lekin kesim bitta."
+        },
+        {
+          "en": "I will call you when I arrive.",
+          "a": "Cx",
+          "why": "when I arrive — ergash clause."
+        }
+      ],
+      "pen": "Har bir gapda bog‘lovchini aylana bilan belgilang.",
+      "script": [
+        "Ikkinchi mashq. Har bir gap qaysi tur: S — simple, Cd — compound, Cx — complex.",
+        "Misol: ▸ It was raining, so we stayed at home. Ikki mustaqil clause, so bilan. Demak, Cd.",
+        "Avval bog‘lovchini toping, keyin ikkala qism yolg‘iz tura oladimi, tekshiring.",
+        "Videoni to‘xtating. [KUTING 5 s]"
+      ]
+    },
+    {
+      "type": "answers",
+      "of": 2,
+      "label": "2-mashq javoblari",
+      "pen": "To‘g‘ri javoblarga belgi qo‘ying.",
+      "script": [
+        "Javoblar.",
+        "Birinchisi Cd: but ikki teng clause’ni bog‘layapti.",
+        "Ikkinchisi Cx: although the test was difficult yolg‘iz tura olmaydi.",
+        "Uchinchisi S: ega ikkita odam, lekin kesim bitta — helped.",
+        "To‘rtinchisi Cx: when I arrive — ergash clause, gap oxirida turibdi."
+      ]
+    },
+    {
+      "type": "chart",
+      "n": "1.3",
+      "label": "Jadval 1.3: teng bog‘lovchilar",
+      "chapter": "Teng bog‘lovchilar",
+      "title": "Teng bog‘lovchilar (FANBOYS)",
+      "level": [
+        "B1"
+      ],
+      "rows": [
+        {
+          "ex": [
+            "I wrote the essay{p:,} {c:and} Ali checked it."
+          ],
+          "note": "{c:and} — qo‘shimcha fikr: va."
+        },
+        {
+          "ex": [
+            "The task was hard{p:,} {c:but} I finished it.",
+            "He trained hard{p:,} {c:yet} he lost."
+          ],
+          "note": "{c:but}, {c:yet} — qarama-qarshilik. yet kutilmagan natijani bildiradi."
+        },
+        {
+          "ex": [
+            "It was late{p:,} {c:so} we took a taxi.",
+            "I stayed home{p:,} {c:for} I was ill."
+          ],
+          "note": "{c:so} — natija. {c:for} — sabab (rasmiy, kam ishlatiladi)."
+        },
+        {
+          "ex": [
+            "Hurry up{p:,} {c:or} we’ll miss the bus.",
+            "He doesn’t smoke{p:,} {c:nor} does he drink."
+          ],
+          "note": "{c:or} — tanlov yoki «aks holda». {c:nor} — inkordan keyin; undan so‘ng so‘z tartibi savoldagidek."
+        }
+      ],
+      "pen": "Har bir misolda vergulni aylana bilan belgilang.",
+      "script": [
+        "Uchinchi jadval: teng bog‘lovchilar. Ular yettita, bosh harflari FANBOYS so‘zini beradi.",
+        "And — va. Qo‘shimcha fikr qo‘shadi.",
+        "But va yet — qarama-qarshilik. Yet kutilmagan natijani ko‘rsatadi: ▸ He trained hard, yet he lost.",
+        "So — natija: shuning uchun. For — sabab, lekin juda rasmiy, og‘zaki nutqda kam ishlatiladi.",
+        "Or — yoki, ba’zan aks holda: ▸ Hurry up, or we’ll miss the bus.",
+        "Nor — inkor gapdan keyin keladi, undan so‘ng so‘z tartibi savoldagidek: ▸ nor does he drink.",
+        "[QALAM: har bir misoldagi vergulni aylana bilan belgilang]",
+        "Hamma misolda bog‘lovchidan oldin vergul bor. Keyingi jadval shu haqda."
+      ]
+    },
+    {
+      "type": "chart",
+      "n": "1.4",
+      "label": "Jadval 1.4: vergul va nuqta",
+      "title": "Vergul, nuqta va comma splice",
+      "level": [
+        "B1"
+      ],
+      "rows": [
+        {
+          "ex": [
+            "{m:I finished the essay}{p:,} {c:and} {m:my teacher checked it}."
+          ],
+          "note": "Ikki mustaqil clause teng bog‘lovchi bilan ulansa, bog‘lovchidan oldin vergul qo‘yiladi."
+        },
+        {
+          "ex": [
+            "{s:I} {v:finished} the essay {c:and} {v:checked} it."
+          ],
+          "note": "Ega bitta, fe’l ikkita: bu simple sentence, vergul kerak emas."
+        },
+        {
+          "ex": [
+            "{m:I finished the essay}. {m:My teacher checked it}."
+          ],
+          "note": "Bog‘lovchi bo‘lmasa, ikki clause’ni nuqta bilan ajrating."
+        },
+        {
+          "ex": [
+            "!I finished the essay{x:,} my teacher checked it."
+          ],
+          "note": "Faqat vergul bilan ulash — xato. Buni comma splice deyiladi."
+        }
+      ],
+      "pen": "(b) misolda and oldiga X qo‘ying, (d) misolda vergulni o‘chiring.",
+      "script": [
+        "To‘rtinchi jadval: vergul va nuqta.",
+        "▸ I finished the essay, and my teacher checked it. Ikkita ega, ikkita clause: and’dan oldin vergul.",
+        "▸ I finished the essay and checked it. Ega bitta, demak clause bitta. Vergul kerak emas.",
+        "[QALAM: (b) misolda and oldiga X qo‘ying]",
+        "Bog‘lovchi bo‘lmasa, ikki clause’ni nuqta bilan ajratamiz.",
+        "Oxirgi misol xato: ikki to‘liq clause faqat vergul bilan ulangan. Buni comma splice deyiladi.",
+        "Yozma ishlarda bu eng ko‘p uchraydigan xatolardan biri."
+      ]
+    },
+    {
+      "type": "task",
+      "n": 3,
+      "kind": "gap",
+      "label": "3-mashq",
+      "chapter": "3-mashq",
+      "title": "Bog‘lovchini tanlang",
+      "ref": "Jadval 1.3",
+      "instr": "Har bir gapga mos bog‘lovchini qo‘ying.",
+      "bank": [
+        "and",
+        "but",
+        "or",
+        "so",
+        "yet"
+      ],
+      "example": {
+        "en": "I was hungry, ___ I made a sandwich.",
+        "a": "so"
+      },
+      "items": [
+        {
+          "en": "Take an umbrella, ___ you’ll get wet.",
+          "a": "or",
+          "why": "«aks holda» ma’nosi: or."
+        },
+        {
+          "en": "The flat is small, ___ it is very cheap.",
+          "a": "but",
+          "why": "qarama-qarshilik: but."
+        },
+        {
+          "en": "She speaks English, ___ she is learning German.",
+          "a": "and",
+          "why": "qo‘shimcha fikr: and."
+        },
+        {
+          "en": "He studied all year, ___ he failed the exam.",
+          "a": "yet",
+          "why": "kutilmagan natija: yet (but ham to‘g‘ri)."
+        },
+        {
+          "en": "The shop was closed, ___ we went home.",
+          "a": "so",
+          "why": "natija: so."
+        }
+      ],
+      "pen": "Har bir bo‘sh joyga tanlangan bog‘lovchini yozing.",
+      "script": [
+        "Uchinchi mashq. Har bir gapga bitta bog‘lovchi qo‘ying: and, but, or, so yoki yet.",
+        "Misol: ▸ I was hungry, so I made a sandwich. Ochlik — sabab, sendvich — natija. Shuning uchun so.",
+        "Videoni to‘xtating. [KUTING 5 s]"
+      ]
+    },
+    {
+      "type": "answers",
+      "of": 3,
+      "label": "3-mashq javoblari",
+      "pen": "Har bir javobda bog‘lovchining ma’nosini yozing.",
+      "script": [
+        "Javoblar.",
+        "▸ Take an umbrella, or you’ll get wet. Or — aks holda.",
+        "▸ The flat is small, but it is very cheap. Qarama-qarshilik.",
+        "▸ She speaks English, and she is learning German. Qo‘shimcha fikr.",
+        "▸ He studied all year, yet he failed the exam. Natija kutilmagan, shuning uchun yet. But ham to‘g‘ri.",
+        "▸ The shop was closed, so we went home. Natija."
+      ]
+    },
+    {
+      "type": "task",
+      "n": 4,
+      "kind": "punct",
+      "label": "4-mashq",
+      "chapter": "4-mashq",
+      "title": "Vergul kerakmi?",
+      "ref": "Jadval 1.4",
+      "instr": "Kerak bo‘lsa, vergul qo‘ying. Ba’zi gaplarga vergul kerak emas.",
+      "example": {
+        "en": "I called her{p:,} but she didn’t answer."
+      },
+      "items": [
+        {
+          "en": "We missed the bus{p:,} so we took a taxi.",
+          "why": "Ikki clause, so bilan: vergul bor."
+        },
+        {
+          "en": "She opened the window and sat down.",
+          "why": "Ega bitta: vergul kerak emas."
+        },
+        {
+          "en": "Tom cooked dinner{p:,} and Ali washed the dishes.",
+          "why": "Ikkita ega, ikkita clause: vergul bor."
+        },
+        {
+          "en": "I read the text twice and answered the questions.",
+          "why": "Ega bitta: vergul kerak emas."
+        },
+        {
+          "en": "You can pay now{p:,} or you can pay later.",
+          "why": "Ikki clause, or bilan: vergul bor."
+        }
+      ],
+      "pen": "Vergul kerak joyga vergul qo‘ying, kerak bo‘lmasa gap oxiriga ✓ belgisini chizing.",
+      "script": [
+        "To‘rtinchi mashq. Har bir gapni o‘qing va kerak bo‘lsa, vergul qo‘ying.",
+        "Diqqat: ba’zi gaplarga vergul kerak emas.",
+        "Misol: ▸ I called her, but she didn’t answer. Ikkita ega: I va she. Shuning uchun but’dan oldin vergul.",
+        "Har bir gapda egalarni sanang. [KUTING 5 s]"
+      ]
+    },
+    {
+      "type": "answers",
+      "of": 4,
+      "label": "4-mashq javoblari",
+      "pen": "Ikkinchi ega bor gaplarda ikkinchi egani aylana bilan belgilang.",
+      "script": [
+        "Javoblar.",
+        "Birinchi, uchinchi va beshinchi gapda ikkita clause bor, shuning uchun vergul kerak.",
+        "Ikkinchi va to‘rtinchi gapda ega bitta: she va I. Fe’l ikkita, lekin clause bitta. Vergul kerak emas.",
+        "Qoida: bog‘lovchidan keyin yangi ega bo‘lsa, vergul qo‘ying."
+      ]
+    },
+    {
+      "type": "chart",
+      "n": "1.5",
+      "label": "Jadval 1.5: ergash bog‘lovchilar",
+      "chapter": "Ergash bog‘lovchilar",
+      "title": "Ergash bog‘lovchilar",
+      "level": [
+        "B1",
+        "B2"
+      ],
+      "rows": [
+        {
+          "ex": [
+            "{u:{c:When} the bell rang}{p:,} we began."
+          ],
+          "note": "Vaqt: {c:when}, {c:while}, {c:before}, {c:after}, {c:until}"
+        },
+        {
+          "ex": [
+            "{u:{c:Since} it was late}{p:,} we left."
+          ],
+          "note": "Sabab: {c:because}, {c:since}, {c:as}"
+        },
+        {
+          "ex": [
+            "{u:{c:Although} it rained}{p:,} we played."
+          ],
+          "note": "Qarshilik: {c:although}, {c:even though}"
+        },
+        {
+          "ex": [
+            "{u:{c:Unless} you hurry}{p:,} you’ll be late."
+          ],
+          "note": "Shart: {c:if}, {c:unless}, {c:as long as}"
+        },
+        {
+          "ex": [
+            "I saved money {u:{c:so that} I could travel}."
+          ],
+          "note": "Maqsad: {c:so that}"
+        },
+        {
+          "ex": [
+            "The student {u:{c:who} sits next to me} speaks Korean."
+          ],
+          "note": "{c:who}, {c:which}, {c:that} ham ergash clause boshlaydi."
+        }
+      ],
+      "pen": "Har bir misolda ergash clause’ni qavsga oling.",
+      "script": [
+        "Beshinchi jadval: ergash bog‘lovchilar. Ular clause’ni ergash qiladi.",
+        "Vaqt: when, while, before, after, until. ▸ When the bell rang, we began.",
+        "Sabab: because, since, as. Since va as bu yerda chunki ma’nosida.",
+        "Qarshilik: although, even though. Shart: if, unless, as long as. Unless — agar … bo‘lmasa.",
+        "Maqsad: so that. ▸ I saved money so that I could travel.",
+        "Who, which va that ham ergash clause boshlaydi: ▸ The student who sits next to me speaks Korean.",
+        "[QALAM: har bir misolda ergash clause’ni qavsga oling]"
+      ]
+    },
+    {
+      "type": "chart",
+      "n": "1.6",
+      "label": "Jadval 1.6: ergash clause o‘rni",
+      "title": "Ergash clause’ning o‘rni va vergul",
+      "level": [
+        "B1"
+      ],
+      "rows": [
+        {
+          "ex": [
+            "{u:{c:Although} it was raining}{p:,} {m:we went out}.",
+            "{m:We went out} {u:{c:although} it was raining}."
+          ],
+          "note": "Ergash clause gap boshida kelsa, undan keyin vergul qo‘yiladi (a). Oxirida kelsa, odatda vergul kerak emas (b)."
+        },
+        {
+          "ex": [
+            "{u:{c:If} you need help}{p:,} {m:call me}.",
+            "{m:Call me} {u:{c:if} you need help}."
+          ],
+          "note": "Ma’no o‘zgarmaydi. Yozma ishda gapni ergash clause bilan boshlash matnni xilma-xil qiladi."
+        }
+      ],
+      "pen": "Har bir juftlikda ergash clause qayerga ko‘chganini strelka bilan ko‘rsating.",
+      "script": [
+        "Oltinchi jadval: ergash clause’ning o‘rni.",
+        "▸ Although it was raining, we went out. Ergash clause boshida, undan keyin vergul.",
+        "▸ We went out although it was raining. Ergash clause oxirida, odatda vergul kerak emas.",
+        "[QALAM: ergash clause’ni strelka bilan ko‘rsating]",
+        "Ma’no o‘zgarmaydi. Lekin yozma ishda gapni ergash clause bilan boshlash matnni xilma-xil qiladi."
+      ]
+    },
+    {
+      "type": "task",
+      "n": 5,
+      "kind": "join",
+      "label": "5-mashq",
+      "chapter": "5-mashq",
+      "title": "Ikki gapni bitta qiling",
+      "ref": "Jadval 1.5, 1.6",
+      "instr": "Berilgan so‘z bilan bitta gap tuzing.",
+      "example": {
+        "en": "It was cold. We went swimming.",
+        "word": "although",
+        "fix": "{u:{c:Although} it was cold}{p:,} {m:we went swimming}."
+      },
+      "items": [
+        {
+          "en": "The flat is small. It is very comfortable.",
+          "word": "although",
+          "fix": "{u:{c:Although} the flat is small}{p:,} {m:it is very comfortable}."
+        },
+        {
+          "en": "You register online. You can’t take the test.",
+          "word": "unless",
+          "fix": "{u:{c:Unless} you register online}{p:,} {m:you can’t take the test}."
+        }
+      ],
+      "pen": "Javobni chiziq ustiga yozing va vergulni belgilang.",
+      "script": [
+        "Beshinchi mashq. Bu imtihondagi transformation topshirig‘iga o‘xshaydi.",
+        "Ikki gapni berilgan so‘z bilan bitta gapga aylantiring. Ma’no o‘zgarmasin.",
+        "Misol: ▸ Although it was cold, we went swimming. Ergash clause boshida, shuning uchun vergul bor.",
+        "Videoni to‘xtating. [KUTING 5 s]"
+      ]
+    },
+    {
+      "type": "answers",
+      "of": 5,
+      "label": "5-mashq javoblari",
+      "pen": "Har bir javobda vergulni aylana bilan belgilang.",
+      "script": [
+        "Javoblar.",
+        "▸ Although the flat is small, it is very comfortable.",
+        "▸ Unless you register online, you can’t take the test.",
+        "Unless — agar … bo‘lmasa. Shuning uchun unless’dan keyin inkor kerak emas: unless you don’t register deyilmaydi."
+      ]
+    },
+    {
+      "type": "chart",
+      "n": "1.7",
+      "label": "Jadval 1.7: ko‘p uchraydigan xatolar",
+      "chapter": "Ko‘p uchraydigan xatolar",
+      "title": "Ko‘p uchraydigan xatolar",
+      "rows": [
+        {
+          "ex": [
+            "!{x:Although} it was late, {x:but} we stayed.",
+            "{c:Although} it was late{p:,} we stayed."
+          ],
+          "note": "Ikki bog‘lovchi qo‘ymang: o‘zbekchadagi «garchi … lekin» inglizchada bitta bog‘lovchi bilan aytiladi."
+        },
+        {
+          "ex": [
+            "!I was tired{x:,} I went to bed.",
+            "I was tired{p:,} {c:so} I went to bed."
+          ],
+          "note": "Comma splice: ikki clause’ni faqat vergul bilan ulab bo‘lmaydi."
+        },
+        {
+          "ex": [
+            "!Because I was tired.",
+            "{c:Because} I was tired{p:,} I went to bed."
+          ],
+          "note": "Fragment: ergash clause yolg‘iz gap bo‘la olmaydi."
+        },
+        {
+          "ex": [
+            "!{x:Because of} I was tired, I left.",
+            "{c:Because} I was tired{p:,} I left."
+          ],
+          "note": "{c:because of} + ot: because of the rain. {c:because} + clause."
+        }
+      ],
+      "pen": "Har bir xato misolda muammoli joyni aylana bilan belgilang.",
+      "script": [
+        "Yettinchi jadval: yozma ishlarda eng ko‘p uchraydigan to‘rtta xato.",
+        "Birinchisi o‘zbek tilidan keladi: «garchi kech bo‘lsa ham, lekin qoldik». Inglizchada although va but birga kelmaydi.",
+        "Ikkinchisi comma splice: ikki to‘liq clause faqat vergul bilan ulangan. Bog‘lovchi qo‘shing yoki nuqta qo‘ying.",
+        "Uchinchisi fragment: because bilan boshlangan gap yolg‘iz qolgan.",
+        "To‘rtinchisi: because of’dan keyin ot keladi, clause emas. Because of the rain, lekin because it was raining.",
+        "[QALAM: har bir xato joyni aylana bilan belgilang]"
+      ]
+    },
+    {
+      "type": "task",
+      "n": 6,
+      "kind": "error",
+      "label": "6-mashq",
+      "chapter": "6-mashq",
+      "title": "Xatoni toping va tuzating",
+      "ref": "Jadval 1.7",
+      "instr": "Har bir gapda bitta xato bor.",
+      "example": {
+        "en": "She was tired, she went to sleep early.",
+        "fix": "She was tired{p:,} {c:so} she went to sleep early."
+      },
+      "items": [
+        {
+          "en": "Even though he studied hard, but he failed the test.",
+          "fix": "Even though he studied hard{p:,} he failed the test.",
+          "why": "even though va but birga kelmaydi."
+        },
+        {
+          "en": "The lesson was boring, I fell asleep.",
+          "fix": "The lesson was boring{p:,} {c:so} I fell asleep.",
+          "why": "Comma splice: bog‘lovchi kerak."
+        },
+        {
+          "en": "Because of the weather was bad, we stayed home.",
+          "fix": "{c:Because} the weather was bad{p:,} we stayed home.",
+          "why": "Clause oldidan because, ot oldidan because of."
+        },
+        {
+          "en": "I like reading. Especially history books.",
+          "fix": "I like reading{p:,} especially history books.",
+          "why": "Ikkinchi qismda ega ham, kesim ham yo‘q: fragment."
+        }
+      ],
+      "pen": "Xato joyni aylana bilan belgilab, tepasiga to‘g‘risini yozing.",
+      "script": [
+        "Oltinchi mashq. To‘rtta gap, har birida bitta xato bor.",
+        "Misol: ▸ She was tired, she went to sleep early. Bu comma splice. So qo‘shamiz.",
+        "Yettinchi jadvaldagi to‘rtta xatoni eslang. Videoni to‘xtating. [KUTING 5 s]"
+      ]
+    },
+    {
+      "type": "answers",
+      "of": 6,
+      "label": "6-mashq javoblari",
+      "pen": "Har bir tuzatishni o‘ziga mos xato turi bilan ulang.",
+      "script": [
+        "Javoblar.",
+        "Birinchisi: even though va but birga kelmaydi. But’ni olib tashlaymiz.",
+        "Ikkinchisi comma splice. So qo‘shamiz.",
+        "Uchinchisi: the weather was bad — bu clause. Shuning uchun because of emas, because.",
+        "To‘rtinchisi fragment: especially history books’da kesim yo‘q. Uni oldingi gapga vergul bilan qo‘shamiz."
+      ]
+    },
+    {
+      "type": "homework",
+      "label": "7-mashq: yozing",
+      "chapter": "7-mashq: yozing",
+      "title": "7-mashq: o‘zingiz yozing",
+      "task": "Shahringiz haqida uchta gap yozing va izohda qoldiring:",
+      "prompts": [
+        "Simple:",
+        "Compound:",
+        "Complex:"
+      ],
+      "next": "Coordination and punctuation (2-dars)",
+      "pen": "Har bir qatorga bittadan namuna gap yozib ko‘rsating.",
+      "script": [
+        "Yettinchi mashq — yozish. Shahringiz haqida uchta gap yozing: bitta simple, bitta compound va bitta complex.",
+        "Masalan: ▸ Samarkand is an old city.",
+        "[QALAM: Simple qatoriga namuna yozing]",
+        "Gaplaringizni izohda qoldiring. Xatosi bo‘lsa, birga tuzatamiz.",
+        "Keyingi darsda teng bog‘lovchilar va tinish belgilarini batafsil o‘rganamiz.",
+        "Ko‘rganingiz uchun rahmat. Keyingi darsgacha!"
+      ]
+    }
+  ]
+}

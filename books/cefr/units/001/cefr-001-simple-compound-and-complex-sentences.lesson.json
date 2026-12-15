@@ -1,0 +1,200 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 1. Simple, compound and complex sentences",
+  "PdfPath": "cefr-001-simple-compound-and-complex-sentences.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-001-simple-compound-and-complex-sentences.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Simple, compound and complex sentences",
+    "Subtitle": "Sodda, bog‘langan va ergashgan qo‘shma gaplar · B1–B2",
+    "AccentHex": "#08868E"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! Bu CEFR imtihoniga tayyorlanayotganlar uchun grammatika kursining birinchi darsi.\n\nMavzu: simple, compound va complex sentences, ya’ni sodda gap, bog‘langan qo‘shma gap va ergashgan qo‘shma gap.\n\nO‘ngdagi to‘rtta so‘zga qarang: and, but, because, although. Hammasi gaplarni bog‘laydi, lekin ikki xil yo‘l bilan.\n\n[QALAM: and, but ni bir guruhga, because, although ni ikkinchi guruhga ajrating]\n\nBu farqni bilsangiz, yozish va gapirishda gaplaringiz xilma-xil va to‘g‘ri bo‘ladi.\n\nDars grammatika kitobi kabi tuzilgan: avval jadval — qoida va misollar, keyin mashq. Javoblar mashqdan keyingi sahifada.\n\nDaftaringizni oching. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. 1-mashq: warm-up",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi mashq — warm-up. Qoidadan oldin o‘zingiz sezib ko‘ring.\n\nHar bir gapda nechta clause bor: bitta yoki ikkita?\n\nMaslahat: kesimlarni, ya’ni ega bilan kelgan fe’llarni sanang.\n\nMisol: ▸ The exam starts at nine. Kesim bitta: starts. Demak, bitta clause.\n\nQolgan uchtasini o‘zingiz bajaring. [KUTING 5 s]\n\nJavobni keyingi jadvalda ko‘rasiz."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 1.1: clause",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: clause va phrase.\n\nClause — egasi va kesimi bor so‘zlar guruhi. Ega — subject, kesim — verb.\n\n▸ The exam starts at nine. Ega: the exam. Kesim: starts. Bu mustaqil clause, yolg‘iz gap bo‘la oladi.\n\n[QALAM: the exam tagiga bir chiziq, starts tagiga ikki chiziq]\n\n▸ because it was late. Bunda ham ega va kesim bor, lekin because tufayli u yolg‘iz tura olmaydi. Bu ergash clause.\n\n▸ after the long exam. Bunda kesim yo‘q. ▸ to pass the test. Bunda ega yo‘q. Bular phrase, ya’ni so‘z birikmasi.\n\nEndi warm-up javoblari: birinchi va oxirgi gapda bitta clause, o‘rtadagi ikkitasida ikkita."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. Jadval 1.2: uch tur",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: gapning uch turi.\n\nSimple sentence — sodda gap. Bitta mustaqil clause. ▸ The exam starts at nine.\n\nDiqqat: (b) misolda ega ikkita odam, fe’l ham ikkita, lekin clause baribir bitta.\n\nCompound sentence — bog‘langan qo‘shma gap. Ikki teng clause bog‘lovchi bilan ulanadi: ▸ The exam starts at nine, so we must leave early.\n\nComplex sentence — ergashgan qo‘shma gap: ▸ Because the exam starts at nine, we must leave early.\n\nBelgilarga qarang: mustaqil clause ko‘k chiziq, ergash clause binafsha uzuq chiziq, bog‘lovchi to‘q sariq qutida.\n\n[QALAM: har bir misolda clause’larni sanang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi mashq. Har bir gap qaysi tur: S — simple, Cd — compound, Cx — complex.\n\nMisol: ▸ It was raining, so we stayed at home. Ikki mustaqil clause, so bilan. Demak, Cd.\n\nAvval bog‘lovchini toping, keyin ikkala qism yolg‘iz tura oladimi, tekshiring.\n\nVideoni to‘xtating. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\nBirinchisi Cd: but ikki teng clause’ni bog‘layapti.\n\nIkkinchisi Cx: although the test was difficult yolg‘iz tura olmaydi.\n\nUchinchisi S: ega ikkita odam, lekin kesim bitta — helped.\n\nTo‘rtinchisi Cx: when I arrive — ergash clause, gap oxirida turibdi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. Jadval 1.3: teng bog‘lovchilar",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: teng bog‘lovchilar. Ular yettita, bosh harflari FANBOYS so‘zini beradi.\n\nAnd — va. Qo‘shimcha fikr qo‘shadi.\n\nBut va yet — qarama-qarshilik. Yet kutilmagan natijani ko‘rsatadi: ▸ He trained hard, yet he lost.\n\nSo — natija: shuning uchun. For — sabab, lekin juda rasmiy, og‘zaki nutqda kam ishlatiladi.\n\nOr — yoki, ba’zan aks holda: ▸ Hurry up, or we’ll miss the bus.\n\nNor — inkor gapdan keyin keladi, undan so‘ng so‘z tartibi savoldagidek: ▸ nor does he drink.\n\n[QALAM: har bir misoldagi vergulni aylana bilan belgilang]\n\nHamma misolda bog‘lovchidan oldin vergul bor. Keyingi jadval shu haqda."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. Jadval 1.4: vergul va nuqta",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "To‘rtinchi jadval: vergul va nuqta.\n\n▸ I finished the essay, and my teacher checked it. Ikkita ega, ikkita clause: and’dan oldin vergul.\n\n▸ I finished the essay and checked it. Ega bitta, demak clause bitta. Vergul kerak emas.\n\n[QALAM: (b) misolda and oldiga X qo‘ying]\n\nBog‘lovchi bo‘lmasa, ikki clause’ni nuqta bilan ajratamiz.\n\nOxirgi misol xato: ikki to‘liq clause faqat vergul bilan ulangan. Buni comma splice deyiladi.\n\nYozma ishlarda bu eng ko‘p uchraydigan xatolardan biri."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi mashq. Har bir gapga bitta bog‘lovchi qo‘ying: and, but, or, so yoki yet.\n\nMisol: ▸ I was hungry, so I made a sandwich. Ochlik — sabab, sendvich — natija. Shuning uchun so.\n\nVideoni to‘xtating. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Take an umbrella, or you’ll get wet. Or — aks holda.\n\n▸ The flat is small, but it is very cheap. Qarama-qarshilik.\n\n▸ She speaks English, and she is learning German. Qo‘shimcha fikr.\n\n▸ He studied all year, yet he failed the exam. Natija kutilmagan, shuning uchun yet. But ham to‘g‘ri.\n\n▸ The shop was closed, so we went home. Natija."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "To‘rtinchi mashq. Har bir gapni o‘qing va kerak bo‘lsa, vergul qo‘ying.\n\nDiqqat: ba’zi gaplarga vergul kerak emas.\n\nMisol: ▸ I called her, but she didn’t answer. Ikkita ega: I va she. Shuning uchun but’dan oldin vergul.\n\nHar bir gapda egalarni sanang. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "12. 4-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 12,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\nBirinchi, uchinchi va beshinchi gapda ikkita clause bor, shuning uchun vergul kerak.\n\nIkkinchi va to‘rtinchi gapda ega bitta: she va I. Fe’l ikkita, lekin clause bitta. Vergul kerak emas.\n\nQoida: bog‘lovchidan keyin yangi ega bo‘lsa, vergul qo‘ying."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "13. Jadval 1.5: ergash bog‘lovchilar",
+      "PdfId": "book",
+      "PdfPageNumber": 13,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Beshinchi jadval: ergash bog‘lovchilar. Ular clause’ni ergash qiladi.\n\nVaqt: when, while, before, after, until. ▸ When the bell rang, we began.\n\nSabab: because, since, as. Since va as bu yerda chunki ma’nosida.\n\nQarshilik: although, even though. Shart: if, unless, as long as. Unless — agar … bo‘lmasa.\n\nMaqsad: so that. ▸ I saved money so that I could travel.\n\nWho, which va that ham ergash clause boshlaydi: ▸ The student who sits next to me speaks Korean.\n\n[QALAM: har bir misolda ergash clause’ni qavsga oling]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "14. Jadval 1.6: ergash clause o‘rni",
+      "PdfId": "book",
+      "PdfPageNumber": 14,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Oltinchi jadval: ergash clause’ning o‘rni.\n\n▸ Although it was raining, we went out. Ergash clause boshida, undan keyin vergul.\n\n▸ We went out although it was raining. Ergash clause oxirida, odatda vergul kerak emas.\n\n[QALAM: ergash clause’ni strelka bilan ko‘rsating]\n\nMa’no o‘zgarmaydi. Lekin yozma ishda gapni ergash clause bilan boshlash matnni xilma-xil qiladi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "15. 5-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 15,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Beshinchi mashq. Bu imtihondagi transformation topshirig‘iga o‘xshaydi.\n\nIkki gapni berilgan so‘z bilan bitta gapga aylantiring. Ma’no o‘zgarmasin.\n\nMisol: ▸ Although it was cold, we went swimming. Ergash clause boshida, shuning uchun vergul bor.\n\nVideoni to‘xtating. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "16. 5-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 16,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Although the flat is small, it is very comfortable.\n\n▸ Unless you register online, you can’t take the test.\n\nUnless — agar … bo‘lmasa. Shuning uchun unless’dan keyin inkor kerak emas: unless you don’t register deyilmaydi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "17. Jadval 1.7: ko‘p uchraydigan xatolar",
+      "PdfId": "book",
+      "PdfPageNumber": 17,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Yettinchi jadval: yozma ishlarda eng ko‘p uchraydigan to‘rtta xato.\n\nBirinchisi o‘zbek tilidan keladi: «garchi kech bo‘lsa ham, lekin qoldik». Inglizchada although va but birga kelmaydi.\n\nIkkinchisi comma splice: ikki to‘liq clause faqat vergul bilan ulangan. Bog‘lovchi qo‘shing yoki nuqta qo‘ying.\n\nUchinchisi fragment: because bilan boshlangan gap yolg‘iz qolgan.\n\nTo‘rtinchisi: because of’dan keyin ot keladi, clause emas. Because of the rain, lekin because it was raining.\n\n[QALAM: har bir xato joyni aylana bilan belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "18. 6-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 18,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Oltinchi mashq. To‘rtta gap, har birida bitta xato bor.\n\nMisol: ▸ She was tired, she went to sleep early. Bu comma splice. So qo‘shamiz.\n\nYettinchi jadvaldagi to‘rtta xatoni eslang. Videoni to‘xtating. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "19. 6-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 19,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\nBirinchisi: even though va but birga kelmaydi. But’ni olib tashlaymiz.\n\nIkkinchisi comma splice. So qo‘shamiz.\n\nUchinchisi: the weather was bad — bu clause. Shuning uchun because of emas, because.\n\nTo‘rtinchisi fragment: especially history books’da kesim yo‘q. Uni oldingi gapga vergul bilan qo‘shamiz."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "20. 7-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 20,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Yettinchi mashq — yozish. Shahringiz haqida uchta gap yozing: bitta simple, bitta compound va bitta complex.\n\nMasalan: ▸ Samarkand is an old city.\n\n[QALAM: Simple qatoriga namuna yozing]\n\nGaplaringizni izohda qoldiring. Xatosi bo‘lsa, birga tuzatamiz.\n\nKeyingi darsda teng bog‘lovchilar va tinish belgilarini batafsil o‘rganamiz.\n\nKo‘rganingiz uchun rahmat. Keyingi darsgacha!"
+    }
+  ],
+  "ActivePage": 0
+}
