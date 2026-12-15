@@ -59,6 +59,15 @@ for i, p in enumerate(d["pages"], 1):
 total = t
 print(f"{len(pages)} pages, {total / 60:.1f} min")
 
+# YouTube chapters: build.py writes estimates; put this video's real page starts in their place
+yt = U / "youtube.md"
+if yt.exists():
+    head, sep, rest = yt.read_text(encoding="utf8").partition("\nBo‘limlar")
+    if sep:
+        rest = rest.split("\n\n", 1)[1] if "\n\n" in rest else ""
+        ch = [f"{int(pg['start'] // 60)}:{int(pg['start'] % 60):02d} {pg['p']['chapter']}" for pg in pages if "chapter" in pg["p"]]
+        yt.write_text(head + "\nBo‘limlar (shu videoga mos):\n" + "\n".join(ch) + "\n\n" + rest, encoding="utf8", newline="\n")
+
 
 # 2. when each script line is spoken: walk the lines the way voice_chunks.py cut them
 def line_times(pg):

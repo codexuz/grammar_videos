@@ -26,23 +26,23 @@ Bu darsda:
 
 Uyga vazifa: siz hozir nima qilyapsiz? Izohga inglizcha uchta gap yozing.
 
-Bo‘limlar (yozib bo‘lgach, vaqtni haqiqiy videoga moslang):
+Bo‘limlar (shu videoga mos):
 0:00 Mavzu
-0:28 Laylak nima qilyapti?
+0:27 Laylak nima qilyapti?
 1:05 Hikoya
-3:09 Formula
-5:16 Qachon ishlatamiz?
-8:21 1-sinov
-9:41 Inkor va so‘roq
-12:07 -ing qanday yoziladi?
-13:01 Bilimingizni sinang
-13:34 2-sinov: xatoni toping
-15:04 3-sinov: to‘g‘ri variant
-16:37 4-sinov: rasmga qarab gapiring
-18:07 5-sinov: tarjima
-19:16 Osh nima bo‘ldi?
-19:43 Xulosa
-20:31 Uyga vazifa
+2:59 Formula
+5:03 Qachon ishlatamiz?
+8:02 1-sinov
+9:20 Inkor va so‘roq
+11:43 -ing qanday yoziladi?
+12:33 Bilimingizni sinang
+13:05 2-sinov: xatoni toping
+14:33 3-sinov: to‘g‘ri variant
+16:10 4-sinov: rasmga qarab gapiring
+17:46 5-sinov: tarjima
+18:56 Osh nima bo‘ldi?
+19:25 Xulosa
+20:10 Uyga vazifa
 
 ## Birinchi izoh (qadab qo‘ying)
 
