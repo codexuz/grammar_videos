@@ -390,7 +390,7 @@ def main():
     (U / "youtube.md").write_text("\n".join(yt), encoding="utf8", newline="\n")
 
     # LessonBoard file: PDF pages with each page's script in the private panel
-    lesson = {"Version": 2, "LessonTitle": f'{d["unit"]}. {d["topic"]}', "PdfPath": str(pdf), "Pdfs": [{"Id": "book", "Path": str(pdf)}],
+    lesson = {"Version": 2, "LessonTitle": f'{d["unit"]}. {d["topic"]}', "PdfPath": pdf.name, "Pdfs": [{"Id": "book", "Path": pdf.name}],
               "LowerThird": {"Visible": False, "Title": d["topic"], "Subtitle": f'{d["unit"]}-dars · {d["topicUz"]}', "AccentHex": LEADS[d["lead"]][0]},
               "Pages": [{"Kind": "pdf", "Label": f'{i}. {p["label"]}', "PdfId": "book", "PdfPageNumber": i, "Background": 0, "Items": [],
                          "SpeakerNotes": "\n\n".join(p["script"])} for i, p in enumerate(d["pages"], 1)], "ActivePage": 0}

@@ -37,11 +37,37 @@ public static class ProjectStorageService
         }
     }
 
+    private static string LessonDir(string lessonPath) => Path.GetDirectoryName(Path.GetFullPath(lessonPath)) ?? "";
+
+    /// <summary>Relative to the lesson's folder when the PDF is inside it; otherwise the full path.</summary>
+    public static string ToStoredPath(string path, string lessonDir)
+    {
+        if (string.IsNullOrEmpty(path) || string.IsNullOrEmpty(lessonDir) || !Path.IsPathRooted(path)) return path;
+        string rel = Path.GetRelativePath(lessonDir, path);
+        return Path.IsPathRooted(rel) || rel == ".." || rel.StartsWith(".." + Path.DirectorySeparatorChar) ? path : rel;
+    }
+
+    /// <summary>A relative path is read from the lesson's folder. A full path that is missing here (a file made on
+    /// another computer) falls back to a PDF of the same name beside the lesson.</summary>
+    public static string ToFullPath(string path, string lessonDir)
+    {
+        if (string.IsNullOrEmpty(path) || string.IsNullOrEmpty(lessonDir)) return path;
+        if (!Path.IsPathRooted(path)) return Path.GetFullPath(Path.Combine(lessonDir, path));
+        if (File.Exists(path)) return path;
+        string beside = Path.Combine(lessonDir, Path.GetFileName(path));
+        return File.Exists(beside) ? beside : path;
+    }
+
     public static string AutosavePath => Path.Combine(AppDataDir, "autosave.lesson.json");
     public static string SettingsPath => Path.Combine(AppDataDir, "settings.json");
 
     public static async Task SaveAsync(string filePath, SavedLessonProject payload)
     {
+        // A PDF in the lesson's folder (or below it) is saved by a relative path, so the folder can move to another computer.
+        string dir = LessonDir(filePath);
+        payload.Pdfs = payload.Pdfs.Select(p => p with { Path = ToStoredPath(p.Path, dir) }).ToList();
+        if (payload.PdfPath is not null) payload.PdfPath = ToStoredPath(payload.PdfPath, dir);
+
         // Write to a temp file first so a crash mid-save never corrupts the lesson.
         string json = JsonSerializer.Serialize(payload, JsonOpts);
         string tmp = filePath + ".tmp";
@@ -60,6 +86,8 @@ public static class ProjectStorageService
         {
             proj.Pdfs.Add(new PdfRef("main", proj.PdfPath));
         }
+        string dir = LessonDir(filePath);
+        proj.Pdfs = proj.Pdfs.Select(p => p with { Path = ToFullPath(p.Path, dir) }).ToList();
         foreach (var p in proj.Pages)
         {
             if (p.Kind == "pdf" && p.PdfId is null && proj.Pdfs.Count > 0) p.PdfId = proj.Pdfs[0].Id;
