@@ -1,6 +1,7 @@
 using System.Diagnostics;
 using System.Runtime.InteropServices;
 using System.Runtime.InteropServices.WindowsRuntime;
+using System.Text;
 using System.Text.RegularExpressions;
 using LessonBoardWinUI.Models;
 using Microsoft.Graphics.Canvas;
@@ -49,7 +50,18 @@ public sealed partial class NativeRecorderService : IDisposable
 
     public bool IsRecording => _isRecording;
     public bool IsPaused => _isPaused;
-    public string LastError => _lastStderr;
+    /// <summary>What went wrong, in words a teacher can act on (FFmpeg's own text when there is no better one).</summary>
+    public string LastError => ExplainFfmpegError(_lastStderr, _settings.MicDeviceName);
+
+    public static string ExplainFfmpegError(string stderr, string? mic)
+    {
+        if (string.IsNullOrWhiteSpace(stderr)) return string.Empty;
+        bool micProblem = stderr.Contains("audio only device", StringComparison.OrdinalIgnoreCase)
+            || (stderr.Contains("audio=", StringComparison.OrdinalIgnoreCase) && stderr.Contains("Error opening input", StringComparison.OrdinalIgnoreCase));
+        return micProblem
+            ? $"the microphone “{mic}” couldn't be opened. Close other apps that use it, pick another one in Recording settings, or turn the microphone off."
+            : stderr;
+    }
     public string EncoderName => _encoderName;
     public long DroppedFrames { get; private set; }
     public long DuplicatedFrames { get; private set; }
@@ -139,6 +151,12 @@ public sealed partial class NativeRecorderService : IDisposable
         return devices;
     }
 
+    /// <summary>
+    /// FFmpeg always writes UTF-8. Left to itself .NET reads it in the PC's local code page, which turns a
+    /// Russian or Uzbek device name such as "Микрофон" into "РњРёРєСЂРѕС„РѕРЅ", and FFmpeg can't find it later.
+    /// </summary>
+    private static readonly Encoding FfmpegText = new UTF8Encoding(false);
+
     [GeneratedRegex("\"([^\"]+)\"\\s*\\(audio\\)", RegexOptions.IgnoreCase)]
     private static partial Regex AudioDeviceRegex();
 
@@ -178,6 +196,8 @@ public sealed partial class NativeRecorderService : IDisposable
             UseShellExecute = false,
             RedirectStandardError = true,
             RedirectStandardOutput = true,
+            StandardErrorEncoding = FfmpegText,
+            StandardOutputEncoding = FfmpegText,
             CreateNoWindow = true,
         };
         foreach (var a in args) psi.ArgumentList.Add(a);
@@ -282,6 +302,7 @@ public sealed partial class NativeRecorderService : IDisposable
             UseShellExecute = false,
             RedirectStandardInput = true,
             RedirectStandardError = true,
+            StandardErrorEncoding = FfmpegText,
             CreateNoWindow = true,
         };
         foreach (var a in args) psi.ArgumentList.Add(a);
@@ -466,7 +487,7 @@ public sealed partial class NativeRecorderService : IDisposable
                     if (stillCurrent && _workerRun && !_isPaused)
                     {
                         _workerRun = false;
-                        Faulted?.Invoke(string.IsNullOrWhiteSpace(_lastStderr) ? "FFmpeg stopped unexpectedly." : _lastStderr);
+                        Faulted?.Invoke(string.IsNullOrWhiteSpace(_lastStderr) ? "FFmpeg stopped unexpectedly." : LastError);
                     }
                 }
             }

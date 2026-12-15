@@ -153,6 +153,16 @@ public sealed partial class MainWindow
             log.AppendLine($"CLIP  {clip?.FilePath}");
             log.AppendLine($"EXPECT_SECONDS {recorded:0.00}");
 
+            // --- Microphone names and errors ---
+            const string ruMic = "Микрофон (Realtek High Definition Audio(SST))";
+            System.Text.Encoding.RegisterProvider(System.Text.CodePagesEncodingProvider.Instance);
+            string misread = System.Text.Encoding.GetEncoding(1251).GetString(System.Text.Encoding.UTF8.GetBytes(ruMic));
+            Check(Garbled(misread) && !Garbled(ruMic), $"Garbling check spots the old bug ({misread[..12]}…)");
+            string explained = NativeRecorderService.ExplainFfmpegError($"Could not find audio only device with name [{ruMic}] among source devices of type audio.\nError opening input files: I/O error", ruMic);
+            Check(explained.StartsWith("the microphone “Микрофон"), "A missing microphone is explained in plain words");
+            var mics = await NativeRecorderService.DiscoverMicrophonesAsync();
+            Check(mics.Count > 0 && !mics.Any(Garbled), $"Microphone names read correctly ({string.Join(", ", mics)})");
+
             // --- Camera pictures reach the drawing (made-up picture, the real camera stays off) ---
             var feed = new WebcamFeed();
             using (var camera = new WebcamPicture())
@@ -209,6 +219,10 @@ public sealed partial class MainWindow
         _closingConfirmed = true;
         Application.Current.Exit();
     }
+
+    /// <summary>UTF-8 Cyrillic read as Windows-1251: "Р" or "С" followed by a character UTF-8 never starts a letter with.</summary>
+    private static bool Garbled(string s) =>
+        System.Text.RegularExpressions.Regex.IsMatch(s, "[РС][ЂЃ‚ѓ„…†‡€‰Љ‹ЊЌЋЏђ‘’“”•–—™љ›њќћџ\u00A0ЎўЈ¤Ґ¦§Ё©Є«¬\u00AD®Ї°±Ііґµ¶·ё№є»јЅѕї]");
 
     private async Task TestSourceAsync(string name, Action<bool, string> check, StringBuilder log, string outDir, Action<int> act)
     {

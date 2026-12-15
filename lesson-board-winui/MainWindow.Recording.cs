@@ -41,6 +41,7 @@ public sealed partial class MainWindow
         CloseInlineEditor(commit: true);
         if (!SourceIsReady() && !await ChooseSourceAsync(startAfter: true)) return;
         if (_recorder.IsRecording || _isCountdownActive || _recordingBusy) return;
+        if (!await MicrophoneReadyAsync()) return;
         if (_recSettings.Countdown)
         {
             _isCountdownActive = true;
@@ -101,7 +102,7 @@ public sealed partial class MainWindow
             StageCanvas.Invalidate();
 
             var (_, _, label) = StudioConstants.GetResolutionSpec(_recSettings.Resolution);
-            string mic = _recSettings.MicEnabled && !string.IsNullOrEmpty(_recSettings.MicDeviceName) ? "with microphone" : "no microphone";
+            string mic = _recSettings.MicEnabled && !string.IsNullOrEmpty(_recSettings.MicDeviceName) ? $"microphone “{_recSettings.MicDeviceName}”" : "no microphone";
             ShowToast($"Recording {SourceDescription()}, {label}, {_recSettings.Fps} fps, {mic} · {NativeRecorderService.EncoderLabel(_recorder.EncoderName)}");
         }
         catch (Exception ex)
@@ -118,6 +119,27 @@ public sealed partial class MainWindow
     }
 
     private bool _recordingBusy;
+
+    /// <summary>
+    /// Check the chosen microphone is still plugged in before recording starts, so a lesson is never
+    /// recorded only to find at the end that no video was written. Listing them takes a fraction of a second.
+    /// </summary>
+    private async Task<bool> MicrophoneReadyAsync()
+    {
+        if (!_recSettings.MicEnabled) return true;
+        _microphones = await NativeRecorderService.DiscoverMicrophonesAsync();
+        if (_microphones.Contains(_recSettings.MicDeviceName)) return true;
+        if (_microphones.Count == 0)
+        {
+            ShowToast("No microphone was found. Plug one in, or turn the microphone off to record without sound.");
+            return false;
+        }
+        // The one chosen before is gone (unplugged, renamed, or saved garbled by an older version): use the first.
+        _recSettings.MicDeviceName = _microphones[0];
+        SyncMicButton();
+        SaveSettingsNow();
+        return true;
+    }
 
     private void RecHudTimer_Tick(DispatcherQueueTimer sender, object args)
     {

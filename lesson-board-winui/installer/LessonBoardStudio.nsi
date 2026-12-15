@@ -3,7 +3,7 @@
 
 !define APP_NAME "LessonBoard Studio"
 !define APP_EXE "LessonBoardStudio.exe"
-!define APP_VERSION "1.1.0"
+!define APP_VERSION "1.1.1"
 !define APP_PUBLISHER "LessonBoard"
 !define UNINST_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\LessonBoardStudio"
 
