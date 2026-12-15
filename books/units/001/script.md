@@ -1,6 +1,6 @@
 # 001. Present Continuous — video dars ssenariysi
 
-Taxminiy davomiyligi: 21:27 · 30 bet · kitob: `unit-001-present-continuous-2.pdf`
+Taxminiy davomiyligi: 21:27 · 30 bet · kitob: `unit-001-present-continuous.pdf`
 
 `▸` inglizcha gap: sekin va aniq o‘qing. `[KUTING]` jim turing. `[QALAM]` shu paytda chizing.
 
