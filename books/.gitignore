@@ -1,3 +1,4 @@
 units/*/build/
 *.tmp
 units/*.zip
+units/*/video/
