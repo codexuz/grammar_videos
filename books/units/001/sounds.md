@@ -12,10 +12,9 @@ Import `books/assets/sound/` into the video editor once. `bg/` goes on one audio
 | Pages | From | File |
 |---|---|---|
 | 1 | 0:00 | `music-story` |
-| 2–4 | 0:28 | `kitchen` |
-| 5–8 | 2:20 | none: voice only |
+| 2–8 | 0:28 | none: voice only |
 | 9 | 5:55 | `yard` |
-| 10 | 6:43 | `car` |
+| 10 | 6:43 | none: voice only |
 | 11 | 7:43 | `yard` |
 | 12 | 8:21 | `music-quiz` |
 | 13–17 | 8:59 | none: voice only |
@@ -25,8 +24,7 @@ Import `books/assets/sound/` into the video editor once. `bg/` goes on one audio
 | 22 | 16:00 | none: voice only |
 | 23–24 | 16:37 | `yard` |
 | 25 | 18:07 | `music-quiz` |
-| 26 | 18:42 | none: voice only |
-| 27 | 19:16 | `kitchen` |
+| 26–27 | 18:42 | none: voice only |
 | 28–29 | 19:43 | `music-lesson` |
 | 30 | 21:02 | `music-story` |
 

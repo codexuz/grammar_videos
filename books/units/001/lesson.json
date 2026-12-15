@@ -98,7 +98,6 @@
     "Present Continuous aynan shu uchun kerak: hozir bo‘layotgan ishni aytish uchun.",
     "Aytgancha, Zuhraning oshidan biror narsa qolarmikan? Buni hikoya oxirida bilib olamiz."
    ],
-   "bg": "kitchen",
    "fx": [
     [
      "laylak-munch",
@@ -140,7 +139,6 @@
     "[KUTING 2 soniya]",
     "To‘g‘ri, -ing. Shu kichkina qo‘shimcha bugungi darsning eng muhim qahramoni."
    ],
-   "bg": "kitchen",
    "fx": [
     [
      "pop",
@@ -178,7 +176,6 @@
     "[QALAM: ✓]",
     "Ikki gapni solishtiring: He is sleeping va He is eating. Ikkalasida ham is bor, ikkalasida ham -ing bor. Shuni eslab qoling."
    ],
-   "bg": "kitchen",
    "fx": [
     [
      "laylak-snore",
@@ -461,8 +458,7 @@
     "Vaqt chizig‘iga qarang. Bu ishning boshi bor, oxiri ham bor. Kurs tugaydi, bu ish ham tugaydi. Shuning uchun u vaqtincha.",
     "Bunday gaplarda this week — shu hafta, this month — shu oy, these days — shu kunlarda kabi so‘zlar ko‘p keladi.",
     "Aytgancha, orqa o‘rindiqdagi laylakka qarang. Kim ko‘proq qo‘rqayotganini o‘zingiz aniqlang."
-   ],
-   "bg": "car"
+   ]
   },
   {
    "type": "use_wide",
@@ -1147,7 +1143,6 @@
     "▸ They are not eating plov.",
     "Bitta kichkina voqea, lekin endi uni inglizcha bemalol tushuntira olasiz."
    ],
-   "bg": "kitchen",
    "fx": [
     [
      "kazan-empty",
