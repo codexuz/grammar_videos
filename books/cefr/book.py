@@ -66,7 +66,8 @@ def pause():
 
 def t_cover(p, d):
     out = "".join(f'<li>{icon("star")}<span>{esc(x)}</span></li>' for x in p["outcomes"])
-    words = "".join(f"<q>{g(w)}</q>" for w in p["words"])
+    # the arch is narrow: a long word gets a smaller size so it stays on one line
+    words = "".join(f'<q style="font-size:{min(92, 92 * 9 // max(len(plain(w)), 1))}px">{g(w)}</q>' for w in p["words"])
     return "drench lattice cover", (f'<div class="t-left"><div class="c-unit">{int(d["unit"])}-dars{levels(d["levels"])}</div>'
                                     f'<h1>{esc(d["topic"])}</h1><p>{esc(d["topicUz"])}</p><ul>{out}</ul></div>'
                                     f'<div class="arch"><div class="words">{words}</div></div>')
@@ -111,25 +112,33 @@ def t_ladder(p, d):
     return "", head(p) + f'<div class="ladder">{rows}</div>'
 
 
+def fill(text, gap, answer, wrap=lambda w: w):
+    """Put the answer into the gaps; "do / think" fills two gaps one word each."""
+    parts = answer.split(" / ") if text.count(gap) > 1 and " / " in answer else [answer] * text.count(gap)
+    for w in parts:
+        text = text.replace(gap, wrap(w), 1)
+    return text
+
+
 def item(kind, i, x, solved=False, demo=False):
     """One exercise line. demo: the worked example a grammar book puts first."""
     n = f'<b class="no">{"Misol" if demo else i}</b>'
     cls = "it demo" if demo else "it"
     if kind == "classify":
         a = f'<i class="ring on">{x["a"]}</i>' if solved else '<i class="ring"></i>'
-        why = f'<span>{esc(x["why"])}</span>' if solved and not demo else ""
+        why = f'<span>{esc(x["why"])}</span>' if solved and not demo and x.get("why") else ""
         return f'<div class="{cls}">{n if demo else ""}{a}<div><q>{g(x["en"])}</q>{why}</div></div>'
     if kind == "gap":
-        q = g(x["en"]).replace('<i class="gap"></i>', f'<mark>{esc(x["a"])}</mark>') if solved else g(x["en"])
-        why = f'<span>{esc(x["why"])}</span>' if solved and not demo else ""
+        q = fill(g(x["en"]), '<i class="gap"></i>', x["a"], lambda w: f'<mark>{esc(w)}</mark>') if solved else g(x["en"])
+        why = f'<span>{esc(x["why"])}</span>' if solved and not demo and x.get("why") else ""
         return f'<div class="{cls}">{n}<div><q>{q}</q>{why}</div></div>'
     if kind == "punct":
-        q = g(x["en"]) if solved else g(x["en"].replace("{p:,}", ""))
-        why = f'<span>{esc(x["why"])}</span>' if solved and not demo else ""
+        q = g(x["en"]) if solved else g(re.sub(r"\{p:[^{}]*\}", "", x["en"]))
+        why = f'<span>{esc(x["why"])}</span>' if solved and not demo and x.get("why") else ""
         return f'<div class="{cls}">{n}<div><q>{q}</q>{why}</div></div>'
     if kind == "error":
         if solved:
-            why = "" if demo else f'<span>{esc(x["why"])}</span>'
+            why = f'<span>{esc(x["why"])}</span>' if x.get("why") and not demo else ""
             return f'<div class="{cls}">{n if demo else icon("check", "okb")}<div><s>{g(x["en"])}</s><q>{g(x["fix"])}</q>{why}</div></div>'
         return f'<div class="{cls}">{n}<div><q>{g(x["en"])}</q></div></div>'
     if kind == "join":
@@ -180,7 +189,7 @@ def t_recap(p, d):
 def t_homework(p, d):
     rows = "".join(f'<div><b>{esc(a)}</b><i class="line"></i></div>' for a in p["prompts"])
     return "", (head(p) + f'<div class="cbox"><h2>{icon("chat")}<span>{esc(p["task"])}</span></h2>{rows}</div>'
-                f'<div class="nextbar"><span>Keyingi dars: {esc(p["next"])}</span>{icon("arrow")}</div>')
+                + (f'<div class="nextbar"><span>Keyingi dars: {esc(p["next"])}</span>{icon("arrow")}</div>' if p.get("next") else ""))
 
 
 # ---- build ------------------------------------------------------------------------------------
@@ -200,6 +209,45 @@ def page_html(d, check=False):
             f'<style>:root{{--lead:{lead};--tint:{tint}}}</style><body>{"".join(out)}{CHECK if check else ""}</body></html>')
 
 
+def plain(t):
+    """Text without grammar marks, for the speech script."""
+    while re.search(r"\{[a-z]:[^{}]*\}", t):
+        t = re.sub(r"\{[a-z]:([^{}]*)\}", r"\1", t)
+    return t.lstrip("!")
+
+
+def solved_text(kind, x):
+    if kind == "gap":
+        return re.sub(r" \([^)]*\)", "", fill(plain(x["en"]), "___", x["a"]))  # the (verb) hint is not read out
+    if kind in ("error", "join"):
+        return plain(x["fix"])
+    if kind == "classify":
+        return f'{plain(x["en"])} — {x["a"]}'
+    return plain(x["en"])
+
+
+def defaults(d):
+    """Exercises and their answers rarely need hand-written speech: fill what a unit leaves out."""
+    for p in d["pages"]:
+        t = p["type"]
+        if t == "task":
+            p.setdefault("label", f'{p["n"]}-mashq')
+            p.setdefault("chapter", f'{p["n"]}-mashq')
+            p.setdefault("pen", "Birinchi bandni birga bajaring.")
+            ex = p.get("example")
+            p.setdefault("script", [f'{p["n"]}-mashq. {p["instr"]}']
+                         + ([f'Misol: ▸ {solved_text(p["kind"], ex)}'] if ex else [])
+                         + ([p["tip"]] if p.get("tip") else []) + ["Videoni to‘xtating va bajaring. [KUTING 5 s]"])
+        elif t == "answers":
+            q = d["by_n"][p["of"]]
+            p.setdefault("label", f'{q["n"]}-mashq javoblari')
+            p.setdefault("pen", "To‘g‘ri javoblarga belgi qo‘ying.")
+            p.setdefault("script", ["Javoblar."] + [f'▸ {solved_text(q["kind"], x)}' + (f' {x["why"]}' if x.get("why") else "") for x in q["items"]])
+        elif t == "chart":
+            p.setdefault("label", f'Jadval {p["n"]}: {plain(p["title"])}')
+            p.setdefault("pen", "Har bir misolda asosiy so‘zni aylana bilan belgilang.")
+
+
 def main():
     unit = sys.argv[1].zfill(3)
     U = HERE / "units" / unit
@@ -208,6 +256,7 @@ def main():
     d = json.loads((U / "lesson.json").read_text(encoding="utf8"))
     d["unit"] = unit
     d["by_n"] = {p["n"]: p for p in d["pages"] if p["type"] == "task"}
+    defaults(d)
     slug = f'cefr-{unit}-{re.sub(r"[^a-z0-9]+", "-", d["topic"].lower()).strip("-")}'
 
     (B / "book.html").write_text(page_html(d), encoding="utf8")

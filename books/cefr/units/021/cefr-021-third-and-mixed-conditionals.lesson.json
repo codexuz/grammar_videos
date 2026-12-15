@@ -1,0 +1,110 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 21. Third and mixed conditionals",
+  "PdfPath": "cefr-021-third-and-mixed-conditionals.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-021-third-and-mixed-conditionals.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Third and mixed conditionals",
+    "Subtitle": "3-tur va aralash shart gaplar · B2",
+    "AccentHex": "#8A5A00"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 21-darsi.\n\nMavzu: 3-tur va aralash shart gaplar.\n\n3-tur — o‘tmishni o‘zgartirib bo‘lmaydi, lekin «agar shunday bo‘lganida» deb tasavvur qilamiz.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 21.1: Third conditional",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: third conditional.\n\nIf va past perfect, keyin would have va uchinchi shakl.\n\n▸ If I had studied, I would have passed. Haqiqatda o‘qimadim va o‘tmadim.\n\nWould o‘rniga might have yoki could have ham bo‘ladi.\n\nXato: if I would have known. If qismida had known.\n\n[QALAM: had va would have’ni belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi fe’llarni to‘g‘ri shaklda yozing.\n\nMisol: ▸ If I had known you were ill, I would have visited you.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ We wouldn’t have got lost if we had taken a map. natija.\n\n▸ If she had left earlier, she would have caught the train. shart.\n\n▸ They would have won if their best player hadn’t been injured. natija."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. Jadval 21.2: Aralash shart (mixed)",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: aralash shart gaplar.\n\nO‘tmishdagi shart, hozirgi natija: ▸ If I had taken that job, I would be rich now.\n\nHozirgi xususiyat, o‘tmishdagi natija: ▸ If I were more patient, I wouldn’t have shouted at him. Men sabrsizman — shuning uchun baqirdim.\n\nNow va today kabi so‘zlar aralash shartga ishora qiladi.\n\nC1 darajaga chiqish uchun juda foydali tuzilma."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Haqiqatni shart gapga aylantiring.\n\nMisol: ▸ If I had set an alarm, I wouldn’t have overslept.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ If I had learnt to swim, I could swim now.\n\n▸ If he were careful, he wouldn’t have broken the vase.\n\n▸ If we had booked, we would have got a table."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ If I had seen him, I would have told him.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ If she had studied medicine, she would be a doctor now. now: aralash.\n\n▸ If we had left on time, we would have arrived earlier. o‘tmish natija.\n\n▸ If I had known about the party, I would have come. past perfect."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 4-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq — yozish. Hayotingiz haqida uchta shart gap yozing:\n\nMasalan: ▸ If I had started English at school, I would speak it fluently now.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Wish, if only, would rather (22-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

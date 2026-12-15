@@ -1,0 +1,101 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 33. Comparison",
+  "PdfPath": "cefr-033-comparison.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-033-comparison.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Comparison",
+    "Subtitle": "Taqqoslash: far, slightly, the more … the more · B1–B2",
+    "AccentHex": "#6A2C70"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 33-darsi.\n\nMavzu: taqqoslash: far, slightly, the more … the more.\n\nWriting 1-qismda grafik va jadvallarni solishtirishda aniq taqqoslash kerak: «biroz», «ancha», «ikki barobar».\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 33.1: Farqning kattaligi",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: farqning kattaligi.\n\nKatta farq: much, far, a lot bigger.\n\nKichik farq: slightly, a little higher.\n\nSuperlative bilan by far: ▸ by far the best option.\n\nXato: very bigger, more bigger."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 33.2: as … as va marta",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: as … as va marta.\n\nNot as big as — … dek katta emas.\n\nTwice as much as — ikki barobar. Three times as many — uch barobar.\n\nGrafikda: nearly half, just over a third.\n\nWriting 1-qismda raqamlarni aniq solishtirish yuqori ball beradi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. Jadval 33.3: the more …, the more …",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: the more, the more.\n\nQancha ko‘p mashq qilsangiz, shuncha yaxshi bo‘lasiz: ▸ The more you practise, the better you get.\n\nQisqa: the sooner, the better.\n\nDavomiy o‘zgarish: colder and colder, more and more expensive."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi so‘z bilan to‘ldiring.\n\nMisol: ▸ The test was slightly easier than I expected.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ This phone is far more expensive than that one. katta farq.\n\n▸ A bus ticket costs twice as much as a metro ticket. ikki barobar.\n\n▸ The harder you work, the more successful you’ll be. qancha …, shuncha.\n\n▸ It is by far the best restaurant in town. superlative."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ This book is much better than that one.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Samarkand is not as big as Tashkent. as … as.\n\n▸ The more you read, the more you learn. takror.\n\n▸ Prices are three times as high as last year. as … as."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq — yozish. Ikki shaharni solishtirib uchta gap yozing:\n\nMasalan: ▸ Tashkent is far bigger than Khiva, but it is not as old.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Quantifiers and countability (34-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

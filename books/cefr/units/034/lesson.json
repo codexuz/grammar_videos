@@ -1,0 +1,277 @@
+{
+ "topic": "Quantifiers",
+ "topicUz": "Miqdor so‘zlari va sanalishi",
+ "lead": "binafsha",
+ "levels": [
+  "B1"
+ ],
+ "youtube": {
+  "titles": [
+   "few yoki a few? much, many, each, either | CEFR 34-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 34-dars.",
+   "Miqdor so‘zlari: sanaladigan va sanalmaydigan otlar, few / a few, little / a little, each, every, either, neither, both."
+  ],
+  "pinned": "Miqdor so‘zlari bilan uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "quantifiers",
+   "countable uncountable",
+   "few a few"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Sanaladigan va sanalmaydigan otni farqlaysiz",
+    "few, a few, little, a little ni to‘g‘ri tanlaysiz",
+    "each, every, either, neither, both ni ishlatasiz"
+   ],
+   "words": [
+    "{k:few}",
+    "{k:a little}",
+    "{k:each}",
+    "{k:either}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 34-darsi.",
+    "Mavzu: miqdor so‘zlari va sanalishi.",
+    "Miqdor so‘zlari har bir yozma ishda bor. Xato qilsangiz, Grammatical range balingiz tushadi.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "34.1",
+   "title": "Sanaladigan va sanalmaydigan",
+   "rows": [
+    {
+     "ex": [
+      "{k:many} books, {k:a few} friends, {k:fewer} cars"
+     ],
+     "note": "Sanaladigan (ko‘plik): many, a few, few, fewer, a number of."
+    },
+    {
+     "ex": [
+      "{k:much} money, {k:a little} time, {k:less} traffic"
+     ],
+     "note": "Sanalmaydigan: much, a little, little, less, an amount of."
+    },
+    {
+     "ex": [
+      "!{x:informations}, {x:advices}, {x:a news}",
+      "{k:some} information, {k:a piece of} advice"
+     ],
+     "note": "information, advice, news, furniture, equipment — sanalmaydi."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: sanaladigan va sanalmaydigan otlar.",
+    "Sanaladigan: many, a few, fewer.",
+    "Sanalmaydigan: much, a little, less.",
+    "Diqqat: information, advice, news, furniture — sanalmaydi. Informations deyilmaydi.",
+    "Bitta kerak bo‘lsa: a piece of advice."
+   ],
+   "level": [
+    "B1"
+   ],
+   "chapter": "Sanaladigan"
+  },
+  {
+   "type": "chart",
+   "n": "34.2",
+   "title": "few va a few, little va a little",
+   "rows": [
+    {
+     "ex": [
+      "I have {k:a few} friends here. (yetarli)",
+      "I have {k:few} friends here. (deyarli yo‘q)"
+     ],
+     "note": "{k:a few} — bir nechta (ijobiy). {k:few} — kam (salbiy)."
+    },
+    {
+     "ex": [
+      "There’s {k:a little} milk left.",
+      "There’s {k:little} hope."
+     ],
+     "note": "{k:a little} / {k:little} — sanalmaydigan otlar bilan xuddi shunday."
+    },
+    {
+     "ex": [
+      "{k:Very few} people came."
+     ],
+     "note": "Rasmiy matnda: very few, very little."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: few va a few.",
+    "A few friends — bir nechta do‘stim bor, yetarli.",
+    "Few friends — do‘stim deyarli yo‘q, afsuski.",
+    "Little va a little — sanalmaydigan otlar bilan xuddi shunday.",
+    "Bitta a so‘zi ma’noni butunlay o‘zgartiradi."
+   ],
+   "level": [
+    "B1"
+   ],
+   "chapter": "few / a few"
+  },
+  {
+   "type": "chart",
+   "n": "34.3",
+   "title": "each, every, either, neither, both",
+   "rows": [
+    {
+     "ex": [
+      "{k:Each} student {v:has} a book.",
+      "{k:Every} room {v:is} clean."
+     ],
+     "note": "{k:each} / {k:every} + birlik ot + birlik fe’l."
+    },
+    {
+     "ex": [
+      "{k:Both} answers {v:are} correct."
+     ],
+     "note": "{k:both} — ikkalasi (ko‘plik)."
+    },
+    {
+     "ex": [
+      "{k:Either} day {v:is} fine.",
+      "{k:Neither} option {v:is} cheap."
+     ],
+     "note": "{k:either} — ikkisidan biri; {k:neither} — ikkisi ham emas (birlik)."
+    },
+    {
+     "ex": [
+      "{k:Neither of} the hotels {v:was} full."
+     ],
+     "note": "neither of + ko‘plik ot (fe’l odatda birlik)."
+    }
+   ],
+   "script": [
+    "Uchinchi jadval: each, every, either, neither, both.",
+    "Each va every — birlik ot va birlik fe’l: ▸ Every room is clean.",
+    "Both — ikkalasi, ko‘plik.",
+    "Either — ikkisidan biri, neither — ikkisi ham emas. Birlik ot bilan.",
+    "Neither of the hotels — ko‘plik ot, lekin fe’l odatda birlik."
+   ],
+   "level": [
+    "B1",
+    "B2"
+   ],
+   "chapter": "each / either"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "Mos so‘zni tanlang",
+   "instr": "Bo‘sh joyga mos so‘zni yozing.",
+   "example": {
+    "en": "Hurry up! We have very ___ time.",
+    "a": "little"
+   },
+   "items": [
+    {
+     "en": "I’ve got ___ questions. Can I ask them now?",
+     "a": "a few",
+     "why": "bir nechta."
+    },
+    {
+     "en": "How ___ information do you need?",
+     "a": "much",
+     "why": "sanalmaydi."
+    },
+    {
+     "en": "___ of my parents speak English.",
+     "a": "Both",
+     "why": "ikkalasi."
+    },
+    {
+     "en": "There were ___ cars on the road than yesterday.",
+     "a": "fewer",
+     "why": "sanaladi."
+    }
+   ],
+   "ref": "Jadval 34.1–34.3",
+   "bank": [
+    "little",
+    "a few",
+    "much",
+    "Both",
+    "fewer"
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "She gave me some useful advices.",
+    "fix": "She gave me some useful {k:advice}."
+   },
+   "items": [
+    {
+     "en": "Every students have a locker.",
+     "fix": "Every {k:student has} a locker.",
+     "why": "every + birlik."
+    },
+    {
+     "en": "There is less people here today.",
+     "fix": "There are {k:fewer} people here today.",
+     "why": "people — sanaladi."
+    },
+    {
+     "en": "Neither answers is correct.",
+     "fix": "{k:Neither answer} is correct.",
+     "why": "neither + birlik."
+    },
+    {
+     "en": "I need an information about the course.",
+     "fix": "I need {k:some} information about the course.",
+     "why": "sanalmaydi."
+    }
+   ],
+   "ref": "Jadval 34.1–34.3"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "homework",
+   "label": "3-mashq: yozing",
+   "chapter": "3-mashq: yozing",
+   "title": "3-mashq: o‘zingiz yozing",
+   "task": "Shahringiz haqida uchta gap yozing:",
+   "prompts": [
+    "There are a few …",
+    "There is little …",
+    "Every …"
+   ],
+   "next": "Articles in formal writing (35-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "3-mashq — yozish. Shahringiz haqida uchta gap yozing:",
+    "Masalan: ▸ There are a few good museums, but there is little public transport.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Articles in formal writing (35-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

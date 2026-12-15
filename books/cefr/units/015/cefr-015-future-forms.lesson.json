@@ -1,0 +1,119 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 15. Future forms",
+  "PdfPath": "cefr-015-future-forms.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-015-future-forms.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Future forms",
+    "Subtitle": "Kelasi zamon shakllari · B1–C1",
+    "AccentHex": "#A3124A"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 15-darsi.\n\nMavzu: kelasi zamon shakllari.\n\nKelajak haqida ingliz tilida bitta zamon emas, bir necha shakl bor. Har biri boshqa ma’no beradi.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 15.1: will, going to, present continuous",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: kelajakning to‘rt shakli.\n\nWill — hozir qabul qilingan qaror yoki fikr: ▸ I’ll help you with that.\n\nGoing to — oldindan reja, yoki ko‘rinib turgan dalil: ▸ Look at the sky — it’s going to rain.\n\nPresent continuous — kelishilgan uchrashuv: ▸ I’m meeting Ali at six.\n\nPresent simple — jadval: ▸ The train leaves at 8:40."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi fe’lni mos kelasi zamon shaklida yozing.\n\nMisol: ▸ — The phone is ringing. — I ’ll get it.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ We are flying to Antalya on Saturday. The tickets are booked. kelishilgan.\n\n▸ Be careful! You ’re going to fall! dalil.\n\n▸ The exam starts at 9 a.m. tomorrow. jadval.\n\n▸ I’ve decided. I ’m going to apply for that job. niyat."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. Jadval 15.2: Future continuous va future perfect",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: future continuous va future perfect.\n\nWill be va -ing: kelajakdagi aniq paytda davom etadigan harakat: ▸ This time tomorrow I’ll be lying on the beach.\n\nWill have va uchinchi shakl: kelajakdagi paytgacha tugagan bo‘ladi: ▸ By Friday, I’ll have finished the report.\n\nBy so‘zi future perfect’ning belgisi.\n\nWriting’da prognoz uchun: ▸ By 2030, the city will have built a new metro line."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Qavsdagi fe’lni yozing.\n\nMisol: ▸ Don’t call at 8 — we ’ll be having dinner.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ By the end of the year, I ’ll have saved enough money. by: tugaydi.\n\n▸ At noon tomorrow, she ’ll be flying over the Atlantic. davomiy.\n\n▸ By 2040, the population will have doubled. by: tugaydi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. Jadval 15.3: Bashorat: ishonch darajasi",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: bashoratda ishonch darajasi.\n\nJuda ishonch: will definitely, are bound to.\n\nEhtimol katta: will probably, are likely to.\n\nEhtimol bor: may, might.\n\nEhtimol kam: are unlikely to, probably won’t.\n\nWriting’da prognoz bersangiz, bu iboralar fikringizni ehtiyotkor va akademik qiladi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ I’m meeting my friend tonight. We booked a table.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ By next year I will have finished my degree. by + future perfect.\n\n▸ Prices are likely to rise. be likely to.\n\n▸ When I finish, I’ll call you. vaqt gapida will yo‘q."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq — yozish. Kelajagingiz haqida uchta gap yozing:\n\nMasalan: ▸ By 2030, I will have graduated from university.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Used to, would, be/get used to (16-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

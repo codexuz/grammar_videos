@@ -1,0 +1,137 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 13. Narrative tenses",
+  "PdfPath": "cefr-013-narrative-tenses.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-013-narrative-tenses.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Narrative tenses",
+    "Subtitle": "Hikoya zamonlari · B1–B2",
+    "AccentHex": "#A3124A"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 13-darsi.\n\nMavzu: hikoya zamonlari.\n\nSpeaking’da «Tell me about a time when …» degan savol tez-tez beriladi. Javob berish uchun hikoya zamonlari kerak.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 13.1: Past simple va past continuous",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: past simple va past continuous.\n\nPast simple — hikoyaning asosiy voqealari, ketma-ket.\n\nPast continuous — fon, sahna: ▸ It was raining and people were hurrying home.\n\nDavom etayotgan harakatni qisqa voqea bo‘ladi: ▸ I was walking home when I saw the accident.\n\n[QALAM: uzun harakatni chiziq, qisqa voqeani nuqta bilan chizing]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi fe’lni to‘g‘ri shaklda yozing.\n\nMisol: ▸ I was sleeping when the phone rang.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ She cut her finger while she was cooking. qisqa voqea.\n\n▸ While we were waiting, we played cards. davomiy.\n\n▸ He opened the door and went in. ketma-ket.\n\n▸ The sun was shining and the birds were singing. fon."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. Jadval 13.2: Past perfect",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: past perfect.\n\nHad va uchinchi shakl: o‘tmishdagi voqeadan ham oldinroq bo‘lgan voqea.\n\n▸ When we arrived, the film had started. Biz kelganda film allaqachon boshlangan edi.\n\nTaqqoslang: when we arrived, the film started — biz keldik, keyin boshlandi.\n\nTajriba: ▸ I had never seen the sea before that trip."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. Jadval 13.3: Past perfect continuous",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: past perfect continuous.\n\nHad been va -ing: o‘tmishdagi paytgacha davom etgan harakat.\n\n▸ We had been waiting for an hour when the bus came.\n\nNatijaning sababini tushuntiradi: ▸ The ground was wet. It had been raining.\n\nC1 darajadagi hikoyada bu zamon juda tabiiy eshitiladi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Qavsdagi fe’lni to‘g‘ri shaklda yozing.\n\nMisol: ▸ By the time we got there, everyone had left.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ His eyes were red. He had been crying. davomiy sabab.\n\n▸ I had never flown before my trip to Seoul. tajriba.\n\n▸ She had been studying for three hours when she fell asleep. davomiylik.\n\n▸ When I got home, I realised I had lost my keys. asosiy voqea."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ When I arrived, the meeting had finished.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ I had known him for years before we married. holat fe’li.\n\n▸ While I was walking home, it started to rain. davomiy fon.\n\n▸ She told me she had lost her passport. oldinroq voqea."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq. Ikki gapni berilgan so‘z bilan ulang.\n\nMisol: ▸ I was reading when the lights went out.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "12. 4-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 12,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ By the time the police arrived, the thief had left.\n\n▸ We were exhausted because we had been walking for hours."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "13. 5-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 13,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "5-mashq — yozish. «Esingizda qolgan bir sayohat» haqida uchta gap yozing:\n\nMasalan: ▸ It was raining when we arrived in Bukhara. We had never been there before.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Present perfect and past simple (14-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

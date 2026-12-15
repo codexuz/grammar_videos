@@ -1,0 +1,318 @@
+{
+ "topic": "Zero, first and second conditionals",
+ "topicUz": "0, 1 va 2-tur shart gaplar",
+ "lead": "zargarlik",
+ "levels": [
+  "B1"
+ ],
+ "youtube": {
+  "titles": [
+   "If I were you … 0, 1, 2-tur shart gaplar, unless, in case | CEFR 20-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 20-dars.",
+   "Shart gaplar: zero, first, second conditional. unless, as long as, provided that, in case."
+  ],
+  "pinned": "Uchta shart gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "conditionals",
+   "if clauses",
+   "unless",
+   "in case"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Real va xayoliy shartni farqlaysiz",
+    "if gapida to‘g‘ri zamonni tanlaysiz",
+    "unless, as long as, in case ni ishlatasiz"
+   ],
+   "words": [
+    "{c:if}",
+    "{c:unless}",
+    "{c:as long as}",
+    "{c:in case}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 20-darsi.",
+    "Mavzu: 0, 1 va 2-tur shart gaplar.",
+    "Shart gaplar Speaking’ning hamma qismida kerak: «Agar … bo‘lsa, nima qilardingiz?»",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "20.1",
+   "title": "Zero va first conditional",
+   "rows": [
+    {
+     "ex": [
+      "{c:If} you {v:heat} ice{p:,} it {v:melts}."
+     ],
+     "note": "{h:Zero}: if + present, present — doim to‘g‘ri, umumiy haqiqat."
+    },
+    {
+     "ex": [
+      "{c:If} it {v:rains}{p:,} we{v:’ll stay} at home."
+     ],
+     "note": "{h:First}: if + present, will + fe’l — real, ehtimoli bor."
+    },
+    {
+     "ex": [
+      "!If it {x:will rain}, we’ll stay at home."
+     ],
+     "note": "if gapida will yo‘q."
+    },
+    {
+     "ex": [
+      "We’ll stay at home {c:if} it rains."
+     ],
+     "note": "if gap oxirida — vergul kerak emas."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: zero va first conditional.",
+    "Zero — umumiy haqiqat: ▸ If you heat ice, it melts.",
+    "First — real kelajak: ▸ If it rains, we’ll stay at home.",
+    "Eng ko‘p xato: if it will rain. If gapida will ishlatilmaydi!",
+    "If gap oxirida kelsa, vergul kerak emas."
+   ],
+   "level": [
+    "B1"
+   ],
+   "chapter": "0 va 1-tur"
+  },
+  {
+   "type": "chart",
+   "n": "20.2",
+   "title": "Second conditional",
+   "rows": [
+    {
+     "ex": [
+      "{c:If} I {v:had} more money{p:,} I {v:would travel}."
+     ],
+     "note": "if + past simple, would + fe’l — xayoliy, hozirgi yoki kelajak."
+    },
+    {
+     "ex": [
+      "{c:If} I {v:were} you{p:,} I{v:’d} accept the offer."
+     ],
+     "note": "be: hamma shaxsda {k:were} (rasmiy). Maslahat."
+    },
+    {
+     "ex": [
+      "{c:If} I {v:won} the lottery{p:,} I{v:’d buy} a house."
+     ],
+     "note": "Ehtimoli juda kam."
+    },
+    {
+     "ex": [
+      "!If I {x:would have} money, I would travel."
+     ],
+     "note": "if gapida would yo‘q."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: second conditional.",
+    "If va past simple, keyin would: ▸ If I had more money, I would travel. Hozir pulim yo‘q — bu xayol.",
+    "Be fe’li bilan hamma shaxsda were: ▸ If I were you, I’d accept the offer.",
+    "Xato: if I would have money. If gapida would yo‘q.",
+    "Speaking’da: ▸ If I could live anywhere, I would live by the sea."
+   ],
+   "level": [
+    "B1"
+   ],
+   "chapter": "2-tur"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "1 yoki 2-tur?",
+   "instr": "Qavsdagi fe’lni to‘g‘ri shaklda yozing.",
+   "example": {
+    "en": "If you ___ (press) this button, the machine starts.",
+    "a": "press"
+   },
+   "items": [
+    {
+     "en": "If I ___ (see) Ali tomorrow, I’ll give him the book.",
+     "a": "see",
+     "why": "real kelajak."
+    },
+    {
+     "en": "If I ___ (be) taller, I would play basketball.",
+     "a": "were",
+     "why": "xayoliy."
+    },
+    {
+     "en": "What ___ you ___ (do) if you lost your passport?",
+     "a": "would / do",
+     "why": "xayoliy."
+    },
+    {
+     "en": "If she ___ (not / hurry), she’ll miss the bus.",
+     "a": "doesn’t hurry",
+     "why": "real."
+    }
+   ],
+   "ref": "Jadval 20.1, 20.2"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "chart",
+   "n": "20.3",
+   "title": "unless, as long as, in case",
+   "rows": [
+    {
+     "ex": [
+      "{c:Unless} you hurry{p:,} you’ll be late.",
+      "= {c:If} you {k:don’t} hurry, …"
+     ],
+     "note": "{c:unless} = if … not. Undan keyin inkor yo‘q."
+    },
+    {
+     "ex": [
+      "You can borrow it {c:as long as} you return it."
+     ],
+     "note": "{c:as long as}, {c:provided that}: faqat shu shart bilan."
+    },
+    {
+     "ex": [
+      "Take a map {c:in case} you get lost."
+     ],
+     "note": "{c:in case}: ehtiyot uchun (if emas!)."
+    },
+    {
+     "ex": [
+      "!Unless you {x:don’t} hurry, …"
+     ],
+     "note": "unless + inkor — xato."
+    }
+   ],
+   "script": [
+    "Uchinchi jadval: unless, as long as, in case.",
+    "Unless — agar … bo‘lmasa: ▸ Unless you hurry, you’ll be late. Undan keyin inkor qo‘ymaymiz.",
+    "As long as, provided that — faqat shu shart bilan.",
+    "In case — ehtiyot uchun: ▸ Take a map in case you get lost. Adashib qolsangiz deb.",
+    "Taqqoslang: if you get lost — adashsangiz. In case — adashishingiz mumkinligi uchun, oldindan."
+   ],
+   "level": [
+    "B1",
+    "B2"
+   ],
+   "chapter": "unless"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "gap",
+   "title": "if, unless, as long as, in case",
+   "instr": "Mos so‘zni yozing.",
+   "example": {
+    "en": "I’ll lend you my car ___ you drive carefully.",
+    "a": "as long as"
+   },
+   "items": [
+    {
+     "en": "Take some money ___ you need a taxi.",
+     "a": "in case",
+     "why": "ehtiyot uchun."
+    },
+    {
+     "en": "You won’t pass ___ you practise.",
+     "a": "unless",
+     "why": "if … not."
+    },
+    {
+     "en": "___ it’s sunny tomorrow, we’ll go hiking.",
+     "a": "If",
+     "why": "oddiy shart."
+    },
+    {
+     "en": "We can go out ___ it doesn’t rain.",
+     "a": "as long as",
+     "why": "shu shart bilan."
+    }
+   ],
+   "ref": "Jadval 20.3",
+   "bank": [
+    "if",
+    "unless",
+    "as long as",
+    "in case"
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "If I will have time, I’ll call you.",
+    "fix": "{c:If} I {v:have} time, I’ll call you."
+   },
+   "items": [
+    {
+     "en": "If I would be rich, I would help everyone.",
+     "fix": "{c:If} I {v:were} rich, I would help everyone.",
+     "why": "if + past."
+    },
+    {
+     "en": "Unless you don’t study, you will fail.",
+     "fix": "{c:Unless} you study, you will fail.",
+     "why": "unless + inkor — xato."
+    },
+    {
+     "en": "If I had a car, I will drive to work.",
+     "fix": "{c:If} I had a car, I {v:would drive} to work.",
+     "why": "2-tur: would."
+    }
+   ],
+   "ref": "Jadval 20.1–20.3"
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "homework",
+   "label": "4-mashq: yozing",
+   "chapter": "4-mashq: yozing",
+   "title": "4-mashq: o‘zingiz yozing",
+   "task": "Uchta shart gap yozing:",
+   "prompts": [
+    "If I have time this weekend, …",
+    "If I were the president, …",
+    "Unless …"
+   ],
+   "next": "Third and mixed conditionals (21-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "4-mashq — yozish. Uchta shart gap yozing:",
+    "Masalan: ▸ If I were the mayor, I would build more parks.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Third and mixed conditionals (21-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

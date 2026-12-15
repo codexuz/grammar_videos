@@ -1,0 +1,110 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 39. Formal and informal register",
+  "PdfPath": "cefr-039-formal-and-informal-register.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-039-formal-and-informal-register.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Formal and informal register",
+    "Subtitle": "Rasmiy va norasmiy uslub · B2",
+    "AccentHex": "#8C3B1F"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 39-darsi.\n\nMavzu: rasmiy va norasmiy uslub.\n\nWriting 1-qismda ko‘pincha ikkita xat yoziladi: biri do‘stga, biri rasmiy. Uslubni aralashtirish ball yo‘qotadi.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 39.1: So‘z tanlash",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: so‘z tanlash.\n\nPhrasal verb’lar norasmiy: find out — rasmiy discover, put off — postpone.\n\nGet — receive yoki obtain, buy — purchase, help — assist.\n\nA lot of — a great deal of, kids — children.\n\nDo‘stga xatda phrasal verb tabiiy, rasmiy xatda esa yakka fe’l kerak."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 39.2: Grammatika va tuzilish",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: grammatika va tuzilish.\n\nRasmiy xatda qisqartma yo‘q: I am, I would.\n\nIltimos: Can you send me … emas, I would be grateful if you could send me …\n\nPassiv betaraflik beradi: The problem has been resolved.\n\nBoshlanish: Dear Sir or Madam. Tugash: Yours faithfully."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi so‘zning rasmiy sinonimini yozing.\n\nMisol: ▸ I would like to discover more about the course.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ We had to postpone the meeting. rasmiy.\n\n▸ I received your letter yesterday. rasmiy.\n\n▸ The job requires good English. rasmiy.\n\n▸ Please let me know if I can assist you. rasmiy."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Rasmiy xat uchun qayta yozing.\n\nMisol: ▸ I would be grateful if you could send me the price list.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ I apologise for the delay in sending the report.\n\n▸ The problem has been resolved.\n\n▸ I would like to complain about the noise."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Aylanaga R (rasmiy) yoki N (norasmiy) yozing.\n\nMisol: ▸ I look forward to hearing from you. — R\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Can’t wait to see you! — N qisqartma, his.\n\n▸ I am writing to enquire about … — R rasmiy boshlanish.\n\n▸ Thanks a lot for the info. — N og‘zaki.\n\n▸ Please find attached my CV. — R rasmiy."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 4-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq — yozish. Mehmonxonaga rasmiy xatning uchta gapini yozing:\n\nMasalan: ▸ I am writing to enquire about the room prices.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Cohesion: reference and substitution (40-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

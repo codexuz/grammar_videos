@@ -1,0 +1,92 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 38. Hedging and softening",
+  "PdfPath": "cefr-038-hedging-and-softening.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-038-hedging-and-softening.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Hedging and softening",
+    "Subtitle": "Ehtiyotkor ifoda (hedging) · C1",
+    "AccentHex": "#8C3B1F"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 38-darsi.\n\nMavzu: ehtiyotkor ifoda (hedging).\n\n«All young people are lazy» — juda qat’iy va noto‘g‘ri. Akademik yozuvda fikr ehtiyotkor bildiriladi. Buni hedging deyiladi.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 38.1: Fe’l va modal bilan",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: fe’l va modal bilan hedging.\n\nJuda qat’iy: Young people are addicted to phones. Ehtiyotkor: Young people tend to spend a lot of time on phones.\n\nMay, might, could — ehtimol.\n\nSeem, appear — shunday ko‘rinadi.\n\nBe likely to, it is unlikely that.\n\nBular Writing’ni akademik va ishonchli qiladi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 38.2: Miqdor va daraja bilan",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: miqdor va daraja.\n\nAll people emas — many yoki most people.\n\nTo some extent, partly — qisman.\n\nGenerally speaking, in most cases — umuman olganda.\n\nI would say that, it could be argued that — fikrni yumshatish. Speaking’da juda tabiiy."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Berilgan so‘z bilan yumshating.\n\nMisol: ▸ Children who play video games may become more aggressive.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Women tend to live longer than men.\n\n▸ The economy is likely to grow next year.\n\n▸ Many people prefer online shopping."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Bo‘sh joyga mos iborani yozing.\n\nMisol: ▸ Generally speaking, people in villages are more relaxed.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ I agree with this view to some extent. qisman.\n\n▸ It seems that the plan is working. ko‘rinadi.\n\n▸ Prices are unlikely to fall this year. ehtimoli kam."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 3-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq — yozish. «Ijtimoiy tarmoqlar yoshlarga zarar keltiradi» fikrini ehtiyotkor qilib uchta gap yozing:\n\nMasalan: ▸ Social media may have a negative effect on some young people.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Formal and informal register (39-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

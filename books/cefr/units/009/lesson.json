@@ -1,0 +1,336 @@
+{
+ "topic": "Participle clauses",
+ "topicUz": "Sifatdosh oborotlar: -ing, -ed, having done",
+ "lead": "firuza",
+ "levels": [
+  "C1"
+ ],
+ "youtube": {
+  "titles": [
+   "Having finished … Built in 1990 … — participle clauses | CEFR 9-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 9-dars.",
+   "Sifatdosh oborotlar: -ing, -ed va having + 3-shakl. Dangling participle xatosi."
+  ],
+  "pinned": "Shahringiz haqida participle clause bilan uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "participle clauses",
+   "having done",
+   "C1 grammar"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Ikki gapni -ing bilan qisqartirasiz",
+    "Passiv ma’noni -ed bilan berasiz",
+    "Having done bilan ketma-ketlikni ko‘rsatasiz"
+   ],
+   "words": [
+    "{k:-ing}",
+    "{k:-ed}",
+    "{k:having}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 9-darsi.",
+    "Mavzu: sifatdosh oborotlar: -ing, -ed, having done.",
+    "Participle clause gapni qisqa va zich qiladi. C1 darajadagi yozma ishga xos tuzilma.",
+    "Reading’da ham uzun gaplarni tushunish uchun kerak.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "9.1",
+   "title": "-ing clause (faol ma’no)",
+   "rows": [
+    {
+     "ex": [
+      "{k:Walking} home{p:,} I met an old friend.",
+      "= {c:While} I was walking home, I met …"
+     ],
+     "note": "Ikki harakat bir vaqtda yoki ketma-ket; ega bitta."
+    },
+    {
+     "ex": [
+      "{k:Feeling} tired{p:,} she went to bed early.",
+      "= {c:Because} she felt tired, …"
+     ],
+     "note": "Sabab ma’nosi."
+    },
+    {
+     "ex": [
+      "The man {k:standing} by the door is my uncle.",
+      "= the man {c:who} is standing …"
+     ],
+     "note": "Otdan keyin: qisqartirilgan nisbiy gap."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: -ing clause.",
+    "▸ Walking home, I met an old friend. Bu — while I was walking home degani.",
+    "-ing clause sabab ham bildiradi: ▸ Feeling tired, she went to bed early.",
+    "Otdan keyin ham keladi: ▸ The man standing by the door.",
+    "Shart: ikkala qismning egasi bitta bo‘lishi kerak.",
+    "[QALAM: -ing so‘zni aylana bilan belgilang]"
+   ],
+   "level": [
+    "B2",
+    "C1"
+   ],
+   "chapter": "-ing"
+  },
+  {
+   "type": "chart",
+   "n": "9.2",
+   "title": "-ed clause va having done",
+   "rows": [
+    {
+     "ex": [
+      "{k:Built} in 1990{p:,} the bridge needs repair.",
+      "= The bridge, {c:which} was built in 1990, …"
+     ],
+     "note": "-ed (3-shakl): passiv ma’no."
+    },
+    {
+     "ex": [
+      "{k:Having finished} the test{p:,} he left the room.",
+      "= {c:After} he had finished …"
+     ],
+     "note": "{k:having} + 3-shakl: bir harakat boshqasidan oldin tugagan."
+    },
+    {
+     "ex": [
+      "{k:Not knowing} the way{p:,} we asked a policeman."
+     ],
+     "note": "Inkor: not + -ing."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: -ed clause va having done.",
+    "-ed, ya’ni fe’lning uchinchi shakli passiv ma’no beradi: ▸ Built in 1990, the bridge needs repair. Ko‘prik qurilgan, o‘zi qurmagan.",
+    "Having va uchinchi shakl: birinchi harakat tugagach, ikkinchisi: ▸ Having finished the test, he left.",
+    "Inkor: not knowing the way.",
+    "[QALAM: having va 3-shaklni belgilang]"
+   ],
+   "level": [
+    "C1"
+   ],
+   "chapter": "-ed va having"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "Shaklni tanlang",
+   "instr": "Qavsdagi fe’lni -ing, -ed yoki having + 3-shaklda yozing.",
+   "example": {
+    "en": "___ (open) in 2015, the museum attracts many tourists.",
+    "a": "Opened"
+   },
+   "items": [
+    {
+     "en": "___ (look) out of the window, I saw the storm coming.",
+     "a": "Looking",
+     "why": "bir vaqtda, faol."
+    },
+    {
+     "en": "___ (write) by a famous author, the book sold well.",
+     "a": "Written",
+     "why": "passiv."
+    },
+    {
+     "en": "___ (lose) my keys, I couldn’t get in.",
+     "a": "Having lost",
+     "why": "avval yo‘qotdim."
+    },
+    {
+     "en": "Most of the people ___ (invite) didn’t come.",
+     "a": "invited",
+     "why": "passiv, otdan keyin."
+    }
+   ],
+   "ref": "Jadval 9.1, 9.2"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "chart",
+   "n": "9.3",
+   "title": "Asosiy qoida: ega bitta",
+   "rows": [
+    {
+     "ex": [
+      "!{x:Walking} into the room, {x:the lights} went off."
+     ],
+     "note": "Xato: chiroqlar xonaga kirmagan! Ega har xil."
+    },
+    {
+     "ex": [
+      "{k:Walking} into the room{p:,} {s:I} noticed the lights went off.",
+      "{c:As} I walked into the room{p:,} the lights went off."
+     ],
+     "note": "Ega bir xil qiling yoki to‘liq clause yozing."
+    },
+    {
+     "ex": [
+      "!{x:Having eaten} lunch, the bus left."
+     ],
+     "note": "Bu xatoni «dangling participle» deyiladi."
+    }
+   ],
+   "script": [
+    "Uchinchi jadval: eng muhim qoida.",
+    "Participle clause’ning egasi asosiy gap egasi bilan bir xil bo‘lishi kerak.",
+    "▸ Walking into the room, the lights went off. Bu xato: chiroqlar xonaga kirmagan.",
+    "Tuzatish: egani I qiling, yoki to‘liq clause yozing: As I walked into the room.",
+    "Bu xato «dangling participle» deyiladi. C1 imtihonda baholovchilar uni darrov ko‘radi."
+   ],
+   "level": [
+    "C1"
+   ],
+   "chapter": "Ega bitta"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "join",
+   "title": "Participle clause bilan yozing",
+   "instr": "Birinchi qismni participle clause’ga aylantiring.",
+   "example": {
+    "en": "She opened the letter. She started to cry.",
+    "word": "-ing",
+    "fix": "{k:Opening} the letter{p:,} she started to cry."
+   },
+   "items": [
+    {
+     "en": "The car was made in Japan. It is very reliable.",
+     "word": "-ed",
+     "fix": "{k:Made} in Japan{p:,} the car is very reliable."
+    },
+    {
+     "en": "He had saved enough money. He bought a flat.",
+     "word": "having",
+     "fix": "{k:Having saved} enough money{p:,} he bought a flat."
+    },
+    {
+     "en": "I didn’t know what to do. I called my mother.",
+     "word": "not -ing",
+     "fix": "{k:Not knowing} what to do{p:,} I called my mother."
+    }
+   ],
+   "ref": "Jadval 9.1, 9.2"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "classify",
+   "title": "To‘g‘rimi?",
+   "instr": "Ega bir xilmi? Aylanaga ✓ yoki ✗ yozing.",
+   "example": {
+    "en": "Running for the bus, my bag fell open.",
+    "a": "✗"
+   },
+   "items": [
+    {
+     "en": "Running for the bus, I dropped my bag.",
+     "a": "✓",
+     "why": "Ega: I."
+    },
+    {
+     "en": "Having finished dinner, the dishes were washed.",
+     "a": "✗",
+     "why": "Idishlar ovqat yemagan."
+    },
+    {
+     "en": "Built in the 1960s, the school is now too small.",
+     "a": "✓",
+     "why": "Ega: maktab qurilgan."
+    },
+    {
+     "en": "Tired after work, the sofa looked inviting.",
+     "a": "✗",
+     "why": "Divan charchamagan."
+    }
+   ],
+   "ref": "Jadval 9.3",
+   "key": [
+    [
+     "✓",
+     "to‘g‘ri"
+    ],
+    [
+     "✗",
+     "ega har xil"
+    ]
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "task",
+   "n": 4,
+   "kind": "error",
+   "title": "Tuzating",
+   "instr": "Xato gaplarni tuzating.",
+   "example": {
+    "en": "Having finished dinner, the dishes were washed.",
+    "fix": "{k:Having finished} dinner{p:,} {s:we} washed the dishes."
+   },
+   "items": [
+    {
+     "en": "Tired after work, the sofa looked inviting.",
+     "fix": "Tired after work{p:,} {s:I} found the sofa inviting."
+    },
+    {
+     "en": "Waiting for the bus, it started to rain.",
+     "fix": "{c:While} I was waiting for the bus{p:,} it started to rain."
+    }
+   ],
+   "ref": "Jadval 9.3"
+  },
+  {
+   "type": "answers",
+   "of": 4
+  },
+  {
+   "type": "homework",
+   "label": "5-mashq: yozing",
+   "chapter": "5-mashq: yozing",
+   "title": "5-mashq: o‘zingiz yozing",
+   "task": "Shahringiz haqida participle clause bilan uchta gap yozing:",
+   "prompts": [
+    "-ing:",
+    "-ed:",
+    "Having …:"
+   ],
+   "next": "Cleft sentences (10-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "5-mashq — yozish. Shahringiz haqida participle clause bilan uchta gap yozing:",
+    "Masalan: ▸ Founded over two thousand years ago, Samarkand is one of the oldest cities in Central Asia.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Cleft sentences (10-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

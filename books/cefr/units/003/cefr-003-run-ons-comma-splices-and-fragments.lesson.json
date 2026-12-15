@@ -1,0 +1,137 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 3. Run-ons, comma splices and fragments",
+  "PdfPath": "cefr-003-run-ons-comma-splices-and-fragments.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-003-run-ons-comma-splices-and-fragments.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Run-ons, comma splices and fragments",
+    "Subtitle": "Run-on, comma splice va fragment · B1–B2",
+    "AccentHex": "#08868E"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 3-darsi.\n\nMavzu: run-on, comma splice va fragment.\n\nBu uch xato imtihonda yozma ish balini eng ko‘p tushiradi.\n\nBugun ularni tanishni va tuzatishni o‘rganamiz.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 3.1: Uch xato",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: uch xato.\n\nRun-on — ikki clause hech qanday belgisiz yopishgan: ▸ I missed the bus I was late.\n\nComma splice — ikki clause orasida faqat vergul.\n\nFragment — gapning bo‘lagi: ▸ Because I missed the bus. Bu yolg‘iz gap bo‘la olmaydi.\n\nIkkinchi fragmentda kesim umuman yo‘q: ▸ For example, the new library.\n\n[QALAM: har bir xato joyni aylana bilan belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Aylanaga R, CS, F yoki OK deb yozing.\n\nMisol: ▸ The rent is high, we can’t afford it. — CS\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ The rent is high we can’t afford it. — R Hech qanday belgi yo‘q.\n\n▸ Although the rent is high. — F Ergash clause yolg‘iz.\n\n▸ The rent is high, so we can’t afford it. — OK Vergul + so: to‘g‘ri.\n\n▸ Prices rose, people complained. — CS Faqat vergul."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. Jadval 3.2: Tuzatishning 4 usuli",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: run-on va comma splice’ni tuzatishning to‘rt usuli.\n\nBirinchi: nuqta qo‘yish. Eng oddiy usul.\n\nIkkinchi: vergul va teng bog‘lovchi: ▸ I missed the bus, so I was late.\n\nUchinchi: ergash bog‘lovchi: ▸ Because I missed the bus, I was late.\n\nTo‘rtinchi: nuqtali vergul. Undan keyin however yoki as a result kelsa, ulardan keyin vergul.\n\nYozma ishda to‘rttasini aralashtirib ishlating — bu xilma-xillik uchun ball beradi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Qavsdagi so‘z bilan tuzating.\n\nMisol: ▸ The film was long, but I enjoyed it.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ It started to rain, so we went inside.\n\n▸ Although she was ill, she came to work.\n\n▸ Many people use cars; as a result, the air is dirty.\n\n▸ The shop opens at nine, and it closes at five."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. Jadval 3.3: Fragmentni tuzatish",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: fragmentni tuzatish.\n\nBecause bilan boshlangan bo‘lakni oldingi gapga ulaymiz: ▸ I stayed at home because I was ill.\n\nKesimi yo‘q bo‘lakka kesim qo‘shamiz: ▸ The new library in the centre is very popular.\n\nWhich bilan boshlangan bo‘lak ham yolg‘iz turolmaydi. Uni oldingi gapga vergul bilan ulaymiz.\n\n[QALAM: har bir fragmentga kerakli qismni qo‘shing]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Fragmentni to‘liq gapga aylantiring.\n\nMisol: ▸ We cancelled the trip because of the storm.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ I passed the exam, which surprised everyone.\n\n▸ When the lesson ended, we went to the canteen.\n\n▸ Many young people in big cities rent flats.\n\n▸ She left early to catch the last train."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq. Kerak joyga nuqta, vergul yoki nuqtali vergul qo‘ying.\n\nMisol: ▸ The test was hard. Nobody finished on time.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "12. 4-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 12,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ He studied abroad, and he found a job there. Ikki clause + and: vergul.\n\n▸ I opened the door and saw my friend. Ega bitta: belgi kerak emas.\n\n▸ Prices went up; however, sales did not fall. however oldidan nuqtali vergul, keyin vergul.\n\n▸ We waited. The bus never came. Ikki gap: nuqta."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "13. 5-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 13,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "5-mashq — yozish. Quyidagi gaplarni tuzatib, izohda yozing:\n\nHar bir gapni to‘g‘ri qilib qayta yozing. Turli usullardan foydalaning.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Clauses of time, reason and result (4-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

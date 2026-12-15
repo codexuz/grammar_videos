@@ -56,34 +56,33 @@ Izoh o‘zbekcha, atamalar inglizcha va o‘zbekcha, misollar inglizcha.
 | 024 | The passive in all tenses and with modals | B1–B2 | Ish-harakatni bajaruvchisiz ifodalaysiz, jarayon va statistikani tasvirlaysiz. | W R |
 | 025 | Impersonal passive (It is said that …, He is believed to …) | C1 | Fikr va xabarni rasmiy, betaraf uslubda yetkazasiz. | W R |
 | 026 | Causative: have / get something done | B2 | Ishni boshqaga qildirishni aytasiz. | S |
-| 027 | Reported speech | B1–B2 | Gap, savol va buyruqni o‘zlashtirib aytasiz. | S W |
-| 028 | Reporting verbs and their patterns | B2–C1 | admit doing, accuse sb of, warn sb not to kabi qoliplarni to‘g‘ri ishlatasiz. | W |
+| 027 | Reporting verbs and their patterns | B2–C1 | admit doing, accuse sb of, warn sb not to kabi qoliplarni to‘g‘ri ishlatasiz. | W |
 
 ## F. Ot birikmalari va nisbiy gaplar (Noun phrases and relative clauses)
 
 | Unit | Mavzu | Daraja | Nimani o‘rgatadi | Imtihonda |
 |---|---|---|---|---|
-| 029 | Defining and non-defining relative clauses | B1–B2 | who, which, that, whose bilan otni aniqlaysiz, vergul qoidasini bilasiz. | W S |
-| 030 | Reduced relative clauses; preposition + which / whom | C1 | Nisbiy gapni qisqartirasiz va rasmiy shaklda yozasiz. | W R |
-| 031 | Nominalisation | B2–C1 | Fe’l va sifatdan ot yasab, gapni akademik uslubga o‘tkazasiz: prices rose → the rise in prices. | W |
-| 032 | Complex noun phrases | C1 | Otni oldidan va ortidan kengaytirib, bitta zich ot birikmasi tuzasiz. | W R |
+| 028 | Defining and non-defining relative clauses | B1–B2 | who, which, that, whose bilan otni aniqlaysiz, vergul qoidasini bilasiz. | W S |
+| 029 | Reduced relative clauses; preposition + which / whom | C1 | Nisbiy gapni qisqartirasiz va rasmiy shaklda yozasiz. | W R |
+| 030 | Nominalisation | B2–C1 | Fe’l va sifatdan ot yasab, gapni akademik uslubga o‘tkazasiz: prices rose → the rise in prices. | W |
+| 031 | Complex noun phrases | C1 | Otni oldidan va ortidan kengaytirib, bitta zich ot birikmasi tuzasiz. | W R |
 
 ## G. Fe’l qoliplari, taqqoslash va miqdor (Verb patterns, comparison, quantity)
 
 | Unit | Mavzu | Daraja | Nimani o‘rgatadi | Imtihonda |
 |---|---|---|---|---|
-| 033 | Gerund or infinitive | B1–B2 | stop, remember, regret, try kabi fe’llardan keyingi shaklni tanlaysiz. | S W |
-| 034 | Comparison: modifiers and the more … the more | B1–B2 | far, slightly, by far bilan aniq taqqoslaysiz, grafik va jadvalni tasvirlaysiz. | W S |
-| 035 | Quantifiers and countability | B1 | few, a few, little, each, every, either, neither ni farqlaysiz. | W |
-| 036 | Articles in formal writing | B1–B2 | a, the va artiklsiz shaklni umumiy va aniq fikrda tanlaysiz. | W |
+| 032 | Gerund or infinitive | B1–B2 | stop, remember, regret, try kabi fe’llardan keyingi shaklni tanlaysiz. | S W |
+| 033 | Comparison: modifiers and the more … the more | B1–B2 | far, slightly, by far bilan aniq taqqoslaysiz, grafik va jadvalni tasvirlaysiz. | W S |
+| 034 | Quantifiers and countability | B1 | few, a few, little, each, every, either, neither ni farqlaysiz. | W |
+| 035 | Articles in formal writing | B1–B2 | a, the va artiklsiz shaklni umumiy va aniq fikrda tanlaysiz. | W |
 
 ## H. Yozish va gapirish uchun grammatika (Grammar for writing and speaking)
 
 | Unit | Mavzu | Daraja | Nimani o‘rgatadi | Imtihonda |
 |---|---|---|---|---|
-| 037 | Paraphrasing 1: synonyms and word forms | B2 | So‘z turkumini o‘zgartirib, fikrni boshqa so‘zlar bilan aytasiz. | W R L |
-| 038 | Paraphrasing 2: changing the structure | B2–C1 | Aktiv↔passiv, gap↔birikma, because↔because of almashtirish bilan fikrni qayta tuzasiz. | W R L |
-| 039 | Hedging and softening | C1 | tend to, it seems that, is likely to, to some extent bilan fikrni ehtiyotkor bildirasiz. | W S |
-| 040 | Formal and informal register | B2 | Qisqartmalar, phrasal verb va rasmiy so‘zni vaziyatga qarab tanlaysiz. | W |
-| 041 | Cohesion: reference, substitution and ellipsis | C1 | this, such, the former, do so, one bilan takrorsiz va bog‘liq matn yozasiz. | W |
-| 042 | Indirect and embedded questions | B1–B2 | Could you tell me where … ? kabi muloyim savol berasiz. | S |
+| 036 | Paraphrasing 1: synonyms and word forms | B2 | So‘z turkumini o‘zgartirib, fikrni boshqa so‘zlar bilan aytasiz. | W R L |
+| 037 | Paraphrasing 2: changing the structure | B2–C1 | Aktiv↔passiv, gap↔birikma, because↔because of almashtirish bilan fikrni qayta tuzasiz. | W R L |
+| 038 | Hedging and softening | C1 | tend to, it seems that, is likely to, to some extent bilan fikrni ehtiyotkor bildirasiz. | W S |
+| 039 | Formal and informal register | B2 | Qisqartmalar, phrasal verb va rasmiy so‘zni vaziyatga qarab tanlaysiz. | W |
+| 040 | Cohesion: reference, substitution and ellipsis | C1 | this, such, the former, do so, one bilan takrorsiz va bog‘liq matn yozasiz. | W |
+| 041 | Indirect and embedded questions | B1–B2 | Could you tell me where … ? kabi muloyim savol berasiz. | S |

@@ -1,0 +1,110 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 27. Reporting verbs",
+  "PdfPath": "cefr-027-reporting-verbs.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-027-reporting-verbs.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Reporting verbs",
+    "Subtitle": "O‘zlashtirish fe’llari va qoliplari · B2–C1",
+    "AccentHex": "#2F5D50"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 27-darsi.\n\nMavzu: O‘zlashtirish fe’llari va qoliplari.\n\nsaid va told har doim ham yetarli emas. Aniq fe’l gapning ma’nosini ham, ohangini ham beradi.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 27.1: Fe’l + to / fe’l + odam + to",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: to bilan keladigan fe’llar.\n\nAgree, offer, refuse, promise — to va fe’l: ▸ He refused to pay.\n\nAdvise, warn, remind, encourage — odam, keyin to: ▸ She advised me to rest.\n\nInkor: warned us not to swim."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 27.2: Fe’l + -ing / predlog + -ing",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: -ing bilan keladigan fe’llar.\n\nAdmit, deny, suggest, recommend — -ing: ▸ He admitted taking the money.\n\nPredlog bilan: accuse of, apologise for, insist on: ▸ They accused him of lying.\n\nEng ko‘p xato: suggested me to go. To‘g‘risi: suggested going yoki suggested that I go."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi fe’lni to‘g‘ri shaklda yozing.\n\nMisol: ▸ He promised to call me back.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ She denied taking my pen. deny + -ing.\n\n▸ The doctor advised me to drink more water. advise + odam + to.\n\n▸ They accused her of cheating. of + -ing.\n\n▸ I suggest starting early. suggest + -ing."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Berilgan fe’l bilan o‘zlashtiring.\n\nMisol: ▸ He offered to carry my bag.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Tom admitted breaking the window.\n\n▸ She warned me not to walk alone at night.\n\n▸ Ali suggested taking a break."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ She suggested that I apply.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ He apologised for being late. for + -ing.\n\n▸ They refused to pay the bill. refuse + to.\n\n▸ She accused me of lying. of + -ing."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 4-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq — yozish. Uchta o‘zlashtirish fe’li bilan gap yozing:\n\nMasalan: ▸ My friend suggested taking an online course.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Defining and non-defining relative clauses (28-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

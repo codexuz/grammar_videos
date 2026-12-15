@@ -1,0 +1,137 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 12. Present simple and continuous",
+  "PdfPath": "cefr-012-present-simple-and-continuous.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-012-present-simple-and-continuous.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Present simple and continuous",
+    "Subtitle": "Present simple va continuous; holat fe’llari · B1",
+    "AccentHex": "#A3124A"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 12-darsi.\n\nMavzu: present simple va continuous; holat fe’llari.\n\nSpeaking’ning birinchi qismida o‘zingiz, ishingiz va kundalik hayotingiz haqida gapirasiz. Bu ikki zamon shu yerda kerak.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 12.1: Present simple",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: present simple.\n\nDoimiy holat va odat: ▸ I work in a bank. ▸ She goes to the gym twice a week.\n\nUmumiy haqiqat va jadval: ▸ The museum opens at nine.\n\nAlways, usually, often kabi so‘zlar asosiy fe’ldan oldin, lekin be’dan keyin keladi.\n\n[QALAM: -s qo‘shimchasini aylana bilan belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 12.2: Present continuous",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: present continuous.\n\nAyni damdagi harakat: ▸ I’m cooking.\n\nVaqtinchalik holat: ▸ I’m living with my aunt this year. Doim emas, hozircha.\n\nO‘zgarish va tendensiya: ▸ Prices are rising. Writing’da grafik tasvirlashda juda kerak.\n\nAlways bilan continuous — jahl chiqaradigan odat: ▸ He’s always losing his keys!"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi fe’lni to‘g‘ri shaklda yozing.\n\nMisol: ▸ My brother is working in Dubai this year.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ We usually have dinner at seven. odat.\n\n▸ Look! It is snowing. ayni damda.\n\n▸ The number of tourists is growing every year. tendensiya.\n\n▸ The train leaves at 6:15. jadval."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. Jadval 12.3: Holat fe’llari (state verbs)",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: holat fe’llari.\n\nKnow, believe, like, want, own kabi fe’llar harakat emas, holat. Ular continuous’da kelmaydi.\n\n▸ I know the answer. I am knowing emas.\n\nLekin ma’no o‘zgarsa, mumkin: ▸ I think it’s a good idea — bu fikrim. ▸ I’m thinking about moving — o‘ylab yuribman.\n\nHave — egalik: she has a car. Lekin having lunch — tushlik qilyapti."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ I want a new phone.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ This bag belongs to my sister. belong — holat fe’li.\n\n▸ He goes to work by bus every day. odat.\n\n▸ I don’t understand the question. holat fe’li.\n\n▸ We’re having dinner now, can I call you later? ayni damda."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Mos shaklni yozing.\n\nMisol: ▸ I think that English is easier than Chinese.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ She is thinking of changing her job. jarayon.\n\n▸ What do you think about the new teacher? fikr so‘ralyapti.\n\n▸ We are having a great time in Samarkand! vaqt o‘tkazmoq.\n\n▸ They have three children. egalik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq. Aylanaga D (doimiy) yoki V (vaqtinchalik) yozing.\n\nMisol: ▸ I’m staying at a hotel until I find a flat. — V\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "12. 4-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 12,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ My parents live in Namangan. — D doimiy holat.\n\n▸ I’m working nights this month. — V this month.\n\n▸ She teaches maths at a school. — D kasb.\n\n▸ Unemployment is falling. — V o‘zgarish jarayoni."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "13. 5-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 13,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "5-mashq — yozish. O‘zingiz haqida uchta gap yozing:\n\nMasalan: ▸ I usually walk to work, but this week I’m taking the bus.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Narrative tenses (13-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

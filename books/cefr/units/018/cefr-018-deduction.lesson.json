@@ -1,0 +1,128 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 18. Deduction",
+  "PdfPath": "cefr-018-deduction.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-018-deduction.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Deduction",
+    "Subtitle": "Taxmin: must, might, can’t (have) · B2",
+    "AccentHex": "#2B3A67"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 18-darsi.\n\nMavzu: taxmin: must, might, can’t (have).\n\nSpeaking’da rasmni tasvirlaganda «Bu odamlar kim bo‘lishi mumkin?» degan savollar beriladi. Javob — taxmin modallari.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 18.1: Hozirgi taxmin",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: hozirgi holat haqida taxmin.\n\nMust — deyarli aniq: ▸ The lights are on. They must be at home.\n\nMight, may, could — mumkin.\n\nCan’t — bo‘lishi mumkin emas: ▸ He can’t be hungry — he’s just eaten.\n\nDiqqat: taxminda mustn’t ishlatilmaydi, can’t ishlatiladi.\n\nRasmni tasvirlashda: ▸ They must be having a party."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Mos modalni yozing.\n\nMisol: ▸ She’s wearing a uniform. She must be a nurse.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ That can’t be Ali — he’s in London this week. mumkin emas.\n\n▸ I’m not sure where Laylo is. She might be in the library. aniq emas.\n\n▸ You’ve been travelling all day. You must be exhausted. deyarli aniq.\n\n▸ This bag can’t be mine — mine is black. mumkin emas."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. Jadval 18.2: O‘tmish haqida taxmin",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: o‘tmish haqida taxmin.\n\nModal, have va uchinchi shakl.\n\n▸ The road is wet. It must have rained — yomg‘ir yoqqan bo‘lsa kerak.\n\n▸ He might have missed the bus — balki avtobusdan qolgandir.\n\n▸ She can’t have seen me — u meni ko‘rgan bo‘lishi mumkin emas.\n\n[QALAM: have va uchinchi shaklni belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Qavsdagi so‘zlar bilan to‘ldiring.\n\nMisol: ▸ The window is broken. Someone must have broken it.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ He didn’t answer. He might have been asleep. balki.\n\n▸ She can’t have finished already — she only started at ten. mumkin emas.\n\n▸ They’re very late. They may have got lost. balki.\n\n▸ You must have been happy when you passed. aniq."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Berilgan modal bilan qayta yozing.\n\nMisol: ▸ He must have forgotten.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ She might be ill.\n\n▸ It can’t be true.\n\n▸ They may have gone home."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 4-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ He can’t be serious — it’s a joke.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ She must have forgotten our meeting. have + 3-shakl.\n\n▸ They can’t have gone far. 3-shakl: gone.\n\n▸ It might have rained last night. o‘tmish."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "12. 5-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 12,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "5-mashq — yozish. Rasmga qarab taxmin qilgandek uchta gap yozing:\n\nMasalan: ▸ The man in the photo must be a teacher.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Past modals (19-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

@@ -1,0 +1,314 @@
+{
+ "topic": "Future forms",
+ "topicUz": "Kelasi zamon shakllari",
+ "lead": "anor",
+ "levels": [
+  "B1",
+  "B2",
+  "C1"
+ ],
+ "youtube": {
+  "titles": [
+   "will, going to, will be doing, will have done | CEFR 15-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 15-dars.",
+   "Kelasi zamon shakllari: will, going to, present continuous, future continuous, future perfect. Bashoratda ishonch darajasi."
+  ],
+  "pinned": "Kelajagingiz haqida uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "future forms",
+   "future perfect",
+   "going to",
+   "will"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "will, going to va present continuous ni farqlaysiz",
+    "Future continuous va future perfect ni ishlatasiz",
+    "Bashoratni ishonch darajasi bilan aytasiz"
+   ],
+   "words": [
+    "{k:will}",
+    "{k:going to}",
+    "{k:will be}",
+    "{k:will have}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 15-darsi.",
+    "Mavzu: kelasi zamon shakllari.",
+    "Kelajak haqida ingliz tilida bitta zamon emas, bir necha shakl bor. Har biri boshqa ma’no beradi.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "15.1",
+   "title": "will, going to, present continuous",
+   "rows": [
+    {
+     "ex": [
+      "I{v:’ll} help you with that.",
+      "I think it {v:will} rain."
+     ],
+     "note": "{k:will}: hozir qabul qilingan qaror, va’da, fikrga asoslangan bashorat."
+    },
+    {
+     "ex": [
+      "I{v:’m going to} study medicine.",
+      "Look at the sky — it{v:’s going to} rain."
+     ],
+     "note": "{k:going to}: oldindan rejalashtirilgan niyat; dalilga asoslangan bashorat."
+    },
+    {
+     "ex": [
+      "I{v:’m meeting} Ali at six tonight."
+     ],
+     "note": "Present continuous: kelishilgan uchrashuv, aniq reja."
+    },
+    {
+     "ex": [
+      "The train {v:leaves} at 8:40."
+     ],
+     "note": "Present simple: jadval."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: kelajakning to‘rt shakli.",
+    "Will — hozir qabul qilingan qaror yoki fikr: ▸ I’ll help you with that.",
+    "Going to — oldindan reja, yoki ko‘rinib turgan dalil: ▸ Look at the sky — it’s going to rain.",
+    "Present continuous — kelishilgan uchrashuv: ▸ I’m meeting Ali at six.",
+    "Present simple — jadval: ▸ The train leaves at 8:40."
+   ],
+   "level": [
+    "B1"
+   ],
+   "chapter": "will / going to"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "Mos shaklni tanlang",
+   "instr": "Qavsdagi fe’lni mos kelasi zamon shaklida yozing.",
+   "example": {
+    "en": "— The phone is ringing. — I ___ (get) it.",
+    "a": "’ll get"
+   },
+   "items": [
+    {
+     "en": "We ___ (fly) to Antalya on Saturday. The tickets are booked.",
+     "a": "are flying",
+     "why": "kelishilgan."
+    },
+    {
+     "en": "Be careful! You ___ (fall)!",
+     "a": "’re going to fall",
+     "why": "dalil."
+    },
+    {
+     "en": "The exam ___ (start) at 9 a.m. tomorrow.",
+     "a": "starts",
+     "why": "jadval."
+    },
+    {
+     "en": "I’ve decided. I ___ (apply) for that job.",
+     "a": "’m going to apply",
+     "why": "niyat."
+    }
+   ],
+   "ref": "Jadval 15.1"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "chart",
+   "n": "15.2",
+   "title": "Future continuous va future perfect",
+   "rows": [
+    {
+     "ex": [
+      "This time tomorrow I{v:’ll be lying} on the beach."
+     ],
+     "note": "{k:will be} + -ing: kelajakdagi paytda davom etayotgan harakat."
+    },
+    {
+     "ex": [
+      "By 2030{p:,} the city {v:will have built} a new metro line."
+     ],
+     "note": "{k:will have} + 3-shakl: kelajakdagi paytgacha tugagan bo‘ladi."
+    },
+    {
+     "ex": [
+      "{k:By} Friday{p:,} I{v:’ll have finished} the report."
+     ],
+     "note": "{k:by} + vaqt — future perfect’ning belgisi."
+    },
+    {
+     "ex": [
+      "{v:Will} you {v:be using} the car tonight?"
+     ],
+     "note": "Muloyim so‘rash."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: future continuous va future perfect.",
+    "Will be va -ing: kelajakdagi aniq paytda davom etadigan harakat: ▸ This time tomorrow I’ll be lying on the beach.",
+    "Will have va uchinchi shakl: kelajakdagi paytgacha tugagan bo‘ladi: ▸ By Friday, I’ll have finished the report.",
+    "By so‘zi future perfect’ning belgisi.",
+    "Writing’da prognoz uchun: ▸ By 2030, the city will have built a new metro line."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "will be / will have"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "gap",
+   "title": "will be doing yoki will have done?",
+   "instr": "Qavsdagi fe’lni yozing.",
+   "example": {
+    "en": "Don’t call at 8 — we ___ (have) dinner.",
+    "a": "’ll be having"
+   },
+   "items": [
+    {
+     "en": "By the end of the year, I ___ (save) enough money.",
+     "a": "’ll have saved",
+     "why": "by: tugaydi."
+    },
+    {
+     "en": "At noon tomorrow, she ___ (fly) over the Atlantic.",
+     "a": "’ll be flying",
+     "why": "davomiy."
+    },
+    {
+     "en": "By 2040, the population ___ (double).",
+     "a": "will have doubled",
+     "why": "by: tugaydi."
+    }
+   ],
+   "ref": "Jadval 15.2"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "chart",
+   "n": "15.3",
+   "title": "Bashorat: ishonch darajasi",
+   "rows": [
+    {
+     "ex": [
+      "Prices {k:will definitely} rise.",
+      "Prices {k:are bound to} rise."
+     ],
+     "note": "Juda ishonch."
+    },
+    {
+     "ex": [
+      "Prices {k:will probably} rise.",
+      "Prices {k:are likely to} rise."
+     ],
+     "note": "Ehtimol katta."
+    },
+    {
+     "ex": [
+      "Prices {k:may / might} rise.",
+      "Prices {k:probably won’t} rise."
+     ],
+     "note": "Ehtimol bor / kichik."
+    },
+    {
+     "ex": [
+      "Prices {k:are unlikely to} rise."
+     ],
+     "note": "Ehtimol kam. Writing’da ehtiyotkor prognoz."
+    }
+   ],
+   "script": [
+    "Uchinchi jadval: bashoratda ishonch darajasi.",
+    "Juda ishonch: will definitely, are bound to.",
+    "Ehtimol katta: will probably, are likely to.",
+    "Ehtimol bor: may, might.",
+    "Ehtimol kam: are unlikely to, probably won’t.",
+    "Writing’da prognoz bersangiz, bu iboralar fikringizni ehtiyotkor va akademik qiladi."
+   ],
+   "level": [
+    "B2",
+    "C1"
+   ],
+   "chapter": "Bashorat"
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "I will meet my friend tonight. We booked a table.",
+    "fix": "I{v:’m meeting} my friend tonight. We booked a table."
+   },
+   "items": [
+    {
+     "en": "By next year I will finish my degree.",
+     "fix": "By next year I {v:will have finished} my degree.",
+     "why": "by + future perfect."
+    },
+    {
+     "en": "Prices will likely to rise.",
+     "fix": "Prices {k:are likely to} rise.",
+     "why": "be likely to."
+    },
+    {
+     "en": "When I will finish, I’ll call you.",
+     "fix": "When I {v:finish}, I’ll call you.",
+     "why": "vaqt gapida will yo‘q."
+    }
+   ],
+   "ref": "Jadval 15.1–15.3"
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "homework",
+   "label": "4-mashq: yozing",
+   "chapter": "4-mashq: yozing",
+   "title": "4-mashq: o‘zingiz yozing",
+   "task": "Kelajagingiz haqida uchta gap yozing:",
+   "prompts": [
+    "going to:",
+    "By 2030 I will have …",
+    "is likely to:"
+   ],
+   "next": "Used to, would, be/get used to (16-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "4-mashq — yozish. Kelajagingiz haqida uchta gap yozing:",
+    "Masalan: ▸ By 2030, I will have graduated from university.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Used to, would, be/get used to (16-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

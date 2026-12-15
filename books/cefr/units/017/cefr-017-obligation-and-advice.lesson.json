@@ -1,0 +1,119 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 17. Obligation and advice",
+  "PdfPath": "cefr-017-obligation-and-advice.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-017-obligation-and-advice.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Obligation and advice",
+    "Subtitle": "Majburiyat va maslahat · B1",
+    "AccentHex": "#2B3A67"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 17-darsi.\n\nMavzu: majburiyat va maslahat.\n\nSpeaking’da qoidalar, maslahatlar va muammo yechimlari haqida gapirasiz. Writing 1-qismda xatda maslahat berasiz.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 17.1: must va have to",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: must va have to.\n\nMust — o‘zim muhim deb bilaman: ▸ I must call my mother tonight.\n\nHave to — tashqi qoida: ▸ Students have to wear a uniform.\n\nMust’ning o‘tmish shakli yo‘q. O‘tmishda had to, kelajakda will have to.\n\n[QALAM: must va have to’ni aylana bilan belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 17.2: mustn’t va don’t have to",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: eng muhim farq.\n\nMustn’t — taqiq, mumkin emas: ▸ You mustn’t smoke here.\n\nDon’t have to — shart emas: ▸ You don’t have to pay. It’s free.\n\nNeedn’t ham shart emas degani.\n\nO‘zbek tilida «shart emas» va «mumkin emas» farqli, ingliz tilida ham shunday. Adashtirmang."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Mos shaklni yozing.\n\nMisol: ▸ You mustn’t touch that wire — it’s dangerous!\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ You don’t have to come if you’re busy. shart emas.\n\n▸ Passengers mustn’t use phones during take-off. taqiq.\n\n▸ Tomorrow is Sunday, so I don’t have to get up early. shart emas.\n\n▸ You mustn’t tell anyone. It’s a secret. taqiq."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. Jadval 17.3: Maslahat: should, ought to, had better",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: maslahat.\n\nShould va ought to — maslahat: ▸ You should see a doctor.\n\nHad better — kuchli maslahat, ogohlantirish: ▸ You’d better leave now, or you’ll miss the train.\n\nInkor: had better not.\n\nWriting’da xat yozganda: If I were you, I’d … va Why don’t you …? juda tabiiy."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Bo‘sh joyga mos so‘zni yozing.\n\nMisol: ▸ It’s cold. You should take a jacket.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ In Japan you have to drive on the left. It’s the law. tashqi qoida.\n\n▸ I must remember to buy milk. o‘z fikri.\n\n▸ We ’d better hurry, or we’ll miss the start. ogohlantirish.\n\n▸ Last year I had to work every Saturday. o‘tmish."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ You must wear a seatbelt.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Yesterday I had to stay at home. o‘tmish: had to.\n\n▸ You should rest more. should + fe’l.\n\n▸ You had better ask the teacher. had better + fe’l.\n\n▸ Does she have to work on Sundays? savolda have to."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq — yozish. Do‘stingiz ingliz tili imtihoniga tayyorlanyapti. Unga uchta maslahat yozing:\n\nMasalan: ▸ You should practise speaking every day.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Deduction: must, might, can’t (18-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

@@ -1,0 +1,305 @@
+{
+ "topic": "Relative clauses",
+ "topicUz": "Aniqlovchi ergash gaplar: who, which, that, whose",
+ "lead": "behi",
+ "levels": [
+  "B1",
+  "B2"
+ ],
+ "youtube": {
+  "titles": [
+   "who, which, that, whose — relative clauses va vergul | CEFR 28-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 28-dars.",
+   "Aniqlovchi ergash gaplar: who, which, that, whose, where, when. Defining va non-defining, vergul qoidasi."
+  ],
+  "pinned": "Oilangiz haqida nisbiy gap bilan uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "relative clauses",
+   "who which that",
+   "non-defining"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "who, which, that, whose, where ni to‘g‘ri tanlaysiz",
+    "Aniqlovchi va izohlovchi gapni farqlaysiz",
+    "Vergul qoidasini bilasiz"
+   ],
+   "words": [
+    "{c:who}",
+    "{c:which}",
+    "{c:whose}",
+    "{c:where}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 28-darsi.",
+    "Mavzu: aniqlovchi ergash gaplar: who, which, that, whose.",
+    "Nisbiy gap otni aniqlaydi va ikki gapni bittaga birlashtiradi. Yozma ishda murakkab gaplar uchun eng zarur vosita.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "28.1",
+   "title": "Nisbiy olmoshlar",
+   "rows": [
+    {
+     "ex": [
+      "The woman {u:{c:who} lives next door} is a doctor."
+     ],
+     "note": "{c:who}: odam."
+    },
+    {
+     "ex": [
+      "The phone {u:{c:which} I bought} is broken."
+     ],
+     "note": "{c:which}: narsa, hayvon."
+    },
+    {
+     "ex": [
+      "The man {u:{c:whose} car was stolen} called the police."
+     ],
+     "note": "{c:whose}: egalik (kimning)."
+    },
+    {
+     "ex": [
+      "The city {u:{c:where} I was born} is small.",
+      "The day {u:{c:when} we met} was rainy."
+     ],
+     "note": "{c:where}: joy; {c:when}: vaqt."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: nisbiy olmoshlar.",
+    "Who — odam uchun: ▸ The woman who lives next door is a doctor.",
+    "Which — narsa uchun. Whose — kimning: ▸ The man whose car was stolen.",
+    "Where — joy, when — vaqt.",
+    "[QALAM: nisbiy gapni qavsga oling]"
+   ],
+   "level": [
+    "B1"
+   ],
+   "chapter": "who / which"
+  },
+  {
+   "type": "chart",
+   "n": "28.2",
+   "title": "Aniqlovchi va izohlovchi",
+   "rows": [
+    {
+     "ex": [
+      "Students {u:{c:who} study hard} usually pass."
+     ],
+     "note": "{h:Aniqlovchi}: qaysi biri ekanini aytadi. Vergul yo‘q. that ham mumkin."
+    },
+    {
+     "ex": [
+      "My brother{p:,} {u:{c:who} lives in Seoul}{p:,} is an engineer."
+     ],
+     "note": "{h:Izohlovchi}: qo‘shimcha ma’lumot. Ikki tomonida vergul. that — mumkin emas."
+    },
+    {
+     "ex": [
+      "The book {u:(that) I read}",
+      "!My mother{x:, that} is a teacher, …"
+     ],
+     "note": "Aniqlovchida olmosh to‘ldiruvchi bo‘lsa, tushib qolishi mumkin."
+    },
+    {
+     "ex": [
+      "He passed{p:,} {c:which} surprised everyone."
+     ],
+     "note": "which butun gapga ishora qiladi."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: aniqlovchi va izohlovchi nisbiy gap.",
+    "Aniqlovchi — qaysi biri ekanini aytadi, vergul yo‘q: ▸ Students who study hard usually pass.",
+    "Izohlovchi — qo‘shimcha ma’lumot, ikki tomonida vergul: ▸ My brother, who lives in Seoul, is an engineer.",
+    "Izohlovchi gapda that ishlatilmaydi.",
+    "Which butun gapga ham ishora qiladi: ▸ He passed, which surprised everyone."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "Vergul"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "Nisbiy olmosh",
+   "instr": "who, which, whose yoki where ni yozing.",
+   "example": {
+    "en": "That’s the café ___ we first met.",
+    "a": "where"
+   },
+   "items": [
+    {
+     "en": "I have a friend ___ father is a pilot.",
+     "a": "whose",
+     "why": "egalik."
+    },
+    {
+     "en": "The laptop ___ I bought last year is slow.",
+     "a": "which",
+     "why": "narsa."
+    },
+    {
+     "en": "People ___ exercise live longer.",
+     "a": "who",
+     "why": "odam."
+    },
+    {
+     "en": "She missed the bus, ___ made her late.",
+     "a": "which",
+     "why": "butun gap."
+    }
+   ],
+   "ref": "Jadval 28.1, 28.2",
+   "bank": [
+    "who",
+    "which",
+    "whose",
+    "where"
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "punct",
+   "title": "Vergul kerakmi?",
+   "instr": "Izohlovchi gaplarga vergul qo‘ying.",
+   "example": {
+    "en": "Tashkent{p:,} which is the capital{p:,} has a metro."
+   },
+   "items": [
+    {
+     "en": "The teacher who helped me has retired.",
+     "why": "Aniqlovchi: vergul yo‘q."
+    },
+    {
+     "en": "My father{p:,} who is 60{p:,} still works.",
+     "why": "Otam bitta: izohlovchi."
+    },
+    {
+     "en": "The flat that we rented was tiny.",
+     "why": "Aniqlovchi."
+    },
+    {
+     "en": "We visited Khiva{p:,} where my aunt lives.",
+     "why": "Izohlovchi."
+    }
+   ],
+   "ref": "Jadval 28.2"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "join",
+   "title": "Bitta gapga birlashtiring",
+   "instr": "Nisbiy olmosh bilan birlashtiring.",
+   "example": {
+    "en": "I met a girl. Her sister is a singer.",
+    "word": "whose",
+    "fix": "I met a girl {c:whose} sister is a singer."
+   },
+   "items": [
+    {
+     "en": "Bukhara is beautiful. I spent my holiday there.",
+     "word": "where",
+     "fix": "Bukhara{p:,} {c:where} I spent my holiday{p:,} is beautiful."
+    },
+    {
+     "en": "The film was boring. We saw it last night.",
+     "word": "which",
+     "fix": "The film {c:which} we saw last night was boring."
+    },
+    {
+     "en": "My teacher speaks five languages. She is from Kazan.",
+     "word": "who",
+     "fix": "My teacher{p:,} {c:who} is from Kazan{p:,} speaks five languages."
+    }
+   ],
+   "ref": "Jadval 28.1, 28.2"
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "task",
+   "n": 4,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "The man which called you is here.",
+    "fix": "The man {c:who} called you is here."
+   },
+   "items": [
+    {
+     "en": "My sister, that lives in Fergana, is a nurse.",
+     "fix": "My sister{p:,} {c:who} lives in Fergana{p:,} is a nurse.",
+     "why": "izohlovchida that yo‘q."
+    },
+    {
+     "en": "This is the book what I told you about.",
+     "fix": "This is the book {c:which} I told you about.",
+     "why": "what emas."
+    },
+    {
+     "en": "The house where I grew up in is old.",
+     "fix": "The house {c:where} I grew up is old.",
+     "why": "in ortiqcha."
+    }
+   ],
+   "ref": "Jadval 28.1, 28.2"
+  },
+  {
+   "type": "answers",
+   "of": 4
+  },
+  {
+   "type": "homework",
+   "label": "5-mashq: yozing",
+   "chapter": "5-mashq: yozing",
+   "title": "5-mashq: o‘zingiz yozing",
+   "task": "Oilangiz haqida uchta gap yozing:",
+   "prompts": [
+    "… who …",
+    "…, which …,",
+    "… whose …"
+   ],
+   "next": "Reduced relative clauses (29-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "5-mashq — yozish. Oilangiz haqida uchta gap yozing:",
+    "Masalan: ▸ My uncle, who lives in Bukhara, is a doctor.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Reduced relative clauses (29-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

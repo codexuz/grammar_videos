@@ -1,0 +1,137 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 8. Noun clauses",
+  "PdfPath": "cefr-008-noun-clauses.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-008-noun-clauses.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Noun clauses",
+    "Subtitle": "Ot ergash gaplar: that, what, whether · B2",
+    "AccentHex": "#08868E"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 8-darsi.\n\nMavzu: ot ergash gaplar: that, what, whether.\n\nOt ergash gap — butun bir clause ot o‘rnida keladi: ega yoki to‘ldiruvchi bo‘ladi.\n\nWriting’da fikr bildirish uchun eng ko‘p ishlatiladigan tuzilma.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 8.1: that clause",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: that clause.\n\nFikr fe’llaridan keyin: ▸ I think that the plan will work. That’ni tushirib qoldirish mumkin.\n\nThat clause ega bo‘lishi mumkin, lekin bu juda rasmiy. Odatda it bilan boshlaymiz: ▸ It surprised everyone that he lied.\n\nWriting’da: It is clear that, it is true that — fikrni ishonchli bildiradi.\n\n[QALAM: that clause’ni binafsha chiziq bilan belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 8.2: wh- clause: so‘z tartibi",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: wh- clause va so‘z tartibi.\n\nSavolda: ▸ Where does he live? Ot ergash gapda: ▸ I don’t know where he lives. Does yo‘q, tartib oddiy.\n\nSavol tartibini qoldirish — eng ko‘p uchraydigan xato.\n\nWh- clause ega ham bo‘ladi: ▸ What you said is true.\n\n[QALAM: ega va fe’lni belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Savolni berilgan boshlanish bilan yozing.\n\nMisol: ▸ Do you know where the station is?\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Nobody knows why she left.\n\n▸ Can you tell me how much it costs?\n\n▸ I’m not sure what time the shop opens."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. Jadval 8.3: whether va if",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: whether va if.\n\nHa yoki yo‘q savoli ot ergash gapga aylanganda whether yoki if ishlatamiz: ▸ I don’t know if he will come.\n\nGap boshida, predlogdan keyin va to bilan faqat whether.\n\n▸ It depends on whether it rains.\n\nWhether or not — yoki yo‘qmi. Writing uchun rasmiy va aniq."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Bo‘sh joyga mos so‘zni yozing.\n\nMisol: ▸ What you need is a good rest.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ It is obvious that the city needs more parks. fikr: It is … that.\n\n▸ I can’t remember whether I locked the door. ha/yo‘q: -mi.\n\n▸ What she said made me angry. aytgan narsasi.\n\n▸ The question is whether we can afford it. -mi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ Can you tell me where the bank is?\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ I don’t understand what this word means. does yo‘q.\n\n▸ Whether he is guilty is not clear. gap boshida whether.\n\n▸ I’m not sure whether he will agree or not. or not bilan whether.\n\n▸ It depends on whether we have time. predlogdan keyin whether."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq. Mos iborani yozing.\n\nMisol: ▸ It is clear that technology has changed our lives.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "12. 4-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 12,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ What we need to discuss is how we can reduce traffic. ega o‘rnida wh- clause.\n\n▸ Many experts believe that prices will fall. fikr fe’li + that.\n\n▸ Whether online learning works depends on the student. gap boshida."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "13. 5-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 13,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "5-mashq — yozish. Ta’lim haqida uchta gap yozing:\n\nMasalan: ▸ It is clear that good teachers make a difference.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Participle clauses (9-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

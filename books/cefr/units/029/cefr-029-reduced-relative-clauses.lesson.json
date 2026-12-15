@@ -1,0 +1,110 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 29. Reduced relative clauses",
+  "PdfPath": "cefr-029-reduced-relative-clauses.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-029-reduced-relative-clauses.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Reduced relative clauses",
+    "Subtitle": "Qisqartirilgan nisbiy gap; predlog + which · C1",
+    "AccentHex": "#6B6A00"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 29-darsi.\n\nMavzu: qisqartirilgan nisbiy gap; predlog + which.\n\nC1 darajadagi akademik matnda nisbiy gaplar qisqa va zich bo‘ladi.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 29.1: Qisqartirish",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: nisbiy gapni qisqartirish.\n\nFaol: who is standing — standing: ▸ The man standing there is my boss.\n\nPassiv: which were built — built: ▸ The houses built in 1960 are unsafe.\n\nThe first, the last, the only’dan keyin to: ▸ He was the first person to arrive.\n\nReading’da uzun gaplarni tushunish uchun bu qoidani bilish shart."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi fe’lni -ing, -ed yoki to shaklida yozing.\n\nMisol: ▸ Most of the goods sold in this shop are local.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Passengers travelling to Moscow should go to Gate 5. faol.\n\n▸ She was the only student to pass the test. the only + to.\n\n▸ The report published yesterday shows a rise. passiv."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. Jadval 29.2: Predlog + which / whom",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: predlog bilan nisbiy olmosh.\n\nOg‘zaki: the house which I grew up in. Rasmiy: the house in which I grew up.\n\nOdam uchun: to whom, with whom.\n\nMiqdor bilan: ▸ There were forty students, most of whom passed.\n\nPredlogdan keyin that ishlatilmaydi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Predlog + which / whom bilan qayta yozing.\n\nMisol: ▸ This is the company for which I work.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ The man to whom I talked was rude.\n\n▸ I bought ten apples, some of which were bad.\n\n▸ She has two sons, both of whom are doctors."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ The person to whom I wrote never answered.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ The topic about which we argued was politics. predlog + which.\n\n▸ He was the last person to leave the office. the last + to.\n\n▸ I have many friends, most of whom live abroad. comma splice."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 4-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq — yozish. Rasmiy uslubda uchta gap yozing:\n\nMasalan: ▸ The school in which I studied was built in 1985.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Nominalisation (30-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

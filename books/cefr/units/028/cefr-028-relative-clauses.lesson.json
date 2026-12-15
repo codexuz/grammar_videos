@@ -1,0 +1,128 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 28. Relative clauses",
+  "PdfPath": "cefr-028-relative-clauses.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-028-relative-clauses.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Relative clauses",
+    "Subtitle": "Aniqlovchi ergash gaplar: who, which, that, whose · B1–B2",
+    "AccentHex": "#6B6A00"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 28-darsi.\n\nMavzu: aniqlovchi ergash gaplar: who, which, that, whose.\n\nNisbiy gap otni aniqlaydi va ikki gapni bittaga birlashtiradi. Yozma ishda murakkab gaplar uchun eng zarur vosita.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 28.1: Nisbiy olmoshlar",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: nisbiy olmoshlar.\n\nWho — odam uchun: ▸ The woman who lives next door is a doctor.\n\nWhich — narsa uchun. Whose — kimning: ▸ The man whose car was stolen.\n\nWhere — joy, when — vaqt.\n\n[QALAM: nisbiy gapni qavsga oling]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 28.2: Aniqlovchi va izohlovchi",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: aniqlovchi va izohlovchi nisbiy gap.\n\nAniqlovchi — qaysi biri ekanini aytadi, vergul yo‘q: ▸ Students who study hard usually pass.\n\nIzohlovchi — qo‘shimcha ma’lumot, ikki tomonida vergul: ▸ My brother, who lives in Seoul, is an engineer.\n\nIzohlovchi gapda that ishlatilmaydi.\n\nWhich butun gapga ham ishora qiladi: ▸ He passed, which surprised everyone."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. who, which, whose yoki where ni yozing.\n\nMisol: ▸ That’s the café where we first met.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ I have a friend whose father is a pilot. egalik.\n\n▸ The laptop which I bought last year is slow. narsa.\n\n▸ People who exercise live longer. odam.\n\n▸ She missed the bus, which made her late. butun gap."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Izohlovchi gaplarga vergul qo‘ying.\n\nMisol: ▸ Tashkent, which is the capital, has a metro.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ The teacher who helped me has retired. Aniqlovchi: vergul yo‘q.\n\n▸ My father, who is 60, still works. Otam bitta: izohlovchi.\n\n▸ The flat that we rented was tiny. Aniqlovchi.\n\n▸ We visited Khiva, where my aunt lives. Izohlovchi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Nisbiy olmosh bilan birlashtiring.\n\nMisol: ▸ I met a girl whose sister is a singer.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Bukhara, where I spent my holiday, is beautiful.\n\n▸ The film which we saw last night was boring.\n\n▸ My teacher, who is from Kazan, speaks five languages."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 4-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ The man who called you is here.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ My sister, who lives in Fergana, is a nurse. izohlovchida that yo‘q.\n\n▸ This is the book which I told you about. what emas.\n\n▸ The house where I grew up is old. in ortiqcha."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "12. 5-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 12,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "5-mashq — yozish. Oilangiz haqida uchta gap yozing:\n\nMasalan: ▸ My uncle, who lives in Bukhara, is a doctor.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Reduced relative clauses (29-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

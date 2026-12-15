@@ -1,0 +1,253 @@
+{
+ "topic": "Third and mixed conditionals",
+ "topicUz": "3-tur va aralash shart gaplar",
+ "lead": "zargarlik",
+ "levels": [
+  "B2"
+ ],
+ "youtube": {
+  "titles": [
+   "If I had known … — 3-tur va aralash shart gaplar | CEFR 21-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 21-dars.",
+   "Third conditional va mixed conditionals: o‘tmishdagi xayoliy shart va uning hozirgi natijasi."
+  ],
+  "pinned": "Hayotingiz haqida uchta shart gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "third conditional",
+   "mixed conditionals",
+   "B2"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "O‘tmishdagi xayoliy shartni aytasiz",
+    "O‘tmish sabab va hozirgi natijani bog‘laysiz",
+    "Shart gaplarni qisqartirasiz"
+   ],
+   "words": [
+    "{c:if}",
+    "{k:had done}",
+    "{k:would have}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 21-darsi.",
+    "Mavzu: 3-tur va aralash shart gaplar.",
+    "3-tur — o‘tmishni o‘zgartirib bo‘lmaydi, lekin «agar shunday bo‘lganida» deb tasavvur qilamiz.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "21.1",
+   "title": "Third conditional",
+   "rows": [
+    {
+     "ex": [
+      "{c:If} I {v:had studied}{p:,} I {v:would have passed}."
+     ],
+     "note": "if + past perfect, would have + 3-shakl: o‘tmishdagi xayoliy shart."
+    },
+    {
+     "ex": [
+      "{c:If} we {v:hadn’t missed} the bus{p:,} we {v:wouldn’t have been} late."
+     ],
+     "note": "Haqiqatda: avtobusdan qoldik va kechikdik."
+    },
+    {
+     "ex": [
+      "She {v:might have won} {c:if} she {v:had trained} more."
+     ],
+     "note": "would o‘rnida might / could have."
+    },
+    {
+     "ex": [
+      "!If I {x:would have known}, I would have helped."
+     ],
+     "note": "if gapida would have yo‘q."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: third conditional.",
+    "If va past perfect, keyin would have va uchinchi shakl.",
+    "▸ If I had studied, I would have passed. Haqiqatda o‘qimadim va o‘tmadim.",
+    "Would o‘rniga might have yoki could have ham bo‘ladi.",
+    "Xato: if I would have known. If qismida had known.",
+    "[QALAM: had va would have’ni belgilang]"
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "3-tur"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "3-tur shart gap",
+   "instr": "Qavsdagi fe’llarni to‘g‘ri shaklda yozing.",
+   "example": {
+    "en": "If I ___ (know) you were ill, I would have visited you.",
+    "a": "had known"
+   },
+   "items": [
+    {
+     "en": "We ___ (not / get) lost if we had taken a map.",
+     "a": "wouldn’t have got",
+     "why": "natija."
+    },
+    {
+     "en": "If she ___ (leave) earlier, she would have caught the train.",
+     "a": "had left",
+     "why": "shart."
+    },
+    {
+     "en": "They ___ (win) if their best player hadn’t been injured.",
+     "a": "would have won",
+     "why": "natija."
+    }
+   ],
+   "ref": "Jadval 21.1"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "chart",
+   "n": "21.2",
+   "title": "Aralash shart (mixed)",
+   "rows": [
+    {
+     "ex": [
+      "{c:If} I {v:had taken} that job{p:,} I {v:would be} rich now."
+     ],
+     "note": "O‘tmish shart → hozirgi natija: if + past perfect, would + fe’l."
+    },
+    {
+     "ex": [
+      "{c:If} I {v:were} more patient{p:,} I {v:wouldn’t have shouted} at him."
+     ],
+     "note": "Hozirgi xususiyat → o‘tmish natija: if + past, would have + 3-shakl."
+    },
+    {
+     "ex": [
+      "{c:If} she {v:hadn’t moved} abroad{p:,} she {v:would be living} here {k:now}."
+     ],
+     "note": "now, today — aralash shartning belgisi."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: aralash shart gaplar.",
+    "O‘tmishdagi shart, hozirgi natija: ▸ If I had taken that job, I would be rich now.",
+    "Hozirgi xususiyat, o‘tmishdagi natija: ▸ If I were more patient, I wouldn’t have shouted at him. Men sabrsizman — shuning uchun baqirdim.",
+    "Now va today kabi so‘zlar aralash shartga ishora qiladi.",
+    "C1 darajaga chiqish uchun juda foydali tuzilma."
+   ],
+   "level": [
+    "B2",
+    "C1"
+   ],
+   "chapter": "Aralash"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "join",
+   "title": "Shart gap tuzing",
+   "instr": "Haqiqatni shart gapga aylantiring.",
+   "example": {
+    "en": "I didn’t set an alarm, so I overslept.",
+    "word": "If",
+    "fix": "{c:If} I {v:had set} an alarm{p:,} I {v:wouldn’t have overslept}."
+   },
+   "items": [
+    {
+     "en": "I didn’t learn to swim, so I can’t swim now.",
+     "word": "If",
+     "fix": "{c:If} I {v:had learnt} to swim{p:,} I {v:could swim} now."
+    },
+    {
+     "en": "He isn’t careful, so he broke the vase.",
+     "word": "If",
+     "fix": "{c:If} he {v:were} careful{p:,} he {v:wouldn’t have broken} the vase."
+    },
+    {
+     "en": "We didn’t book, so we didn’t get a table.",
+     "word": "If",
+     "fix": "{c:If} we {v:had booked}{p:,} we {v:would have got} a table."
+    }
+   ],
+   "ref": "Jadval 21.1, 21.2"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "If I would have seen him, I would have told him.",
+    "fix": "{c:If} I {v:had seen} him, I would have told him."
+   },
+   "items": [
+    {
+     "en": "If she had studied medicine, she would have been a doctor now.",
+     "fix": "{c:If} she had studied medicine, she {v:would be} a doctor now.",
+     "why": "now: aralash."
+    },
+    {
+     "en": "If we had left on time, we would arrive earlier.",
+     "fix": "{c:If} we had left on time, we {v:would have arrived} earlier.",
+     "why": "o‘tmish natija."
+    },
+    {
+     "en": "If I knew about the party, I would have come.",
+     "fix": "{c:If} I {v:had known} about the party, I would have come.",
+     "why": "past perfect."
+    }
+   ],
+   "ref": "Jadval 21.1, 21.2"
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "homework",
+   "label": "4-mashq: yozing",
+   "chapter": "4-mashq: yozing",
+   "title": "4-mashq: o‘zingiz yozing",
+   "task": "Hayotingiz haqida uchta shart gap yozing:",
+   "prompts": [
+    "If I had …, I would have …",
+    "If I had …, I would … now.",
+    "If I were …, I wouldn’t have …"
+   ],
+   "next": "Wish, if only, would rather (22-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "4-mashq — yozish. Hayotingiz haqida uchta shart gap yozing:",
+    "Masalan: ▸ If I had started English at school, I would speak it fluently now.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Wish, if only, would rather (22-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

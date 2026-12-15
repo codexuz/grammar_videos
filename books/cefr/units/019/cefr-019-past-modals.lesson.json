@@ -1,0 +1,119 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 19. Past modals",
+  "PdfPath": "cefr-019-past-modals.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-019-past-modals.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Past modals",
+    "Subtitle": "O‘tmish modallari: should have, could have, needn’t have · B2–C1",
+    "AccentHex": "#2B3A67"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 19-darsi.\n\nMavzu: O‘tmish modallari: should have, could have, needn’t have.\n\nAfsus, tanqid va «boshqacha bo‘lishi mumkin edi» degan fikrlar uchun o‘tmish modallari kerak.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 19.1: should have / shouldn’t have",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: should have.\n\nShould have va uchinchi shakl — qilishim kerak edi, lekin qilmadim: ▸ I should have studied harder.\n\nShouldn’t have — qilmasligim kerak edi, lekin qildim: ▸ You shouldn’t have said that.\n\nOught to have — rasmiyroq, Writing’da tanqid uchun.\n\n[QALAM: have va uchinchi shaklni belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 19.2: could have / couldn’t have",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: could have va would have.\n\nCould have — imkoniyat bor edi, ishlatilmadi: ▸ You could have asked me for help!\n\nXavf: ▸ You could have been hurt. Bo‘lishi mumkin edi.\n\nCouldn’t have — imkonsiz edi: ▸ I couldn’t have done it without you.\n\nWould have — niyat bor edi: ▸ I would have come, but I was ill."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi fe’l bilan to‘ldiring.\n\nMisol: ▸ I failed. I should have studied more.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Why did you walk? I could have given you a lift. imkoniyat bor edi.\n\n▸ You shouldn’t have shouted at him. He was upset. tanqid.\n\n▸ I would have called you, but my phone was dead. niyat.\n\n▸ We were lucky. The accident could have been much worse. bo‘lishi mumkin edi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. Jadval 19.3: needn’t have va didn’t need to",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: needn’t have va didn’t need to.\n\nNeedn’t have — qildim, lekin keragi yo‘q ekan: ▸ I needn’t have taken an umbrella. It didn’t rain.\n\nDidn’t need to — keragi yo‘q edi, odatda qilmadim ham.\n\nC1 darajadagi nozik farq. Reading savollarida ko‘p uchraydi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Harakat bajarilganmi? Aylanaga H (ha) yoki Y (yo‘q) yozing.\n\nMisol: ▸ I needn’t have cooked so much food. — H\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ I didn’t need to cook — we ate out. — Y didn’t need to.\n\n▸ You should have told me. — Y aytilmagan.\n\n▸ You shouldn’t have told her. — H aytilgan.\n\n▸ We needn’t have booked a table. — H band qilingan."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ I should have studied harder.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ You could have told me earlier. 3-shakl.\n\n▸ We needn’t have hurried. needn’t have + 3-shakl.\n\n▸ She should have called the police. should have."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq — yozish. O‘tmishdagi bir voqea haqida uchta gap yozing:\n\nMasalan: ▸ I should have started learning English earlier.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Zero, first and second conditionals (20-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

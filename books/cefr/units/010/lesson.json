@@ -1,0 +1,302 @@
+{
+ "topic": "Cleft sentences",
+ "topicUz": "Cleft gaplar: urg‘u berish",
+ "lead": "firuza",
+ "levels": [
+  "C1"
+ ],
+ "youtube": {
+  "titles": [
+   "It was Ali who … / What I need is … — cleft sentences | CEFR 10-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 10-dars.",
+   "Cleft gaplar: It is … that, What … is, All … is. Speaking va Writing’da urg‘u berish."
+  ],
+  "pinned": "Shahringiz haqida cleft gaplar bilan uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "cleft sentences",
+   "emphasis",
+   "C1 speaking"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "It is … that bilan bir qismni ajratasiz",
+    "What … is bilan asosiy fikrni ta’kidlaysiz",
+    "Speaking’da fikrni kuchli bildirasiz"
+   ],
+   "words": [
+    "{k:It was}",
+    "{k:What}",
+    "{k:All}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 10-darsi.",
+    "Mavzu: cleft gaplar: urg‘u berish.",
+    "Cleft — «bo‘lingan» degani. Bitta gapni ikkiga bo‘lib, kerakli qismiga urg‘u beramiz.",
+    "O‘zbek tilida buni ohang yoki «aynan» so‘zi bilan qilamiz.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "10.1",
+   "title": "It is / was … that",
+   "rows": [
+    {
+     "ex": [
+      "Ali broke the window yesterday."
+     ],
+     "note": "Oddiy gap."
+    },
+    {
+     "ex": [
+      "{k:It was} {h:Ali} {k:who} broke the window.",
+      "{k:It was} {h:the window} {k:that} Ali broke.",
+      "{k:It was} {h:yesterday} {k:that} Ali broke it."
+     ],
+     "note": "It + be + ajratilgan qism + that/who + qolgan qism: «aynan …»."
+    },
+    {
+     "ex": [
+      "{k:It’s not} the price {k:that} worries me{p:,} {k:it’s} the quality."
+     ],
+     "note": "Ikki narsani qarama-qarshi qo‘yish."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: It is … that.",
+    "Oddiy gap: ▸ Ali broke the window yesterday.",
+    "Qaysi qismga urg‘u bersak, o‘sha It was va that orasiga keladi.",
+    "▸ It was Ali who broke the window. Ya’ni aynan Ali, boshqa odam emas.",
+    "▸ It was yesterday that Ali broke it. Aynan kecha.",
+    "Speaking’da juda foydali: ▸ It’s not the price that worries me, it’s the quality."
+   ],
+   "level": [
+    "B2",
+    "C1"
+   ],
+   "chapter": "It is … that"
+  },
+  {
+   "type": "chart",
+   "n": "10.2",
+   "title": "What … is / was",
+   "rows": [
+    {
+     "ex": [
+      "I need {h:a long holiday}.",
+      "{k:What} I need {k:is} {h:a long holiday}."
+     ],
+     "note": "What + clause + be + urg‘u berilgan qism."
+    },
+    {
+     "ex": [
+      "{k:What} happened {k:was that} the bus broke down."
+     ],
+     "note": "Voqeani tushuntirish: What happened was (that) …"
+    },
+    {
+     "ex": [
+      "{k:What} I did {k:was} (to) call the police."
+     ],
+     "note": "Harakatga urg‘u: What … did was (to) + fe’l."
+    },
+    {
+     "ex": [
+      "{k:All} I want {k:is} some sleep.",
+      "{k:The reason why} I left {k:was} the noise."
+     ],
+     "note": "Shunga o‘xshash: All …, The thing …, The reason why …"
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: What … is.",
+    "▸ What I need is a long holiday. Menga kerak bo‘lgan narsa — uzoq ta’til.",
+    "Voqeani tushuntirish: ▸ What happened was that the bus broke down.",
+    "Harakatga urg‘u: ▸ What I did was call the police.",
+    "All, the thing, the reason why bilan ham shu qolip ishlaydi.",
+    "[QALAM: what va is’ni aylana bilan belgilang]"
+   ],
+   "level": [
+    "C1"
+   ],
+   "chapter": "What … is"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "join",
+   "title": "It … that bilan yozing",
+   "instr": "Ajratilgan qismga urg‘u bering.",
+   "example": {
+    "en": "My sister found the keys.",
+    "word": "It was … who",
+    "fix": "{k:It was} my sister {k:who} found the keys."
+   },
+   "items": [
+    {
+     "en": "I met him in Bukhara.",
+     "word": "It was … that",
+     "fix": "{k:It was} in Bukhara {k:that} I met him."
+    },
+    {
+     "en": "The noise annoys me, not the heat.",
+     "word": "It’s … that",
+     "fix": "{k:It’s} the noise {k:that} annoys me, not the heat."
+    },
+    {
+     "en": "He told me the truth only last week.",
+     "word": "It was … that",
+     "fix": "{k:It was} only last week {k:that} he told me the truth."
+    }
+   ],
+   "ref": "Jadval 10.1"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "join",
+   "title": "What … bilan yozing",
+   "instr": "What yoki All bilan qayta yozing.",
+   "example": {
+    "en": "I love the old architecture.",
+    "word": "What … is",
+    "fix": "{k:What} I love {k:is} the old architecture."
+   },
+   "items": [
+    {
+     "en": "We need more time.",
+     "word": "What … is",
+     "fix": "{k:What} we need {k:is} more time."
+    },
+    {
+     "en": "I want a quiet room.",
+     "word": "All … is",
+     "fix": "{k:All} I want {k:is} a quiet room."
+    },
+    {
+     "en": "She opened a small café.",
+     "word": "What … did was",
+     "fix": "{k:What} she did {k:was} open a small café."
+    }
+   ],
+   "ref": "Jadval 10.2"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "chart",
+   "n": "10.3",
+   "title": "Speaking va Writing’da",
+   "rows": [
+    {
+     "ex": [
+      "{k:What I’d like to say is that} both sides are right."
+     ],
+     "note": "Fikr boshlash."
+    },
+    {
+     "ex": [
+      "{k:What surprised me most was} the price."
+     ],
+     "note": "Tajriba haqida gapirish."
+    },
+    {
+     "ex": [
+      "{k:It is} education {k:that} changes society{p:,} not laws."
+     ],
+     "note": "Writing’da kuchli tezis."
+    },
+    {
+     "ex": [
+      "!What I need {x:it is} a holiday."
+     ],
+     "note": "Xato: ortiqcha «it»."
+    }
+   ],
+   "script": [
+    "Uchinchi jadval: imtihonda qanday ishlatamiz.",
+    "Speaking’da fikr boshlash: ▸ What I’d like to say is that …",
+    "Tajriba: ▸ What surprised me most was the price.",
+    "Writing’da tezis: ▸ It is education that changes society, not laws.",
+    "Xato: what I need it is — it ortiqcha. O‘zbekcha «menga keragi — bu …» dan keladi."
+   ],
+   "level": [
+    "C1"
+   ],
+   "chapter": "Imtihonda"
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "What I like it is the food.",
+    "fix": "{k:What} I like {k:is} the food."
+   },
+   "items": [
+    {
+     "en": "It was my brother which told me.",
+     "fix": "{k:It was} my brother {k:who} told me.",
+     "why": "odam: who."
+    },
+    {
+     "en": "What I did was I called a taxi.",
+     "fix": "{k:What} I did {k:was} call a taxi.",
+     "why": "was + fe’l."
+    },
+    {
+     "en": "What surprised me were the price.",
+     "fix": "{k:What} surprised me {k:was} the price.",
+     "why": "what + was."
+    }
+   ],
+   "ref": "Jadval 10.1–10.3"
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "homework",
+   "label": "4-mashq: yozing",
+   "chapter": "4-mashq: yozing",
+   "title": "4-mashq: o‘zingiz yozing",
+   "task": "Shahringiz haqida cleft gaplar bilan uchta gap yozing:",
+   "prompts": [
+    "What I like most is …",
+    "It is … that …",
+    "All … is …"
+   ],
+   "next": "Inversion for emphasis (11-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "4-mashq — yozish. Shahringiz haqida cleft gaplar bilan uchta gap yozing:",
+    "Masalan: ▸ What I like most about my city is its parks.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Inversion for emphasis (11-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 37. Paraphrasing 2: changing the structure",
+  "PdfPath": "cefr-037-paraphrasing-2-changing-the-structure.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-037-paraphrasing-2-changing-the-structure.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Paraphrasing 2: changing the structure",
+    "Subtitle": "Paraphrasing 2: tuzilishni o‘zgartirish · B2–C1",
+    "AccentHex": "#8C3B1F"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 37-darsi.\n\nMavzu: paraphrasing 2: tuzilishni o‘zgartirish.\n\nKursdagi ko‘p mavzular shu yerda birlashadi: passiv, nominalizatsiya, bog‘lovchilar. Bular paraphrasing vositalari.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 37.1: Aktiv ↔ passiv",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: aktiv va passiv.\n\n▸ The government built a new road. ▸ A new road was built by the government.\n\nBajaruvchi people yoki they bo‘lsa, uni tushiramiz.\n\nPassiv haqida 24-darsda batafsil gaplashgan edik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 37.2: Clause ↔ ot birikma",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: clause va ot birikma.\n\nBecause it rained — because of the rain.\n\nAlthough he was ill — despite his illness.\n\nWhen he arrived — on his arrival.\n\nIf you don’t pay — without payment.\n\nBular imtihondagi transformation topshiriqlarida juda ko‘p uchraydi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Berilgan so‘z bilan bir xil ma’noni yozing.\n\nMisol: ▸ Despite the bad weather, the flight left on time.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ The match was cancelled because of the snow.\n\n▸ On her arrival, she called her parents.\n\n▸ Without a visa, you can’t enter."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. Jadval 37.3: Kirish qismini paraphrase qilish",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: Writing kirish qismi.\n\nTopshiriq: Some people think that children should learn a foreign language at primary school.\n\nParaphrase: It is often argued that learning a second language should start in the early years of education.\n\nUch vosita ishlatildi: fikr iborasi, so‘z turkumi va sinonim.\n\nSavolni ko‘chirib yozish ball bermaydi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Har bir qayta yozilgan gapda bitta xato bor.\n\nMisol: ▸ Because of the rise in prices, people bought less.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Despite his tiredness, he finished the race. despite + ot.\n\n▸ The new park was built last year. 3-shakl.\n\n▸ Without paying, you can’t enter. without + -ing."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq — yozish. Bu topshiriqni paraphrase qiling: «Many people believe that public transport should be free.»\n\nMasalan: ▸ It is widely believed that public transport should be free of charge.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Hedging and softening (38-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

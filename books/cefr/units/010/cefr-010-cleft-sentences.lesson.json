@@ -1,0 +1,119 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 10. Cleft sentences",
+  "PdfPath": "cefr-010-cleft-sentences.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-010-cleft-sentences.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Cleft sentences",
+    "Subtitle": "Cleft gaplar: urg‘u berish · C1",
+    "AccentHex": "#08868E"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 10-darsi.\n\nMavzu: cleft gaplar: urg‘u berish.\n\nCleft — «bo‘lingan» degani. Bitta gapni ikkiga bo‘lib, kerakli qismiga urg‘u beramiz.\n\nO‘zbek tilida buni ohang yoki «aynan» so‘zi bilan qilamiz.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 10.1: It is / was … that",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: It is … that.\n\nOddiy gap: ▸ Ali broke the window yesterday.\n\nQaysi qismga urg‘u bersak, o‘sha It was va that orasiga keladi.\n\n▸ It was Ali who broke the window. Ya’ni aynan Ali, boshqa odam emas.\n\n▸ It was yesterday that Ali broke it. Aynan kecha.\n\nSpeaking’da juda foydali: ▸ It’s not the price that worries me, it’s the quality."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 10.2: What … is / was",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: What … is.\n\n▸ What I need is a long holiday. Menga kerak bo‘lgan narsa — uzoq ta’til.\n\nVoqeani tushuntirish: ▸ What happened was that the bus broke down.\n\nHarakatga urg‘u: ▸ What I did was call the police.\n\nAll, the thing, the reason why bilan ham shu qolip ishlaydi.\n\n[QALAM: what va is’ni aylana bilan belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Ajratilgan qismga urg‘u bering.\n\nMisol: ▸ It was my sister who found the keys.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ It was in Bukhara that I met him.\n\n▸ It’s the noise that annoys me, not the heat.\n\n▸ It was only last week that he told me the truth."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. What yoki All bilan qayta yozing.\n\nMisol: ▸ What I love is the old architecture.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ What we need is more time.\n\n▸ All I want is a quiet room.\n\n▸ What she did was open a small café."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. Jadval 10.3: Speaking va Writing’da",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: imtihonda qanday ishlatamiz.\n\nSpeaking’da fikr boshlash: ▸ What I’d like to say is that …\n\nTajriba: ▸ What surprised me most was the price.\n\nWriting’da tezis: ▸ It is education that changes society, not laws.\n\nXato: what I need it is — it ortiqcha. O‘zbekcha «menga keragi — bu …» dan keladi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ What I like is the food.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ It was my brother who told me. odam: who.\n\n▸ What I did was call a taxi. was + fe’l.\n\n▸ What surprised me was the price. what + was."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq — yozish. Shahringiz haqida cleft gaplar bilan uchta gap yozing:\n\nMasalan: ▸ What I like most about my city is its parks.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Inversion for emphasis (11-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

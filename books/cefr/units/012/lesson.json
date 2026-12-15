@@ -1,0 +1,367 @@
+{
+ "topic": "Present simple and continuous",
+ "topicUz": "Present simple va continuous; holat fe’llari",
+ "lead": "anor",
+ "levels": [
+  "B1"
+ ],
+ "youtube": {
+  "titles": [
+   "Present simple yoki continuous? State verbs | CEFR 12-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 12-dars.",
+   "Present simple va present continuous: odat, vaqtinchalik holat, o‘zgarish. Holat fe’llari (know, want, belong)."
+  ],
+  "pinned": "Kundalik hayotingiz haqida uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "present simple",
+   "present continuous",
+   "state verbs",
+   "B1"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Odat va hozirgi harakatni farqlaysiz",
+    "Vaqtinchalik holat va o‘zgarishni aytasiz",
+    "Holat fe’llarini continuous’da ishlatmaysiz"
+   ],
+   "words": [
+    "{k:usually}",
+    "{k:now}",
+    "{k:these days}",
+    "{k:know}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 12-darsi.",
+    "Mavzu: present simple va continuous; holat fe’llari.",
+    "Speaking’ning birinchi qismida o‘zingiz, ishingiz va kundalik hayotingiz haqida gapirasiz. Bu ikki zamon shu yerda kerak.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "12.1",
+   "title": "Present simple",
+   "rows": [
+    {
+     "ex": [
+      "I {v:work} in a bank.",
+      "She {v:goes} to the gym twice a week."
+     ],
+     "note": "Doimiy holat va odat."
+    },
+    {
+     "ex": [
+      "Water {v:boils} at 100 °C.",
+      "The museum {v:opens} at nine."
+     ],
+     "note": "Umumiy haqiqat va jadval."
+    },
+    {
+     "ex": [
+      "{k:always}, {k:usually}, {k:often}, {k:sometimes}, {k:never}"
+     ],
+     "note": "Takror so‘zlari fe’ldan oldin, be’dan keyin: She is always late."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: present simple.",
+    "Doimiy holat va odat: ▸ I work in a bank. ▸ She goes to the gym twice a week.",
+    "Umumiy haqiqat va jadval: ▸ The museum opens at nine.",
+    "Always, usually, often kabi so‘zlar asosiy fe’ldan oldin, lekin be’dan keyin keladi.",
+    "[QALAM: -s qo‘shimchasini aylana bilan belgilang]"
+   ],
+   "level": [
+    "B1"
+   ],
+   "chapter": "Present simple"
+  },
+  {
+   "type": "chart",
+   "n": "12.2",
+   "title": "Present continuous",
+   "rows": [
+    {
+     "ex": [
+      "Sorry, I {v:’m cooking} — can I call you back?"
+     ],
+     "note": "Ayni damda bo‘layotgan harakat."
+    },
+    {
+     "ex": [
+      "I{v:’m living} with my aunt {k:this year}.",
+      "She{v:’s studying} for the exam {k:these days}."
+     ],
+     "note": "Vaqtinchalik holat: this week, these days, at the moment."
+    },
+    {
+     "ex": [
+      "Prices {v:are rising}.",
+      "The city {v:is getting} bigger."
+     ],
+     "note": "O‘zgarish va tendensiya (Writing’da grafik uchun)."
+    },
+    {
+     "ex": [
+      "He{v:’s always losing} his keys!"
+     ],
+     "note": "always + continuous: bezovta qiladigan odat."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: present continuous.",
+    "Ayni damdagi harakat: ▸ I’m cooking.",
+    "Vaqtinchalik holat: ▸ I’m living with my aunt this year. Doim emas, hozircha.",
+    "O‘zgarish va tendensiya: ▸ Prices are rising. Writing’da grafik tasvirlashda juda kerak.",
+    "Always bilan continuous — jahl chiqaradigan odat: ▸ He’s always losing his keys!"
+   ],
+   "level": [
+    "B1"
+   ],
+   "chapter": "Present continuous"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "Simple yoki continuous?",
+   "instr": "Qavsdagi fe’lni to‘g‘ri shaklda yozing.",
+   "example": {
+    "en": "My brother ___ (work) in Dubai this year.",
+    "a": "is working"
+   },
+   "items": [
+    {
+     "en": "We usually ___ (have) dinner at seven.",
+     "a": "have",
+     "why": "odat."
+    },
+    {
+     "en": "Look! It ___ (snow).",
+     "a": "is snowing",
+     "why": "ayni damda."
+    },
+    {
+     "en": "The number of tourists ___ (grow) every year.",
+     "a": "is growing",
+     "why": "tendensiya."
+    },
+    {
+     "en": "The train ___ (leave) at 6:15.",
+     "a": "leaves",
+     "why": "jadval."
+    }
+   ],
+   "ref": "Jadval 12.1, 12.2"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "chart",
+   "n": "12.3",
+   "title": "Holat fe’llari (state verbs)",
+   "rows": [
+    {
+     "ex": [
+      "I {v:know} the answer.",
+      "!I {x:am knowing} the answer."
+     ],
+     "note": "Holat fe’llari odatda continuous’da kelmaydi."
+    },
+    {
+     "ex": [
+      "Fikr: {k:know}, {k:believe}, {k:understand}, {k:mean}",
+      "His: {k:like}, {k:love}, {k:hate}, {k:want}, {k:prefer}",
+      "Egalik: {k:have}, {k:own}, {k:belong}, {k:need}"
+     ],
+     "note": "Asosiy guruhlar."
+    },
+    {
+     "ex": [
+      "I {v:think} it’s a good idea.",
+      "I{v:’m thinking} about moving."
+     ],
+     "note": "Ma’no o‘zgarsa, continuous mumkin: think (fikrim) / be thinking (o‘ylayapman)."
+    },
+    {
+     "ex": [
+      "She {v:has} a car.",
+      "She{v:’s having} lunch."
+     ],
+     "note": "have (egalik) / be having (ovqatlanmoq, vaqt o‘tkazmoq)"
+    }
+   ],
+   "script": [
+    "Uchinchi jadval: holat fe’llari.",
+    "Know, believe, like, want, own kabi fe’llar harakat emas, holat. Ular continuous’da kelmaydi.",
+    "▸ I know the answer. I am knowing emas.",
+    "Lekin ma’no o‘zgarsa, mumkin: ▸ I think it’s a good idea — bu fikrim. ▸ I’m thinking about moving — o‘ylab yuribman.",
+    "Have — egalik: she has a car. Lekin having lunch — tushlik qilyapti."
+   ],
+   "level": [
+    "B1",
+    "B2"
+   ],
+   "chapter": "Holat fe’llari"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "I am wanting a new phone.",
+    "fix": "I {v:want} a new phone."
+   },
+   "items": [
+    {
+     "en": "This bag is belonging to my sister.",
+     "fix": "This bag {v:belongs} to my sister.",
+     "why": "belong — holat fe’li."
+    },
+    {
+     "en": "He is go to work by bus every day.",
+     "fix": "He {v:goes} to work by bus every day.",
+     "why": "odat."
+    },
+    {
+     "en": "I don’t understanding the question.",
+     "fix": "I {v:don’t understand} the question.",
+     "why": "holat fe’li."
+    },
+    {
+     "en": "We have dinner now, can I call you later?",
+     "fix": "We{v:’re having} dinner now, can I call you later?",
+     "why": "ayni damda."
+    }
+   ],
+   "ref": "Jadval 12.1–12.3"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "gap",
+   "title": "think yoki am thinking?",
+   "instr": "Mos shaklni yozing.",
+   "example": {
+    "en": "I ___ that English is easier than Chinese.",
+    "a": "think"
+   },
+   "items": [
+    {
+     "en": "She ___ of changing her job.",
+     "a": "is thinking",
+     "why": "jarayon."
+    },
+    {
+     "en": "What ___ you ___ about the new teacher?",
+     "a": "do / think",
+     "why": "fikr so‘ralyapti."
+    },
+    {
+     "en": "We ___ a great time in Samarkand!",
+     "a": "are having",
+     "why": "vaqt o‘tkazmoq."
+    },
+    {
+     "en": "They ___ three children.",
+     "a": "have",
+     "why": "egalik."
+    }
+   ],
+   "ref": "Jadval 12.3"
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "task",
+   "n": 4,
+   "kind": "classify",
+   "title": "Odatmi yoki vaqtinchalikmi?",
+   "instr": "Aylanaga D (doimiy) yoki V (vaqtinchalik) yozing.",
+   "example": {
+    "en": "I’m staying at a hotel until I find a flat.",
+    "a": "V"
+   },
+   "items": [
+    {
+     "en": "My parents live in Namangan.",
+     "a": "D",
+     "why": "doimiy holat."
+    },
+    {
+     "en": "I’m working nights this month.",
+     "a": "V",
+     "why": "this month."
+    },
+    {
+     "en": "She teaches maths at a school.",
+     "a": "D",
+     "why": "kasb."
+    },
+    {
+     "en": "Unemployment is falling.",
+     "a": "V",
+     "why": "o‘zgarish jarayoni."
+    }
+   ],
+   "ref": "Jadval 12.1, 12.2",
+   "key": [
+    [
+     "D",
+     "doimiy"
+    ],
+    [
+     "V",
+     "vaqtinchalik"
+    ]
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 4
+  },
+  {
+   "type": "homework",
+   "label": "5-mashq: yozing",
+   "chapter": "5-mashq: yozing",
+   "title": "5-mashq: o‘zingiz yozing",
+   "task": "O‘zingiz haqida uchta gap yozing:",
+   "prompts": [
+    "Odat:",
+    "Hozir, vaqtinchalik:",
+    "Holat fe’li:"
+   ],
+   "next": "Narrative tenses (13-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "5-mashq — yozish. O‘zingiz haqida uchta gap yozing:",
+    "Masalan: ▸ I usually walk to work, but this week I’m taking the bus.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Narrative tenses (13-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

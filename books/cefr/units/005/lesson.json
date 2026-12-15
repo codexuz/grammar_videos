@@ -1,0 +1,397 @@
+{
+ "topic": "Contrast and concession",
+ "topicUz": "Qarama-qarshilik va to‘siqsizlik",
+ "lead": "firuza",
+ "levels": [
+  "B2"
+ ],
+ "youtube": {
+  "titles": [
+   "although, despite, whereas, however — farqi nimada? | CEFR 5-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 5-dars.",
+   "Qarama-qarshilik va to‘siqsizlik: although, even though, despite, in spite of, whereas, while, however, nevertheless."
+  ],
+  "pinned": "although, despite va whereas bilan bittadan gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "although",
+   "despite",
+   "in spite of",
+   "whereas",
+   "however"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "although va even though ni ishlatasiz",
+    "despite dan keyin to‘g‘ri shaklni qo‘yasiz",
+    "whereas va while bilan solishtirasiz"
+   ],
+   "words": [
+    "{c:although}",
+    "{c:despite}",
+    "{c:whereas}",
+    "{c:however}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 5-darsi.",
+    "Mavzu: qarama-qarshilik va to‘siqsizlik.",
+    "Writing 2-qismda ikki fikrni solishtirish va qarshi dalilni tan olish shart. Bunga shu bog‘lovchilar kerak.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "5.1",
+   "title": "although, even though, though",
+   "rows": [
+    {
+     "ex": [
+      "{c:Although} it was cold{p:,} we went out.",
+      "We went out {c:although} it was cold."
+     ],
+     "note": "{c:although} + clause: garchi … bo‘lsa ham."
+    },
+    {
+     "ex": [
+      "{c:Even though} I knew the answer{p:,} I said nothing."
+     ],
+     "note": "{c:even though} — kuchliroq: «hatto … bo‘lsa ham»."
+    },
+    {
+     "ex": [
+      "It was cold. We went out{p:,} {c:though}."
+     ],
+     "note": "{c:though} gap oxirida (og‘zaki) — «baribir»."
+    },
+    {
+     "ex": [
+      "!{x:Although} it was cold, {x:but} we went out."
+     ],
+     "note": "although va but birga kelmaydi."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: although, even though, though.",
+    "Although’dan keyin clause keladi: ▸ Although it was cold, we went out.",
+    "Even though kuchliroq, kutilmaganlikni ta’kidlaydi.",
+    "Though gap oxirida og‘zaki nutqda «baribir» ma’nosida.",
+    "Eslatma: although va but birga kelmaydi. Bu o‘zbek tilidan keladigan xato."
+   ],
+   "level": [
+    "B1",
+    "B2"
+   ],
+   "chapter": "although"
+  },
+  {
+   "type": "chart",
+   "n": "5.2",
+   "title": "despite va in spite of",
+   "rows": [
+    {
+     "ex": [
+      "{c:Despite} {k:the rain}{p:,} we went out.",
+      "{c:In spite of} {k:the rain}{p:,} we went out."
+     ],
+     "note": "{c:despite} / {c:in spite of} + ot."
+    },
+    {
+     "ex": [
+      "{c:Despite} {k:feeling tired}{p:,} she kept working."
+     ],
+     "note": "+ fe’l-ing."
+    },
+    {
+     "ex": [
+      "{c:Despite} {k:the fact that} it rained{p:,} we went out."
+     ],
+     "note": "Clause kerak bo‘lsa: + the fact that."
+    },
+    {
+     "ex": [
+      "!Despite {x:of} the rain, we went out.",
+      "!Despite {x:it rained}, we went out."
+     ],
+     "note": "despite of — xato. despite + clause — xato."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: despite va in spite of.",
+    "Ulardan keyin ot keladi: ▸ Despite the rain.",
+    "Yoki fe’l-ing: ▸ Despite feeling tired.",
+    "Clause kerak bo‘lsa, the fact that qo‘shamiz.",
+    "Despite of deyilmaydi! Of faqat in spite of’da bor.",
+    "[QALAM: despite’dan keyingi otni aylana bilan belgilang]"
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "despite"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "although yoki despite?",
+   "instr": "although yoki despite ni yozing.",
+   "example": {
+    "en": "___ the high price, the tickets sold out.",
+    "a": "Despite"
+   },
+   "items": [
+    {
+     "en": "___ the flat was small, it was comfortable.",
+     "a": "Although",
+     "why": "clause keladi."
+    },
+    {
+     "en": "___ having little money, they were happy.",
+     "a": "Despite",
+     "why": "-ing keladi."
+    },
+    {
+     "en": "She passed ___ she didn’t study much.",
+     "a": "although",
+     "why": "clause."
+    },
+    {
+     "en": "___ the fact that he was late, he got the job.",
+     "a": "Despite",
+     "why": "the fact that."
+    }
+   ],
+   "ref": "Jadval 5.1, 5.2",
+   "bank": [
+    "although",
+    "despite"
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "chart",
+   "n": "5.3",
+   "title": "whereas va while: solishtirish",
+   "rows": [
+    {
+     "ex": [
+      "Ali likes tea{p:,} {c:whereas} his wife prefers coffee."
+     ],
+     "note": "{c:whereas} — ikki narsani solishtiradi: «… esa»."
+    },
+    {
+     "ex": [
+      "{c:While} cities offer more jobs{p:,} villages are quieter."
+     ],
+     "note": "{c:while} ham shunday (ko‘pincha gap boshida)."
+    },
+    {
+     "ex": [
+      "In 2010 prices rose{p:,} {c:whereas} in 2020 they fell."
+     ],
+     "note": "Grafikni tasvirlashda juda foydali."
+    }
+   ],
+   "script": [
+    "Uchinchi jadval: whereas va while.",
+    "Ular ikki narsani yonma-yon qo‘yib solishtiradi: ▸ Ali likes tea, whereas his wife prefers coffee.",
+    "O‘zbekchada «… esa» deymiz.",
+    "While bu ma’noda ko‘pincha gap boshida keladi.",
+    "Grafik yoki jadvalni tasvirlaganda juda kerakli bog‘lovchi."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "whereas"
+  },
+  {
+   "type": "chart",
+   "n": "5.4",
+   "title": "however va nevertheless",
+   "rows": [
+    {
+     "ex": [
+      "The plan is cheap{p:.} {c:However}{p:,} it is slow.",
+      "The plan is cheap{p:;} {c:however}{p:,} it is slow."
+     ],
+     "note": "{c:however} ikki alohida gapni bog‘laydi: oldidan nuqta yoki nuqtali vergul, keyin vergul."
+    },
+    {
+     "ex": [
+      "He was ill{p:.} {c:Nevertheless}{p:,} he came."
+     ],
+     "note": "{c:nevertheless} — shunga qaramay (rasmiy)."
+    },
+    {
+     "ex": [
+      "!The plan is cheap{x:, however} it is slow."
+     ],
+     "note": "however’ni vergul bilan ulash — comma splice."
+    }
+   ],
+   "script": [
+    "To‘rtinchi jadval: however va nevertheless.",
+    "Bular bog‘lovchi emas, bog‘lovchi so‘z. Ikki alohida gapni bog‘laydi.",
+    "Oldidan nuqta yoki nuqtali vergul, keyin vergul.",
+    "Nevertheless — shunga qaramay, rasmiyroq.",
+    "Vergul bilan ulash xato — comma splice bo‘ladi."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "however"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "join",
+   "title": "Bitta gap tuzing",
+   "instr": "Berilgan so‘z bilan qayta yozing.",
+   "example": {
+    "en": "It was expensive. We bought it.",
+    "word": "despite",
+    "fix": "{c:Despite} the high price{p:,} we bought it."
+   },
+   "items": [
+    {
+     "en": "She was nervous. She gave a great speech.",
+     "word": "even though",
+     "fix": "{c:Even though} she was nervous{p:,} she gave a great speech."
+    },
+    {
+     "en": "Boys chose football. Girls chose volleyball.",
+     "word": "whereas",
+     "fix": "Boys chose football{p:,} {c:whereas} girls chose volleyball."
+    },
+    {
+     "en": "He had no experience. They hired him.",
+     "word": "in spite of",
+     "fix": "{c:In spite of} having no experience{p:,} he was hired."
+    }
+   ],
+   "ref": "Jadval 5.1–5.3"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "Despite of the noise, I slept well.",
+    "fix": "{c:Despite} the noise{p:,} I slept well."
+   },
+   "items": [
+    {
+     "en": "Although he is rich, but he is not happy.",
+     "fix": "{c:Although} he is rich{p:,} he is not happy.",
+     "why": "although + but — xato."
+    },
+    {
+     "en": "In spite of it was late, we continued.",
+     "fix": "{c:In spite of} the late hour{p:,} we continued.",
+     "why": "in spite of + ot."
+    },
+    {
+     "en": "The car is fast, however it is expensive.",
+     "fix": "The car is fast{p:;} {c:however}{p:,} it is expensive.",
+     "why": "however oldidan nuqtali vergul."
+    },
+    {
+     "en": "Despite she felt ill, she went to work.",
+     "fix": "{c:Although} she felt ill{p:,} she went to work.",
+     "why": "clause bilan although."
+    }
+   ],
+   "ref": "Jadval 5.1–5.4"
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "task",
+   "n": 4,
+   "kind": "gap",
+   "title": "Mos so‘zni tanlang",
+   "instr": "Bo‘sh joyga mos so‘zni yozing.",
+   "example": {
+    "en": "Online courses are flexible. ___, they need self-discipline.",
+    "a": "However"
+   },
+   "items": [
+    {
+     "en": "___ the bad weather, the event was a success.",
+     "a": "Despite",
+     "why": "+ ot."
+    },
+    {
+     "en": "My brother is tall, ___ I am quite short.",
+     "a": "whereas",
+     "why": "solishtirish."
+    },
+    {
+     "en": "___ she had a map, she got lost.",
+     "a": "Even though",
+     "why": "clause, kutilmagan."
+    },
+    {
+     "en": "The task was hard. ___, we finished on time.",
+     "a": "Nevertheless",
+     "why": "alohida gap."
+    }
+   ],
+   "ref": "Jadval 5.1–5.4",
+   "bank": [
+    "However",
+    "Despite",
+    "whereas",
+    "Even though",
+    "Nevertheless"
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 4
+  },
+  {
+   "type": "homework",
+   "label": "5-mashq: yozing",
+   "chapter": "5-mashq: yozing",
+   "title": "5-mashq: o‘zingiz yozing",
+   "task": "«Shahar yoki qishloq?» mavzusida uchta gap yozing:",
+   "prompts": [
+    "although:",
+    "despite:",
+    "whereas:"
+   ],
+   "next": "Purpose: to, in order to, so that (6-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "5-mashq — yozish. «Shahar yoki qishloq?» mavzusida uchta gap yozing:",
+    "Masalan: ▸ Although cities are noisy, they offer more opportunities.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Purpose: to, in order to, so that (6-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

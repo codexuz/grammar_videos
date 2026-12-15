@@ -1,0 +1,276 @@
+{
+ "topic": "Gerund or infinitive",
+ "topicUz": "-ing yoki to + fe’l",
+ "lead": "binafsha",
+ "levels": [
+  "B1",
+  "B2"
+ ],
+ "youtube": {
+  "titles": [
+   "-ing yoki to? stop, remember, try, regret | CEFR 32-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 32-dars.",
+   "Gerund va infinitive: fe’ldan keyingi shakl, ma’nosi o‘zgaradigan fe’llar, look forward to + -ing."
+  ],
+  "pinned": "Fe’l qoliplari bilan uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "gerund",
+   "infinitive",
+   "verb patterns"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Fe’ldan keyin -ing yoki to tanlaysiz",
+    "Ma’nosi o‘zgaradigan fe’llarni bilasiz",
+    "Predlogdan keyin -ing ishlatasiz"
+   ],
+   "words": [
+    "{k:enjoy}",
+    "{k:decide}",
+    "{k:stop}",
+    "{k:remember}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 32-darsi.",
+    "Mavzu: -ing yoki to + fe’l.",
+    "Har bir fe’lning o‘z qolipi bor. Ularni ro‘yxat bilan yodlash eng ishonchli yo‘l.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "32.1",
+   "title": "-ing va to bilan keladigan fe’llar",
+   "rows": [
+    {
+     "ex": [
+      "I {k:enjoy} {v:reading}.",
+      "She {k:avoided} {v:answering}."
+     ],
+     "note": "-ing: enjoy, avoid, finish, mind, consider, keep, suggest, can’t stand"
+    },
+    {
+     "ex": [
+      "We {k:decided} {v:to leave}.",
+      "He {k:hopes} {v:to win}."
+     ],
+     "note": "to: decide, hope, plan, want, agree, refuse, manage, afford"
+    },
+    {
+     "ex": [
+      "I {k:like} {v:swimming}. / I {k:like} {v:to swim}."
+     ],
+     "note": "Ikkalasi ham: like, love, hate, start, begin, continue"
+    },
+    {
+     "ex": [
+      "I’m interested {k:in} {v:learning}.",
+      "{k:After} {v:eating}{p:,} we left."
+     ],
+     "note": "Predlogdan keyin har doim -ing."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: -ing va to bilan keladigan fe’llar.",
+    "Enjoy, avoid, finish, mind, consider — -ing: ▸ I enjoy reading.",
+    "Decide, hope, plan, refuse, afford — to: ▸ We decided to leave.",
+    "Like, love, start — ikkalasi ham.",
+    "Predlogdan keyin doim -ing: interested in learning, after eating.",
+    "[QALAM: -ing va to’ni har xil rangda belgilang]"
+   ],
+   "level": [
+    "B1"
+   ],
+   "chapter": "-ing / to"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "-ing yoki to?",
+   "instr": "Qavsdagi fe’lni to‘g‘ri shaklda yozing.",
+   "example": {
+    "en": "I can’t afford ___ (buy) a new car.",
+    "a": "to buy"
+   },
+   "items": [
+    {
+     "en": "Would you mind ___ (open) the window?",
+     "a": "opening",
+     "why": "mind + -ing."
+    },
+    {
+     "en": "They managed ___ (finish) on time.",
+     "a": "to finish",
+     "why": "manage + to."
+    },
+    {
+     "en": "She’s good at ___ (draw).",
+     "a": "drawing",
+     "why": "predlog + -ing."
+    },
+    {
+     "en": "He keeps ___ (forget) my name.",
+     "a": "forgetting",
+     "why": "keep + -ing."
+    }
+   ],
+   "ref": "Jadval 32.1"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "chart",
+   "n": "32.2",
+   "title": "Ma’no o‘zgaradigan fe’llar",
+   "rows": [
+    {
+     "ex": [
+      "I {k:stopped} {v:smoking}.",
+      "I {k:stopped} {v:to smoke}."
+     ],
+     "note": "stop + -ing: tashladim. stop + to: biror ish qilish uchun to‘xtadim."
+    },
+    {
+     "ex": [
+      "{k:Remember} {v:to lock} the door.",
+      "I {k:remember} {v:locking} it."
+     ],
+     "note": "remember + to: unutmang (keyin). remember + -ing: eslayman (oldin)."
+    },
+    {
+     "ex": [
+      "I {k:regret} {v:telling} him.",
+      "We {k:regret} {v:to inform} you …"
+     ],
+     "note": "regret + -ing: afsusdaman. regret + to: rasmiy xabar."
+    },
+    {
+     "ex": [
+      "{k:Try} {v:to open} it.",
+      "{k:Try} {v:adding} salt."
+     ],
+     "note": "try + to: harakat qiling. try + -ing: sinab ko‘ring."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: ma’nosi o‘zgaradigan fe’llar.",
+    "Stop smoking — chekishni tashladim. Stop to smoke — chekish uchun to‘xtadim.",
+    "Remember to lock — qulflashni unutmang. Remember locking — qulflaganimni eslayman.",
+    "Regret telling — aytganimdan afsusdaman. Regret to inform — rasmiy xabar.",
+    "Try to open — ochishga harakat qiling. Try adding salt — tuz qo‘shib ko‘ring."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "stop / remember"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "gap",
+   "title": "Ma’noga qarab tanlang",
+   "instr": "Qavsdagi fe’lni to‘g‘ri shaklda yozing.",
+   "example": {
+    "en": "I’ll never forget ___ (see) the sea for the first time.",
+    "a": "seeing"
+   },
+   "items": [
+    {
+     "en": "We stopped ___ (buy) petrol on the way.",
+     "a": "to buy",
+     "why": "maqsad."
+    },
+    {
+     "en": "Did you remember ___ (call) your mum?",
+     "a": "to call",
+     "why": "unutmadingmi."
+    },
+    {
+     "en": "If it doesn’t work, try ___ (restart) it.",
+     "a": "restarting",
+     "why": "sinab ko‘r."
+    },
+    {
+     "en": "I regret ___ (not / study) harder.",
+     "a": "not studying",
+     "why": "afsus."
+    }
+   ],
+   "ref": "Jadval 32.2"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "I look forward to hear from you.",
+    "fix": "I look forward to {v:hearing} from you."
+   },
+   "items": [
+    {
+     "en": "She suggested to go by train.",
+     "fix": "She suggested {v:going} by train.",
+     "why": "suggest + -ing."
+    },
+    {
+     "en": "I’m used to work at night.",
+     "fix": "I’m used to {v:working} at night.",
+     "why": "predlog to + -ing."
+    },
+    {
+     "en": "They agreed helping us.",
+     "fix": "They agreed {v:to help} us.",
+     "why": "agree + to."
+    }
+   ],
+   "ref": "Jadval 32.1, 32.2"
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "homework",
+   "label": "4-mashq: yozing",
+   "chapter": "4-mashq: yozing",
+   "title": "4-mashq: o‘zingiz yozing",
+   "task": "O‘zingiz haqida uchta gap yozing:",
+   "prompts": [
+    "I enjoy …",
+    "I’ve decided …",
+    "I’ll never forget …"
+   ],
+   "next": "Comparison (33-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "4-mashq — yozish. O‘zingiz haqida uchta gap yozing:",
+    "Masalan: ▸ I enjoy reading, but I’ve decided to read more in English.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Comparison (33-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

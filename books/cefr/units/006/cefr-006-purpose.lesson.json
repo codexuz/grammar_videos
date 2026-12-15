@@ -1,0 +1,137 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 6. Purpose",
+  "PdfPath": "cefr-006-purpose.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-006-purpose.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Purpose",
+    "Subtitle": "Maqsad: to, in order to, so as to, so that · B1–B2",
+    "AccentHex": "#08868E"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 6-darsi.\n\nMavzu: maqsad: to, in order to, so as to, so that.\n\n«Nima uchun?» degan savolga javob — maqsad. Speaking’da ham, Writing’da ham har kuni kerak.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 6.1: to, in order to, so as to",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: to, in order to, so as to.\n\nTo + fe’l — maqsad: ▸ I went to the bank to get some money.\n\nIn order to va so as to — rasmiyroq, yozma ishga mos.\n\nO‘zbeklar ko‘p qiladigan xato: for get money. For’dan keyin fe’l emas, ot keladi: for some money.\n\n[QALAM: maqsadni bildiruvchi qismning tagiga chizing]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 6.2: Inkor maqsad",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: inkor maqsad. «… qilmaslik uchun».\n\nSo as not to yoki in order not to: ▸ I wrote it down so as not to forget it.\n\nFaqat not to deyish maqsad ma’nosida noto‘g‘ri eshitiladi.\n\nYoki so that va inkor modal: so that I wouldn’t forget it."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. to, so as not to yoki for ni yozing.\n\nMisol: ▸ He went to the shop for some bread.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ He went to the shop to buy some bread. + fe’l.\n\n▸ I set two alarms so as not to oversleep. inkor maqsad.\n\n▸ She saved money for her holiday. + ot.\n\n▸ We whispered so as not to disturb anyone. inkor maqsad."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. Jadval 6.3: so that + clause",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: so that.\n\nSo that’dan keyin to‘liq clause va odatda modal fe’l keladi.\n\nHozir yoki kelajak uchun can yoki will, o‘tmish uchun could yoki would.\n\nMuhim: harakatni bajaruvchi va maqsad egasi har xil bo‘lsa, faqat so that ishlaydi: ▸ I left early so that my son could catch the bus.\n\n[QALAM: ikkala egani aylana bilan belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. can, could, won’t yoki wouldn’t ni yozing.\n\nMisol: ▸ I’m saving so that I can buy a car next year.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ He took a taxi so that he wouldn’t be late. o‘tmish, inkor.\n\n▸ Turn on the light so that we can see. hozir.\n\n▸ She repeated it so that everyone could hear. o‘tmish.\n\n▸ I’ll write it down so that I won’t forget. kelajak, inkor."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Berilgan so‘z bilan qayta yozing.\n\nMisol: ▸ I went to the library in order to study.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ She took notes so as not to forget anything.\n\n▸ The teacher spoke loudly so that the students could hear.\n\n▸ We booked early so as to get cheap tickets."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ I came here to improve my English.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "12. 4-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 12,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ She runs every day to stay fit. for to — xato.\n\n▸ I left a note so that he would know where I was. o‘tmish: would.\n\n▸ We left early so that my sister could rest. ega boshqa: so that."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "13. 5-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 13,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "5-mashq — yozish. Nima uchun ingliz tilini o‘rganyapsiz? Uchta gap yozing:\n\nMasalan: ▸ I am learning English in order to study abroad.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Linking adverbials (7-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

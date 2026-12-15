@@ -1,0 +1,110 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 22. Wish, if only, would rather",
+  "PdfPath": "cefr-022-wish-if-only-would-rather.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-022-wish-if-only-would-rather.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Wish, if only, would rather",
+    "Subtitle": "wish, if only, would rather, it’s time · B2",
+    "AccentHex": "#8A5A00"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 22-darsi.\n\nMavzu: wish, if only, would rather, it’s time.\n\nBu tuzilmalarda zamon «bir qadam orqaga» suriladi. Hozir haqida — past, o‘tmish haqida — past perfect.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 22.1: wish va if only",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: wish va if only.\n\nHozir haqida afsus: wish va past: ▸ I wish I had more free time.\n\nO‘tmish haqida: wish va past perfect: ▸ I wish I had studied harder.\n\nBoshqa odamdan norozilik: wish va would: ▸ I wish you would stop talking.\n\nIf only — xuddi shu, lekin hissiyroq.\n\nO‘zingiz haqida wish I would deyilmaydi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi fe’lni to‘g‘ri shaklda yozing.\n\nMisol: ▸ I wish I could speak Chinese.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ I wish I hadn’t eaten so much last night. o‘tmish.\n\n▸ She wishes she lived closer to work. hozir.\n\n▸ I wish my neighbours would turn the music down. norozilik.\n\n▸ If only I had been there yesterday! o‘tmish."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. Jadval 22.2: would rather va it’s time",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: would rather va it’s time.\n\nWould rather va fe’l — afzal ko‘raman: ▸ I’d rather stay at home tonight.\n\nBoshqa odam haqida — past: ▸ I’d rather you didn’t tell anyone.\n\nIt’s time va past — vaqti allaqachon keldi: ▸ It’s time we left.\n\nIt’s high time — Writing’da tanqid uchun kuchli: ▸ It’s high time the city built more schools."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Qavsdagi fe’lni yozing.\n\nMisol: ▸ It’s time you got a job.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ I’d rather walk than take the bus. o‘zim.\n\n▸ I’d rather you didn’t smoke in the car. boshqa odam.\n\n▸ It’s high time the government did something. past."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ I wish I had a bigger flat.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ I wish I hadn’t said that yesterday. o‘tmish.\n\n▸ It’s time we went home. past.\n\n▸ I’d rather you didn’t come. past."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 4-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq — yozish. O‘zingiz haqida uchta gap yozing:\n\nMasalan: ▸ I wish I had more time to read.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Inverted conditionals (23-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

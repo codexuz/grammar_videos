@@ -1,0 +1,119 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 24. The passive",
+  "PdfPath": "cefr-024-the-passive.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-024-the-passive.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "The passive",
+    "Subtitle": "Majhul nisbat: barcha zamonlar va modallar · B1–B2",
+    "AccentHex": "#2F5D50"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 24-darsi.\n\nMavzu: majhul nisbat: barcha zamonlar va modallar.\n\nPassiv — harakatni kim qilgani emas, harakatning o‘zi muhim bo‘lganda ishlatiladi.\n\nWriting 1-qismda jarayon diagrammasi va Reading matnlarida juda ko‘p uchraydi.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 24.1: Passivning tuzilishi",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: passivning tuzilishi.\n\nBe va uchinchi shakl: ▸ Cars are made here.\n\nZamonni be fe’li ko‘rsatadi: was built, is being repaired, have been published.\n\nKelasi zamonda will be, past perfect’da had been.\n\nKim qilgani muhim bo‘lsa, by qo‘shamiz. Ko‘pincha kerak emas.\n\n[QALAM: be va uchinchi shaklni belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi fe’lni passivda yozing.\n\nMisol: ▸ English is spoken all over the world.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ The museum was opened in 1975. o‘tmish.\n\n▸ A new hospital is being built at the moment. hozir jarayonda.\n\n▸ Three people have been arrested since Monday. present perfect.\n\n▸ The winners will be announced next week. kelasi zamon."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. Jadval 24.2: Modallar bilan passiv",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: modal fe’llar bilan passiv.\n\nModal, be va uchinchi shakl: ▸ The form must be signed.\n\nInkor: ▸ The problem can’t be solved quickly.\n\nO‘tmish: modal, have been va uchinchi shakl: ▸ The letter should have been sent yesterday.\n\nKo‘p xato: must signed. Be tushib qolmasin."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. Jadval 24.3: Jarayonni tasvirlash",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: jarayonni tasvirlash.\n\nWriting 1-qismda jarayon diagrammasi chiqsa, present simple passive ishlatamiz: ▸ First, the cotton is picked.\n\nKetma-ketlik so‘zlari: first, then, after that, finally.\n\nAfter being va uchinchi shakl: after being dyed.\n\nIkkinchi fe’lda be’ni takrorlamaslik mumkin: are packed and sent."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Qavsdagi fe’lni present simple passive’da yozing.\n\nMisol: ▸ First, the cotton is collected from the fields.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Then it is taken to a factory. passiv.\n\n▸ There, the seeds are removed. ko‘plik.\n\n▸ After that, the fibre is spun into thread. spin — spun.\n\n▸ Finally, the cloth is sold to shops. sell — sold."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ The car was repaired last week.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ The bridge is being built now. jarayon: is being.\n\n▸ This problem must be solved quickly. modal + be.\n\n▸ The report has been written. 3-shakl: written.\n\n▸ The book was written by a teacher. by."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq — yozish. Choy qanday tayyorlanishini passivda uchta gap bilan yozing:\n\nMasalan: ▸ First, the water is boiled.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Impersonal passive (25-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

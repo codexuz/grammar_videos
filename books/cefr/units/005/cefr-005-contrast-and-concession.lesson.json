@@ -1,0 +1,146 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 5. Contrast and concession",
+  "PdfPath": "cefr-005-contrast-and-concession.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-005-contrast-and-concession.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Contrast and concession",
+    "Subtitle": "Qarama-qarshilik va to‘siqsizlik · B2",
+    "AccentHex": "#08868E"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 5-darsi.\n\nMavzu: qarama-qarshilik va to‘siqsizlik.\n\nWriting 2-qismda ikki fikrni solishtirish va qarshi dalilni tan olish shart. Bunga shu bog‘lovchilar kerak.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 5.1: although, even though, though",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: although, even though, though.\n\nAlthough’dan keyin clause keladi: ▸ Although it was cold, we went out.\n\nEven though kuchliroq, kutilmaganlikni ta’kidlaydi.\n\nThough gap oxirida og‘zaki nutqda «baribir» ma’nosida.\n\nEslatma: although va but birga kelmaydi. Bu o‘zbek tilidan keladigan xato."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 5.2: despite va in spite of",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: despite va in spite of.\n\nUlardan keyin ot keladi: ▸ Despite the rain.\n\nYoki fe’l-ing: ▸ Despite feeling tired.\n\nClause kerak bo‘lsa, the fact that qo‘shamiz.\n\nDespite of deyilmaydi! Of faqat in spite of’da bor.\n\n[QALAM: despite’dan keyingi otni aylana bilan belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. although yoki despite ni yozing.\n\nMisol: ▸ Despite the high price, the tickets sold out.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Although the flat was small, it was comfortable. clause keladi.\n\n▸ Despite having little money, they were happy. -ing keladi.\n\n▸ She passed although she didn’t study much. clause.\n\n▸ Despite the fact that he was late, he got the job. the fact that."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. Jadval 5.3: whereas va while: solishtirish",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: whereas va while.\n\nUlar ikki narsani yonma-yon qo‘yib solishtiradi: ▸ Ali likes tea, whereas his wife prefers coffee.\n\nO‘zbekchada «… esa» deymiz.\n\nWhile bu ma’noda ko‘pincha gap boshida keladi.\n\nGrafik yoki jadvalni tasvirlaganda juda kerakli bog‘lovchi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. Jadval 5.4: however va nevertheless",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "To‘rtinchi jadval: however va nevertheless.\n\nBular bog‘lovchi emas, bog‘lovchi so‘z. Ikki alohida gapni bog‘laydi.\n\nOldidan nuqta yoki nuqtali vergul, keyin vergul.\n\nNevertheless — shunga qaramay, rasmiyroq.\n\nVergul bilan ulash xato — comma splice bo‘ladi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Berilgan so‘z bilan qayta yozing.\n\nMisol: ▸ Despite the high price, we bought it.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Even though she was nervous, she gave a great speech.\n\n▸ Boys chose football, whereas girls chose volleyball.\n\n▸ In spite of having no experience, he was hired."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ Despite the noise, I slept well.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Although he is rich, he is not happy. although + but — xato.\n\n▸ In spite of the late hour, we continued. in spite of + ot.\n\n▸ The car is fast; however, it is expensive. however oldidan nuqtali vergul.\n\n▸ Although she felt ill, she went to work. clause bilan although."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "12. 4-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 12,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq. Bo‘sh joyga mos so‘zni yozing.\n\nMisol: ▸ Online courses are flexible. However, they need self-discipline.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "13. 4-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 13,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Despite the bad weather, the event was a success. + ot.\n\n▸ My brother is tall, whereas I am quite short. solishtirish.\n\n▸ Even though she had a map, she got lost. clause, kutilmagan.\n\n▸ The task was hard. Nevertheless, we finished on time. alohida gap."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "14. 5-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 14,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "5-mashq — yozish. «Shahar yoki qishloq?» mavzusida uchta gap yozing:\n\nMasalan: ▸ Although cities are noisy, they offer more opportunities.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Purpose: to, in order to, so that (6-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

@@ -1,0 +1,383 @@
+{
+ "topic": "Clauses of time, reason and result",
+ "topicUz": "Vaqt, sabab va natija ergash gaplari",
+ "lead": "firuza",
+ "levels": [
+  "B1",
+  "B2"
+ ],
+ "youtube": {
+  "titles": [
+   "because yoki because of? so … that va such … that | CEFR 4-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 4-dars.",
+   "Vaqt, sabab va natija ergash gaplari: when, as soon as, until, because, since, due to, so … that, such … that."
+  ],
+  "pinned": "because of, so … that va such … that bilan bittadan gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "because of",
+   "so that",
+   "such that",
+   "time clauses"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Vaqt bog‘lovchisidan keyin to‘g‘ri zamonni tanlaysiz",
+    "because va because of ni farqlaysiz",
+    "so … that, such … that bilan natijani aytasiz"
+   ],
+   "words": [
+    "{c:when}",
+    "{c:as soon as}",
+    "{c:because of}",
+    "{c:so … that}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 4-darsi.",
+    "Mavzu: vaqt, sabab va natija ergash gaplari.",
+    "Bu bog‘lovchilar Speaking’da voqeani aytib berishda, Writing’da sabab va natijani tushuntirishda kerak bo‘ladi.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "4.1",
+   "title": "Vaqt bog‘lovchilari",
+   "rows": [
+    {
+     "ex": [
+      "{c:When} I got home{p:,} I made dinner.",
+      "{c:While} I was cooking{p:,} the phone rang."
+     ],
+     "note": "{c:when} — paytida, keyin. {c:while} — davomida (ko‘pincha continuous bilan)."
+    },
+    {
+     "ex": [
+      "{c:As soon as} the bell rang{p:,} we left.",
+      "Wait here {c:until} I come back."
+     ],
+     "note": "{c:as soon as} — darhol. {c:until} — gacha."
+    },
+    {
+     "ex": [
+      "{c:Before} you start{p:,} read the rules.",
+      "{c:Once} you pay{p:,} you get a ticket."
+     ],
+     "note": "{c:before}, {c:after}, {c:once}, {c:by the time}"
+    }
+   ],
+   "script": [
+    "Birinchi jadval: vaqt bog‘lovchilari.",
+    "When — paytida yoki undan keyin. While — davomida, ko‘pincha continuous bilan: ▸ While I was cooking, the phone rang.",
+    "As soon as — darhol, until — gacha.",
+    "Before, after, once va by the time ham vaqtni bildiradi.",
+    "[QALAM: bog‘lovchilarni aylana bilan belgilang]"
+   ],
+   "level": [
+    "B1"
+   ],
+   "chapter": "Vaqt"
+  },
+  {
+   "type": "chart",
+   "n": "4.2",
+   "title": "Vaqt gapida will yo‘q",
+   "rows": [
+    {
+     "ex": [
+      "I’ll call you {c:when} I {k:arrive}.",
+      "!I’ll call you when I {x:will arrive}."
+     ],
+     "note": "Vaqt bog‘lovchisidan keyin kelasi zamon o‘rniga present simple."
+    },
+    {
+     "ex": [
+      "{c:As soon as} I {k:have finished}{p:,} I’ll send it."
+     ],
+     "note": "Ish tugashi muhim bo‘lsa — present perfect."
+    },
+    {
+     "ex": [
+      "Tell me {c:when} he {k:will arrive}."
+     ],
+     "note": "when «qachon» degan savol ma’nosida bo‘lsa, will bo‘ladi."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: muhim qoida. Vaqt bog‘lovchisidan keyin will ishlatilmaydi.",
+    "▸ I’ll call you when I arrive. When I will arrive emas.",
+    "O‘zbek tilida ham «kelganimda» deymiz, «kelajagimda» demaymiz.",
+    "Ish tugashi muhim bo‘lsa, present perfect: ▸ As soon as I have finished, I’ll send it.",
+    "Lekin «qachon» degan savol ma’nosida will bo‘ladi: ▸ Tell me when he will arrive."
+   ],
+   "level": [
+    "B1"
+   ]
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "Fe’lning to‘g‘ri shakli",
+   "instr": "Qavsdagi fe’lni to‘g‘ri shaklda yozing.",
+   "example": {
+    "en": "I’ll text you as soon as I ___ (get) home.",
+    "a": "get"
+   },
+   "items": [
+    {
+     "en": "We won’t start until everyone ___ (arrive).",
+     "a": "arrives",
+     "why": "until’dan keyin present simple."
+    },
+    {
+     "en": "While she ___ (drive), she heard a noise.",
+     "a": "was driving",
+     "why": "while + past continuous."
+    },
+    {
+     "en": "Once you ___ (finish) the test, you can leave.",
+     "a": "have finished",
+     "why": "Tugash muhim: present perfect."
+    },
+    {
+     "en": "Before he ___ (go) to bed, he always reads.",
+     "a": "goes",
+     "why": "Odat: present simple."
+    }
+   ],
+   "ref": "Jadval 4.1, 4.2"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "chart",
+   "n": "4.3",
+   "title": "Sabab: because, since, as, because of",
+   "rows": [
+    {
+     "ex": [
+      "We stayed in {c:because} it was raining."
+     ],
+     "note": "{c:because} — chunki. Odatda gap oxirida."
+    },
+    {
+     "ex": [
+      "{c:Since} you’re here{p:,} let’s start.",
+      "{c:As} it was late{p:,} we took a taxi."
+     ],
+     "note": "{c:since}, {c:as} — sabab ma’lum bo‘lsa, ko‘pincha gap boshida."
+    },
+    {
+     "ex": [
+      "We stayed in {c:because of} {k:the rain}.",
+      "{c:Due to} {k:the strike}{p:,} flights were cancelled."
+     ],
+     "note": "{c:because of}, {c:due to}, {c:owing to} + ot (clause emas)."
+    }
+   ],
+   "script": [
+    "Uchinchi jadval: sabab.",
+    "Because — chunki. Since va as ham sabab bildiradi, sabab ma’lum bo‘lsa ko‘pincha gap boshida keladi.",
+    "Because of, due to, owing to’dan keyin ot keladi: ▸ because of the rain. Clause emas.",
+    "Due to rasmiyroq, yozma ishga mos.",
+    "[QALAM: otlarning tagiga chizing]"
+   ],
+   "level": [
+    "B1",
+    "B2"
+   ],
+   "chapter": "Sabab"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "gap",
+   "title": "because yoki because of?",
+   "instr": "because yoki because of ni yozing.",
+   "example": {
+    "en": "The match was cancelled ___ the snow.",
+    "a": "because of"
+   },
+   "items": [
+    {
+     "en": "I couldn’t sleep ___ the noise.",
+     "a": "because of",
+     "why": "the noise — ot."
+    },
+    {
+     "en": "I couldn’t sleep ___ it was noisy.",
+     "a": "because",
+     "why": "it was noisy — clause."
+    },
+    {
+     "en": "Many shops closed ___ high rents.",
+     "a": "because of",
+     "why": "high rents — ot birikma."
+    },
+    {
+     "en": "She got the job ___ she spoke three languages.",
+     "a": "because",
+     "why": "clause."
+    }
+   ],
+   "ref": "Jadval 4.3",
+   "bank": [
+    "because",
+    "because of"
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "chart",
+   "n": "4.4",
+   "title": "Natija: so … that, such … that",
+   "rows": [
+    {
+     "ex": [
+      "The test was {c:so} difficult {c:that} nobody finished."
+     ],
+     "note": "{c:so} + sifat/ravish + {c:that}"
+    },
+    {
+     "ex": [
+      "It was {c:such} a difficult test {c:that} nobody finished.",
+      "They were {c:such} kind people {c:that} I stayed a week."
+     ],
+     "note": "{c:such} (+ a/an) + sifat + ot + {c:that}"
+    },
+    {
+     "ex": [
+      "There were {c:so many} people {c:that} we left.",
+      "He earns {c:so much} money {c:that} he never worries."
+     ],
+     "note": "{c:so many} + sanaladigan ot; {c:so much} + sanalmaydigan ot"
+    }
+   ],
+   "script": [
+    "To‘rtinchi jadval: natija. So … that va such … that.",
+    "So’dan keyin sifat yoki ravish: ▸ so difficult that.",
+    "Such’dan keyin ot birikma: ▸ such a difficult test that. Birlikdagi sanaladigan ot bo‘lsa, a qo‘yiladi.",
+    "Ot oldidan miqdor: so many people, so much money.",
+    "[QALAM: so va such’dan keyingi so‘zni aylana bilan belgilang]",
+    "Speaking’da hikoya aytayotganda bu qolip juda tabiiy eshitiladi."
+   ],
+   "level": [
+    "B1",
+    "B2"
+   ],
+   "chapter": "Natija"
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "gap",
+   "title": "so, such, so many, so much",
+   "instr": "Bo‘sh joyni to‘ldiring.",
+   "example": {
+    "en": "The room was ___ small that we couldn’t move.",
+    "a": "so"
+   },
+   "items": [
+    {
+     "en": "It was ___ a nice day that we went to the beach.",
+     "a": "such",
+     "why": "a + sifat + ot."
+    },
+    {
+     "en": "There was ___ traffic that we missed the start.",
+     "a": "so much",
+     "why": "traffic — sanalmaydi."
+    },
+    {
+     "en": "She made ___ mistakes that she started again.",
+     "a": "so many",
+     "why": "mistakes — sanaladi."
+    },
+    {
+     "en": "They were ___ noisy neighbours that we moved.",
+     "a": "such",
+     "why": "sifat + ko‘plik ot."
+    }
+   ],
+   "ref": "Jadval 4.4",
+   "bank": [
+    "so",
+    "such",
+    "so many",
+    "so much"
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "task",
+   "n": 4,
+   "kind": "join",
+   "title": "Bitta gap tuzing",
+   "instr": "Berilgan so‘z bilan bitta gap yozing.",
+   "example": {
+    "en": "The coffee was very hot. I couldn’t drink it.",
+    "word": "so … that",
+    "fix": "The coffee was {c:so} hot {c:that} I couldn’t drink it."
+   },
+   "items": [
+    {
+     "en": "It was a very good film. We watched it twice.",
+     "word": "such … that",
+     "fix": "It was {c:such} a good film {c:that} we watched it twice."
+    },
+    {
+     "en": "The roads were icy. The schools closed.",
+     "word": "due to",
+     "fix": "{c:Due to} the icy roads{p:,} the schools closed."
+    }
+   ],
+   "ref": "Jadval 4.3, 4.4"
+  },
+  {
+   "type": "answers",
+   "of": 4
+  },
+  {
+   "type": "homework",
+   "label": "5-mashq: yozing",
+   "chapter": "5-mashq: yozing",
+   "title": "5-mashq: o‘zingiz yozing",
+   "task": "Sabab va natija haqida uchta gap yozing:",
+   "prompts": [
+    "because of:",
+    "so … that:",
+    "such … that:"
+   ],
+   "next": "Contrast and concession (5-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "5-mashq — yozish. Sabab va natija haqida uchta gap yozing:",
+    "Masalan: ▸ The weather was so bad that the flight was delayed.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Contrast and concession (5-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

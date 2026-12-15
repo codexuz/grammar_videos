@@ -1,0 +1,257 @@
+{
+ "topic": "Paraphrasing 2: changing the structure",
+ "topicUz": "Paraphrasing 2: tuzilishni o‘zgartirish",
+ "lead": "gisht",
+ "levels": [
+  "B2",
+  "C1"
+ ],
+ "youtube": {
+  "titles": [
+   "Paraphrasing: aktiv/passiv, because/because of, although/despite | CEFR 37-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 37-dars.",
+   "Paraphrasing 2: aktiv↔passiv, clause↔ot birikma, Writing kirish qismini qayta yozish."
+  ],
+  "pinned": "Topshiriq gapini uch xil usulda paraphrase qiling.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "paraphrasing",
+   "transformation",
+   "writing introduction"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Aktivni passivga aylantirasiz",
+    "Clause’ni ot birikmaga va aksincha o‘tkazasiz",
+    "Bog‘lovchini almashtirib qayta yozasiz"
+   ],
+   "words": [
+    "{k:because}",
+    "{k:because of}",
+    "{k:although}",
+    "{k:despite}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 37-darsi.",
+    "Mavzu: paraphrasing 2: tuzilishni o‘zgartirish.",
+    "Kursdagi ko‘p mavzular shu yerda birlashadi: passiv, nominalizatsiya, bog‘lovchilar. Bular paraphrasing vositalari.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "37.1",
+   "title": "Aktiv ↔ passiv",
+   "rows": [
+    {
+     "ex": [
+      "The government built a new road.",
+      "A new road {k:was built} by the government."
+     ],
+     "note": "Ob’ektni boshiga chiqaring."
+    },
+    {
+     "ex": [
+      "People speak Uzbek in Karakalpakstan.",
+      "Uzbek {k:is spoken} in Karakalpakstan."
+     ],
+     "note": "Bajaruvchi umumiy bo‘lsa, by tushiriladi."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: aktiv va passiv.",
+    "▸ The government built a new road. ▸ A new road was built by the government.",
+    "Bajaruvchi people yoki they bo‘lsa, uni tushiramiz.",
+    "Passiv haqida 24-darsda batafsil gaplashgan edik."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "Aktiv / passiv"
+  },
+  {
+   "type": "chart",
+   "n": "37.2",
+   "title": "Clause ↔ ot birikma",
+   "rows": [
+    {
+     "ex": [
+      "{c:Because} it rained{p:,} …",
+      "{c:Because of} the rain{p:,} …"
+     ],
+     "note": "because + clause → because of + ot."
+    },
+    {
+     "ex": [
+      "{c:Although} he was ill{p:,} …",
+      "{c:Despite} his illness{p:,} …"
+     ],
+     "note": "although → despite / in spite of."
+    },
+    {
+     "ex": [
+      "{c:When} he arrived{p:,} …",
+      "{c:On} his arrival{p:,} …"
+     ],
+     "note": "when → on / after + ot."
+    },
+    {
+     "ex": [
+      "{c:If} you don’t pay{p:,} …",
+      "{c:Without} payment{p:,} …"
+     ],
+     "note": "if … not → without."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: clause va ot birikma.",
+    "Because it rained — because of the rain.",
+    "Although he was ill — despite his illness.",
+    "When he arrived — on his arrival.",
+    "If you don’t pay — without payment.",
+    "Bular imtihondagi transformation topshiriqlarida juda ko‘p uchraydi."
+   ],
+   "level": [
+    "B2",
+    "C1"
+   ],
+   "chapter": "Clause / ot"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "join",
+   "title": "Qayta yozing",
+   "instr": "Berilgan so‘z bilan bir xil ma’noni yozing.",
+   "example": {
+    "en": "Although the weather was bad, the flight left on time.",
+    "word": "despite",
+    "fix": "{c:Despite} the bad weather{p:,} the flight left on time."
+   },
+   "items": [
+    {
+     "en": "They cancelled the match because it snowed.",
+     "word": "was",
+     "fix": "The match {k:was cancelled} {c:because of} the snow."
+    },
+    {
+     "en": "When she arrived, she called her parents.",
+     "word": "on",
+     "fix": "{c:On} her arrival{p:,} she called her parents."
+    },
+    {
+     "en": "If you don’t have a visa, you can’t enter.",
+     "word": "without",
+     "fix": "{c:Without} a visa{p:,} you can’t enter."
+    }
+   ],
+   "ref": "Jadval 37.1, 37.2"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "chart",
+   "n": "37.3",
+   "title": "Kirish qismini paraphrase qilish",
+   "rows": [
+    {
+     "ex": [
+      "Savol: {k:Some people think} {k:that} children {k:should} learn a foreign language {k:at primary school}."
+     ],
+     "note": "Topshiriq matni."
+    },
+    {
+     "ex": [
+      "{k:It is often argued that} {k:learning} a second language {k:should start} {k:in the early years of education}."
+     ],
+     "note": "Fikr iborasi + so‘z turkumi + sinonim."
+    },
+    {
+     "ex": [
+      "!Some people think that children should learn …"
+     ],
+     "note": "Savolni ko‘chirib yozish — ball bermaydi."
+    }
+   ],
+   "script": [
+    "Uchinchi jadval: Writing kirish qismi.",
+    "Topshiriq: Some people think that children should learn a foreign language at primary school.",
+    "Paraphrase: It is often argued that learning a second language should start in the early years of education.",
+    "Uch vosita ishlatildi: fikr iborasi, so‘z turkumi va sinonim.",
+    "Savolni ko‘chirib yozish ball bermaydi."
+   ],
+   "level": [
+    "C1"
+   ],
+   "chapter": "Kirish qismi"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "error",
+   "title": "Paraphrase’dagi xato",
+   "instr": "Har bir qayta yozilgan gapda bitta xato bor.",
+   "example": {
+    "en": "Because of prices rose, people bought less.",
+    "fix": "{c:Because of} the rise in prices, people bought less."
+   },
+   "items": [
+    {
+     "en": "Despite he was tired, he finished the race.",
+     "fix": "{c:Despite} his tiredness, he finished the race.",
+     "why": "despite + ot."
+    },
+    {
+     "en": "The new park was build last year.",
+     "fix": "The new park {k:was built} last year.",
+     "why": "3-shakl."
+    },
+    {
+     "en": "Without to pay, you can’t enter.",
+     "fix": "{c:Without} paying, you can’t enter.",
+     "why": "without + -ing."
+    }
+   ],
+   "ref": "Jadval 37.1, 37.2"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "homework",
+   "label": "3-mashq: yozing",
+   "chapter": "3-mashq: yozing",
+   "title": "3-mashq: o‘zingiz yozing",
+   "task": "Bu topshiriqni paraphrase qiling: «Many people believe that public transport should be free.»",
+   "prompts": [
+    "1-variant:",
+    "2-variant:",
+    "3-variant:"
+   ],
+   "next": "Hedging and softening (38-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "3-mashq — yozish. Bu topshiriqni paraphrase qiling: «Many people believe that public transport should be free.»",
+    "Masalan: ▸ It is widely believed that public transport should be free of charge.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Hedging and softening (38-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

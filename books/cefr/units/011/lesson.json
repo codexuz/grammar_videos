@@ -1,0 +1,303 @@
+{
+ "topic": "Inversion for emphasis",
+ "topicUz": "Inversiya: Never have I …",
+ "lead": "firuza",
+ "levels": [
+  "C1"
+ ],
+ "youtube": {
+  "titles": [
+   "Never have I … No sooner … than — inversiya | CEFR 11-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 11-dars.",
+   "Inversiya: Never, Rarely, Not only, No sooner … than, Hardly … when, Only when, Not until, Little."
+  ],
+  "pinned": "Inversiya bilan uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "inversion",
+   "no sooner",
+   "not only",
+   "C1 writing"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Inkor so‘zdan keyin so‘z tartibini almashtirasiz",
+    "Not only, No sooner, Hardly bilan gap tuzasiz",
+    "Only when, Not until bilan urg‘u berasiz"
+   ],
+   "words": [
+    "{k:Never}",
+    "{k:Not only}",
+    "{k:Hardly}",
+    "{k:Only when}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 11-darsi.",
+    "Mavzu: inversiya: never have i ….",
+    "Inversiya — ega va yordamchi fe’l o‘rnini almashtirish. Savoldagi kabi tartib.",
+    "C1 darajadagi rasmiy yozma ishda va kuchli nutqda ishlatiladi.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "11.1",
+   "title": "Inkor so‘z + savol tartibi",
+   "rows": [
+    {
+     "ex": [
+      "I have never seen such a view.",
+      "{k:Never} {v:have} {s:I} seen such a view."
+     ],
+     "note": "Inkor yoki cheklovchi so‘z gap boshiga chiqsa, savol tartibi: yordamchi fe’l + ega."
+    },
+    {
+     "ex": [
+      "{k:Rarely} {v:do} {s:we} see snow here."
+     ],
+     "note": "Yordamchi fe’l bo‘lmasa: do / does / did."
+    },
+    {
+     "ex": [
+      "{k:Seldom}, {k:Rarely}, {k:Never}, {k:At no time}, {k:Under no circumstances}"
+     ],
+     "note": "Shunday so‘zlar."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: inkor so‘z gap boshida.",
+    "▸ I have never seen such a view. Never’ni boshiga chiqarsak: Never have I seen such a view.",
+    "Savoldagi tartib: have, keyin I.",
+    "Yordamchi fe’l bo‘lmasa, do, does yoki did qo‘shamiz: ▸ Rarely do we see snow here.",
+    "Seldom, at no time, under no circumstances ham shunday ishlaydi.",
+    "[QALAM: yordamchi fe’l va egani strelka bilan almashtiring]"
+   ],
+   "level": [
+    "C1"
+   ],
+   "chapter": "Never have I"
+  },
+  {
+   "type": "chart",
+   "n": "11.2",
+   "title": "Not only, No sooner, Hardly",
+   "rows": [
+    {
+     "ex": [
+      "{k:Not only} {v:is} {s:it} cheap{p:,} {c:but} it is {c:also} fast."
+     ],
+     "note": "{k:Not only} + inversiya + {c:but (also)}"
+    },
+    {
+     "ex": [
+      "{k:No sooner} {v:had} {s:we} arrived {c:than} it began to rain."
+     ],
+     "note": "{k:No sooner} + had + ega + 3-shakl + {c:than}: «… bilanoq»."
+    },
+    {
+     "ex": [
+      "{k:Hardly} {v:had} {s:I} sat down {c:when} the phone rang."
+     ],
+     "note": "{k:Hardly} / {k:Scarcely} + had + … + {c:when}"
+    },
+    {
+     "ex": [
+      "!No sooner had we arrived {x:when} it rained."
+     ],
+     "note": "No sooner — than, Hardly — when. Aralashtirmang."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: Not only, No sooner, Hardly.",
+    "▸ Not only is it cheap, but it is also fast.",
+    "No sooner — «… bilanoq»: ▸ No sooner had we arrived than it began to rain. Had, ega, uchinchi shakl, keyin than.",
+    "Hardly va scarcely bilan when keladi.",
+    "Eslab qoling: no sooner — than, hardly — when."
+   ],
+   "level": [
+    "C1"
+   ],
+   "chapter": "No sooner"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "join",
+   "title": "Inversiya bilan yozing",
+   "instr": "Berilgan so‘z bilan boshlang.",
+   "example": {
+    "en": "I have never been so tired.",
+    "word": "Never",
+    "fix": "{k:Never} {v:have} {s:I} been so tired."
+   },
+   "items": [
+    {
+     "en": "We rarely eat out.",
+     "word": "Rarely",
+     "fix": "{k:Rarely} {v:do} {s:we} eat out."
+    },
+    {
+     "en": "He was late and he was also rude.",
+     "word": "Not only",
+     "fix": "{k:Not only} {v:was} {s:he} late{p:,} {c:but} he was {c:also} rude."
+    },
+    {
+     "en": "As soon as I got home, the lights went out.",
+     "word": "No sooner",
+     "fix": "{k:No sooner} {v:had} {s:I} got home {c:than} the lights went out."
+    }
+   ],
+   "ref": "Jadval 11.1, 11.2"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "chart",
+   "n": "11.3",
+   "title": "Only when, Not until, Little",
+   "rows": [
+    {
+     "ex": [
+      "{k:Only when} I left home {v:did} {s:I} understand my parents."
+     ],
+     "note": "{k:Only when / after / then} + clause: inversiya asosiy qismda."
+    },
+    {
+     "ex": [
+      "{k:Not until} the next day {v:did} {s:we} hear the news."
+     ],
+     "note": "{k:Not until} — «faqat … dagina»."
+    },
+    {
+     "ex": [
+      "{k:Little} {v:did} {s:she} know what was coming."
+     ],
+     "note": "{k:Little} — «… bilmas edi»."
+    },
+    {
+     "ex": [
+      "{k:Under no circumstances} {v:should} {s:you} share your password."
+     ],
+     "note": "Rasmiy taqiq."
+    }
+   ],
+   "script": [
+    "Uchinchi jadval: Only when, Not until, Little.",
+    "Only when — faqat … qachondagina: ▸ Only when I left home did I understand my parents. Inversiya ikkinchi qismda.",
+    "Not until — xuddi shunday: ▸ Not until the next day did we hear the news.",
+    "Little did she know — u hali bilmas edi. Hikoyada juda ta’sirli.",
+    "Under no circumstances — rasmiy taqiq."
+   ],
+   "level": [
+    "C1"
+   ],
+   "chapter": "Only when"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "gap",
+   "title": "Yordamchi fe’lni yozing",
+   "instr": "Bo‘sh joyga yordamchi fe’l va egani yozing.",
+   "example": {
+    "en": "Seldom ___ such talent. (we / see)",
+    "a": "do we see"
+   },
+   "items": [
+    {
+     "en": "Only after the meeting ___ the truth. (I / learn)",
+     "a": "did I learn",
+     "why": "o‘tmish: did."
+    },
+    {
+     "en": "Hardly ___ the house when it started to snow. (they / leave)",
+     "a": "had they left",
+     "why": "Hardly + had."
+    },
+    {
+     "en": "Under no circumstances ___ the door. (you / should / open)",
+     "a": "should you open",
+     "why": "modal."
+    },
+    {
+     "en": "Little ___ that he was famous. (we / know)",
+     "a": "did we know",
+     "why": "Little + did."
+    }
+   ],
+   "ref": "Jadval 11.1–11.3"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "Never I have seen such a mess.",
+    "fix": "{k:Never} {v:have} {s:I} seen such a mess."
+   },
+   "items": [
+    {
+     "en": "No sooner had she sat down when the bell rang.",
+     "fix": "{k:No sooner} had she sat down {c:than} the bell rang.",
+     "why": "no sooner — than."
+    },
+    {
+     "en": "Not until midnight we finished.",
+     "fix": "{k:Not until} midnight {v:did} {s:we} finish.",
+     "why": "inversiya kerak."
+    },
+    {
+     "en": "Only when I saw it I believed it.",
+     "fix": "{k:Only when} I saw it {v:did} {s:I} believe it.",
+     "why": "inversiya asosiy qismda."
+    }
+   ],
+   "ref": "Jadval 11.1–11.3"
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "homework",
+   "label": "4-mashq: yozing",
+   "chapter": "4-mashq: yozing",
+   "title": "4-mashq: o‘zingiz yozing",
+   "task": "Inversiya bilan uchta gap yozing:",
+   "prompts": [
+    "Never have I …",
+    "Not only … but also …",
+    "Only when …"
+   ],
+   "next": "Present simple and continuous; state verbs (12-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "4-mashq — yozish. Inversiya bilan uchta gap yozing:",
+    "Masalan: ▸ Never have I seen such a beautiful city.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Present simple and continuous; state verbs (12-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "topic": "Causative",
+ "topicUz": "Kauzativ: have / get something done",
+ "lead": "archa",
+ "levels": [
+  "B2"
+ ],
+ "youtube": {
+  "titles": [
+   "I had my hair cut — have / get something done | CEFR 26-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 26-dars.",
+   "Kauzativ: have something done, get something done, have someone do, get someone to do."
+  ],
+  "pinned": "Boshqalarga qildiradigan ishlaringiz haqida yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "causative",
+   "have something done",
+   "get something done"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Ishni boshqaga qildirishni aytasiz",
+    "have va get bilan farqni bilasiz",
+    "Ko‘ngilsiz voqeani have bilan aytasiz"
+   ],
+   "words": [
+    "{k:have}",
+    "{k:get}",
+    "{k:done}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 26-darsi.",
+    "Mavzu: kauzativ: have / get something done.",
+    "O‘zbek tilida «sochimni oldirdim» deymiz — ishni sartarosh qilgan. Ingliz tilida buning uchun kauzativ bor.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "26.1",
+   "title": "have something done",
+   "rows": [
+    {
+     "ex": [
+      "I {v:cut} my hair. (o‘zim)",
+      "I {k:had} my hair {k:cut}. (sartaroshda)"
+     ],
+     "note": "have + narsa + 3-shakl: ishni boshqa odam qildi."
+    },
+    {
+     "ex": [
+      "We{k:’re having} the kitchen {k:painted}.",
+      "I{k:’ll have} the car {k:repaired} tomorrow."
+     ],
+     "note": "Hamma zamonda: have fe’li o‘zgaradi."
+    },
+    {
+     "ex": [
+      "She {k:had} her phone {k:stolen}."
+     ],
+     "note": "Ko‘ngilsiz voqea: kimdir qildi, ega jabrlandi."
+    },
+    {
+     "ex": [
+      "!I {x:had cut} my hair.",
+      "!I had my hair {x:cutted}."
+     ],
+     "note": "So‘z tartibi: have + narsa + 3-shakl."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: have something done.",
+    "▸ I cut my hair — o‘zim kesdim. ▸ I had my hair cut — sartaroshda oldirdim.",
+    "Have fe’li zamonga qarab o‘zgaradi: we’re having, I’ll have.",
+    "Ko‘ngilsiz voqea: ▸ She had her phone stolen. Telefonini o‘g‘irlatib qo‘ydi.",
+    "So‘z tartibi muhim: have, narsa, keyin uchinchi shakl."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "have done"
+  },
+  {
+   "type": "chart",
+   "n": "26.2",
+   "title": "get something done va boshqalar",
+   "rows": [
+    {
+     "ex": [
+      "I need to {k:get} my eyes {k:tested}."
+     ],
+     "note": "{k:get} + narsa + 3-shakl: have bilan bir xil, og‘zakiroq."
+    },
+    {
+     "ex": [
+      "{k:Get} your homework {k:done}!"
+     ],
+     "note": "Buyruq: tugating."
+    },
+    {
+     "ex": [
+      "I {k:had} the mechanic {k:check} the brakes.",
+      "I {k:got} the mechanic {k:to check} the brakes."
+     ],
+     "note": "Odamni qildirish: have + odam + fe’l / get + odam + to + fe’l."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: get something done.",
+    "Get — have bilan bir xil, lekin og‘zakiroq: ▸ I need to get my eyes tested.",
+    "Odam nomini aytsak: have the mechanic check — to’siz, get the mechanic to check — to bilan.",
+    "Speaking’da xizmatlar haqida gapirganda juda tabiiy eshitiladi."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "get done"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "Kauzativ bilan yozing",
+   "instr": "Qavsdagi so‘zlar bilan to‘ldiring.",
+   "example": {
+    "en": "I ___ (my car / wash) every Saturday.",
+    "a": "have my car washed"
+   },
+   "items": [
+    {
+     "en": "We ___ (the house / paint) last month.",
+     "a": "had the house painted",
+     "why": "o‘tmish."
+    },
+    {
+     "en": "She’s going to ___ (her dress / clean).",
+     "a": "have her dress cleaned",
+     "why": "kelajak."
+    },
+    {
+     "en": "He ___ (his wallet / steal) on the bus.",
+     "a": "had his wallet stolen",
+     "why": "ko‘ngilsiz voqea."
+    },
+    {
+     "en": "You should ___ (your teeth / check).",
+     "a": "get your teeth checked",
+     "why": "get."
+    }
+   ],
+   "ref": "Jadval 26.1, 26.2"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "I had cut my hair yesterday.",
+    "fix": "I {k:had} my hair {k:cut} yesterday."
+   },
+   "items": [
+    {
+     "en": "We are having repaired the roof.",
+     "fix": "We {k:are having} the roof {k:repaired}.",
+     "why": "tartib."
+    },
+    {
+     "en": "I got the plumber fix the tap.",
+     "fix": "I {k:got} the plumber {k:to fix} the tap.",
+     "why": "get + to."
+    },
+    {
+     "en": "She had her bag steal.",
+     "fix": "She {k:had} her bag {k:stolen}.",
+     "why": "3-shakl."
+    }
+   ],
+   "ref": "Jadval 26.1, 26.2"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "homework",
+   "label": "3-mashq: yozing",
+   "chapter": "3-mashq: yozing",
+   "title": "3-mashq: o‘zingiz yozing",
+   "task": "Odatda qaysi ishlarni boshqalarga qildirasiz? Uchta gap yozing:",
+   "prompts": [
+    "I have my … every …",
+    "Last year I had …",
+    "I need to get …"
+   ],
+   "next": "Reporting verbs (27-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "3-mashq — yozish. Odatda qaysi ishlarni boshqalarga qildirasiz? Uchta gap yozing:",
+    "Masalan: ▸ I have my hair cut every month.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Reporting verbs (27-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 35. Articles in formal writing",
+  "PdfPath": "cefr-035-articles-in-formal-writing.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-035-articles-in-formal-writing.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Articles in formal writing",
+    "Subtitle": "Artikllar: a, the yoki artiklsiz · B1–B2",
+    "AccentHex": "#6A2C70"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 35-darsi.\n\nMavzu: artikllar: a, the yoki artiklsiz.\n\nO‘zbek tilida artikl yo‘q, shuning uchun bu eng qiyin mavzulardan biri. Yozma ishdagi xatolarning katta qismi shu.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 35.1: Umumiy va aniq",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: umumiy va aniq.\n\nUmumiy fikr — artiklsiz: ▸ Children need love. ▸ Technology is changing education.\n\nAniq — qaysi biri ekani ma’lum: ▸ The children in my class.\n\nEng ko‘p xato: The people are more stressed today. Umumiy odamlar — artiklsiz.\n\nYagona narsalar the bilan: the internet, the environment, the government."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 35.2: a / an va the",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: a va the.\n\nBirinchi marta a, ikkinchi marta the.\n\nKasb oldidan a: she is a teacher.\n\nAn — unli tovush oldidan: an hour. Lekin a university — yu tovushi.\n\nThe best, the first, the same. A number of — ko‘p; the number of — soni."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Kerak bo‘lsa, artikl yozing; kerak bo‘lmasa — qo‘ying.\n\nMisol: ▸ — smoking is bad for your health.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ My father is an engineer. kasb, unli.\n\n▸ The number of students has risen. soni.\n\n▸ — cars cause pollution. umumiy.\n\n▸ Is there a bank near here? The bank on Navoi Street is closed. birinchi / aniq."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. Jadval 35.3: Joy nomlari",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: joy nomlari.\n\nDavlat va shahar — artiklsiz: Uzbekistan, Tashkent.\n\nLekin: the UK, the USA, the Netherlands.\n\nDaryo, okean, tog‘ tizmasi — the: the Amu Darya, the Alps.\n\nGo to school, go to work — artiklsiz."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ Life in the city is expensive.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ She wants to be a doctor. kasb.\n\n▸ I visited Uzbekistan last year. davlat.\n\n▸ It is the most important problem. superlative.\n\n▸ He studies at a university. yu tovushi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq — yozish. Ta’lim haqida uchta umumiy gap yozing (artiklga e’tibor bering):\n\nMasalan: ▸ Technology has changed education.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Paraphrasing 1: synonyms and word forms (36-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

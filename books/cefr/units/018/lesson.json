@@ -1,0 +1,316 @@
+{
+ "topic": "Deduction",
+ "topicUz": "Taxmin: must, might, can’t (have)",
+ "lead": "siyoh",
+ "levels": [
+  "B2"
+ ],
+ "youtube": {
+  "titles": [
+   "must, might, can’t (have) — taxmin modallari | CEFR 18-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 18-dars.",
+   "Taxmin: must, might, may, could, can’t va o‘tmish shakllari must have, might have, can’t have + 3-shakl."
+  ],
+  "pinned": "Taxmin modallari bilan uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "deduction",
+   "must have",
+   "might have",
+   "speaking part 2"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Dalilga tayanib hozirgi holat haqida xulosa qilasiz",
+    "O‘tmish haqida must have, might have bilan taxmin qilasiz",
+    "Ishonch darajasini to‘g‘ri tanlaysiz"
+   ],
+   "words": [
+    "{k:must}",
+    "{k:might}",
+    "{k:can’t}",
+    "{k:must have}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 18-darsi.",
+    "Mavzu: taxmin: must, might, can’t (have).",
+    "Speaking’da rasmni tasvirlaganda «Bu odamlar kim bo‘lishi mumkin?» degan savollar beriladi. Javob — taxmin modallari.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "18.1",
+   "title": "Hozirgi taxmin",
+   "rows": [
+    {
+     "ex": [
+      "The lights are on. They {k:must} be at home."
+     ],
+     "note": "{k:must}: deyarli aniq (≈ 90%)."
+    },
+    {
+     "ex": [
+      "She {k:might} / {k:may} / {k:could} be at work."
+     ],
+     "note": "{k:might}, {k:may}, {k:could}: mumkin (≈ 50%)."
+    },
+    {
+     "ex": [
+      "He {k:can’t} be hungry — he’s just eaten."
+     ],
+     "note": "{k:can’t}: bo‘lishi mumkin emas (≈ 0%)."
+    },
+    {
+     "ex": [
+      "!He {x:mustn’t} be hungry."
+     ],
+     "note": "Taxminda mustn’t emas, can’t."
+    },
+    {
+     "ex": [
+      "They {k:must} be {v:having} a party."
+     ],
+     "note": "Davom etayotgan holat: modal + be + -ing."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: hozirgi holat haqida taxmin.",
+    "Must — deyarli aniq: ▸ The lights are on. They must be at home.",
+    "Might, may, could — mumkin.",
+    "Can’t — bo‘lishi mumkin emas: ▸ He can’t be hungry — he’s just eaten.",
+    "Diqqat: taxminda mustn’t ishlatilmaydi, can’t ishlatiladi.",
+    "Rasmni tasvirlashda: ▸ They must be having a party."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "Hozirgi taxmin"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "must, might yoki can’t?",
+   "instr": "Mos modalni yozing.",
+   "example": {
+    "en": "She’s wearing a uniform. She ___ be a nurse.",
+    "a": "must"
+   },
+   "items": [
+    {
+     "en": "That ___ be Ali — he’s in London this week.",
+     "a": "can’t",
+     "why": "mumkin emas."
+    },
+    {
+     "en": "I’m not sure where Laylo is. She ___ be in the library.",
+     "a": "might",
+     "why": "aniq emas."
+    },
+    {
+     "en": "You’ve been travelling all day. You ___ be exhausted.",
+     "a": "must",
+     "why": "deyarli aniq."
+    },
+    {
+     "en": "This bag ___ be mine — mine is black.",
+     "a": "can’t",
+     "why": "mumkin emas."
+    }
+   ],
+   "ref": "Jadval 18.1",
+   "bank": [
+    "must",
+    "might",
+    "can’t"
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "chart",
+   "n": "18.2",
+   "title": "O‘tmish haqida taxmin",
+   "rows": [
+    {
+     "ex": [
+      "The road is wet. It {k:must have} {v:rained}."
+     ],
+     "note": "{k:must have} + 3-shakl: aniq bo‘lgan."
+    },
+    {
+     "ex": [
+      "He {k:might have} / {k:may have} {v:missed} the bus."
+     ],
+     "note": "{k:might have} + 3-shakl: balki bo‘lgan."
+    },
+    {
+     "ex": [
+      "She {k:can’t have} / {k:couldn’t have} {v:seen} me — I wasn’t there."
+     ],
+     "note": "{k:can’t have} + 3-shakl: bo‘lishi mumkin emas."
+    },
+    {
+     "ex": [
+      "!It {x:must rained}.",
+      "!She {x:can’t saw} me."
+     ],
+     "note": "have + 3-shakl shart."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: o‘tmish haqida taxmin.",
+    "Modal, have va uchinchi shakl.",
+    "▸ The road is wet. It must have rained — yomg‘ir yoqqan bo‘lsa kerak.",
+    "▸ He might have missed the bus — balki avtobusdan qolgandir.",
+    "▸ She can’t have seen me — u meni ko‘rgan bo‘lishi mumkin emas.",
+    "[QALAM: have va uchinchi shaklni belgilang]"
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "O‘tmish taxmini"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "gap",
+   "title": "O‘tmish haqida taxmin",
+   "instr": "Qavsdagi so‘zlar bilan to‘ldiring.",
+   "example": {
+    "en": "The window is broken. Someone ___ (must / break) it.",
+    "a": "must have broken"
+   },
+   "items": [
+    {
+     "en": "He didn’t answer. He ___ (might / be) asleep.",
+     "a": "might have been",
+     "why": "balki."
+    },
+    {
+     "en": "She ___ (can’t / finish) already — she only started at ten.",
+     "a": "can’t have finished",
+     "why": "mumkin emas."
+    },
+    {
+     "en": "They’re very late. They ___ (may / get) lost.",
+     "a": "may have got",
+     "why": "balki."
+    },
+    {
+     "en": "You ___ (must / be) happy when you passed.",
+     "a": "must have been",
+     "why": "aniq."
+    }
+   ],
+   "ref": "Jadval 18.2"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "join",
+   "title": "Taxmin bilan qayta yozing",
+   "instr": "Berilgan modal bilan qayta yozing.",
+   "example": {
+    "en": "I’m sure he forgot.",
+    "word": "must",
+    "fix": "He {k:must have} forgotten."
+   },
+   "items": [
+    {
+     "en": "Perhaps she is ill.",
+     "word": "might",
+     "fix": "She {k:might} be ill."
+    },
+    {
+     "en": "I’m sure it isn’t true.",
+     "word": "can’t",
+     "fix": "It {k:can’t} be true."
+    },
+    {
+     "en": "Maybe they went home.",
+     "word": "may",
+     "fix": "They {k:may have} gone home."
+    }
+   ],
+   "ref": "Jadval 18.1, 18.2"
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "task",
+   "n": 4,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "He mustn’t be serious — it’s a joke.",
+    "fix": "He {k:can’t} be serious — it’s a joke."
+   },
+   "items": [
+    {
+     "en": "She must forgot our meeting.",
+     "fix": "She {k:must have} forgotten our meeting.",
+     "why": "have + 3-shakl."
+    },
+    {
+     "en": "They can’t have went far.",
+     "fix": "They {k:can’t have} gone far.",
+     "why": "3-shakl: gone."
+    },
+    {
+     "en": "It might be rained last night.",
+     "fix": "It {k:might have} rained last night.",
+     "why": "o‘tmish."
+    }
+   ],
+   "ref": "Jadval 18.1, 18.2"
+  },
+  {
+   "type": "answers",
+   "of": 4
+  },
+  {
+   "type": "homework",
+   "label": "5-mashq: yozing",
+   "chapter": "5-mashq: yozing",
+   "title": "5-mashq: o‘zingiz yozing",
+   "task": "Rasmga qarab taxmin qilgandek uchta gap yozing:",
+   "prompts": [
+    "They must be …",
+    "She might have …",
+    "It can’t be …"
+   ],
+   "next": "Past modals (19-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "5-mashq — yozish. Rasmga qarab taxmin qilgandek uchta gap yozing:",
+    "Masalan: ▸ The man in the photo must be a teacher.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Past modals (19-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

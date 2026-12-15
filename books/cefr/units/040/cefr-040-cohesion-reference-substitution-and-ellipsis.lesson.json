@@ -1,0 +1,92 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 40. Cohesion: reference, substitution and ellipsis",
+  "PdfPath": "cefr-040-cohesion-reference-substitution-and-ellipsis.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-040-cohesion-reference-substitution-and-ellipsis.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Cohesion: reference, substitution and ellipsis",
+    "Subtitle": "Bog‘liqlik: ishora, almashtirish va tushirish · C1",
+    "AccentHex": "#8C3B1F"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 40-darsi.\n\nMavzu: bog‘liqlik: ishora, almashtirish va tushirish.\n\nYaxshi matn takrorsiz va bog‘liq bo‘ladi. Bu «cohesion» mezonining ikkinchi yarmi: bog‘lovchi so‘zlardan tashqari.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 40.1: Ishora: this, these, such",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: this, these, such.\n\nThis butun oldingi fikrga ishora qiladi: ▸ Many people work from home. This saves time.\n\nYanada aniq: this va ot: ▸ This increase hurt families.\n\nSuch va ot — shunday: ▸ Such rules are common.\n\nIt bu yerda noaniq. This yaxshiroq."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 40.2: Almashtirish va tushirish",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: almashtirish va tushirish.\n\nOne — otni takrorlamaslik: my old one.\n\nDo so — fe’l birikmani takrorlamaslik: ▸ The city should build parks, but it has failed to do so.\n\nThe former — birinchisi, the latter — ikkinchisi.\n\nTushirish: She can speak French, but I can’t. Speak French takrorlanmaydi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Takrorni yo‘qotish uchun mos so‘zni yozing.\n\nMisol: ▸ I lost my umbrella, so I bought a new one.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Unemployment fell. This fall was the biggest in years. ishora + ot.\n\n▸ Tea and coffee are popular. The former is healthier, the latter is stronger. birinchisi, ikkinchisi.\n\n▸ People should recycle, but few do so. fe’l birikma.\n\n▸ Some cities ban cars. Such measures reduce pollution. shunday."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Berilgan so‘z bilan takrorni yo‘qoting.\n\nMisol: ▸ Many students study abroad. This is expensive.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ The government promised to build schools but did not do so.\n\n▸ I prefer the blue shirt to the red one.\n\n▸ Some parents limit screen time. Such limits help children."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 3-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq — yozish. Bitta abzats yozing va takrorni yo‘qoting:\n\nMasalan: ▸ Many cities have built bike lanes. This has reduced traffic.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Indirect and embedded questions (41-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

@@ -1,0 +1,335 @@
+{
+ "topic": "Narrative tenses",
+ "topicUz": "Hikoya zamonlari",
+ "lead": "anor",
+ "levels": [
+  "B1",
+  "B2"
+ ],
+ "youtube": {
+  "titles": [
+   "Past simple, continuous, perfect — hikoya zamonlari | CEFR 13-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 13-dars.",
+   "Hikoya zamonlari: past simple, past continuous, past perfect va past perfect continuous."
+  ],
+  "pinned": "Sayohat haqida hikoya zamonlari bilan uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "narrative tenses",
+   "past perfect",
+   "past continuous",
+   "speaking part 1"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "O‘tmishdagi voqeani tartib bilan aytasiz",
+    "Fon va asosiy voqeani farqlaysiz",
+    "Avvalroq bo‘lgan voqeani past perfect bilan berasiz"
+   ],
+   "words": [
+    "{k:was}",
+    "{k:was doing}",
+    "{k:had done}",
+    "{k:had been}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 13-darsi.",
+    "Mavzu: hikoya zamonlari.",
+    "Speaking’da «Tell me about a time when …» degan savol tez-tez beriladi. Javob berish uchun hikoya zamonlari kerak.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "13.1",
+   "title": "Past simple va past continuous",
+   "rows": [
+    {
+     "ex": [
+      "I {v:got} up, {v:had} a shower and {v:left}."
+     ],
+     "note": "Past simple: ketma-ket asosiy voqealar."
+    },
+    {
+     "ex": [
+      "It {v:was raining} and people {v:were hurrying} home."
+     ],
+     "note": "Past continuous: fon, sahna."
+    },
+    {
+     "ex": [
+      "I {v:was walking} home {c:when} I {v:saw} the accident."
+     ],
+     "note": "Davom etayotgan harakatni boshqa qisqa voqea bo‘ladi."
+    },
+    {
+     "ex": [
+      "{c:While} I {v:was cooking}{p:,} he {v:was watching} TV."
+     ],
+     "note": "Ikki parallel davomiy harakat."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: past simple va past continuous.",
+    "Past simple — hikoyaning asosiy voqealari, ketma-ket.",
+    "Past continuous — fon, sahna: ▸ It was raining and people were hurrying home.",
+    "Davom etayotgan harakatni qisqa voqea bo‘ladi: ▸ I was walking home when I saw the accident.",
+    "[QALAM: uzun harakatni chiziq, qisqa voqeani nuqta bilan chizing]"
+   ],
+   "level": [
+    "B1"
+   ],
+   "chapter": "Past simple/continuous"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "Past simple yoki continuous?",
+   "instr": "Qavsdagi fe’lni to‘g‘ri shaklda yozing.",
+   "example": {
+    "en": "I ___ (sleep) when the phone rang.",
+    "a": "was sleeping"
+   },
+   "items": [
+    {
+     "en": "She ___ (cut) her finger while she was cooking.",
+     "a": "cut",
+     "why": "qisqa voqea."
+    },
+    {
+     "en": "While we ___ (wait), we played cards.",
+     "a": "were waiting",
+     "why": "davomiy."
+    },
+    {
+     "en": "He opened the door and ___ (go) in.",
+     "a": "went",
+     "why": "ketma-ket."
+    },
+    {
+     "en": "The sun ___ (shine) and the birds were singing.",
+     "a": "was shining",
+     "why": "fon."
+    }
+   ],
+   "ref": "Jadval 13.1"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "chart",
+   "n": "13.2",
+   "title": "Past perfect",
+   "rows": [
+    {
+     "ex": [
+      "When we arrived{p:,} the film {v:had started}."
+     ],
+     "note": "Past perfect (had + 3-shakl): o‘tmishdagi voqeadan ham oldinroq."
+    },
+    {
+     "ex": [
+      "When we arrived{p:,} the film {v:started}."
+     ],
+     "note": "Taqqoslang: biz keldik, keyin film boshlandi."
+    },
+    {
+     "ex": [
+      "I {v:had never seen} the sea before that trip."
+     ],
+     "note": "O‘tmishdagi paytgacha bo‘lgan tajriba."
+    },
+    {
+     "ex": [
+      "{c:After} she {v:had left}{p:,} I {v:found} her phone."
+     ],
+     "note": "after/before bilan past simple ham mumkin, chunki tartib aniq."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: past perfect.",
+    "Had va uchinchi shakl: o‘tmishdagi voqeadan ham oldinroq bo‘lgan voqea.",
+    "▸ When we arrived, the film had started. Biz kelganda film allaqachon boshlangan edi.",
+    "Taqqoslang: when we arrived, the film started — biz keldik, keyin boshlandi.",
+    "Tajriba: ▸ I had never seen the sea before that trip."
+   ],
+   "level": [
+    "B1",
+    "B2"
+   ],
+   "chapter": "Past perfect"
+  },
+  {
+   "type": "chart",
+   "n": "13.3",
+   "title": "Past perfect continuous",
+   "rows": [
+    {
+     "ex": [
+      "She was tired because she {v:had been working} all day."
+     ],
+     "note": "had been + -ing: o‘tmishdagi paytgacha davom etgan harakat."
+    },
+    {
+     "ex": [
+      "We {v:had been waiting} for an hour when the bus came."
+     ],
+     "note": "Davomiylik: for an hour, all day."
+    },
+    {
+     "ex": [
+      "The ground was wet. It {v:had been raining}."
+     ],
+     "note": "O‘tmishdagi natija sababi."
+    }
+   ],
+   "script": [
+    "Uchinchi jadval: past perfect continuous.",
+    "Had been va -ing: o‘tmishdagi paytgacha davom etgan harakat.",
+    "▸ We had been waiting for an hour when the bus came.",
+    "Natijaning sababini tushuntiradi: ▸ The ground was wet. It had been raining.",
+    "C1 darajadagi hikoyada bu zamon juda tabiiy eshitiladi."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "Past perfect continuous"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "gap",
+   "title": "To‘g‘ri zamon",
+   "instr": "Qavsdagi fe’lni to‘g‘ri shaklda yozing.",
+   "example": {
+    "en": "By the time we got there, everyone ___ (leave).",
+    "a": "had left"
+   },
+   "items": [
+    {
+     "en": "His eyes were red. He ___ (cry).",
+     "a": "had been crying",
+     "why": "davomiy sabab."
+    },
+    {
+     "en": "I ___ (never / fly) before my trip to Seoul.",
+     "a": "had never flown",
+     "why": "tajriba."
+    },
+    {
+     "en": "She ___ (study) for three hours when she fell asleep.",
+     "a": "had been studying",
+     "why": "davomiylik."
+    },
+    {
+     "en": "When I got home, I ___ (realise) I had lost my keys.",
+     "a": "realised",
+     "why": "asosiy voqea."
+    }
+   ],
+   "ref": "Jadval 13.2, 13.3"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "When I was arriving, the meeting had finished.",
+    "fix": "When I {v:arrived}, the meeting had finished."
+   },
+   "items": [
+    {
+     "en": "I was knowing him for years before we married.",
+     "fix": "I {v:had known} him for years before we married.",
+     "why": "holat fe’li."
+    },
+    {
+     "en": "While I walked home, it started to rain.",
+     "fix": "While I {v:was walking} home, it started to rain.",
+     "why": "davomiy fon."
+    },
+    {
+     "en": "She told me she has lost her passport.",
+     "fix": "She told me she {v:had lost} her passport.",
+     "why": "oldinroq voqea."
+    }
+   ],
+   "ref": "Jadval 13.1–13.3"
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "task",
+   "n": 4,
+   "kind": "join",
+   "title": "Hikoya qiling",
+   "instr": "Ikki gapni berilgan so‘z bilan ulang.",
+   "example": {
+    "en": "I was reading. The lights went out.",
+    "word": "when",
+    "fix": "I {v:was reading} {c:when} the lights {v:went} out."
+   },
+   "items": [
+    {
+     "en": "The thief left. Then the police arrived.",
+     "word": "by the time",
+     "fix": "{c:By the time} the police arrived{p:,} the thief {v:had left}."
+    },
+    {
+     "en": "We walked for hours. We were exhausted.",
+     "word": "because",
+     "fix": "We were exhausted {c:because} we {v:had been walking} for hours."
+    }
+   ],
+   "ref": "Jadval 13.1–13.3"
+  },
+  {
+   "type": "answers",
+   "of": 4
+  },
+  {
+   "type": "homework",
+   "label": "5-mashq: yozing",
+   "chapter": "5-mashq: yozing",
+   "title": "5-mashq: o‘zingiz yozing",
+   "task": "«Esingizda qolgan bir sayohat» haqida uchta gap yozing:",
+   "prompts": [
+    "Past continuous:",
+    "Past simple:",
+    "Past perfect:"
+   ],
+   "next": "Present perfect and past simple (14-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "5-mashq — yozish. «Esingizda qolgan bir sayohat» haqida uchta gap yozing:",
+    "Masalan: ▸ It was raining when we arrived in Bukhara. We had never been there before.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Present perfect and past simple (14-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

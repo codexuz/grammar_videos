@@ -1,0 +1,92 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 41. Indirect and embedded questions",
+  "PdfPath": "cefr-041-indirect-and-embedded-questions.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-041-indirect-and-embedded-questions.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Indirect and embedded questions",
+    "Subtitle": "Bilvosita va muloyim savollar · B1–B2",
+    "AccentHex": "#8C3B1F"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 41-darsi.\n\nMavzu: bilvosita va muloyim savollar.\n\nRasmiy vaziyatda to‘g‘ridan-to‘g‘ri savol qo‘pol eshitilishi mumkin. Bilvosita savol muloyim va rasmiy.\n\nSpeaking’da va rasmiy xatda kerak.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 41.1: Bilvosita savol",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: bilvosita savol.\n\nTo‘g‘ri savol: Where is the station? Bilvosita: Could you tell me where the station is?\n\nDo, does, did yo‘qoladi: Do you know what time the shop opens?\n\nHa-yo‘q savol: if yoki whether.\n\nI wonder bilan gap darak gap bo‘ladi, oxirida nuqta."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 41.2: Kirish iboralari",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: kirish iboralari.\n\nCould you tell me, do you know — muloyim.\n\nI was wondering if you could help me — juda muloyim iltimos.\n\nRasmiy xatda: I would like to know whether …, could you let me know if …"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Berilgan ibora bilan qayta yozing.\n\nMisol: ▸ Could you tell me how much the course costs?\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Do you know when the exam starts?\n\n▸ I would like to know whether there is a discount for students.\n\n▸ Can I ask where you bought that bag?"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ Could you tell me where the post office is?\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Do you know what time the bank closes? does yo‘q.\n\n▸ I wonder why she left. did yo‘q.\n\n▸ Can you tell me if this seat is free? if.\n\n▸ I’d like to know when the results will be ready. tartib."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 3-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq — yozish. Til markaziga uchta muloyim savol yozing:\n\nMasalan: ▸ Could you tell me when the next course starts?\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nBu kursning oxirgi darsi edi. Barcha darslarni takrorlab, imtihonda omad tilayman!\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

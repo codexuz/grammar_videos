@@ -1,0 +1,288 @@
+{
+ "topic": "Articles in formal writing",
+ "topicUz": "Artikllar: a, the yoki artiklsiz",
+ "lead": "binafsha",
+ "levels": [
+  "B1",
+  "B2"
+ ],
+ "youtube": {
+  "titles": [
+   "a, the yoki artiklsiz? Writing uchun artikllar | CEFR 35-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 35-dars.",
+   "Artikllar: umumiy va aniq fikr, a / an / the, joy nomlari, the number of."
+  ],
+  "pinned": "Ta’lim haqida artikllarga e’tibor berib uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "articles",
+   "a an the",
+   "zero article",
+   "writing"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Umumiy fikrda artiklsiz shaklni ishlatasiz",
+    "Aniq narsa uchun the qo‘yasiz",
+    "Joy nomlari va iboralardagi artikllarni bilasiz"
+   ],
+   "words": [
+    "{k:a}",
+    "{k:the}",
+    "{k:—}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 35-darsi.",
+    "Mavzu: artikllar: a, the yoki artiklsiz.",
+    "O‘zbek tilida artikl yo‘q, shuning uchun bu eng qiyin mavzulardan biri. Yozma ishdagi xatolarning katta qismi shu.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "35.1",
+   "title": "Umumiy va aniq",
+   "rows": [
+    {
+     "ex": [
+      "{k:—} Children need {k:—} love.",
+      "{k:—} Technology is changing {k:—} education."
+     ],
+     "note": "Umumiy fikr: ko‘plik yoki sanalmaydigan ot — artiklsiz."
+    },
+    {
+     "ex": [
+      "{k:The} children in my class are noisy.",
+      "{k:The} education I received was good."
+     ],
+     "note": "Aniq: qaysi biri ekani ma’lum — the."
+    },
+    {
+     "ex": [
+      "!{x:The} people are more stressed today."
+     ],
+     "note": "Umumiy odamlar haqida — artiklsiz."
+    },
+    {
+     "ex": [
+      "{k:The} internet, {k:the} environment, {k:the} government"
+     ],
+     "note": "Yagona narsalar — the."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: umumiy va aniq.",
+    "Umumiy fikr — artiklsiz: ▸ Children need love. ▸ Technology is changing education.",
+    "Aniq — qaysi biri ekani ma’lum: ▸ The children in my class.",
+    "Eng ko‘p xato: The people are more stressed today. Umumiy odamlar — artiklsiz.",
+    "Yagona narsalar the bilan: the internet, the environment, the government."
+   ],
+   "level": [
+    "B1",
+    "B2"
+   ],
+   "chapter": "Umumiy / aniq"
+  },
+  {
+   "type": "chart",
+   "n": "35.2",
+   "title": "a / an va the",
+   "rows": [
+    {
+     "ex": [
+      "I bought {k:a} laptop. {k:The} laptop is fast."
+     ],
+     "note": "Birinchi marta — a; keyin — the."
+    },
+    {
+     "ex": [
+      "She is {k:a} teacher.",
+      "!She is {x:—} teacher."
+     ],
+     "note": "Kasb — a / an."
+    },
+    {
+     "ex": [
+      "{k:an} hour, {k:an} umbrella, {k:a} university, {k:a} European"
+     ],
+     "note": "Talaffuzga qarab: an — unli tovush oldidan."
+    },
+    {
+     "ex": [
+      "{k:the} best, {k:the} first, {k:the} same, {k:the} number of",
+      "{k:a} number of"
+     ],
+     "note": "Superlative va tartib son — the. a number of = ko‘p; the number of = soni."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: a va the.",
+    "Birinchi marta a, ikkinchi marta the.",
+    "Kasb oldidan a: she is a teacher.",
+    "An — unli tovush oldidan: an hour. Lekin a university — yu tovushi.",
+    "The best, the first, the same. A number of — ko‘p; the number of — soni."
+   ],
+   "level": [
+    "B1"
+   ],
+   "chapter": "a / the"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "a, an, the yoki —",
+   "instr": "Kerak bo‘lsa, artikl yozing; kerak bo‘lmasa — qo‘ying.",
+   "example": {
+    "en": "___ smoking is bad for your health.",
+    "a": "—"
+   },
+   "items": [
+    {
+     "en": "My father is ___ engineer.",
+     "a": "an",
+     "why": "kasb, unli."
+    },
+    {
+     "en": "___ number of students has risen.",
+     "a": "The",
+     "why": "soni."
+    },
+    {
+     "en": "___ cars cause pollution.",
+     "a": "—",
+     "why": "umumiy."
+    },
+    {
+     "en": "Is there ___ bank near here? ___ bank on Navoi Street is closed.",
+     "a": "a / The",
+     "why": "birinchi / aniq."
+    }
+   ],
+   "ref": "Jadval 35.1, 35.2",
+   "bank": [
+    "a",
+    "an",
+    "the",
+    "—"
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "chart",
+   "n": "35.3",
+   "title": "Joy nomlari",
+   "rows": [
+    {
+     "ex": [
+      "{k:—} Uzbekistan, {k:—} Tashkent, {k:—} Lake Issyk-Kul"
+     ],
+     "note": "Davlat, shahar, ko‘l — artiklsiz."
+    },
+    {
+     "ex": [
+      "{k:the} UK, {k:the} USA, {k:the} Netherlands"
+     ],
+     "note": "Ko‘plik va «Kingdom, States» — the."
+    },
+    {
+     "ex": [
+      "{k:the} Amu Darya, {k:the} Pacific, {k:the} Alps"
+     ],
+     "note": "Daryo, okean, tog‘ tizmasi — the."
+    },
+    {
+     "ex": [
+      "go to {k:—} school / {k:—} work / {k:—} bed"
+     ],
+     "note": "Odatiy maqsad bilan — artiklsiz."
+    }
+   ],
+   "script": [
+    "Uchinchi jadval: joy nomlari.",
+    "Davlat va shahar — artiklsiz: Uzbekistan, Tashkent.",
+    "Lekin: the UK, the USA, the Netherlands.",
+    "Daryo, okean, tog‘ tizmasi — the: the Amu Darya, the Alps.",
+    "Go to school, go to work — artiklsiz."
+   ],
+   "level": [
+    "B1"
+   ],
+   "chapter": "Joy nomlari"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "The life in the city is expensive.",
+    "fix": "{k:Life} in the city is expensive."
+   },
+   "items": [
+    {
+     "en": "She wants to be doctor.",
+     "fix": "She wants to be {k:a} doctor.",
+     "why": "kasb."
+    },
+    {
+     "en": "I visited the Uzbekistan last year.",
+     "fix": "I visited {k:Uzbekistan} last year.",
+     "why": "davlat."
+    },
+    {
+     "en": "It is most important problem.",
+     "fix": "It is {k:the} most important problem.",
+     "why": "superlative."
+    },
+    {
+     "en": "He studies at an university.",
+     "fix": "He studies at {k:a} university.",
+     "why": "yu tovushi."
+    }
+   ],
+   "ref": "Jadval 35.1–35.3"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "homework",
+   "label": "3-mashq: yozing",
+   "chapter": "3-mashq: yozing",
+   "title": "3-mashq: o‘zingiz yozing",
+   "task": "Ta’lim haqida uchta umumiy gap yozing (artiklga e’tibor bering):",
+   "prompts": [
+    "Students …",
+    "The government …",
+    "Technology …"
+   ],
+   "next": "Paraphrasing 1: synonyms and word forms (36-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "3-mashq — yozish. Ta’lim haqida uchta umumiy gap yozing (artiklga e’tibor bering):",
+    "Masalan: ▸ Technology has changed education.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Paraphrasing 1: synonyms and word forms (36-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,351 @@
+{
+ "topic": "Noun clauses",
+ "topicUz": "Ot ergash gaplar: that, what, whether",
+ "lead": "firuza",
+ "levels": [
+  "B2"
+ ],
+ "youtube": {
+  "titles": [
+   "I don’t know where he lives — ot ergash gaplar | CEFR 8-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 8-dars.",
+   "Ot ergash gaplar: that, what, how, whether, if. So‘z tartibi va Writing iboralari."
+  ],
+  "pinned": "Ta’lim haqida ot ergash gap bilan uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "noun clauses",
+   "whether",
+   "indirect questions",
+   "that clause"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "that bilan fikr va xabarni yetkazasiz",
+    "what, how, why dan keyin so‘z tartibini to‘g‘ri qo‘yasiz",
+    "whether va if bilan «-mi» ma’nosini berasiz"
+   ],
+   "words": [
+    "{c:that}",
+    "{c:what}",
+    "{c:whether}",
+    "{c:how}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 8-darsi.",
+    "Mavzu: ot ergash gaplar: that, what, whether.",
+    "Ot ergash gap — butun bir clause ot o‘rnida keladi: ega yoki to‘ldiruvchi bo‘ladi.",
+    "Writing’da fikr bildirish uchun eng ko‘p ishlatiladigan tuzilma.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "8.1",
+   "title": "that clause",
+   "rows": [
+    {
+     "ex": [
+      "I think {u:{c:that} the plan will work}.",
+      "I think {u:the plan will work}."
+     ],
+     "note": "Fikr fe’llaridan keyin (think, believe, know, say): {c:that} og‘zaki nutqda tushib qolishi mumkin."
+    },
+    {
+     "ex": [
+      "{u:{c:That} he lied} surprised everyone.",
+      "{c:It} surprised everyone {u:{c:that} he lied}."
+     ],
+     "note": "Ega o‘rnida that clause rasmiy. Ko‘pincha It … that qolipi ishlatiladi."
+    },
+    {
+     "ex": [
+      "{c:It is clear that} cities are growing."
+     ],
+     "note": "Writing uchun: It is clear / true / likely that …"
+    }
+   ],
+   "script": [
+    "Birinchi jadval: that clause.",
+    "Fikr fe’llaridan keyin: ▸ I think that the plan will work. That’ni tushirib qoldirish mumkin.",
+    "That clause ega bo‘lishi mumkin, lekin bu juda rasmiy. Odatda it bilan boshlaymiz: ▸ It surprised everyone that he lied.",
+    "Writing’da: It is clear that, it is true that — fikrni ishonchli bildiradi.",
+    "[QALAM: that clause’ni binafsha chiziq bilan belgilang]"
+   ],
+   "level": [
+    "B1",
+    "B2"
+   ],
+   "chapter": "that"
+  },
+  {
+   "type": "chart",
+   "n": "8.2",
+   "title": "wh- clause: so‘z tartibi",
+   "rows": [
+    {
+     "ex": [
+      "Where {s:does} {v:he} live?",
+      "I don’t know {u:{c:where} {s:he} {v:lives}}."
+     ],
+     "note": "Savol so‘zidan keyin oddiy tartib: ega + fe’l. do/does/did yo‘q."
+    },
+    {
+     "ex": [
+      "!I don’t know where {x:does he live}."
+     ],
+     "note": "Savol tartibi — xato."
+    },
+    {
+     "ex": [
+      "{u:{c:What} you said} is true.",
+      "{u:{c:How} we learn} matters more than {u:{c:what} we learn}."
+     ],
+     "note": "wh- clause ega ham bo‘la oladi."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: wh- clause va so‘z tartibi.",
+    "Savolda: ▸ Where does he live? Ot ergash gapda: ▸ I don’t know where he lives. Does yo‘q, tartib oddiy.",
+    "Savol tartibini qoldirish — eng ko‘p uchraydigan xato.",
+    "Wh- clause ega ham bo‘ladi: ▸ What you said is true.",
+    "[QALAM: ega va fe’lni belgilang]"
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "wh- clause"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "join",
+   "title": "Ot ergash gapga aylantiring",
+   "instr": "Savolni berilgan boshlanish bilan yozing.",
+   "example": {
+    "en": "Where is the station?",
+    "word": "Do you know …",
+    "fix": "Do you know {c:where} the station is?"
+   },
+   "items": [
+    {
+     "en": "Why did she leave?",
+     "word": "Nobody knows …",
+     "fix": "Nobody knows {c:why} she left."
+    },
+    {
+     "en": "How much does it cost?",
+     "word": "Can you tell me …",
+     "fix": "Can you tell me {c:how much} it costs?"
+    },
+    {
+     "en": "What time does the shop open?",
+     "word": "I’m not sure …",
+     "fix": "I’m not sure {c:what time} the shop opens."
+    }
+   ],
+   "ref": "Jadval 8.2"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "chart",
+   "n": "8.3",
+   "title": "whether va if",
+   "rows": [
+    {
+     "ex": [
+      "I don’t know {u:{c:whether} he will come}.",
+      "I don’t know {u:{c:if} he will come}."
+     ],
+     "note": "Ha/yo‘q savoli ot ergash gap bo‘lsa: {c:whether} yoki {c:if} — «-mi»."
+    },
+    {
+     "ex": [
+      "{u:{c:Whether} we win} doesn’t matter."
+     ],
+     "note": "Gap boshida faqat {c:whether}."
+    },
+    {
+     "ex": [
+      "It depends on {u:{c:whether} it rains}.",
+      "I can’t decide {c:whether} {c:to} stay."
+     ],
+     "note": "Predlogdan va to + fe’ldan oldin faqat {c:whether}."
+    },
+    {
+     "ex": [
+      "I wonder {c:whether or not} it’s true."
+     ],
+     "note": "{c:whether or not} — «… yoki yo‘qmi»"
+    }
+   ],
+   "script": [
+    "Uchinchi jadval: whether va if.",
+    "Ha yoki yo‘q savoli ot ergash gapga aylanganda whether yoki if ishlatamiz: ▸ I don’t know if he will come.",
+    "Gap boshida, predlogdan keyin va to bilan faqat whether.",
+    "▸ It depends on whether it rains.",
+    "Whether or not — yoki yo‘qmi. Writing uchun rasmiy va aniq."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "whether"
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "gap",
+   "title": "that, what, whether",
+   "instr": "Bo‘sh joyga mos so‘zni yozing.",
+   "example": {
+    "en": "___ you need is a good rest.",
+    "a": "What"
+   },
+   "items": [
+    {
+     "en": "It is obvious ___ the city needs more parks.",
+     "a": "that",
+     "why": "fikr: It is … that."
+    },
+    {
+     "en": "I can’t remember ___ I locked the door.",
+     "a": "whether",
+     "why": "ha/yo‘q: -mi."
+    },
+    {
+     "en": "___ she said made me angry.",
+     "a": "What",
+     "why": "aytgan narsasi."
+    },
+    {
+     "en": "The question is ___ we can afford it.",
+     "a": "whether",
+     "why": "-mi."
+    }
+   ],
+   "ref": "Jadval 8.1–8.3",
+   "bank": [
+    "that",
+    "what",
+    "whether"
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "Can you tell me where is the bank?",
+    "fix": "Can you tell me {c:where} the bank {v:is}?"
+   },
+   "items": [
+    {
+     "en": "I don’t understand what does this word mean.",
+     "fix": "I don’t understand {c:what} this word {v:means}.",
+     "why": "does yo‘q."
+    },
+    {
+     "en": "If he is guilty is not clear.",
+     "fix": "{c:Whether} he is guilty is not clear.",
+     "why": "gap boshida whether."
+    },
+    {
+     "en": "I’m not sure that he will agree or not.",
+     "fix": "I’m not sure {c:whether} he will agree or not.",
+     "why": "or not bilan whether."
+    },
+    {
+     "en": "It depends on if we have time.",
+     "fix": "It depends on {c:whether} we have time.",
+     "why": "predlogdan keyin whether."
+    }
+   ],
+   "ref": "Jadval 8.2, 8.3"
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "task",
+   "n": 4,
+   "kind": "gap",
+   "title": "Writing iboralari",
+   "instr": "Mos iborani yozing.",
+   "example": {
+    "en": "___ that technology has changed our lives.",
+    "a": "It is clear"
+   },
+   "items": [
+    {
+     "en": "___ is how we can reduce traffic.",
+     "a": "What we need to discuss",
+     "why": "ega o‘rnida wh- clause."
+    },
+    {
+     "en": "Many experts ___ that prices will fall.",
+     "a": "believe",
+     "why": "fikr fe’li + that."
+    },
+    {
+     "en": "___ online learning works depends on the student.",
+     "a": "Whether",
+     "why": "gap boshida."
+    }
+   ],
+   "ref": "Jadval 8.1–8.3",
+   "bank": [
+    "It is clear",
+    "What we need to discuss",
+    "believe",
+    "Whether"
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 4
+  },
+  {
+   "type": "homework",
+   "label": "5-mashq: yozing",
+   "chapter": "5-mashq: yozing",
+   "title": "5-mashq: o‘zingiz yozing",
+   "task": "Ta’lim haqida uchta gap yozing:",
+   "prompts": [
+    "It is clear that …",
+    "What students need is …",
+    "… depends on whether …"
+   ],
+   "next": "Participle clauses (9-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "5-mashq — yozish. Ta’lim haqida uchta gap yozing:",
+    "Masalan: ▸ It is clear that good teachers make a difference.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Participle clauses (9-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

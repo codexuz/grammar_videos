@@ -1,0 +1,119 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 14. Present perfect and past simple",
+  "PdfPath": "cefr-014-present-perfect-and-past-simple.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-014-present-perfect-and-past-simple.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Present perfect and past simple",
+    "Subtitle": "Present perfect va past simple · B1–B2",
+    "AccentHex": "#A3124A"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 14-darsi.\n\nMavzu: present perfect va past simple.\n\nO‘zbek tilida bu ikki zamonning farqi yo‘q, shuning uchun eng ko‘p xato shu yerda bo‘ladi.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 14.1: Present perfect: qachon?",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: present perfect qachon ishlatiladi.\n\nTajriba, vaqt aytilmasa: ▸ I’ve been to Istanbul twice.\n\nHozirgi natija: ▸ I’ve lost my keys. Hozir uyga kira olmayman.\n\nJust, already, yet bilan.\n\nHozirgacha davom etgan davr: ▸ Prices have risen since 2020.\n\n[QALAM: have va uchinchi shaklni belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 14.2: Past simple: aniq o‘tgan vaqt",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: past simple.\n\nAniq vaqt aytilsa — yesterday, last year, ago — faqat past simple: ▸ I went to Istanbul last year.\n\nWhen bilan savol ham past simple’da.\n\nTaqqoslang: I’ve lived here for five years — hali ham yashayman. I lived there for five years — endi yo‘q.\n\nBu imtihonda eng ko‘p tekshiriladigan farq."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi fe’lni to‘g‘ri shaklda yozing.\n\nMisol: ▸ I saw that film last week.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Have you ever been to Japan? tajriba.\n\n▸ She has worked here since 2018. since: hozirgacha.\n\n▸ We moved to Tashkent two years ago. ago.\n\n▸ I can’t find my phone. I think I have left it at work. hozirgi natija."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. Jadval 14.3: for, since va present perfect continuous",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: for, since va present perfect continuous.\n\nFor — davr: for two hours. Since — boshlanish nuqtasi: since 2015.\n\nPresent perfect continuous davomiylikni ta’kidlaydi: ▸ I’ve been waiting for an hour!\n\nTaqqoslang: I’ve been painting — jarayon, I’ve painted — natija, tugadi.\n\nKnow, like kabi holat fe’llari bilan continuous ishlatilmaydi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. for yoki since ni yozing.\n\nMisol: ▸ I haven’t seen him since Monday.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ They’ve been married for twenty years. davr.\n\n▸ She has worked here since she finished university. nuqta.\n\n▸ We’ve been waiting for ages. davr.\n\n▸ It hasn’t rained since last spring. nuqta."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ I finished school in 2020.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ How long have you been living here? hozirgacha.\n\n▸ She left the company two months ago. ago.\n\n▸ I’ve known him since we were children. since + present perfect.\n\n▸ Have you finished your homework yet? yet."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq — yozish. O‘zingiz haqida uchta gap yozing:\n\nMasalan: ▸ I have been learning English for three years. I started when I was in Year 9.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Future forms (15-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

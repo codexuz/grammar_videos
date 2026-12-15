@@ -1,0 +1,231 @@
+{
+ "topic": "Indirect and embedded questions",
+ "topicUz": "Bilvosita va muloyim savollar",
+ "lead": "gisht",
+ "levels": [
+  "B1",
+  "B2"
+ ],
+ "youtube": {
+  "titles": [
+   "Could you tell me where … ? — muloyim savollar | CEFR 41-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 41-dars.",
+   "Bilvosita va muloyim savollar: Could you tell me, Do you know, I was wondering if, I would like to know whether."
+  ],
+  "pinned": "Til markaziga uchta muloyim savol yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "indirect questions",
+   "polite questions",
+   "speaking"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Could you tell me … ? bilan muloyim so‘raysiz",
+    "Savol so‘zidan keyin oddiy so‘z tartibini qo‘yasiz",
+    "if / whether bilan ha-yo‘q savolini berasiz"
+   ],
+   "words": [
+    "{k:Could you}",
+    "{k:Do you know}",
+    "{k:I wonder}",
+    "{k:if}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 41-darsi.",
+    "Mavzu: bilvosita va muloyim savollar.",
+    "Rasmiy vaziyatda to‘g‘ridan-to‘g‘ri savol qo‘pol eshitilishi mumkin. Bilvosita savol muloyim va rasmiy.",
+    "Speaking’da va rasmiy xatda kerak.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "41.1",
+   "title": "Bilvosita savol",
+   "rows": [
+    {
+     "ex": [
+      "Where {v:is} {s:the station}?",
+      "{k:Could you tell me} where {s:the station} {v:is}?"
+     ],
+     "note": "Kirish iborasi + savol so‘zi + ega + fe’l."
+    },
+    {
+     "ex": [
+      "What time {v:does} the shop open?",
+      "{k:Do you know} what time the shop {v:opens}?"
+     ],
+     "note": "do / does / did yo‘qoladi."
+    },
+    {
+     "ex": [
+      "Is the museum open?",
+      "{k:Do you know} {c:if} / {c:whether} the museum is open?"
+     ],
+     "note": "Ha / yo‘q savol: if / whether."
+    },
+    {
+     "ex": [
+      "{k:I wonder} why he left{p:.}"
+     ],
+     "note": "I wonder — darak gap: oxirida nuqta."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: bilvosita savol.",
+    "To‘g‘ri savol: Where is the station? Bilvosita: Could you tell me where the station is?",
+    "Do, does, did yo‘qoladi: Do you know what time the shop opens?",
+    "Ha-yo‘q savol: if yoki whether.",
+    "I wonder bilan gap darak gap bo‘ladi, oxirida nuqta."
+   ],
+   "level": [
+    "B1",
+    "B2"
+   ],
+   "chapter": "Could you tell me"
+  },
+  {
+   "type": "chart",
+   "n": "41.2",
+   "title": "Kirish iboralari",
+   "rows": [
+    {
+     "ex": [
+      "{k:Could you tell me} …?",
+      "{k:Do you know} …?",
+      "{k:Do you have any idea} …?"
+     ],
+     "note": "Og‘zaki va yozma, muloyim."
+    },
+    {
+     "ex": [
+      "{k:I was wondering if} you could help me."
+     ],
+     "note": "Juda muloyim iltimos."
+    },
+    {
+     "ex": [
+      "{k:I would like to know} whether …{p:.}",
+      "{k:Could you let me know} if …?"
+     ],
+     "note": "Rasmiy xatda."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: kirish iboralari.",
+    "Could you tell me, do you know — muloyim.",
+    "I was wondering if you could help me — juda muloyim iltimos.",
+    "Rasmiy xatda: I would like to know whether …, could you let me know if …"
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "Iboralar"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "join",
+   "title": "Muloyim savol",
+   "instr": "Berilgan ibora bilan qayta yozing.",
+   "example": {
+    "en": "How much does the course cost?",
+    "word": "Could you tell me",
+    "fix": "{k:Could you tell me} how much the course {v:costs}?"
+   },
+   "items": [
+    {
+     "en": "When does the exam start?",
+     "word": "Do you know",
+     "fix": "{k:Do you know} when the exam {v:starts}?"
+    },
+    {
+     "en": "Is there a discount for students?",
+     "word": "I would like to know",
+     "fix": "{k:I would like to know} {c:whether} there is a discount for students."
+    },
+    {
+     "en": "Where did you buy that bag?",
+     "word": "Can I ask",
+     "fix": "{k:Can I ask} where you {v:bought} that bag?"
+    }
+   ],
+   "ref": "Jadval 41.1, 41.2"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "Could you tell me where is the post office?",
+    "fix": "Could you tell me where the post office {v:is}?"
+   },
+   "items": [
+    {
+     "en": "Do you know what time does the bank close?",
+     "fix": "Do you know what time the bank {v:closes}?",
+     "why": "does yo‘q."
+    },
+    {
+     "en": "I wonder why did she leave.",
+     "fix": "I wonder why she {v:left}.",
+     "why": "did yo‘q."
+    },
+    {
+     "en": "Can you tell me is this seat free?",
+     "fix": "Can you tell me {c:if} this seat is free?",
+     "why": "if."
+    },
+    {
+     "en": "I’d like to know when will the results be ready.",
+     "fix": "I’d like to know when the results {v:will be} ready.",
+     "why": "tartib."
+    }
+   ],
+   "ref": "Jadval 41.1"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "homework",
+   "label": "3-mashq: yozing",
+   "chapter": "3-mashq: yozing",
+   "title": "3-mashq: o‘zingiz yozing",
+   "task": "Til markaziga uchta muloyim savol yozing:",
+   "prompts": [
+    "Could you tell me …?",
+    "I would like to know whether …",
+    "Do you know …?"
+   ],
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "3-mashq — yozish. Til markaziga uchta muloyim savol yozing:",
+    "Masalan: ▸ Could you tell me when the next course starts?",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Bu kursning oxirgi darsi edi. Barcha darslarni takrorlab, imtihonda omad tilayman!",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

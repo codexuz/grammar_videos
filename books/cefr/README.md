@@ -1,7 +1,7 @@
 # CEFR exam track (B1–C1)
 
 Grammar lessons for viewers preparing for the CEFR (Multilevel) exam. It sits beside the children's picture book in `books/units/`, which stays as it is.
-The topic list is in [SYLLABUS.md](SYLLABUS.md). Unit 001 is the pattern for the rest.
+The topic list is in [SYLLABUS.md](SYLLABUS.md): 41 units, all written. Each one is built with `python books/cefr/book.py NNN`.
 
 There is no story and no characters: every page is a rule, a table, examples or an exam-style task. Explanations are in Uzbek, terms in English and Uzbek, examples in English.
 
@@ -45,10 +45,12 @@ They nest, so a clause can hold a subject and a verb.
 A unit is built like a reference grammar: a chart with the rule and examples, then numbered exercises on it, then the answers.
 
 - `chart`: a grammar chart. `"n": "1.2"` is its number; each row has `ex` (examples, lettered (a), (b) … across the chart) and `note` (the explanation beside them). An example that starts with `!` is wrong and gets a cross.
-- `task`: a numbered exercise (`"n"`), with `instr`, `ref` (the chart it practises), `example` (the worked example shown first) and `items`. `kind` is `classify` (answer in the circle; `key` lists the codes), `gap` (with an optional word `bank`), `punct` (add commas: write `{p:,}` where a comma belongs; the task page hides it), `error` (find and fix) or `join` (two sentences into one with a given `word`).
+- `task`: a numbered exercise (`"n"`), with `instr`, `ref` (the chart it practises), `example` (the worked example shown first) and `items`. `kind` is `classify` (answer in the circle; `key` lists the codes), `gap` (with an optional word `bank`), `punct` (add punctuation: write `{p:,}`, `{p:.}` or `{p:;}` where it belongs; the task page hides it), `error` (find and fix) or `join` (two sentences into one with a given `word`).
 - `answers`: the answers to task `"of"`, on a yellow page.
 - `cover` opens the unit and `homework` closes it (the writing exercise and the next lesson).
 
 Older page types still work: `compare` `define` `types` `rule` `table` `mistakes` `ladder` `recap`.
+
+Exercises and answer pages need no speech of their own: when a `task` or `answers` page has no `script`, `label`, `chapter` or `pen`, the build writes them (the instructions, the worked example, then each answer with its explanation). A `chart` gets its label from its number and title. Leave `next` out of the last unit's `homework` and its page ends without the next-lesson bar.
 
 Every page has `label`, `script` (one spoken sentence per line, `▸` for English, `[KUTING 5 s]` for a pause, `[QALAM: …]` for a drawing cue) and `pen`, the job for the teacher's pen. A page with `chapter` starts a YouTube chapter.

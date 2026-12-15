@@ -1,0 +1,239 @@
+{
+ "topic": "Hedging and softening",
+ "topicUz": "Ehtiyotkor ifoda (hedging)",
+ "lead": "gisht",
+ "levels": [
+  "C1"
+ ],
+ "youtube": {
+  "titles": [
+   "tend to, it seems that, is likely to — hedging | CEFR 38-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 38-dars.",
+   "Hedging: fikrni ehtiyotkor bildirish — tend to, may, seem, be likely to, to some extent."
+  ],
+  "pinned": "Ijtimoiy tarmoqlar haqida ehtiyotkor uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "hedging",
+   "academic writing",
+   "C1 speaking"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Fikrni haddan tashqari qat’iy aytmaysiz",
+    "tend to, it seems that, is likely to ni ishlatasiz",
+    "Speaking’da fikrni muloyim bildirasiz"
+   ],
+   "words": [
+    "{k:tend to}",
+    "{k:seem}",
+    "{k:likely}",
+    "{k:may}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 38-darsi.",
+    "Mavzu: ehtiyotkor ifoda (hedging).",
+    "«All young people are lazy» — juda qat’iy va noto‘g‘ri. Akademik yozuvda fikr ehtiyotkor bildiriladi. Buni hedging deyiladi.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "38.1",
+   "title": "Fe’l va modal bilan",
+   "rows": [
+    {
+     "ex": [
+      "!Young people {x:are} addicted to phones.",
+      "Young people {k:tend to} spend a lot of time on phones."
+     ],
+     "note": "{k:tend to} + fe’l: odatda, ko‘pincha."
+    },
+    {
+     "ex": [
+      "This {k:may} / {k:might} / {k:could} lead to problems."
+     ],
+     "note": "Modal: ehtimol."
+    },
+    {
+     "ex": [
+      "It {k:seems} / {k:appears} {k:that} prices are falling.",
+      "Prices {k:seem to} be falling."
+     ],
+     "note": "{k:seem}, {k:appear}: shunday ko‘rinadi."
+    },
+    {
+     "ex": [
+      "The plan {k:is likely to} fail.",
+      "{k:It is unlikely that} …"
+     ],
+     "note": "{k:be likely / unlikely to}"
+    }
+   ],
+   "script": [
+    "Birinchi jadval: fe’l va modal bilan hedging.",
+    "Juda qat’iy: Young people are addicted to phones. Ehtiyotkor: Young people tend to spend a lot of time on phones.",
+    "May, might, could — ehtimol.",
+    "Seem, appear — shunday ko‘rinadi.",
+    "Be likely to, it is unlikely that.",
+    "Bular Writing’ni akademik va ishonchli qiladi."
+   ],
+   "level": [
+    "C1"
+   ],
+   "chapter": "tend to"
+  },
+  {
+   "type": "chart",
+   "n": "38.2",
+   "title": "Miqdor va daraja bilan",
+   "rows": [
+    {
+     "ex": [
+      "{k:Many} / {k:Most} people …",
+      "!{x:All} people …"
+     ],
+     "note": "Hammasi emas: many, most, a large number of."
+    },
+    {
+     "ex": [
+      "This is {k:to some extent} true.",
+      "I {k:partly} agree."
+     ],
+     "note": "Daraja: to some extent, partly, largely."
+    },
+    {
+     "ex": [
+      "{k:Generally speaking}{p:,} …",
+      "{k:In most cases}{p:,} …"
+     ],
+     "note": "Umumlashtirish."
+    },
+    {
+     "ex": [
+      "{k:I would say that} …",
+      "{k:It could be argued that} …"
+     ],
+     "note": "O‘z fikrini yumshatish."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: miqdor va daraja.",
+    "All people emas — many yoki most people.",
+    "To some extent, partly — qisman.",
+    "Generally speaking, in most cases — umuman olganda.",
+    "I would say that, it could be argued that — fikrni yumshatish. Speaking’da juda tabiiy."
+   ],
+   "level": [
+    "C1"
+   ],
+   "chapter": "Daraja"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "join",
+   "title": "Ehtiyotkor qilib yozing",
+   "instr": "Berilgan so‘z bilan yumshating.",
+   "example": {
+    "en": "Children who play video games are violent.",
+    "word": "may",
+    "fix": "Children who play video games {k:may} become more aggressive."
+   },
+   "items": [
+    {
+     "en": "Women live longer than men.",
+     "word": "tend to",
+     "fix": "Women {k:tend to} live longer than men."
+    },
+    {
+     "en": "The economy will grow next year.",
+     "word": "likely",
+     "fix": "The economy {k:is likely to} grow next year."
+    },
+    {
+     "en": "Everyone prefers online shopping.",
+     "word": "many",
+     "fix": "{k:Many} people prefer online shopping."
+    }
+   ],
+   "ref": "Jadval 38.1, 38.2"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "gap",
+   "title": "Mos iborani tanlang",
+   "instr": "Bo‘sh joyga mos iborani yozing.",
+   "example": {
+    "en": "___, people in villages are more relaxed.",
+    "a": "Generally speaking"
+   },
+   "items": [
+    {
+     "en": "I agree with this view ___.",
+     "a": "to some extent",
+     "why": "qisman."
+    },
+    {
+     "en": "It ___ that the plan is working.",
+     "a": "seems",
+     "why": "ko‘rinadi."
+    },
+    {
+     "en": "Prices are ___ to fall this year.",
+     "a": "unlikely",
+     "why": "ehtimoli kam."
+    }
+   ],
+   "ref": "Jadval 38.1, 38.2",
+   "bank": [
+    "Generally speaking",
+    "to some extent",
+    "seems",
+    "unlikely"
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "homework",
+   "label": "3-mashq: yozing",
+   "chapter": "3-mashq: yozing",
+   "title": "3-mashq: o‘zingiz yozing",
+   "task": "«Ijtimoiy tarmoqlar yoshlarga zarar keltiradi» fikrini ehtiyotkor qilib uchta gap yozing:",
+   "prompts": [
+    "tend to:",
+    "may:",
+    "to some extent:"
+   ],
+   "next": "Formal and informal register (39-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "3-mashq — yozish. «Ijtimoiy tarmoqlar yoshlarga zarar keltiradi» fikrini ehtiyotkor qilib uchta gap yozing:",
+    "Masalan: ▸ Social media may have a negative effect on some young people.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Formal and informal register (39-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

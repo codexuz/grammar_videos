@@ -1,0 +1,268 @@
+{
+ "topic": "Nominalisation",
+ "topicUz": "Nominalizatsiya: fe’ldan ot yasash",
+ "lead": "behi",
+ "levels": [
+  "B2",
+  "C1"
+ ],
+ "youtube": {
+  "titles": [
+   "Nominalisation: prices rose → a rise in prices | CEFR 30-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 30-dars.",
+   "Nominalizatsiya: fe’l va sifatdan ot yasash, clause’ni ot birikmaga aylantirish, akademik uslub."
+  ],
+  "pinned": "Grafikdagi o‘zgarishni ot birikmalari bilan tasvirlang.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "nominalisation",
+   "academic writing",
+   "writing task 1",
+   "paraphrasing"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Fe’l va sifatdan ot yasaysiz",
+    "Gapni akademik uslubga o‘tkazasiz",
+    "Writing 1-qismda grafikni ot birikmalari bilan tasvirlaysiz"
+   ],
+   "words": [
+    "{k:rise}",
+    "{k:increase}",
+    "{k:decision}",
+    "{k:growth}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 30-darsi.",
+    "Mavzu: nominalizatsiya: fe’ldan ot yasash.",
+    "Nominalizatsiya — harakatni ot bilan ifodalash. Akademik ingliz tilining eng muhim belgisi.",
+    "Bir xil ma’no, lekin uslub rasmiyroq va zichroq.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "30.1",
+   "title": "Fe’l → ot",
+   "rows": [
+    {
+     "ex": [
+      "Prices {v:rose} sharply.",
+      "There was a sharp {k:rise} in prices."
+     ],
+     "note": "Fe’l → ot: rise → a rise in."
+    },
+    {
+     "ex": [
+      "The government {v:decided} to …",
+      "The government’s {k:decision} to …"
+     ],
+     "note": "-ion: decide → decision, reduce → reduction."
+    },
+    {
+     "ex": [
+      "People {v:are developing} new drugs.",
+      "The {k:development} of new drugs …"
+     ],
+     "note": "-ment: develop → development."
+    },
+    {
+     "ex": [
+      "The city {v:grew} quickly.",
+      "The rapid {k:growth} of the city …"
+     ],
+     "note": "Ravish → sifat: quickly → rapid."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: fe’ldan ot.",
+    "▸ Prices rose sharply — oddiy. ▸ There was a sharp rise in prices — akademik.",
+    "Qo‘shimchalar: -ion, -ment, -ance: decision, development, performance.",
+    "Ravish sifatga aylanadi: grew quickly — rapid growth.",
+    "[QALAM: fe’l va undan yasalgan otni strelka bilan ulang]"
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "Fe’l → ot"
+  },
+  {
+   "type": "chart",
+   "n": "30.2",
+   "title": "Sifat → ot va gap → ot birikma",
+   "rows": [
+    {
+     "ex": [
+      "The roads are {k:dangerous}.",
+      "The {k:danger} of the roads …"
+     ],
+     "note": "Sifat → ot: dangerous → danger, important → importance."
+    },
+    {
+     "ex": [
+      "{c:Because} the economy {v:improved}{p:,} …",
+      "{c:Due to} the {k:improvement} in the economy{p:,} …"
+     ],
+     "note": "Clause → ot birikma: because → due to."
+    },
+    {
+     "ex": [
+      "{c:When} the factory {v:closed}{p:,} …",
+      "{c:After} the {k:closure} of the factory{p:,} …"
+     ],
+     "note": "Vaqt: when → after / following + ot."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: sifatdan ot va butun gapdan ot birikma.",
+    "Dangerous — danger, important — importance, able — ability.",
+    "Clause ot birikmaga aylanadi: because the economy improved — due to the improvement in the economy.",
+    "When the factory closed — after the closure of the factory.",
+    "Bu paraphrasing’ning eng kuchli usuli."
+   ],
+   "level": [
+    "B2",
+    "C1"
+   ],
+   "chapter": "Gap → ot"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "Otni yozing",
+   "instr": "Qavsdagi so‘zdan yasalgan otni yozing.",
+   "example": {
+    "en": "There was a significant ___ (reduce) in crime.",
+    "a": "reduction"
+   },
+   "items": [
+    {
+     "en": "The ___ (introduce) of the new law caused protests.",
+     "a": "introduction",
+     "why": "-tion."
+    },
+    {
+     "en": "We were surprised by the ___ (high) of the building.",
+     "a": "height",
+     "why": "sifat → ot."
+    },
+    {
+     "en": "The ___ (fail) of the project was expensive.",
+     "a": "failure",
+     "why": "-ure."
+    },
+    {
+     "en": "There has been a steady ___ (grow) in tourism.",
+     "a": "growth",
+     "why": "grow → growth."
+    }
+   ],
+   "ref": "Jadval 30.1, 30.2"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "join",
+   "title": "Akademik uslubda yozing",
+   "instr": "Berilgan so‘z bilan nominalizatsiya qiling.",
+   "example": {
+    "en": "Unemployment increased dramatically.",
+    "word": "There was …",
+    "fix": "There was a dramatic {k:increase} in unemployment."
+   },
+   "items": [
+    {
+     "en": "Because prices rose, people bought less.",
+     "word": "Due to …",
+     "fix": "{c:Due to} the {k:rise} in prices{p:,} people bought less."
+    },
+    {
+     "en": "They built a new airport, which helped tourism.",
+     "word": "The …",
+     "fix": "The {k:construction} of a new airport helped tourism."
+    },
+    {
+     "en": "Sales fell slightly in May.",
+     "word": "There was …",
+     "fix": "There was a slight {k:fall} in sales in May."
+    }
+   ],
+   "ref": "Jadval 30.1, 30.2"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "There was a sharp rise of prices.",
+    "fix": "There was a sharp {k:rise in} prices."
+   },
+   "items": [
+    {
+     "en": "There was a dramatically increase in sales.",
+     "fix": "There was a {k:dramatic} increase in sales.",
+     "why": "ot oldidan sifat."
+    },
+    {
+     "en": "Due to the economy improved, jobs grew.",
+     "fix": "{c:Due to} the {k:improvement} in the economy, jobs grew.",
+     "why": "due to + ot."
+    },
+    {
+     "en": "The decide of the council was unpopular.",
+     "fix": "The {k:decision} of the council was unpopular.",
+     "why": "ot shakli."
+    }
+   ],
+   "ref": "Jadval 30.1, 30.2"
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "homework",
+   "label": "4-mashq: yozing",
+   "chapter": "4-mashq: yozing",
+   "title": "4-mashq: o‘zingiz yozing",
+   "task": "Grafikdagi o‘zgarishni nominalizatsiya bilan yozing:",
+   "prompts": [
+    "There was a … in …",
+    "… saw a … in …",
+    "Due to the … of …"
+   ],
+   "next": "Complex noun phrases (31-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "4-mashq — yozish. Grafikdagi o‘zgarishni nominalizatsiya bilan yozing:",
+    "Masalan: ▸ There was a steady increase in the number of tourists.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Complex noun phrases (31-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

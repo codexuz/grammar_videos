@@ -1,0 +1,230 @@
+{
+  "topic": "Coordination and punctuation",
+  "topicUz": "Teng bog‘lovchilar va tinish belgilari",
+  "lead": "firuza",
+  "levels": ["B1"],
+  "youtube": {
+    "titles": [
+      "and, but, or, so — vergul qayerda? | CEFR grammatikasi 2-dars",
+      "both … and, either … or, neither … nor — o‘zbek tilida"
+    ],
+    "description": [
+      "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 2-dars.",
+      "Ro‘yxatlarda vergul, teng bog‘lovchilar oldidan vergul, juft bog‘lovchilar va parallel tuzilish."
+    ],
+    "pinned": "both … and bilan bitta, neither … nor bilan bitta gap yozing. Xatosi bo‘lsa, birga tuzatamiz.",
+    "tags": ["CEFR", "Multilevel", "conjunctions", "both and", "either or", "neither nor", "punctuation", "B1"]
+  },
+  "pages": [
+    {"type": "cover", "label": "Muqova", "chapter": "Kirish",
+     "outcomes": ["Ro‘yxatda vergulni to‘g‘ri qo‘yasiz", "Juft bog‘lovchilarni ishlatasiz", "Gap qismlarini bir xil shaklda yozasiz"],
+     "words": ["{c:and}", "{c:or}", "{c:both … and}", "{c:neither … nor}"],
+     "pen": "Arkdagi juft bog‘lovchilarni aylana bilan belgilang.",
+     "script": [
+       "Assalomu alaykum! CEFR grammatika kursining ikkinchi darsi.",
+       "Mavzu: teng bog‘lovchilar va tinish belgilari.",
+       "Birinchi darsda and, but, so bilan ikki clause’ni ulashni ko‘rdik. Bugun ro‘yxatlar, juft bog‘lovchilar va parallel tuzilishni o‘rganamiz.",
+       "[QALAM: both … and va neither … nor ni aylana bilan belgilang]",
+       "Dars avvalgidek tuzilgan: jadval, keyin mashq, keyin javoblar. Boshladik."
+     ]},
+    {"type": "task", "n": 1, "kind": "punct", "label": "1-mashq: warm-up", "chapter": "Warm-up",
+     "title": "Warm-up: vergul qayerda?",
+     "instr": "Qaysi gaplarga vergul kerak?",
+     "example": {"en": "I bought apples{p:,} pears and grapes."},
+     "items": [
+       {"en": "She speaks Uzbek{p:,} Russian and English."},
+       {"en": "He is tall and thin."},
+       {"en": "We can meet today{p:,} or we can meet tomorrow."}
+     ],
+     "pen": "Vergul kerak joylarga vergul qo‘ying.",
+     "script": [
+       "Warm-up. Qoidadan oldin o‘zingiz sinab ko‘ring.",
+       "Misol: ▸ I bought apples, pears and grapes. Uchta narsa sanalgan, ular orasida vergul bor.",
+       "Qolgan uchta gapda vergul kerakmi? [KUTING 5 s]",
+       "Javoblarni keyingi jadvallarda ko‘rasiz."
+     ]},
+    {"type": "chart", "n": "2.1", "label": "Jadval 2.1: ro‘yxatlar", "chapter": "Ro‘yxatlar",
+     "title": "Ro‘yxatda vergul", "level": ["B1"],
+     "rows": [
+       {"ex": ["He is tall {c:and} thin.", "Tea {c:or} coffee?"], "note": "Ikki narsa: vergul qo‘yilmaydi."},
+       {"ex": ["She speaks Uzbek{p:,} Russian {c:and} English.", "You can walk{p:,} take a bus {c:or} cycle."], "note": "Uch va undan ko‘p narsa: oxirgisidan oldin and yoki or, qolganlari orasida vergul."},
+       {"ex": ["She speaks Uzbek{p:,} Russian{p:,} {c:and} English."], "note": "and oldidagi vergul (Oxford comma) ham to‘g‘ri. Bitta matnda bitta usulni tanlang."}
+     ],
+     "pen": "Har bir misolda sanalgan narsalarni sanab, sonini yozing.",
+     "script": [
+       "Birinchi jadval: ro‘yxatda vergul.",
+       "Ikki narsa bo‘lsa, vergul kerak emas: ▸ He is tall and thin.",
+       "Uch yoki undan ko‘p narsa bo‘lsa, ular orasida vergul qo‘yiladi, oxirgisidan oldin and yoki or keladi.",
+       "▸ She speaks Uzbek, Russian and English.",
+       "And oldidan ham vergul qo‘yish mumkin. Buni Oxford comma deyiladi. Ikkalasi ham to‘g‘ri, faqat bitta matnda bir xil yozing.",
+       "[QALAM: har bir misolda narsalarni sanang]"
+     ]},
+    {"type": "chart", "n": "2.2", "label": "Jadval 2.2: clause’larni ulash", "chapter": "Clause’larni ulash",
+     "title": "Ikki clause’ni ulash: vergul, nuqta, nuqtali vergul", "level": ["B1"],
+     "rows": [
+       {"ex": ["{m:We can meet today}{p:,} {c:or} {m:we can meet tomorrow}."], "note": "Ikki mustaqil clause + teng bog‘lovchi: bog‘lovchidan oldin vergul."},
+       {"ex": ["{m:I called}{p:,} {c:but} {m:nobody answered}.", "{m:I called} {c:but} {m:nobody answered}."], "note": "Clause’lar juda qisqa bo‘lsa, vergulsiz ham yoziladi."},
+       {"ex": ["{m:The test was long}{p:;} {m:it took three hours}."], "note": "Bog‘lovchisiz ikki yaqin fikr: nuqtali vergul (;) yoki nuqta."},
+       {"ex": ["!The test was long{x:,} it took three hours."], "note": "Faqat vergul: comma splice — xato."}
+     ],
+     "pen": "Nuqtali vergulni aylana bilan belgilang va o‘rniga nima qo‘yish mumkinligini yozing.",
+     "script": [
+       "Ikkinchi jadval: ikki clause’ni qanday ulaymiz.",
+       "Teng bog‘lovchi bilan ulasak, undan oldin vergul qo‘yamiz: ▸ We can meet today, or we can meet tomorrow.",
+       "Clause’lar juda qisqa bo‘lsa, vergulsiz ham bo‘ladi: ▸ I called but nobody answered.",
+       "Bog‘lovchi bo‘lmasa, nuqta yoki nuqtali vergul qo‘yamiz. Nuqtali vergul ikki fikr juda yaqin ekanini bildiradi.",
+       "[QALAM: nuqtali vergulni aylana bilan belgilang]",
+       "Faqat vergul qo‘ysak — comma splice, xato."
+     ]},
+    {"type": "task", "n": 2, "kind": "punct", "label": "2-mashq", "chapter": "2-mashq",
+     "title": "Vergul qo‘ying", "ref": "Jadval 2.1, 2.2",
+     "instr": "Kerak bo‘lsa, vergul qo‘ying.",
+     "example": {"en": "We need eggs{p:,} milk and bread."},
+     "items": [
+       {"en": "The room was small but clean.", "why": "Ikki sifat: vergul kerak emas."},
+       {"en": "I washed{p:,} cut and cooked the vegetables.", "why": "Uchta fe’l: ro‘yxat."},
+       {"en": "The lesson ended{p:,} and the students went home.", "why": "Ikki mustaqil clause."},
+       {"en": "You can write by hand or use a computer.", "why": "Ega bitta: vergul kerak emas."},
+       {"en": "It was late{p:,} so we took a taxi.", "why": "Ikki mustaqil clause, so bilan."}
+     ],
+     "pen": "Vergul kerak joyga vergul qo‘ying.",
+     "script": [
+       "Ikkinchi mashq. Kerak bo‘lsa, vergul qo‘ying. Ba’zi gaplarga vergul kerak emas.",
+       "Misol: ▸ We need eggs, milk and bread. Uchta narsa: eggs va milk orasida vergul.",
+       "Videoni to‘xtating. [KUTING 5 s]"
+     ]},
+    {"type": "answers", "of": 2, "label": "2-mashq javoblari",
+     "pen": "Ikkinchi egasi bor gaplarda ikkinchi egani belgilang.",
+     "script": [
+       "Javoblar.",
+       "Birinchi gapda ikkita sifat bor: vergul kerak emas.",
+       "Ikkinchisida uchta fe’l sanalgan: washed, cut va cooked. Ro‘yxat, demak vergul bor.",
+       "Uchinchi va beshinchisida ikkita mustaqil clause bor: bog‘lovchidan oldin vergul.",
+       "To‘rtinchisida ega bitta, you. Vergul kerak emas."
+     ]},
+    {"type": "chart", "n": "2.3", "label": "Jadval 2.3: juft bog‘lovchilar", "chapter": "Juft bog‘lovchilar",
+     "title": "Juft bog‘lovchilar", "level": ["B1", "B2"],
+     "rows": [
+       {"ex": ["{c:Both} Ali {c:and} Laylo passed."], "note": "{c:both … and} — ikkalasi ham. Fe’l ko‘plikda."},
+       {"ex": ["She is {c:not only} clever {c:but also} hard-working."], "note": "{c:not only … but also} — nafaqat …, balki … ham. Yozma ishda kuchli."},
+       {"ex": ["You can {c:either} call {c:or} send a message."], "note": "{c:either … or} — yo …, yo …"},
+       {"ex": ["{c:Neither} Ali {c:nor} Laylo was late."], "note": "{c:neither … nor} — na …, na … Gap inkor ma’noda, lekin fe’l bo‘lishli."},
+       {"ex": ["{c:Either} the teacher {c:or} the students {v:are} wrong."], "note": "either/neither bilan fe’l eng yaqin egaga moslashadi."}
+     ],
+     "pen": "Har bir juft bog‘lovchining ikki qismini yoy bilan ulang.",
+     "script": [
+       "Uchinchi jadval: juft bog‘lovchilar. Ular ikki qismdan iborat.",
+       "Both … and — ikkalasi ham: ▸ Both Ali and Laylo passed. Fe’l ko‘plikda.",
+       "Not only … but also — nafaqat, balki: ▸ She is not only clever but also hard-working.",
+       "Either … or — yo, yo. Neither … nor — na, na.",
+       "▸ Neither Ali nor Laylo was late. Diqqat: neither’ning o‘zi inkor, shuning uchun was not deyilmaydi.",
+       "Either va neither bilan fe’l eng yaqin egaga moslashadi: ▸ Either the teacher or the students are wrong.",
+       "[QALAM: har bir juftlikning ikki qismini yoy bilan ulang]"
+     ]},
+    {"type": "chart", "n": "2.4", "label": "Jadval 2.4: parallel tuzilish",
+     "title": "Parallel tuzilish", "level": ["B2"],
+     "rows": [
+       {"ex": ["I like {k:reading}{p:,} {k:swimming} {c:and} {k:cooking}.", "!I like reading, swimming and {x:to cook}."], "note": "Ro‘yxatdagi qismlar bir xil shaklda bo‘ladi: hammasi -ing yoki hammasi to + fe’l."},
+       {"ex": ["She is {c:not only} {k:clever} {c:but also} {k:kind}.", "!She is not only clever but also {x:she works hard}."], "note": "Juft bog‘lovchidan keyin ham bir xil turdagi so‘z: sifat + sifat, ot + ot."},
+       {"ex": ["The plan is {k:cheap}{p:,} {k:simple} {c:and} {k:fast}."], "note": "Parallel tuzilish matnni ravon va aniq qiladi."}
+     ],
+     "pen": "Har bir to‘g‘ri misolda parallel qismlarning tagiga chizing.",
+     "script": [
+       "To‘rtinchi jadval: parallel tuzilish.",
+       "Ro‘yxatdagi qismlar bir xil shaklda bo‘lishi kerak: ▸ I like reading, swimming and cooking. Hammasi -ing.",
+       "Reading, swimming va to cook deyish xato: shakllar aralashib ketgan.",
+       "Juft bog‘lovchidan keyin ham shunday: ▸ not only clever but also kind. Sifat va sifat.",
+       "[QALAM: parallel qismlarning tagiga chizing]",
+       "Yozma ishda bu xato juda ko‘p uchraydi, baholovchi uni darrov sezadi."
+     ]},
+    {"type": "task", "n": 3, "kind": "gap", "label": "3-mashq", "chapter": "3-mashq",
+     "title": "Juft bog‘lovchini qo‘ying", "ref": "Jadval 2.3",
+     "instr": "Bo‘sh joyga mos so‘zni yozing.",
+     "bank": ["both", "either", "neither", "nor", "but also"],
+     "example": {"en": "___ my brother and my sister are students.", "a": "Both"},
+     "items": [
+       {"en": "You can ___ stay here or come with us.", "a": "either", "why": "either … or: yo …, yo …"},
+       {"en": "___ the bus nor the train was on time.", "a": "Neither", "why": "nor bilan neither keladi."},
+       {"en": "He speaks not only English ___ Chinese.", "a": "but also", "why": "not only … but also."},
+       {"en": "She neither called ___ wrote.", "a": "nor", "why": "neither … nor."},
+       {"en": "The film was ___ long and boring.", "a": "both", "why": "both … and: ikkalasi ham."}
+     ],
+     "pen": "Har bir gapda juftlikning ikkinchi qismini aylana bilan belgilang.",
+     "script": [
+       "Uchinchi mashq. Bo‘sh joyga mos so‘zni qo‘ying: both, either, neither, nor yoki but also.",
+       "Maslahat: avval juftlikning ikkinchi qismini toping: and, or, nor.",
+       "Misol: ▸ Both my brother and my sister are students. And bor, demak both.",
+       "Videoni to‘xtating. [KUTING 5 s]"
+     ]},
+    {"type": "answers", "of": 3, "label": "3-mashq javoblari",
+     "pen": "Har bir juftlikni yoy bilan ulang.",
+     "script": [
+       "Javoblar.",
+       "▸ You can either stay here or come with us.",
+       "▸ Neither the bus nor the train was on time.",
+       "▸ He speaks not only English but also Chinese.",
+       "▸ She neither called nor wrote.",
+       "▸ The film was both long and boring."
+     ]},
+    {"type": "task", "n": 4, "kind": "error", "label": "4-mashq", "chapter": "4-mashq",
+     "title": "Xatoni toping va tuzating", "ref": "Jadval 2.3, 2.4",
+     "instr": "Har bir gapda bitta xato bor.",
+     "example": {"en": "I enjoy cooking, reading and to travel.", "fix": "I enjoy cooking{p:,} reading {c:and} {k:travelling}."},
+     "items": [
+       {"en": "Neither my mother nor my father don’t drive.", "fix": "{c:Neither} my mother {c:nor} my father {k:drives}.", "why": "neither o‘zi inkor; fe’l yaqin egaga (father) moslashadi."},
+       {"en": "Both Tom and Anna was at the party.", "fix": "{c:Both} Tom {c:and} Anna {k:were} at the party.", "why": "both … and: fe’l ko‘plikda."},
+       {"en": "The job is interesting, well paid and it is near my home.", "fix": "The job is interesting{p:,} well paid {c:and} {k:near my home}.", "why": "Parallel: uchta sifat/birikma."},
+       {"en": "You can either pay by card or you pay in cash.", "fix": "You can {c:either} pay by card {c:or} {k:pay in cash}.", "why": "either va or’dan keyin bir xil shakl."}
+     ],
+     "pen": "Xato joyni aylana bilan belgilab, to‘g‘risini yozing.",
+     "script": [
+       "To‘rtinchi mashq. Har bir gapda bitta xato bor.",
+       "Misol: ▸ I enjoy cooking, reading and travelling. To travel emas, travelling: parallel shakl.",
+       "Videoni to‘xtating. [KUTING 5 s]"
+     ]},
+    {"type": "answers", "of": 4, "label": "4-mashq javoblari",
+     "pen": "Har bir tuzatishda o‘zgargan so‘zni aylana bilan belgilang.",
+     "script": [
+       "Javoblar.",
+       "Birinchisi: neither’ning o‘zi inkor, don’t kerak emas. Fe’l father’ga moslashadi: drives.",
+       "Ikkinchisi: both … and bilan ega ko‘plik, shuning uchun were.",
+       "Uchinchisi: parallel tuzilish. Interesting, well paid and near my home.",
+       "To‘rtinchisi: either pay … or pay. Ikkinchi qismda yana you yozilmaydi."
+     ]},
+    {"type": "task", "n": 5, "kind": "join", "label": "5-mashq", "chapter": "5-mashq",
+     "title": "Juft bog‘lovchi bilan bitta gap", "ref": "Jadval 2.3",
+     "instr": "Berilgan so‘zlar bilan bitta gap tuzing.",
+     "example": {"en": "Ali can’t swim. Laylo can’t swim.", "word": "neither … nor", "fix": "{c:Neither} Ali {c:nor} Laylo can swim."},
+     "items": [
+       {"en": "The hotel was cheap. It was comfortable.", "word": "both … and", "fix": "The hotel was {c:both} cheap {c:and} comfortable."},
+       {"en": "She sings. She also plays the piano.", "word": "not only … but also", "fix": "She {c:not only} sings {c:but also} plays the piano."}
+     ],
+     "pen": "Javobni chiziq ustiga yozing.",
+     "script": [
+       "Beshinchi mashq. Ikki gapni berilgan juft bog‘lovchi bilan bitta gapga aylantiring.",
+       "Misol: ▸ Neither Ali nor Laylo can swim. Can’t emas, can: neither’ning o‘zi inkor.",
+       "Videoni to‘xtating. [KUTING 5 s]"
+     ]},
+    {"type": "answers", "of": 5, "label": "5-mashq javoblari",
+     "pen": "Juftlikning ikki qismini yoy bilan ulang.",
+     "script": [
+       "Javoblar.",
+       "▸ The hotel was both cheap and comfortable.",
+       "▸ She not only sings but also plays the piano.",
+       "Ikkinchi gapda not only fe’ldan oldin turibdi, but also ham fe’ldan oldin: parallel."
+     ]},
+    {"type": "homework", "label": "6-mashq: yozing", "chapter": "6-mashq: yozing",
+     "title": "6-mashq: o‘zingiz yozing",
+     "task": "Juft bog‘lovchilar bilan uchta gap yozing va izohda qoldiring:",
+     "prompts": ["both … and:", "either … or:", "neither … nor:"],
+     "next": "Run-ons, comma splices and fragments (3-dars)",
+     "pen": "Birinchi qatorga namuna gap yozing.",
+     "script": [
+       "Oltinchi mashq — yozish. Juft bog‘lovchilar bilan uchta gap yozing.",
+       "Masalan: ▸ Both my brother and I like football.",
+       "[QALAM: birinchi qatorga namuna yozing]",
+       "Gaplaringizni izohda qoldiring. Keyingi darsda yozma ishdagi uchta katta xato: run-on, comma splice va fragment.",
+       "Ko‘rganingiz uchun rahmat!"
+     ]}
+  ]
+}

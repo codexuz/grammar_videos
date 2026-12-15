@@ -1,0 +1,239 @@
+{
+ "topic": "Paraphrasing 1: synonyms and word forms",
+ "topicUz": "Paraphrasing 1: sinonim va so‘z turkumi",
+ "lead": "gisht",
+ "levels": [
+  "B2"
+ ],
+ "youtube": {
+  "titles": [
+   "Paraphrasing: sinonim va so‘z turkumi | CEFR 36-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 36-dars.",
+   "Paraphrasing 1: sinonim bilan va so‘z turkumini o‘zgartirib fikrni qayta aytish."
+  ],
+  "pinned": "Bitta gapni uch xil usulda qayta yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "paraphrasing",
+   "synonyms",
+   "word forms",
+   "writing"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Sinonim bilan fikrni qayta aytasiz",
+    "So‘z turkumini o‘zgartirib gapni qayta tuzasiz",
+    "Ma’noni o‘zgartirmasdan qayta yozasiz"
+   ],
+   "words": [
+    "{k:increase}",
+    "{k:rise}",
+    "{k:important}",
+    "{k:importance}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 36-darsi.",
+    "Mavzu: paraphrasing 1: sinonim va so‘z turkumi.",
+    "Paraphrasing — fikrni boshqa so‘zlar bilan aytish. Writing kirish qismida, Reading va Listening’da javobni topishda kerak.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "36.1",
+   "title": "Sinonim bilan",
+   "rows": [
+    {
+     "ex": [
+      "The number of tourists {k:increased}.",
+      "The number of tourists {k:rose} / {k:grew}."
+     ],
+     "note": "Fe’l sinonimi."
+    },
+    {
+     "ex": [
+      "Many people {k:think} that …",
+      "Many people {k:believe} / {k:argue} that …"
+     ],
+     "note": "Fikr fe’llari."
+    },
+    {
+     "ex": [
+      "The {k:main} reason is …",
+      "The {k:primary} / {k:key} reason is …"
+     ],
+     "note": "Sifat sinonimi."
+    },
+    {
+     "ex": [
+      "!The number of tourists {x:enlarged}."
+     ],
+     "note": "Har sinonim har joyga to‘g‘ri kelmaydi."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: sinonim bilan paraphrasing.",
+    "Increased — rose, grew. Think — believe, argue. Main — primary, key.",
+    "Lekin har bir sinonim har gapga mos kelmaydi. Enlarged bu yerda noto‘g‘ri.",
+    "Faqat ishonchli bilgan sinonimingizni ishlating."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "Sinonim"
+  },
+  {
+   "type": "chart",
+   "n": "36.2",
+   "title": "So‘z turkumini o‘zgartirish",
+   "rows": [
+    {
+     "ex": [
+      "Education is {k:important}.",
+      "The {k:importance} of education is clear."
+     ],
+     "note": "Sifat → ot."
+    },
+    {
+     "ex": [
+      "Prices rose {k:sharply}.",
+      "There was a {k:sharp} rise in prices."
+     ],
+     "note": "Ravish → sifat; fe’l → ot."
+    },
+    {
+     "ex": [
+      "People {k:depend} on cars.",
+      "People are {k:dependent} on cars.",
+      "People’s {k:dependence} on cars …"
+     ],
+     "note": "Fe’l → sifat → ot."
+    },
+    {
+     "ex": [
+      "It is {k:possible} to …",
+      "It is {k:possibly} …",
+      "!It is {x:possibility} to …"
+     ],
+     "note": "Shakl gap tuzilishiga mos bo‘lsin."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: so‘z turkumini o‘zgartirish.",
+    "Important — importance: ▸ The importance of education is clear.",
+    "Rose sharply — a sharp rise.",
+    "Depend — dependent — dependence.",
+    "Shakl gapning tuzilishiga mos bo‘lishi shart."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "So‘z turkumi"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "So‘z shakli",
+   "instr": "Qavsdagi so‘zning to‘g‘ri shaklini yozing.",
+   "example": {
+    "en": "There has been a ___ (significant) increase in crime.",
+    "a": "significant"
+   },
+   "items": [
+    {
+     "en": "The ___ (popular) of online shopping is growing.",
+     "a": "popularity",
+     "why": "ot."
+    },
+    {
+     "en": "Fewer people are ___ (employ) in farming.",
+     "a": "employed",
+     "why": "sifatdosh."
+    },
+    {
+     "en": "The city has grown ___ (rapid).",
+     "a": "rapidly",
+     "why": "ravish."
+    },
+    {
+     "en": "We need a ___ (solve) to this problem.",
+     "a": "solution",
+     "why": "ot."
+    }
+   ],
+   "ref": "Jadval 36.2"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "join",
+   "title": "Qayta yozing",
+   "instr": "Berilgan so‘z bilan bir xil ma’noni yozing.",
+   "example": {
+    "en": "Many young people think that cities are exciting.",
+    "word": "believe",
+    "fix": "Many young people {k:believe} that cities are exciting."
+   },
+   "items": [
+    {
+     "en": "Unemployment fell slightly.",
+     "word": "slight",
+     "fix": "There was a {k:slight} fall in unemployment."
+    },
+    {
+     "en": "Exercise is important for health.",
+     "word": "importance",
+     "fix": "The {k:importance} of exercise for health is clear."
+    },
+    {
+     "en": "Cars pollute the air heavily.",
+     "word": "pollution",
+     "fix": "Cars cause heavy air {k:pollution}."
+    }
+   ],
+   "ref": "Jadval 36.1, 36.2"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "homework",
+   "label": "3-mashq: yozing",
+   "chapter": "3-mashq: yozing",
+   "title": "3-mashq: o‘zingiz yozing",
+   "task": "Bu gapni uch xil usulda qayta yozing: «More people use the internet.»",
+   "prompts": [
+    "Sinonim:",
+    "So‘z turkumi:",
+    "Ikkalasi:"
+   ],
+   "next": "Paraphrasing 2: changing the structure (37-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "3-mashq — yozish. Bu gapni uch xil usulda qayta yozing: «More people use the internet.»",
+    "Masalan: ▸ There has been a rise in the number of internet users.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Paraphrasing 2: changing the structure (37-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 2. Coordination and punctuation",
+  "PdfPath": "cefr-002-coordination-and-punctuation.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-002-coordination-and-punctuation.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Coordination and punctuation",
+    "Subtitle": "Teng bog‘lovchilar va tinish belgilari · B1",
+    "AccentHex": "#08868E"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining ikkinchi darsi.\n\nMavzu: teng bog‘lovchilar va tinish belgilari.\n\nBirinchi darsda and, but, so bilan ikki clause’ni ulashni ko‘rdik. Bugun ro‘yxatlar, juft bog‘lovchilar va parallel tuzilishni o‘rganamiz.\n\n[QALAM: both … and va neither … nor ni aylana bilan belgilang]\n\nDars avvalgidek tuzilgan: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. 1-mashq: warm-up",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Warm-up. Qoidadan oldin o‘zingiz sinab ko‘ring.\n\nMisol: ▸ I bought apples, pears and grapes. Uchta narsa sanalgan, ular orasida vergul bor.\n\nQolgan uchta gapda vergul kerakmi? [KUTING 5 s]\n\nJavoblarni keyingi jadvallarda ko‘rasiz."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 2.1: ro‘yxatlar",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: ro‘yxatda vergul.\n\nIkki narsa bo‘lsa, vergul kerak emas: ▸ He is tall and thin.\n\nUch yoki undan ko‘p narsa bo‘lsa, ular orasida vergul qo‘yiladi, oxirgisidan oldin and yoki or keladi.\n\n▸ She speaks Uzbek, Russian and English.\n\nAnd oldidan ham vergul qo‘yish mumkin. Buni Oxford comma deyiladi. Ikkalasi ham to‘g‘ri, faqat bitta matnda bir xil yozing.\n\n[QALAM: har bir misolda narsalarni sanang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. Jadval 2.2: clause’larni ulash",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: ikki clause’ni qanday ulaymiz.\n\nTeng bog‘lovchi bilan ulasak, undan oldin vergul qo‘yamiz: ▸ We can meet today, or we can meet tomorrow.\n\nClause’lar juda qisqa bo‘lsa, vergulsiz ham bo‘ladi: ▸ I called but nobody answered.\n\nBog‘lovchi bo‘lmasa, nuqta yoki nuqtali vergul qo‘yamiz. Nuqtali vergul ikki fikr juda yaqin ekanini bildiradi.\n\n[QALAM: nuqtali vergulni aylana bilan belgilang]\n\nFaqat vergul qo‘ysak — comma splice, xato."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi mashq. Kerak bo‘lsa, vergul qo‘ying. Ba’zi gaplarga vergul kerak emas.\n\nMisol: ▸ We need eggs, milk and bread. Uchta narsa: eggs va milk orasida vergul.\n\nVideoni to‘xtating. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\nBirinchi gapda ikkita sifat bor: vergul kerak emas.\n\nIkkinchisida uchta fe’l sanalgan: washed, cut va cooked. Ro‘yxat, demak vergul bor.\n\nUchinchi va beshinchisida ikkita mustaqil clause bor: bog‘lovchidan oldin vergul.\n\nTo‘rtinchisida ega bitta, you. Vergul kerak emas."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. Jadval 2.3: juft bog‘lovchilar",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: juft bog‘lovchilar. Ular ikki qismdan iborat.\n\nBoth … and — ikkalasi ham: ▸ Both Ali and Laylo passed. Fe’l ko‘plikda.\n\nNot only … but also — nafaqat, balki: ▸ She is not only clever but also hard-working.\n\nEither … or — yo, yo. Neither … nor — na, na.\n\n▸ Neither Ali nor Laylo was late. Diqqat: neither’ning o‘zi inkor, shuning uchun was not deyilmaydi.\n\nEither va neither bilan fe’l eng yaqin egaga moslashadi: ▸ Either the teacher or the students are wrong.\n\n[QALAM: har bir juftlikning ikki qismini yoy bilan ulang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. Jadval 2.4: parallel tuzilish",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "To‘rtinchi jadval: parallel tuzilish.\n\nRo‘yxatdagi qismlar bir xil shaklda bo‘lishi kerak: ▸ I like reading, swimming and cooking. Hammasi -ing.\n\nReading, swimming va to cook deyish xato: shakllar aralashib ketgan.\n\nJuft bog‘lovchidan keyin ham shunday: ▸ not only clever but also kind. Sifat va sifat.\n\n[QALAM: parallel qismlarning tagiga chizing]\n\nYozma ishda bu xato juda ko‘p uchraydi, baholovchi uni darrov sezadi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi mashq. Bo‘sh joyga mos so‘zni qo‘ying: both, either, neither, nor yoki but also.\n\nMaslahat: avval juftlikning ikkinchi qismini toping: and, or, nor.\n\nMisol: ▸ Both my brother and my sister are students. And bor, demak both.\n\nVideoni to‘xtating. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ You can either stay here or come with us.\n\n▸ Neither the bus nor the train was on time.\n\n▸ He speaks not only English but also Chinese.\n\n▸ She neither called nor wrote.\n\n▸ The film was both long and boring."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "To‘rtinchi mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ I enjoy cooking, reading and travelling. To travel emas, travelling: parallel shakl.\n\nVideoni to‘xtating. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "12. 4-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 12,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\nBirinchisi: neither’ning o‘zi inkor, don’t kerak emas. Fe’l father’ga moslashadi: drives.\n\nIkkinchisi: both … and bilan ega ko‘plik, shuning uchun were.\n\nUchinchisi: parallel tuzilish. Interesting, well paid and near my home.\n\nTo‘rtinchisi: either pay … or pay. Ikkinchi qismda yana you yozilmaydi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "13. 5-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 13,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Beshinchi mashq. Ikki gapni berilgan juft bog‘lovchi bilan bitta gapga aylantiring.\n\nMisol: ▸ Neither Ali nor Laylo can swim. Can’t emas, can: neither’ning o‘zi inkor.\n\nVideoni to‘xtating. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "14. 5-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 14,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ The hotel was both cheap and comfortable.\n\n▸ She not only sings but also plays the piano.\n\nIkkinchi gapda not only fe’ldan oldin turibdi, but also ham fe’ldan oldin: parallel."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "15. 6-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 15,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Oltinchi mashq — yozish. Juft bog‘lovchilar bilan uchta gap yozing.\n\nMasalan: ▸ Both my brother and I like football.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring. Keyingi darsda yozma ishdagi uchta katta xato: run-on, comma splice va fragment.\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

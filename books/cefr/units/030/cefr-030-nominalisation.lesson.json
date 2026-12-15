@@ -1,0 +1,110 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 30. Nominalisation",
+  "PdfPath": "cefr-030-nominalisation.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-030-nominalisation.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Nominalisation",
+    "Subtitle": "Nominalizatsiya: fe’ldan ot yasash · B2–C1",
+    "AccentHex": "#6B6A00"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 30-darsi.\n\nMavzu: nominalizatsiya: fe’ldan ot yasash.\n\nNominalizatsiya — harakatni ot bilan ifodalash. Akademik ingliz tilining eng muhim belgisi.\n\nBir xil ma’no, lekin uslub rasmiyroq va zichroq.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 30.1: Fe’l → ot",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: fe’ldan ot.\n\n▸ Prices rose sharply — oddiy. ▸ There was a sharp rise in prices — akademik.\n\nQo‘shimchalar: -ion, -ment, -ance: decision, development, performance.\n\nRavish sifatga aylanadi: grew quickly — rapid growth.\n\n[QALAM: fe’l va undan yasalgan otni strelka bilan ulang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 30.2: Sifat → ot va gap → ot birikma",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: sifatdan ot va butun gapdan ot birikma.\n\nDangerous — danger, important — importance, able — ability.\n\nClause ot birikmaga aylanadi: because the economy improved — due to the improvement in the economy.\n\nWhen the factory closed — after the closure of the factory.\n\nBu paraphrasing’ning eng kuchli usuli."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi so‘zdan yasalgan otni yozing.\n\nMisol: ▸ There was a significant reduction in crime.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ The introduction of the new law caused protests. -tion.\n\n▸ We were surprised by the height of the building. sifat → ot.\n\n▸ The failure of the project was expensive. -ure.\n\n▸ There has been a steady growth in tourism. grow → growth."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Berilgan so‘z bilan nominalizatsiya qiling.\n\nMisol: ▸ There was a dramatic increase in unemployment.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Due to the rise in prices, people bought less.\n\n▸ The construction of a new airport helped tourism.\n\n▸ There was a slight fall in sales in May."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ There was a sharp rise in prices.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ There was a dramatic increase in sales. ot oldidan sifat.\n\n▸ Due to the improvement in the economy, jobs grew. due to + ot.\n\n▸ The decision of the council was unpopular. ot shakli."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 4-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq — yozish. Grafikdagi o‘zgarishni nominalizatsiya bilan yozing:\n\nMasalan: ▸ There was a steady increase in the number of tourists.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Complex noun phrases (31-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

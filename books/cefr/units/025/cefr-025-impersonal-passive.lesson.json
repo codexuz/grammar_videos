@@ -1,0 +1,110 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 25. Impersonal passive",
+  "PdfPath": "cefr-025-impersonal-passive.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-025-impersonal-passive.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Impersonal passive",
+    "Subtitle": "Shaxssiz passiv: It is said that … · C1",
+    "AccentHex": "#2F5D50"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 25-darsi.\n\nMavzu: shaxssiz passiv: it is said that ….\n\nYangiliklar, ilmiy matnlar va Reading’da ko‘p uchraydi. Writing’da fikrni betaraf va rasmiy qiladi.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 25.1: It is said that …",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: It is said that.\n\nPeople say that — og‘zaki. It is said that — rasmiy, betaraf.\n\nShunday fe’llar: believe, think, report, expect, know, estimate.\n\n▸ It was reported that two people were injured.\n\nWriting’da: It is widely believed that … — juda kuchli boshlanish."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 25.2: He is said to …",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: he is said to.\n\nEgani boshiga qo‘yib, to bilan davom ettiramiz: ▸ He is said to be very rich.\n\nDavomiy: ▸ She is believed to be living abroad.\n\nO‘tmish haqida — to have va uchinchi shakl: ▸ The painting is thought to have been stolen in 1990.\n\n[QALAM: to have’ni aylana bilan belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Berilgan boshlanish bilan qayta yozing.\n\nMisol: ▸ He is believed to be innocent.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ It is said that the hotel is excellent.\n\n▸ The fire is thought to have started in the kitchen.\n\n▸ Prices are expected to rise."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Qavsdagi fe’lni to‘g‘ri shaklda yozing.\n\nMisol: ▸ The city is known to be over 2,000 years old.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ He is believed to have left the country last week. o‘tmish.\n\n▸ The minister is reported to have resigned yesterday. o‘tmish.\n\n▸ Prices are expected to fall next year. kelajak."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ It is said that the castle is haunted.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ He is thought to be the best player. to + fe’l.\n\n▸ She is believed to have left yesterday. o‘tmish.\n\n▸ It is believed that sugar is harmful. passiv."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 4-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq — yozish. Shahringiz haqida uchta rasmiy gap yozing:\n\nMasalan: ▸ Samarkand is believed to be over 2,700 years old.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Causative: have something done (26-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

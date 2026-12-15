@@ -1,0 +1,101 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 34. Quantifiers",
+  "PdfPath": "cefr-034-quantifiers.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-034-quantifiers.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Quantifiers",
+    "Subtitle": "Miqdor so‘zlari va sanalishi · B1",
+    "AccentHex": "#6A2C70"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 34-darsi.\n\nMavzu: miqdor so‘zlari va sanalishi.\n\nMiqdor so‘zlari har bir yozma ishda bor. Xato qilsangiz, Grammatical range balingiz tushadi.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 34.1: Sanaladigan va sanalmaydigan",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: sanaladigan va sanalmaydigan otlar.\n\nSanaladigan: many, a few, fewer.\n\nSanalmaydigan: much, a little, less.\n\nDiqqat: information, advice, news, furniture — sanalmaydi. Informations deyilmaydi.\n\nBitta kerak bo‘lsa: a piece of advice."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 34.2: few va a few, little va a little",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: few va a few.\n\nA few friends — bir nechta do‘stim bor, yetarli.\n\nFew friends — do‘stim deyarli yo‘q, afsuski.\n\nLittle va a little — sanalmaydigan otlar bilan xuddi shunday.\n\nBitta a so‘zi ma’noni butunlay o‘zgartiradi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. Jadval 34.3: each, every, either, neither, both",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: each, every, either, neither, both.\n\nEach va every — birlik ot va birlik fe’l: ▸ Every room is clean.\n\nBoth — ikkalasi, ko‘plik.\n\nEither — ikkisidan biri, neither — ikkisi ham emas. Birlik ot bilan.\n\nNeither of the hotels — ko‘plik ot, lekin fe’l odatda birlik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Bo‘sh joyga mos so‘zni yozing.\n\nMisol: ▸ Hurry up! We have very little time.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ I’ve got a few questions. Can I ask them now? bir nechta.\n\n▸ How much information do you need? sanalmaydi.\n\n▸ Both of my parents speak English. ikkalasi.\n\n▸ There were fewer cars on the road than yesterday. sanaladi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ She gave me some useful advice.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Every student has a locker. every + birlik.\n\n▸ There are fewer people here today. people — sanaladi.\n\n▸ Neither answer is correct. neither + birlik.\n\n▸ I need some information about the course. sanalmaydi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq — yozish. Shahringiz haqida uchta gap yozing:\n\nMasalan: ▸ There are a few good museums, but there is little public transport.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Articles in formal writing (35-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

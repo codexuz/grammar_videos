@@ -1,0 +1,137 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 7. Linking adverbials",
+  "PdfPath": "cefr-007-linking-adverbials.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-007-linking-adverbials.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Linking adverbials",
+    "Subtitle": "Bog‘lovchi so‘zlar: however, therefore, moreover · B2",
+    "AccentHex": "#08868E"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 7-darsi.\n\nMavzu: bog‘lovchi so‘zlar: however, therefore, moreover.\n\nWriting’da «coherence and cohesion» alohida baholanadi. Bog‘lovchi so‘zlarni to‘g‘ri ishlatish shu ballni oshiradi.\n\nLekin ko‘p ishlatish ham xato. Bugun qachon va qanday ishlatishni ko‘ramiz.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 7.1: Ma’no guruhlari",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: bog‘lovchi so‘zlarning ma’no guruhlari.\n\nQo‘shimcha: moreover, furthermore, in addition.\n\nQarshilik: however, nevertheless, on the other hand.\n\nNatija: therefore, as a result, consequently.\n\nMisol: for example, for instance. Xulosa: in conclusion, overall.\n\n[QALAM: har bir guruhdan bittadan so‘zni aylana bilan belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Ma’nosiga mos so‘zni yozing.\n\nMisol: ▸ The hotel was cheap. In addition, it was close to the beach.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ The bus was late. As a result, I missed the meeting. natija.\n\n▸ Electric cars are clean. However, they are expensive. qarshilik.\n\n▸ Many jobs need English. For example, pilots must speak it. misol.\n\n▸ In conclusion, both options have advantages. xulosa."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. Jadval 7.2: Tinish belgilari va o‘rni",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: tinish belgilari.\n\nBog‘lovchi so‘z gap boshida kelsa, undan keyin vergul.\n\nIkki gapni bitta qilib ulamoqchi bo‘lsangiz, nuqtali vergul kerak.\n\nGap o‘rtasida ikki tomonida vergul.\n\nFaqat vergul bilan ulash — comma splice. However bog‘lovchi emas!"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Kerakli joyga vergul, nuqta yoki nuqtali vergul qo‘ying.\n\nMisol: ▸ The test was easy. Nevertheless, many failed.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ The price is high; however, the quality is good.\n\n▸ Therefore, we need more teachers.\n\n▸ Young people, on the other hand, prefer cities.\n\n▸ He was tired; as a result, he made mistakes."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. Jadval 7.3: Bir ma’no, uch grammatika",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: bir xil ma’no, uch xil grammatika.\n\nBut — bog‘lovchi, bitta gap ichida, oldidan vergul.\n\nHowever — bog‘lovchi so‘z, ikki alohida gapni ulaydi.\n\nAlthough — clause bilan, despite — ot bilan.\n\nBularni almashtirib ishlatish — paraphrasing uchun eng yaxshi vosita."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Berilgan so‘z bilan bir xil ma’noni yozing.\n\nMisol: ▸ It was cold. However, we swam.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ The road was closed. As a result, we took another route.\n\n▸ The flat is cheap. Moreover, it is near the metro.\n\n▸ He was tired. Nevertheless, he kept working."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ I like the city. However, it is too noisy.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "12. 4-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 12,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ The film was long. Moreover, it was boring. vergul kerak.\n\n▸ Although it was late, we continued. fragment + ortiqcha so‘z.\n\n▸ He is clever; therefore, he will pass. comma splice."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "13. 5-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 13,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "5-mashq — yozish. Masofaviy ta’lim haqida 3 gapli abzats yozing:\n\nMasalan: ▸ Online learning is flexible. Moreover, it is cheaper.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Noun clauses: that, what, whether (8-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

@@ -1,0 +1,92 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 26. Causative",
+  "PdfPath": "cefr-026-causative.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-026-causative.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Causative",
+    "Subtitle": "Kauzativ: have / get something done · B2",
+    "AccentHex": "#2F5D50"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 26-darsi.\n\nMavzu: kauzativ: have / get something done.\n\nO‘zbek tilida «sochimni oldirdim» deymiz — ishni sartarosh qilgan. Ingliz tilida buning uchun kauzativ bor.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 26.1: have something done",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: have something done.\n\n▸ I cut my hair — o‘zim kesdim. ▸ I had my hair cut — sartaroshda oldirdim.\n\nHave fe’li zamonga qarab o‘zgaradi: we’re having, I’ll have.\n\nKo‘ngilsiz voqea: ▸ She had her phone stolen. Telefonini o‘g‘irlatib qo‘ydi.\n\nSo‘z tartibi muhim: have, narsa, keyin uchinchi shakl."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 26.2: get something done va boshqalar",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: get something done.\n\nGet — have bilan bir xil, lekin og‘zakiroq: ▸ I need to get my eyes tested.\n\nOdam nomini aytsak: have the mechanic check — to’siz, get the mechanic to check — to bilan.\n\nSpeaking’da xizmatlar haqida gapirganda juda tabiiy eshitiladi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi so‘zlar bilan to‘ldiring.\n\nMisol: ▸ I have my car washed every Saturday.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ We had the house painted last month. o‘tmish.\n\n▸ She’s going to have her dress cleaned. kelajak.\n\n▸ He had his wallet stolen on the bus. ko‘ngilsiz voqea.\n\n▸ You should get your teeth checked. get."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Har bir gapda bitta xato bor.\n\nMisol: ▸ I had my hair cut yesterday.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ We are having the roof repaired. tartib.\n\n▸ I got the plumber to fix the tap. get + to.\n\n▸ She had her bag stolen. 3-shakl."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 3-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq — yozish. Odatda qaysi ishlarni boshqalarga qildirasiz? Uchta gap yozing:\n\nMasalan: ▸ I have my hair cut every month.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Reporting verbs (27-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}

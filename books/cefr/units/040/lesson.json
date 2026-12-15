@@ -1,0 +1,239 @@
+{
+ "topic": "Cohesion: reference, substitution and ellipsis",
+ "topicUz": "Bog‘liqlik: ishora, almashtirish va tushirish",
+ "lead": "gisht",
+ "levels": [
+  "C1"
+ ],
+ "youtube": {
+  "titles": [
+   "this, such, one, do so, the former — cohesion | CEFR 40-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 40-dars.",
+   "Bog‘liqlik: ishora (this, such), almashtirish (one, do so), the former / the latter, tushirish."
+  ],
+  "pinned": "Takrorsiz qisqa abzats yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "cohesion",
+   "reference",
+   "substitution",
+   "C1 writing"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "this, these, such bilan oldingi fikrga ishora qilasiz",
+    "one, do so bilan takrorni yo‘qotasiz",
+    "the former va the latter ni ishlatasiz"
+   ],
+   "words": [
+    "{k:this}",
+    "{k:such}",
+    "{k:do so}",
+    "{k:the former}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 40-darsi.",
+    "Mavzu: bog‘liqlik: ishora, almashtirish va tushirish.",
+    "Yaxshi matn takrorsiz va bog‘liq bo‘ladi. Bu «cohesion» mezonining ikkinchi yarmi: bog‘lovchi so‘zlardan tashqari.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "40.1",
+   "title": "Ishora: this, these, such",
+   "rows": [
+    {
+     "ex": [
+      "Many people work from home. {k:This} saves time."
+     ],
+     "note": "{k:this} — oldingi butun fikrga ishora."
+    },
+    {
+     "ex": [
+      "Prices rose by 20%. {k:This increase} hurt families."
+     ],
+     "note": "{k:this} + ot: ishorani aniqroq qiladi (yaxshiroq)."
+    },
+    {
+     "ex": [
+      "Some schools ban phones. {k:Such} rules are common."
+     ],
+     "note": "{k:such} + ot: shunday, bunday."
+    },
+    {
+     "ex": [
+      "!Many people work from home. {x:It} saves time."
+     ],
+     "note": "It butun fikrga ishora qilmaydi — noaniq."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: this, these, such.",
+    "This butun oldingi fikrga ishora qiladi: ▸ Many people work from home. This saves time.",
+    "Yanada aniq: this va ot: ▸ This increase hurt families.",
+    "Such va ot — shunday: ▸ Such rules are common.",
+    "It bu yerda noaniq. This yaxshiroq."
+   ],
+   "level": [
+    "B2",
+    "C1"
+   ],
+   "chapter": "this / such"
+  },
+  {
+   "type": "chart",
+   "n": "40.2",
+   "title": "Almashtirish va tushirish",
+   "rows": [
+    {
+     "ex": [
+      "I need a new laptop. My old {k:one} is slow."
+     ],
+     "note": "{k:one} / {k:ones}: otni takrorlamaslik."
+    },
+    {
+     "ex": [
+      "The city should build parks{p:,} but it has failed to {k:do so}."
+     ],
+     "note": "{k:do so}: fe’l birikmani takrorlamaslik (rasmiy)."
+    },
+    {
+     "ex": [
+      "Cars and buses are common. {k:The former} are faster; {k:the latter} are cheaper."
+     ],
+     "note": "{k:the former} — birinchisi; {k:the latter} — ikkinchisi."
+    },
+    {
+     "ex": [
+      "She can speak French{p:,} but I {k:can’t}."
+     ],
+     "note": "Tushirish: can’t (speak French)."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: almashtirish va tushirish.",
+    "One — otni takrorlamaslik: my old one.",
+    "Do so — fe’l birikmani takrorlamaslik: ▸ The city should build parks, but it has failed to do so.",
+    "The former — birinchisi, the latter — ikkinchisi.",
+    "Tushirish: She can speak French, but I can’t. Speak French takrorlanmaydi."
+   ],
+   "level": [
+    "C1"
+   ],
+   "chapter": "one / do so"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "Mos so‘zni tanlang",
+   "instr": "Takrorni yo‘qotish uchun mos so‘zni yozing.",
+   "example": {
+    "en": "I lost my umbrella, so I bought a new ___.",
+    "a": "one"
+   },
+   "items": [
+    {
+     "en": "Unemployment fell. ___ fall was the biggest in years.",
+     "a": "This",
+     "why": "ishora + ot."
+    },
+    {
+     "en": "Tea and coffee are popular. ___ is healthier, ___ is stronger.",
+     "a": "The former / the latter",
+     "why": "birinchisi, ikkinchisi."
+    },
+    {
+     "en": "People should recycle, but few ___.",
+     "a": "do so",
+     "why": "fe’l birikma."
+    },
+    {
+     "en": "Some cities ban cars. ___ measures reduce pollution.",
+     "a": "Such",
+     "why": "shunday."
+    }
+   ],
+   "ref": "Jadval 40.1, 40.2",
+   "bank": [
+    "one",
+    "This",
+    "The former / the latter",
+    "do so",
+    "Such"
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "join",
+   "title": "Takrorsiz yozing",
+   "instr": "Berilgan so‘z bilan takrorni yo‘qoting.",
+   "example": {
+    "en": "Many students study abroad. Studying abroad is expensive.",
+    "word": "this",
+    "fix": "Many students study abroad. {k:This} is expensive."
+   },
+   "items": [
+    {
+     "en": "The government promised to build schools but did not build schools.",
+     "word": "do so",
+     "fix": "The government promised to build schools but did not {k:do so}."
+    },
+    {
+     "en": "I prefer the blue shirt to the red shirt.",
+     "word": "one",
+     "fix": "I prefer the blue shirt to the red {k:one}."
+    },
+    {
+     "en": "Some parents limit screen time. Limits like these help children.",
+     "word": "such",
+     "fix": "Some parents limit screen time. {k:Such} limits help children."
+    }
+   ],
+   "ref": "Jadval 40.1, 40.2"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "homework",
+   "label": "3-mashq: yozing",
+   "chapter": "3-mashq: yozing",
+   "title": "3-mashq: o‘zingiz yozing",
+   "task": "Bitta abzats yozing va takrorni yo‘qoting:",
+   "prompts": [
+    "this + ot:",
+    "such:",
+    "do so:"
+   ],
+   "next": "Indirect and embedded questions (41-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "3-mashq — yozish. Bitta abzats yozing va takrorni yo‘qoting:",
+    "Masalan: ▸ Many cities have built bike lanes. This has reduced traffic.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Indirect and embedded questions (41-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "topic": "Formal and informal register",
+ "topicUz": "Rasmiy va norasmiy uslub",
+ "lead": "gisht",
+ "levels": [
+  "B2"
+ ],
+ "youtube": {
+  "titles": [
+   "Rasmiy va norasmiy xat: find out → discover | CEFR 39-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 39-dars.",
+   "Rasmiy va norasmiy uslub: so‘z tanlash, qisqartmalar, iltimos, xat boshlanishi va tugashi."
+  ],
+  "pinned": "Mehmonxonaga rasmiy xat uchun uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "formal letter",
+   "informal letter",
+   "register",
+   "writing task 1"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Rasmiy va norasmiy uslubni farqlaysiz",
+    "Phrasal verb o‘rniga rasmiy fe’l tanlaysiz",
+    "Xatni vaziyatga mos uslubda yozasiz"
+   ],
+   "words": [
+    "{k:get}",
+    "{k:obtain}",
+    "{k:find out}",
+    "{k:discover}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 39-darsi.",
+    "Mavzu: rasmiy va norasmiy uslub.",
+    "Writing 1-qismda ko‘pincha ikkita xat yoziladi: biri do‘stga, biri rasmiy. Uslubni aralashtirish ball yo‘qotadi.",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "39.1",
+   "title": "So‘z tanlash",
+   "rows": [
+    {
+     "ex": [
+      "{k:find out} → {k:discover}",
+      "{k:look into} → {k:investigate}",
+      "{k:put off} → {k:postpone}"
+     ],
+     "note": "Phrasal verb → rasmiy fe’l."
+    },
+    {
+     "ex": [
+      "{k:get} → {k:receive} / {k:obtain}",
+      "{k:need} → {k:require}",
+      "{k:help} → {k:assist}",
+      "{k:buy} → {k:purchase}"
+     ],
+     "note": "Oddiy → rasmiy."
+    },
+    {
+     "ex": [
+      "{k:a lot of} → {k:a great deal of}",
+      "{k:kids} → {k:children}",
+      "{k:sorry} → {k:I apologise}"
+     ],
+     "note": "Og‘zaki → rasmiy."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: so‘z tanlash.",
+    "Phrasal verb’lar norasmiy: find out — rasmiy discover, put off — postpone.",
+    "Get — receive yoki obtain, buy — purchase, help — assist.",
+    "A lot of — a great deal of, kids — children.",
+    "Do‘stga xatda phrasal verb tabiiy, rasmiy xatda esa yakka fe’l kerak."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "So‘z tanlash"
+  },
+  {
+   "type": "chart",
+   "n": "39.2",
+   "title": "Grammatika va tuzilish",
+   "rows": [
+    {
+     "ex": [
+      "I{k:’m} writing … / I{k:’d} like …",
+      "I {k:am} writing … / I {k:would} like …"
+     ],
+     "note": "Rasmiyda qisqartma yo‘q."
+    },
+    {
+     "ex": [
+      "{k:Can you} send me …?",
+      "{k:I would be grateful if you could} send me …"
+     ],
+     "note": "Iltimos: bilvosita va muloyim."
+    },
+    {
+     "ex": [
+      "We{k:’ve fixed} the problem.",
+      "The problem {k:has been resolved}."
+     ],
+     "note": "Passiv — betaraf va rasmiy."
+    },
+    {
+     "ex": [
+      "{k:Hi Ali}, … {k:Take care}!",
+      "{k:Dear Sir or Madam}, … {k:Yours faithfully},"
+     ],
+     "note": "Boshlanish va tugash."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: grammatika va tuzilish.",
+    "Rasmiy xatda qisqartma yo‘q: I am, I would.",
+    "Iltimos: Can you send me … emas, I would be grateful if you could send me …",
+    "Passiv betaraflik beradi: The problem has been resolved.",
+    "Boshlanish: Dear Sir or Madam. Tugash: Yours faithfully."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "Tuzilish"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "Rasmiy so‘zni yozing",
+   "instr": "Qavsdagi so‘zning rasmiy sinonimini yozing.",
+   "example": {
+    "en": "I would like to ___ (find out) more about the course.",
+    "a": "discover"
+   },
+   "items": [
+    {
+     "en": "We had to ___ (put off) the meeting.",
+     "a": "postpone",
+     "why": "rasmiy."
+    },
+    {
+     "en": "I ___ (got) your letter yesterday.",
+     "a": "received",
+     "why": "rasmiy."
+    },
+    {
+     "en": "The job ___ (needs) good English.",
+     "a": "requires",
+     "why": "rasmiy."
+    },
+    {
+     "en": "Please let me know if I can ___ (help) you.",
+     "a": "assist",
+     "why": "rasmiy."
+    }
+   ],
+   "ref": "Jadval 39.1"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "join",
+   "title": "Rasmiy qilib yozing",
+   "instr": "Rasmiy xat uchun qayta yozing.",
+   "example": {
+    "en": "Can you send me the price list?",
+    "word": "grateful",
+    "fix": "{k:I would be grateful if you could} send me the price list."
+   },
+   "items": [
+    {
+     "en": "Sorry I’m late with the report.",
+     "word": "apologise",
+     "fix": "{k:I apologise for} the delay in sending the report."
+    },
+    {
+     "en": "We’ve fixed the problem.",
+     "word": "resolved",
+     "fix": "The problem {k:has been resolved}."
+    },
+    {
+     "en": "I want to complain about the noise.",
+     "word": "would like",
+     "fix": "{k:I would like to} complain about the noise."
+    }
+   ],
+   "ref": "Jadval 39.2"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "task",
+   "n": 3,
+   "kind": "classify",
+   "title": "Rasmiymi?",
+   "instr": "Aylanaga R (rasmiy) yoki N (norasmiy) yozing.",
+   "example": {
+    "en": "I look forward to hearing from you.",
+    "a": "R"
+   },
+   "items": [
+    {
+     "en": "Can’t wait to see you!",
+     "a": "N",
+     "why": "qisqartma, his."
+    },
+    {
+     "en": "I am writing to enquire about …",
+     "a": "R",
+     "why": "rasmiy boshlanish."
+    },
+    {
+     "en": "Thanks a lot for the info.",
+     "a": "N",
+     "why": "og‘zaki."
+    },
+    {
+     "en": "Please find attached my CV.",
+     "a": "R",
+     "why": "rasmiy."
+    }
+   ],
+   "ref": "Jadval 39.1, 39.2",
+   "key": [
+    [
+     "R",
+     "rasmiy"
+    ],
+    [
+     "N",
+     "norasmiy"
+    ]
+   ]
+  },
+  {
+   "type": "answers",
+   "of": 3
+  },
+  {
+   "type": "homework",
+   "label": "4-mashq: yozing",
+   "chapter": "4-mashq: yozing",
+   "title": "4-mashq: o‘zingiz yozing",
+   "task": "Mehmonxonaga rasmiy xatning uchta gapini yozing:",
+   "prompts": [
+    "Boshlanish:",
+    "Iltimos:",
+    "Tugash:"
+   ],
+   "next": "Cohesion: reference and substitution (40-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "4-mashq — yozish. Mehmonxonaga rasmiy xatning uchta gapini yozing:",
+    "Masalan: ▸ I am writing to enquire about the room prices.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Cohesion: reference and substitution (40-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

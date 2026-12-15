@@ -1,0 +1,263 @@
+{
+ "topic": "Comparison",
+ "topicUz": "Taqqoslash: far, slightly, the more … the more",
+ "lead": "binafsha",
+ "levels": [
+  "B1",
+  "B2"
+ ],
+ "youtube": {
+  "titles": [
+   "much bigger, slightly higher, twice as … as | CEFR 33-dars"
+  ],
+  "description": [
+   "CEFR (Multilevel) imtihoniga tayyorlanayotganlar uchun grammatika, 33-dars.",
+   "Taqqoslash: farqning kattaligi (much, far, slightly, by far), as … as, twice as … as, the more … the more."
+  ],
+  "pinned": "Ikki shaharni solishtirib uchta gap yozing.",
+  "tags": [
+   "CEFR",
+   "Multilevel",
+   "grammar",
+   "comparison",
+   "comparatives",
+   "writing task 1"
+  ]
+ },
+ "pages": [
+  {
+   "type": "cover",
+   "label": "Muqova",
+   "chapter": "Kirish",
+   "outcomes": [
+    "Farqni far, slightly, much bilan aniqlashtirasiz",
+    "as … as va twice as … as ni ishlatasiz",
+    "the more …, the more … qolipini tuzasiz"
+   ],
+   "words": [
+    "{k:far}",
+    "{k:slightly}",
+    "{k:as … as}",
+    "{k:the more}"
+   ],
+   "pen": "Arkdagi so‘zlarni aylana bilan belgilang.",
+   "script": [
+    "Assalomu alaykum! CEFR grammatika kursining 33-darsi.",
+    "Mavzu: taqqoslash: far, slightly, the more … the more.",
+    "Writing 1-qismda grafik va jadvallarni solishtirishda aniq taqqoslash kerak: «biroz», «ancha», «ikki barobar».",
+    "[QALAM: arkdagi so‘zlarni aylana bilan belgilang]",
+    "Dars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+   ]
+  },
+  {
+   "type": "chart",
+   "n": "33.1",
+   "title": "Farqning kattaligi",
+   "rows": [
+    {
+     "ex": [
+      "Tashkent is {k:much} / {k:far} / {k:a lot} bigger than Nukus."
+     ],
+     "note": "Katta farq."
+    },
+    {
+     "ex": [
+      "Rent is {k:slightly} / {k:a little} / {k:a bit} higher this year."
+     ],
+     "note": "Kichik farq. a bit — og‘zaki."
+    },
+    {
+     "ex": [
+      "This is {k:by far} the best option."
+     ],
+     "note": "{k:by far} + superlative: eng … (shubhasiz)."
+    },
+    {
+     "ex": [
+      "!It is {x:very} bigger.",
+      "!It is {x:more} bigger."
+     ],
+     "note": "very va more + -er — xato."
+    }
+   ],
+   "script": [
+    "Birinchi jadval: farqning kattaligi.",
+    "Katta farq: much, far, a lot bigger.",
+    "Kichik farq: slightly, a little higher.",
+    "Superlative bilan by far: ▸ by far the best option.",
+    "Xato: very bigger, more bigger."
+   ],
+   "level": [
+    "B1",
+    "B2"
+   ],
+   "chapter": "much / slightly"
+  },
+  {
+   "type": "chart",
+   "n": "33.2",
+   "title": "as … as va marta",
+   "rows": [
+    {
+     "ex": [
+      "Bukhara is {k:not as} big {k:as} Tashkent."
+     ],
+     "note": "{k:(not) as} + sifat + {k:as}"
+    },
+    {
+     "ex": [
+      "Petrol costs {k:twice as much as} it did in 2015.",
+      "There are {k:three times as many} cars {k:as} ten years ago."
+     ],
+     "note": "{k:twice / three times as … as}: ikki / uch barobar."
+    },
+    {
+     "ex": [
+      "The figure was {k:nearly} / {k:just over} {k:half} of the total."
+     ],
+     "note": "Grafik uchun: nearly, just under, just over."
+    }
+   ],
+   "script": [
+    "Ikkinchi jadval: as … as va marta.",
+    "Not as big as — … dek katta emas.",
+    "Twice as much as — ikki barobar. Three times as many — uch barobar.",
+    "Grafikda: nearly half, just over a third.",
+    "Writing 1-qismda raqamlarni aniq solishtirish yuqori ball beradi."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "as … as"
+  },
+  {
+   "type": "chart",
+   "n": "33.3",
+   "title": "the more …, the more …",
+   "rows": [
+    {
+     "ex": [
+      "{k:The more} you practise{p:,} {k:the better} you get."
+     ],
+     "note": "{k:The} + -er / more …, {k:the} + -er / more …: qancha …, shuncha …"
+    },
+    {
+     "ex": [
+      "{k:The sooner}{p:,} {k:the better}."
+     ],
+     "note": "Qisqa shakl."
+    },
+    {
+     "ex": [
+      "It’s getting {k:colder and colder}.",
+      "Prices are {k:more and more} expensive."
+     ],
+     "note": "Davomiy o‘zgarish: -er and -er, more and more."
+    }
+   ],
+   "script": [
+    "Uchinchi jadval: the more, the more.",
+    "Qancha ko‘p mashq qilsangiz, shuncha yaxshi bo‘lasiz: ▸ The more you practise, the better you get.",
+    "Qisqa: the sooner, the better.",
+    "Davomiy o‘zgarish: colder and colder, more and more expensive."
+   ],
+   "level": [
+    "B2"
+   ],
+   "chapter": "the more"
+  },
+  {
+   "type": "task",
+   "n": 1,
+   "kind": "gap",
+   "title": "Taqqoslang",
+   "instr": "Qavsdagi so‘z bilan to‘ldiring.",
+   "example": {
+    "en": "The test was ___ (slightly / easy) than I expected.",
+    "a": "slightly easier"
+   },
+   "items": [
+    {
+     "en": "This phone is ___ (far / expensive) than that one.",
+     "a": "far more expensive",
+     "why": "katta farq."
+    },
+    {
+     "en": "A bus ticket costs ___ (twice / much) as a metro ticket.",
+     "a": "twice as much",
+     "why": "ikki barobar."
+    },
+    {
+     "en": "___ (hard) you work, ___ (successful) you’ll be.",
+     "a": "The harder / the more successful",
+     "why": "qancha …, shuncha."
+    },
+    {
+     "en": "It is ___ (by far / good) restaurant in town.",
+     "a": "by far the best",
+     "why": "superlative."
+    }
+   ],
+   "ref": "Jadval 33.1–33.3"
+  },
+  {
+   "type": "answers",
+   "of": 1
+  },
+  {
+   "type": "task",
+   "n": 2,
+   "kind": "error",
+   "title": "Xatoni toping",
+   "instr": "Har bir gapda bitta xato bor.",
+   "example": {
+    "en": "This book is more better than that one.",
+    "fix": "This book is {k:much} better than that one."
+   },
+   "items": [
+    {
+     "en": "Samarkand is not as big than Tashkent.",
+     "fix": "Samarkand is not as big {k:as} Tashkent.",
+     "why": "as … as."
+    },
+    {
+     "en": "The more you read, the more you learn more.",
+     "fix": "{k:The more} you read, {k:the more} you learn.",
+     "why": "takror."
+    },
+    {
+     "en": "Prices are three times higher as last year.",
+     "fix": "Prices are three times {k:as high as} last year.",
+     "why": "as … as."
+    }
+   ],
+   "ref": "Jadval 33.1–33.3"
+  },
+  {
+   "type": "answers",
+   "of": 2
+  },
+  {
+   "type": "homework",
+   "label": "3-mashq: yozing",
+   "chapter": "3-mashq: yozing",
+   "title": "3-mashq: o‘zingiz yozing",
+   "task": "Ikki shaharni solishtirib uchta gap yozing:",
+   "prompts": [
+    "… is far … than …",
+    "… is not as … as …",
+    "The more …, the …"
+   ],
+   "next": "Quantifiers and countability (34-dars)",
+   "pen": "Birinchi qatorga namuna gap yozing.",
+   "script": [
+    "3-mashq — yozish. Ikki shaharni solishtirib uchta gap yozing:",
+    "Masalan: ▸ Tashkent is far bigger than Khiva, but it is not as old.",
+    "[QALAM: birinchi qatorga namuna yozing]",
+    "Gaplaringizni izohda qoldiring, birga tekshiramiz.",
+    "Keyingi dars: Quantifiers and countability (34-dars).",
+    "Ko‘rganingiz uchun rahmat!"
+   ]
+  }
+ ]
+}

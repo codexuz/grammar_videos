@@ -1,0 +1,137 @@
+{
+  "Version": 2,
+  "LessonTitle": "CEFR 9. Participle clauses",
+  "PdfPath": "cefr-009-participle-clauses.pdf",
+  "Pdfs": [
+    {
+      "Id": "book",
+      "Path": "cefr-009-participle-clauses.pdf"
+    }
+  ],
+  "LowerThird": {
+    "Visible": false,
+    "Title": "Participle clauses",
+    "Subtitle": "Sifatdosh oborotlar: -ing, -ed, having done · C1",
+    "AccentHex": "#08868E"
+  },
+  "Pages": [
+    {
+      "Kind": "pdf",
+      "Label": "1. Muqova",
+      "PdfId": "book",
+      "PdfPageNumber": 1,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Assalomu alaykum! CEFR grammatika kursining 9-darsi.\n\nMavzu: sifatdosh oborotlar: -ing, -ed, having done.\n\nParticiple clause gapni qisqa va zich qiladi. C1 darajadagi yozma ishga xos tuzilma.\n\nReading’da ham uzun gaplarni tushunish uchun kerak.\n\n[QALAM: arkdagi so‘zlarni aylana bilan belgilang]\n\nDars tartibi: jadval, keyin mashq, keyin javoblar. Boshladik."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "2. Jadval 9.1: -ing clause (faol ma’no)",
+      "PdfId": "book",
+      "PdfPageNumber": 2,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Birinchi jadval: -ing clause.\n\n▸ Walking home, I met an old friend. Bu — while I was walking home degani.\n\n-ing clause sabab ham bildiradi: ▸ Feeling tired, she went to bed early.\n\nOtdan keyin ham keladi: ▸ The man standing by the door.\n\nShart: ikkala qismning egasi bitta bo‘lishi kerak.\n\n[QALAM: -ing so‘zni aylana bilan belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "3. Jadval 9.2: -ed clause va having done",
+      "PdfId": "book",
+      "PdfPageNumber": 3,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Ikkinchi jadval: -ed clause va having done.\n\n-ed, ya’ni fe’lning uchinchi shakli passiv ma’no beradi: ▸ Built in 1990, the bridge needs repair. Ko‘prik qurilgan, o‘zi qurmagan.\n\nHaving va uchinchi shakl: birinchi harakat tugagach, ikkinchisi: ▸ Having finished the test, he left.\n\nInkor: not knowing the way.\n\n[QALAM: having va 3-shaklni belgilang]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "4. 1-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 4,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "1-mashq. Qavsdagi fe’lni -ing, -ed yoki having + 3-shaklda yozing.\n\nMisol: ▸ Opened in 2015, the museum attracts many tourists.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "5. 1-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 5,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Looking out of the window, I saw the storm coming. bir vaqtda, faol.\n\n▸ Written by a famous author, the book sold well. passiv.\n\n▸ Having lost my keys, I couldn’t get in. avval yo‘qotdim.\n\n▸ Most of the people invited didn’t come. passiv, otdan keyin."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "6. Jadval 9.3: Asosiy qoida: ega bitta",
+      "PdfId": "book",
+      "PdfPageNumber": 6,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Uchinchi jadval: eng muhim qoida.\n\nParticiple clause’ning egasi asosiy gap egasi bilan bir xil bo‘lishi kerak.\n\n▸ Walking into the room, the lights went off. Bu xato: chiroqlar xonaga kirmagan.\n\nTuzatish: egani I qiling, yoki to‘liq clause yozing: As I walked into the room.\n\nBu xato «dangling participle» deyiladi. C1 imtihonda baholovchilar uni darrov ko‘radi."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "7. 2-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 7,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "2-mashq. Birinchi qismni participle clause’ga aylantiring.\n\nMisol: ▸ Opening the letter, she started to cry.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "8. 2-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 8,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Made in Japan, the car is very reliable.\n\n▸ Having saved enough money, he bought a flat.\n\n▸ Not knowing what to do, I called my mother."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "9. 3-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 9,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "3-mashq. Ega bir xilmi? Aylanaga ✓ yoki ✗ yozing.\n\nMisol: ▸ Running for the bus, my bag fell open. — ✗\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "10. 3-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 10,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Running for the bus, I dropped my bag. — ✓ Ega: I.\n\n▸ Having finished dinner, the dishes were washed. — ✗ Idishlar ovqat yemagan.\n\n▸ Built in the 1960s, the school is now too small. — ✓ Ega: maktab qurilgan.\n\n▸ Tired after work, the sofa looked inviting. — ✗ Divan charchamagan."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "11. 4-mashq",
+      "PdfId": "book",
+      "PdfPageNumber": 11,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "4-mashq. Xato gaplarni tuzating.\n\nMisol: ▸ Having finished dinner, we washed the dishes.\n\nVideoni to‘xtating va bajaring. [KUTING 5 s]"
+    },
+    {
+      "Kind": "pdf",
+      "Label": "12. 4-mashq javoblari",
+      "PdfId": "book",
+      "PdfPageNumber": 12,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "Javoblar.\n\n▸ Tired after work, I found the sofa inviting.\n\n▸ While I was waiting for the bus, it started to rain."
+    },
+    {
+      "Kind": "pdf",
+      "Label": "13. 5-mashq: yozing",
+      "PdfId": "book",
+      "PdfPageNumber": 13,
+      "Background": 0,
+      "Items": [],
+      "SpeakerNotes": "5-mashq — yozish. Shahringiz haqida participle clause bilan uchta gap yozing:\n\nMasalan: ▸ Founded over two thousand years ago, Samarkand is one of the oldest cities in Central Asia.\n\n[QALAM: birinchi qatorga namuna yozing]\n\nGaplaringizni izohda qoldiring, birga tekshiramiz.\n\nKeyingi dars: Cleft sentences (10-dars).\n\nKo‘rganingiz uchun rahmat!"
+    }
+  ],
+  "ActivePage": 0
+}
