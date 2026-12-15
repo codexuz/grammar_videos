@@ -60,7 +60,7 @@ Write the names in capitals in `images.json` (`ZUHRA`, `TEMUR`, `LAYLAK`); the r
 
 Marks inside sentences: `{s:He} {a:is} {n:not} {v:eat}{i:ing} {t:now}`, plus `{x:e}` for a dropped letter and `{d:n}` for a doubled one.
 
-Page types: `hook` `title` `dialogue` `contrast` `notice` `formula` `be` `when` `use` `use_wide` `negative` `question` `spelling` `quiz` `payoff` `recap` `homework` `next`,
+Page types: `hook` `title` `dialogue` `contrast` `notice` `formula` `be` `when` `use` `use_wide` `negative` `question` `spelling` `quiz` `payoff` `recap` `homework` `bye` (or `next`),
 and the practice pairs `sort` `mistakes` `choice` `picture` `translate`, each with its `…_answers` page (`"of"` is the number of the exercise).
 
 One lead colour per course section, set in `lead`: `firuza` `anor` `siyoh` `zargarlik` `archa` `behi` `binafsha` `gisht`.
@@ -68,12 +68,12 @@ One lead colour per course section, set in `lead`: `firuza` `anor` `siyoh` `zarg
 ## Script shape that keeps people watching
 
 1. A question about a funny picture in the first seconds. Its ending comes only on the last pages.
-2. A promise with numbers.
+2. The topic in one plain sentence: what the viewer will be able to say by the end.
 3. A short scene first, the rule after it.
 4. Something to answer out loud every minute or so, then the answer on the next page.
 5. The typical mistakes, found by the viewer.
 6. The end of the story, a recap to screenshot, three sentences for the comments, and an open question that leads to the next lesson.
 
-Lines are at most 38 characters so they fit the script panel. `▸` is an English line, `[KUTING 5 s]` is silence, `[QALAM: …]` is a drawing cue.
+Write the script as it is spoken: one whole sentence per line, plain words, every new term explained the first time, and the reason as well as the rule. The script panel wraps long lines; never break a sentence in the middle. `▸` is an English line, `[KUTING 5 s]` is silence, `[QALAM: …]` is a drawing cue.
 
 Needs Python with `pip install pymupdf pillow`, and Chrome or Edge. Fonts (Gabarito, Atkinson Hyperlegible Next) are in `assets/fonts` under the SIL Open Font License.

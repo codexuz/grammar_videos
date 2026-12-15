@@ -2,8 +2,8 @@
 
 ## Sarlavha (bittasini tanlang)
 
-1. Laylak nima qilyapti? Present Continuous 13 daqiqada | 1-dars
-2. Present Continuous: ikkita formula, uchta holat | 1-dars
+1. Laylak nima qilyapti? Present Continuous | 1-dars
+2. Present Continuous: hozir bo‘layotgan ishni inglizcha qanday aytamiz? | 1-dars
 3. “She cooking” demang! Present Continuous va eng ko‘p uchraydigan xatolar | 1-dars
 
 ## Muqova (thumbnail) matni
@@ -28,20 +28,20 @@ Uyga vazifa: siz hozir nima qilyapsiz? Izohga inglizcha uchta gap yozing.
 
 Bo‘limlar (yozib bo‘lgach, vaqtni haqiqiy videoga moslang):
 0:00 Laylak nima qilyapti?
-0:45 Hikoya
-2:01 Formula
-3:13 Qachon ishlatamiz?
-4:51 1-sinov
-5:41 Inkor va so‘roq
-7:07 -ing qanday yoziladi?
-7:43 Bilimingizni sinang
-8:01 2-sinov: xatoni toping
-9:04 3-sinov: to‘g‘ri variant
-10:00 4-sinov: rasmga qarab gapiring
-11:00 5-sinov: tarjima
-11:50 Osh nima bo‘ldi?
-12:09 Xulosa
-12:29 Uyga vazifa
+0:59 Hikoya
+3:01 Formula
+5:08 Qachon ishlatamiz?
+8:13 1-sinov
+9:34 Inkor va so‘roq
+11:59 -ing qanday yoziladi?
+12:53 Bilimingizni sinang
+13:26 2-sinov: xatoni toping
+14:56 3-sinov: to‘g‘ri variant
+16:30 4-sinov: rasmga qarab gapiring
+17:59 5-sinov: tarjima
+19:09 Osh nima bo‘ldi?
+19:36 Xulosa
+20:23 Uyga vazifa
 
 ## Birinchi izoh (qadab qo‘ying)
 

@@ -273,6 +273,11 @@ mark { background: var(--sun); color: inherit; border-radius: .16em; padding: 0 
 .versus q { font-size: 108px; line-height: 1.1; white-space: nowrap; }
 .versus span { display: block; font-size: 52px; color: var(--soft); margin-top: 10px; }
 .nx-pic { right: 30px; top: 20px; width: 500px; }
+.bye { left: 176px; top: 150px; }
+.bye h1 { position: static; font-size: 168px; font-weight: 900; line-height: .95; letter-spacing: -.03em; }
+.bye q { display: block; margin-top: 110px; font-size: 104px; line-height: 1.1; white-space: nowrap; }
+.bye span { display: block; font-size: 52px; color: var(--soft); margin-top: 14px; }
+.bye-pic { right: 60px; top: 90px; width: 600px; }
 .nextbar { left: 92px; right: 0; bottom: 0; height: 190px; background: var(--lead); color: #fff; font: 800 78px/1 Gabarito; display: flex; align-items: center; gap: 44px; padding-left: 84px; }
 .nextbar svg { width: 130px; color: var(--sun); }
 .p-choice ~ .pause { left: auto; right: 90px; top: 80px; bottom: auto; }

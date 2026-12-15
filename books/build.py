@@ -66,8 +66,8 @@ def t_hook(p, d):
 
 
 def t_title(p, d):
-    lis = "".join(f'<li>{svg("star8")}<span>{x}</span></li>' for x in p["promise"])
-    return "drench lattice", (f'<div class="t-left"><h1>{p["title"].replace(" ", "<br>")}</h1><p>{p["sub"]}</p><ul>{lis}</ul></div>'
+    lis = "".join(f'<li>{svg("star8")}<span>{x}</span></li>' for x in p.get("promise", []))
+    return "drench lattice", (f'<div class="t-left"><h1>{p["title"].replace(" ", "<br>")}</h1><p>{p["sub"]}</p>{f"<ul>{lis}</ul>" if lis else ""}</div>'
                               f'<div class="arch">{img(p["img"])}</div>')
 
 
@@ -220,6 +220,12 @@ def t_homework(p, d):
     return "", h1(p) + f'<div class="cbox"><h2>{svg("comment")}{p["task"]}</h2>{r}</div>{img(p["img"], "hw-pic")}'
 
 
+def t_bye(p, d):
+    """Last page: goodbye, one more sentence with the story's stork, and the subscribe bar."""
+    return "", (f'<div class="bye"><h1>{p["title"]}</h1><q>{g(p["en"])}</q><span>{p["uz"]}</span></div>'
+                f'{img(p["img"], "bye-pic")}<div class="nextbar">{p["bar"]}{svg("arrow-right")}</div>')
+
+
 def t_next(p, d):
     b = lambda x: f'<div><q>{g(x["en"])}</q><span>{x["uz"]}</span></div>'
     return "", h1(p) + f'<div class="versus">{b(p["a"])}{b(p["b"])}</div>{img(p["img"], "nx-pic")}<div class="nextbar">{p["next"]}{svg("arrow-right")}</div>'
@@ -269,7 +275,7 @@ def minutes(d):
     for p in d["pages"]:
         starts.append(t)
         txt = " ".join(p["script"])
-        wait = sum(int(x) for x in re.findall(r"KUTING (\d+) s", txt)) + 2.5 * txt.count("[QALAM")
+        wait = sum(int(x) for x in re.findall(r"KUTING (\d+) (?:s|soniya)", txt)) + 2.5 * txt.count("[QALAM")
         t += len(re.sub(r"\[.*?\]|[▸—]", " ", txt).split()) / 115 * 60 + wait + 1.5
     return starts, t
 
@@ -309,7 +315,7 @@ def sound_sheet(unit, d, starts, problems):
         if not any(c[0] == -1 for c in cues) and i > 1: cues.append((-1, "page appears", "page-turn"))
         taken = {c[0] for c in cues}
         for k, x in enumerate(p["script"]):
-            for sec in re.findall(r"\[KUTING (\d+) s\]", x):
+            for sec in re.findall(r"\[KUTING (\d+) (?:s|soniya)\]", x):
                 if int(sec) >= 3: cues.append((k, x, f"countdown-{int(sec):02d}s"))
             if "[QALAM" in x and "[KUTING" not in x and k not in taken: cues.append((k, x, "pencil"))
         for n, (k, line, name) in enumerate(sorted(cues, key=lambda c: c[0])):
@@ -334,10 +340,22 @@ def main():
     problems = [x for x in html.unescape(rep.group(1)).split("\n") if x] if rep else ["layout check did not run"]
     pdf = U / f"{slug}.pdf"
     subprocess.run(base + ["--no-pdf-header-footer", f"--print-to-pdf={B / 'book.pdf'}", (B / "book.html").as_uri()], capture_output=True, timeout=180, check=True)
-    try:  # Chrome cannot replace a PDF that LessonBoard has open, and does not say so; a plain copy usually can
-        shutil.copyfile(B / "book.pdf", pdf)
-    except OSError:
-        sys.exit(f"{pdf.name} is open in another program. Close the lesson there and build again.")
+    # LessonBoard locks the PDF it has open: then the new book goes beside it as -2 and the lesson file points there
+    for name in (f"{slug}.pdf", f"{slug}-2.pdf", f"{slug}-3.pdf"):
+        try:
+            shutil.copyfile(B / "book.pdf", U / name)
+        except OSError:
+            continue
+        if name != pdf.name:
+            print(f"{pdf.name} is open in another program, so this build is {name}")
+        pdf = U / name
+        break
+    else:
+        sys.exit("Every copy of the PDF is open in another program. Close the lesson there and build again.")
+    for old in U.glob(f"{slug}-*.pdf"):
+        if old != pdf:
+            try: old.unlink()
+            except OSError: pass
 
     import pymupdf
     doc = pymupdf.open(B / "book.pdf")
@@ -355,10 +373,10 @@ def main():
 
     # private script, one part per page
     starts, total = minutes(d)
-    md = [f'# {unit}. {d["topic"]}: video skripti', "", f'Taxminiy davomiyligi: {mmss(total)} · {len(d["pages"])} bet · kitob: `{pdf.name}`', "",
+    md = [f'# {unit}. {d["topic"]} — video dars ssenariysi', "", f'Taxminiy davomiyligi: {mmss(total)} · {len(d["pages"])} bet · kitob: `{pdf.name}`', "",
           "`▸` inglizcha gap: sekin va aniq o‘qing. `[KUTING]` jim turing. `[QALAM]` shu paytda chizing.", ""]
     for i, (p, s) in enumerate(zip(d["pages"], starts), 1):
-        md += [f'## {i}-bet · {p["label"]} · {mmss(s)}', "", f'**Qalam:** {p["pen"]}', ""] + [x + "  " for x in p["script"]] + [""]
+        md += [f'## {i}-bet · {p["label"]} · {mmss(s)}', "", f'**Ekrandagi topshiriq:** {p["pen"]}', ""] + [x + "  " for x in p["script"]] + [""]
     (U / "script.md").write_text("\n".join(md), encoding="utf8", newline="\n")
 
     (U / "sounds.md").write_text(sound_sheet(unit, d, starts, problems), encoding="utf8", newline="\n")
@@ -375,10 +393,10 @@ def main():
     lesson = {"Version": 2, "LessonTitle": f'{d["unit"]}. {d["topic"]}', "PdfPath": str(pdf), "Pdfs": [{"Id": "book", "Path": str(pdf)}],
               "LowerThird": {"Visible": False, "Title": d["topic"], "Subtitle": f'{d["unit"]}-dars · {d["topicUz"]}', "AccentHex": LEADS[d["lead"]][0]},
               "Pages": [{"Kind": "pdf", "Label": f'{i}. {p["label"]}', "PdfId": "book", "PdfPageNumber": i, "Background": 0, "Items": [],
-                         "SpeakerNotes": "\n".join(p["script"])} for i, p in enumerate(d["pages"], 1)], "ActivePage": 0}
+                         "SpeakerNotes": "\n\n".join(p["script"])} for i, p in enumerate(d["pages"], 1)], "ActivePage": 0}
     (U / f"{slug}.lesson.json").write_text(json.dumps(lesson, ensure_ascii=False, indent=2), encoding="utf8")
 
-    long = [f"p{i} script line too long ({len(x)}): {x}" for i, p in enumerate(d["pages"], 1) for x in p["script"] if len(x) > 38]
+    long = [f"p{i} script line too long ({len(x)}): {x}" for i, p in enumerate(d["pages"], 1) for x in p["script"] if len(x) > 160]
     if "--preview" in sys.argv:
         from PIL import Image
         pv = B / "pages"

@@ -1,522 +1,441 @@
-# 001. Present Continuous: video skripti
+# 001. Present Continuous — video dars ssenariysi
 
-Taxminiy davomiyligi: 13:12 · 30 bet · kitob: `unit-001-present-continuous.pdf`
+Taxminiy davomiyligi: 21:27 · 30 bet · kitob: `unit-001-present-continuous-2.pdf`
 
 `▸` inglizcha gap: sekin va aniq o‘qing. `[KUTING]` jim turing. `[QALAM]` shu paytda chizing.
 
 ## 1-bet · Kirish: laylak · 0:00
 
-**Qalam:** Laylakning tumshug‘ini aylana bilan belgilang.
+**Ekrandagi topshiriq:** Laylakning tumshug‘ini aylana bilan belgilang.
 
-To‘xtang!  
-Zuhraning orqasiga qarang.  
-Zuhra telefonda gaplashyapti.  
-Hech narsadan xabari yo‘q.  
-Laylak esa… nima qilyapti?  
-[KUTING 2 s]  
-Ha, oshni yeyapti!  
-Xo‘sh, shu gapni  
-inglizcha ayta olasizmi?  
-Hozir bo‘layotgan ishni  
-ingliz tilida qanday aytamiz?  
-Bugun shuni o‘rganasiz.  
-Osh qutulib qoladimi?  
-Buni dars oxirida bilasiz.  
+Bir daqiqa! Rasmga qarang.  
+Zuhra telefonda gaplashyapti. Atrofida nima bo‘layotganini umuman sezmayapti.  
+Endi uning orqasiga qarang. Laylak nima qilyapti?  
+[KUTING 2 soniya]  
+Ha, Zuhraning oshini yeyapti!  
+Xo‘sh, «Laylak osh yeyapti» degan gapni inglizcha qanday aytamiz?  
+Bugun aynan shuni o‘rganamiz: hozir bo‘layotgan ishni inglizcha qanday aytish kerak.  
+Aytgancha, Zuhraning oshidan biror narsa qolarmikan? Buni dars oxirida bilib olamiz.  
 
-## 2-bet · Mavzu · 0:24
+## 2-bet · Mavzu · 0:31
 
-**Qalam:** Har bir va’dani aytganda tagiga chizing.
+**Ekrandagi topshiriq:** «hozirgi davomiy zamon» so‘zlarining tagiga chizing.
 
-Mavzu: Present Continuous.  
-O‘zbekchasi: hozirgi davomiy zamon.  
-Sizga ikkita formula beraman:  
-biri darak, biri inkor gap uchun.  
-Uchta holatni ko‘rsataman.  
-Va besh marta sinayman.  
-Dars oxirida rasmga qaraysiz  
-va o‘zingiz inglizcha gapirasiz.  
-Daftar, ruchka tayyormi?  
-Ketdik!  
+Bugungi mavzumiz — Present Continuous.  
+O‘zbek tilida uni «hozirgi davomiy zamon» deb ataymiz.  
+Nomi biroz murakkab eshitilsa ham, aslida bu juda oddiy mavzu.  
+Bu zamon bilan hozir, aynan shu paytda bo‘layotgan ishlar haqida gapiramiz.  
+Dars oxirida bitta katta rasmga qarab, o‘zingiz inglizcha gaplar tuzasiz.  
+Daftar va ruchkangiz yoningizda bo‘lsin. Qani, boshladik.  
 
-## 3-bet · Suhbat 1 · 0:45
+## 3-bet · Suhbat 1 · 0:59
 
-**Qalam:** doing va cooking so‘zlarini aylana bilan belgilang.
+**Ekrandagi topshiriq:** doing va cooking so‘zlarini aylana bilan belgilang.
 
-Temur Zuhraga qo‘ng‘iroq qildi.  
-Suhbatni tinglang.  
+Kichkina suhbatdan boshlaymiz. Temur Zuhraga qo‘ng‘iroq qildi.  
+Temur so‘rayapti:  
 ▸ Hi, Zuhra! What are you doing?  
-Ya’ni: nima qilyapsan?  
-Zuhra javob beradi:  
+Ya’ni: «Salom, Zuhra! Nima qilyapsan?»  
+Zuhra esa shunday javob beradi:  
 ▸ I’m cooking plov!  
-Osh pishiryapman.  
-Ikkita so‘zga e’tibor bering.  
+«Osh pishiryapman!»  
+Endi shu ikki so‘zga qarang: doing va cooking.  
 [QALAM: doing, cooking]  
-doing. cooking.  
-Oxiri bir xil, to‘g‘rimi?  
-Eslab qoling, hozir kerak bo‘ladi.  
+Ikkalasining oxirida nima bor? Ichingizda bo‘lsa ham ayting.  
+[KUTING 2 soniya]  
+To‘g‘ri, -ing. Shu kichkina qo‘shimcha bugungi darsning eng muhim qahramoni.  
 
-## 4-bet · Suhbat 2 · 1:09
+## 4-bet · Suhbat 2 · 1:34
 
-**Qalam:** Chapdagi gapga katta X qo‘ying, o‘ngdagisiga ✓.
+**Ekrandagi topshiriq:** Chapdagi gapga katta X qo‘ying, o‘ngdagisiga ✓.
 
-Temur so‘raydi: Laylak qani?  
-Zuhra bamaylixotir aytadi:  
+Temur yana so‘raydi: «Laylak qayerda?»  
+Zuhra orqasiga qaramasdan, bemalol javob beradi:  
 ▸ He is sleeping.  
-U uxlayapti.  
-Rostdanmi?  
-Ko‘ziga qarang: bittasi ochiq!  
+«U uxlayapti.» Zuhra shunday deb o‘ylayapti.  
+Lekin biz haqiqatni bilamiz, to‘g‘rimi?  
 [QALAM: X]  
-Aslida-chi?  
+Aslida laylak nima qilyapti?  
 ▸ He is eating!  
-U ovqat yeyapti!  
+«U ovqat yeyapti!» Ha, Zuhraning oshini yeyapti.  
 [QALAM: ✓]  
-Bechora Zuhra hali bilmaydi.  
+Ikki gapni solishtiring: He is sleeping va He is eating. Ikkalasida ham is bor, ikkalasida ham -ing bor. Shuni eslab qoling.  
 
-## 5-bet · Nima bir xil? · 1:30
+## 5-bet · Nima bir xil? · 2:12
 
-**Qalam:** am, is, are so‘zlarini ramkaga oling. -ing tagiga chizing.
+**Ekrandagi topshiriq:** am, is, are so‘zlarini ramkaga oling. -ing tagiga chizing.
 
-Uchta gap. Diqqat bilan qarang.  
+Endi uchta gapni birga o‘qiymiz. Men o‘qiyman, siz ortimdan takrorlang.  
 ▸ I am cooking plov.  
 ▸ Laylak is eating.  
 ▸ They are talking.  
-Uchalasida nima bir xil?  
-Menga aytib bering!  
-[KUTING 5 s]  
-Birinchisi: -ing.  
+Bu uchta gapning umumiy tomoni nima? Bir oz o‘ylab ko‘ring.  
+[KUTING 5 soniya]  
+Birinchidan, uchalasida ham fe’lning oxiriga -ing qo‘shilgan: cooking, eating, talking.  
 [QALAM: uchta -ing]  
-Ikkinchisi: kichkina so‘z.  
-am, is, are.  
+Ikkinchidan, -ing li so‘zdan oldin doim kichkina yordamchi so‘z turibdi: am, is yoki are.  
 [QALAM: am, is, are]  
-Ikkalasi doim birga yuradi.  
-Biri bo‘lmasa, gap buziladi.  
+Bu ikkisi doim juft bo‘lib yuradi. Faqat -ing qo‘shsangiz, gap chala bo‘lib qoladi. Am, is yoki are ham kerak.  
 
-## 6-bet · Formula · 2:01
+## 6-bet · Formula · 3:01
 
-**Qalam:** Har bir qutidan pastdagi so‘zga strelka chizing.
+**Ekrandagi topshiriq:** Har bir qutidan pastdagi so‘zga strelka chizing.
 
-Mana o‘sha formula.  
-Ega,  
-am, is yoki are,  
-va fe’l, oxirida -ing.  
-Endi so‘zlarni qo‘yamiz.  
-Ega kim? Laylak.  
-Laylak bitta, demak: is.  
-Fe’l: eat. -ing qo‘shamiz: eating.  
+Endi shu ikki qismni bitta formulaga jamlaymiz. Formula uch qismdan iborat.  
+Birinchi qism — ega. Ya’ni ishni kim qilyapti?  
+Ikkinchi qism — am, is yoki are. Ularni yordamchi fe’l deymiz. O‘zbekchaga alohida tarjima qilinmaydi, lekin gapda albatta bo‘lishi kerak.  
+Uchinchi qism — asosiy fe’l. Uning oxiriga -ing qo‘shiladi.  
+Qani, «Laylak ovqat yeyapti» degan gapni shu formula bilan yig‘ib ko‘ramiz.  
+Kim yeyapti? Laylak. Bu — ega.  
+Laylak bitta, uning o‘rniga he deyish mumkin. Shuning uchun is olamiz.  
+«Yemoq» inglizcha eat. Unga -ing qo‘shamiz: eating.  
 [QALAM: uchta strelka]  
 ▸ Laylak is eating.  
-Endi siri:  
--ing bizdagi -yap qo‘shimchasi.  
-ye-yap-ti. eat-ing.  
-Sizda -yap bormi?  
-Ko‘pincha inglizchada -ing bo‘ladi.  
+Bir foydali sir: o‘zbekchadagi «-yap» qo‘shimchasi ko‘pincha inglizchadagi -ing ga to‘g‘ri keladi.  
+Ye-yap-ti — eating. Pishir-yap-ti — cooking. Uxla-yap-ti — sleeping.  
+Demak, gapda «-yap» eshitsangiz, Present Continuous esingizga tushsin.  
 
-## 7-bet · am, is, are · 2:28
+## 7-bet · am, is, are · 4:02
 
-**Qalam:** Har bir qatorni aytganda am, are, is atrofini aylantiring.
+**Ekrandagi topshiriq:** Har bir qatorni aytganda am, are, is atrofini aylantiring.
 
-Formulada uchta variant bor:  
-am, is, are. Qaysi birini olamiz?  
-Egaga qaraymiz.  
-I bilan doim am.  
+Formulada bitta tanlov bor edi: am, is yoki are. Qaysi birini olishni qanday bilamiz?  
+Javob oddiy: egaga qaraymiz.  
+Ega I, ya’ni «men» bo‘lsa, faqat am.  
 ▸ I am.  
 [QALAM: am]  
-You, we, they bilan: are.  
+You, we, they bilan, ya’ni «siz», «biz», «ular» bilan — are.  
 ▸ You are. We are. They are.  
 [QALAM: are]  
-He, she, it bilan: is.  
+He, she, it bilan, ya’ni bitta odam yoki bitta narsa haqida gapirsak — is.  
 ▸ He is. She is. It is.  
 [QALAM: is]  
-Endi siz ayting. Laylak?  
-[KUTING 3 s]  
-Laylak bitta, u. Demak: is.  
-Zuhra va Temur?  
-[KUTING 3 s]  
-Ikkita, ular. Demak: are.  
+Qani, sinab ko‘ring. Laylak haqida gapirsak, qaysi birini olamiz?  
+[KUTING 3 soniya]  
+Is. Chunki laylak bitta, uni he deyish mumkin.  
+Zuhra va Temur haqida-chi?  
+[KUTING 3 soniya]  
+Are. Ular ikki kishi, ya’ni they. Bu jadvalni yaxshilab eslab qoling, mashqlarda ko‘p kerak bo‘ladi.  
 
-## 8-bet · Qachon ishlatamiz? · 3:13
+## 8-bet · Qachon ishlatamiz? · 5:08
 
-**Qalam:** Har bir holatni aytganda raqamini aylantiring.
+**Ekrandagi topshiriq:** Har bir holatni aytganda raqamini aylantiring.
 
-Formulani bildik.  
-Endi savol: qachon ishlatamiz?  
-Uchta holatda.  
-Bir: ish aynan hozir bo‘lyapti.  
-Ikki: ish vaqtincha,  
-shu kunlarda davom etyapti.  
-Uch: nimadir asta-sekin  
-o‘zgarib boryapti.  
+Gap tuzishni o‘rgandik. Endi eng muhim joyiga keldik: bu zamonni qaysi vaziyatlarda ishlatamiz?  
+Uchta oddiy holat bor. Hozir ularni qisqacha ko‘rib olamiz, keyin har birini alohida tushuntiraman.  
+Bir — ish aynan hozir, siz gapirayotgan paytda bo‘lyapti.  
+Ikki — ish vaqtincha. Shu kunlarda davom etyapti, lekin doimiy emas.  
+Uch — nimadir asta-sekin o‘zgarib boryapti.  
 [QALAM: 1, 2, 3]  
-Barmog‘ingiz bilan sanang:  
-hozir, vaqtincha, o‘zgaryapti.  
-Endi har birini ko‘ramiz.  
+Qisqasi: hozir, vaqtincha, o‘zgaryapti. Shu uch so‘zni bir marta ovoz chiqarib takrorlang.  
+[KUTING 3 soniya]  
 
-## 9-bet · Holat 1: hozir · 3:35
+## 9-bet · Holat 1: hozir · 5:47
 
-**Qalam:** Vaqt chizig‘ida HOZIR nuqtasini bo‘yang.
+**Ekrandagi topshiriq:** Vaqt chizig‘ida HOZIR nuqtasini bo‘yang.
 
-Birinchi holat: aynan hozir.  
-Siz gapiryapsiz,  
-ish esa ko‘z oldingizda ketyapti.  
+Birinchisidan boshlaymiz: ish aynan hozir bo‘lyapti.  
+Masalan, siz hozir shu videoni ko‘ryapsiz, men esa sizga dars tushuntiryapman. Ikkalasi ham aynan shu daqiqada bo‘lyapti.  
+Rasmga qarang. Bolalar xuddi shu paytda to‘p o‘ynashyapti.  
 ▸ The children are playing now.  
-Bolalar hozir o‘ynashyapti.  
-Darvozabonga qarang!  
+«Bolalar hozir o‘ynashyapti.» Laylak ham ular bilan yuguryapti.  
 [QALAM: HOZIR nuqtasi]  
-Belgi so‘zlari:  
-now, right now, at the moment.  
-Gapda Look! yoki Listen! bo‘lsa,  
-ko‘pincha shu zamon keladi.  
+Bunday gaplarda now, right now, at the moment so‘zlari tez-tez uchraydi. Hammasining ma’nosi «hozir», «ayni paytda».  
+Yana bir belgi: kimdir «Look!» — «Qarang!» yoki «Listen!» — «Eshiting!» desa, ortidan odatda shu zamon keladi.  
+Chunki u aynan hozir ko‘rinib yoki eshitilib turgan ishni ko‘rsatyapti.  
 
-## 10-bet · Holat 2: vaqtincha · 3:59
+## 10-bet · Holat 2: vaqtincha · 6:36
 
-**Qalam:** Vaqt chizig‘idagi oraliqni bo‘yang.
+**Ekrandagi topshiriq:** Vaqt chizig‘idagi oraliqni bo‘yang.
 
-Ikkinchisi: vaqtincha.  
-Bu yerda nozik joyi bor.  
-Temur mana shu soniyada  
-choy ichayotgan bo‘lishi mumkin.  
-Lekin shu oy kursga qatnayapti.  
-▸ Temur is learning to drive  
-this month.  
+Ikkinchi holat ko‘pchilikni chalg‘itadi, shuning uchun sekinroq tushuntiraman.  
+Bu zamon faqat shu soniyadagi ish uchun emas. Shu kunlarda davom etayotgan vaqtinchalik ish uchun ham ishlatiladi.  
+Temurni olaylik. U shu oy haydovchilik kursiga qatnayapti.  
+Hozir, shu daqiqada u uyda choy ichib o‘tirgan bo‘lishi ham mumkin. Lekin shu oy davomida u mashina haydashni o‘rganyapti.  
+▸ Temur is learning to drive this month.  
 [QALAM: oraliqni bo‘yang]  
-Boshi bor, oxiri ham bor.  
-Doimiy emas, vaqtincha.  
-Belgi so‘zlari: this week,  
-this month, these days.  
-Laylakning ahvoliga qarang!  
+Vaqt chizig‘iga qarang. Bu ishning boshi bor, oxiri ham bor. Kurs tugaydi, bu ish ham tugaydi. Shuning uchun u vaqtincha.  
+Bunday gaplarda this week — shu hafta, this month — shu oy, these days — shu kunlarda kabi so‘zlar ko‘p keladi.  
+Aytgancha, orqa o‘rindiqdagi laylakka qarang. Kim ko‘proq qo‘rqayotganini o‘zingiz aniqlang.  
 
-## 11-bet · Holat 3: o‘zgaryapti · 4:27
+## 11-bet · Holat 3: o‘zgaryapti · 7:35
 
-**Qalam:** Rasm ostidan chapdan o‘ngga uzun strelka torting.
+**Ekrandagi topshiriq:** Rasm ostidan chapdan o‘ngga uzun strelka torting.
 
-Uchinchisi: o‘zgarib boryapti.  
-Birdaniga emas, asta-sekin.  
-Laylakka qarang: muzlayapti,  
-keyin yengil tortyapti,  
-oxirida esa terlayapti.  
+Uchinchi holat — asta-sekin o‘zgarib borayotgan narsalar.  
+Laylakka qarang. Qishda u sovuqdan qaltirayapti. Bahorda yengil nafas olyapti. Yozda esa issiqdan yelpinyapti.  
+Havo bir kunda isib qolmadi. U kundan kunga, asta-sekin isiyapti.  
 [QALAM: uzun strelka]  
 ▸ The days are getting warmer.  
-Kunlar isib boryapti.  
-O‘zbekchada -ib boryapti desak,  
-ko‘pincha shu holat bo‘ladi.  
-getting, changing, growing  
-fe’llari shu yerda ko‘p keladi.  
+«Kunlar isib boryapti.»  
+O‘zbekchada «-ib boryapti» desak, masalan «isib boryapti», «o‘sib boryapti», inglizchada ko‘pincha shu holat bo‘ladi.  
+Bunday gaplarda getting, changing, growing kabi fe’llar ko‘p uchraydi. Ularning hammasi o‘zgarishni bildiradi.  
 
-## 12-bet · 1-sinov · 4:51
+## 12-bet · 1-sinov · 8:13
 
-**Qalam:** Javobni hali yozmang. Tomoshabin o‘ylasin.
+**Ekrandagi topshiriq:** Javobni hali yozmang. Tomoshabin o‘ylasin.
 
-Birinchi sinov!  
-Uchta gap bor.  
-Har biri qaysi holat?  
-Bir, ikki yoki uch?  
+Endi o‘zingizni sinab ko‘ring. Ekranda uchta gap bor. Har biri qaysi holatga to‘g‘ri keladi?  
+Bir — hozir. Ikki — vaqtincha. Uch — o‘zgarib boryapti.  
 ▸ My English is getting better.  
-▸ I am waiting for the bus  
-at the moment.  
-▸ Zuhra is staying with her aunt  
-this week.  
-Javobni daftarga yozing.  
-Kerak bo‘lsa, pauza qiling.  
-[KUTING 8 s]  
+▸ I am waiting for the bus at the moment.  
+▸ Zuhra is staying with her aunt this week.  
+Har bir gapning yoniga raqam yozing. Shoshilmang, kerak bo‘lsa videoni to‘xtatib turing.  
+[KUTING 8 soniya]  
 
-## 13-bet · 1-sinov: javob · 5:22
+## 13-bet · 1-sinov: javob · 8:51
 
-**Qalam:** To‘g‘ri topganlarga ✓ qo‘ying.
+**Ekrandagi topshiriq:** To‘g‘ri topganlarga ✓ qo‘ying.
 
-Tekshiramiz.  
-Birinchi gap: uch.  
-Getting better, yaxshilanyapti.  
-Ikkinchi gap: bir.  
-At the moment, ayni paytda.  
-Uchinchi gap: ikki.  
-This week. Bir hafta turadi,  
-keyin uyiga qaytadi.  
-Nechta topdingiz?  
-Uchtadan uch bo‘lsa, zo‘r!  
+Qani, nechtasini topdingiz? Birma-bir ko‘ramiz.  
+Birinchi gapda getting better bor, ya’ni «yaxshilanib boryapti». Ingliz tilingiz bir kunda yaxshi bo‘lib qolmaydi, asta-sekin o‘sadi. Demak, uchinchi holat.  
+Ikkinchi gapda at the moment, ya’ni «ayni paytda» deyilgan. Odam hozir bekatda avtobus kutyapti. Bu birinchi holat.  
+Uchinchi gapda this week bor. Zuhra xolasinikida faqat shu hafta turadi, keyin uyiga qaytadi. Bu ikkinchi holat — vaqtincha.  
+Uchtasini ham topgan bo‘lsangiz, zo‘r. Xato qilgan bo‘lsangiz ham xavotir olmang: asosiysi, nega aynan shunday javob bo‘lishini tushundingiz.  
 
-## 14-bet · Inkor formula · 5:41
+## 14-bet · Inkor formula · 9:34
 
-**Qalam:** not qutisini aylantiring va pastdagi not so‘ziga strelka chizing.
+**Ekrandagi topshiriq:** not qutisini aylantiring va pastdagi not so‘ziga strelka chizing.
 
-Zuhra orqasiga o‘girildi.  
-Voy! Laylak uxlamayapti-ku!  
-Buni inglizcha qanday aytamiz?  
-Formula deyarli o‘sha.  
-Ega, am/is/are, keyin not,  
-va fe’l, oxirida -ing.  
-Yangi so‘z bitta: not.  
+Endi hikoyamizga qaytaylik. Zuhra nihoyat orqasiga o‘girildi va ko‘rdi: laylak umuman uxlamayapti!  
+«Laylak uxlamayapti» degan gapni inglizcha qanday aytamiz?  
+Buning uchun yangi formula yodlash shart emas. Bilgan formulamizga bitta so‘z qo‘shamiz, xolos.  
+Bu so‘z — not, ya’ni «emas».  
 [QALAM: not]  
-Joyi: am, is, are dan keyin.  
+Not doim am, is yoki are dan keyin keladi. U yordamchi fe’l bilan asosiy fe’lning o‘rtasida turadi.  
 ▸ Laylak is not sleeping.  
-not bizdagi -ma qo‘shimchasi.  
-uxla-ma-yapti.  
-Endi siz inkor qiling:  
+O‘zbek tilida bu ishni «-ma» qo‘shimchasi bajaradi: uxla-ma-yapti. Inglizchada esa not.  
+Endi navbat sizga. Mana bu gapni inkor gapga aylantiring:  
 ▸ Laylak is eating.  
-[KUTING 5 s]  
+[KUTING 5 soniya]  
 ▸ Laylak is not eating.  
+«Laylak ovqat yemayapti.» Is dan keyin not qo‘ydingizmi? Unda hammasi joyida.  
 
-## 15-bet · Qisqa inkor · 6:16
+## 15-bet · Qisqa inkor · 10:33
 
-**Qalam:** is not so‘zlarini aylantirib, isn’t ga strelka chizing.
+**Ekrandagi topshiriq:** is not so‘zlarini aylantirib, isn’t ga strelka chizing.
 
-Og‘zaki nutqda not qisqaradi.  
-is not — isn’t.  
+Gaplashganda inglizlar not ni ko‘pincha qisqartirib aytadi. Bu tezroq va tabiiyroq eshitiladi.  
+Is not qisqarib isn’t bo‘ladi.  
 ▸ He isn’t sleeping.  
 [QALAM: isn’t]  
-are not — aren’t.  
+Are not qisqarib aren’t bo‘ladi.  
 ▸ They aren’t sleeping.  
-I bilan esa boshqacha: I’m not.  
+I bilan esa boshqacha: am not birga qo‘shilmaydi, shuning uchun I’m not deymiz.  
 ▸ I’m not sleeping.  
-Siz ham ayting: U uxlamayapti.  
-[KUTING 3 s]  
+Sinab ko‘ring: «U uxlamayapti» qisqa shaklda qanday bo‘ladi?  
+[KUTING 3 soniya]  
 ▸ He isn’t sleeping.  
-Barakalla!  
+To‘g‘ri. Esda tuting: to‘liq shakl ham, qisqa shakl ham to‘g‘ri, ma’nosi bir xil.  
 
-## 16-bet · So‘roq gap · 6:41
+## 16-bet · So‘roq gap · 11:15
 
-**Qalam:** Laylak va is orasiga ikki strelka chizing: joy almashdi.
+**Ekrandagi topshiriq:** Laylak va is orasiga ikki strelka chizing: joy almashdi.
 
-Zuhra tergov boshladi.  
-Savol berish uchun  
-yangi so‘z kerak emas.  
-Ikkita so‘z joy almashadi.  
-[QALAM: ikki strelka]  
+Zuhra endi tergovchiga aylandi. U laylakdan so‘ramoqchi: «Sen ovqat yeyapsanmi?»  
+Inglizchada savol tuzish juda oson. Yangi so‘z kerak emas, faqat ikkita so‘z o‘rin almashadi.  
 ▸ Laylak is eating.  
+Is ni gapning boshiga olib chiqamiz:  
+[QALAM: ikki strelka]  
 ▸ Is Laylak eating?  
-Bo‘ldi, savol tayyor!  
-Nima qilyapti, demoqchimisiz?  
-Oldiga What qo‘shing:  
+«Laylak ovqat yeyaptimi?» Qolgan so‘zlar o‘z joyida qoldi.  
+«U nima qilyapti?» deb so‘ramoqchi bo‘lsak, eng boshiga What qo‘shamiz:  
 ▸ What is he doing?  
-Video boshidagi savol shu edi.  
-Endi uni inglizcha bera olasiz.  
+Bu savol sizga tanish bo‘lsa kerak. Dars boshida Temur Zuhradan xuddi shunday so‘ragan edi: What are you doing?  
 
-## 17-bet · -ing imlosi · 7:07
+## 17-bet · -ing imlosi · 11:59
 
-**Qalam:** O‘ng ustunga yozing: playing, writing, swimming.
+**Ekrandagi topshiriq:** O‘ng ustunga yozing: playing, writing, swimming.
 
--ing qanday qo‘shiladi?  
-Ko‘pincha shunchaki qo‘shamiz.  
+Endi kichkina imlo qoidasi. -ing qo‘shganda so‘z har doim ham bir xil o‘zgarmaydi.  
+Ko‘pchilik fe’llarga -ing shunchaki qo‘shiladi:  
 ▸ cook — cooking.  
-Oxirida jim e bo‘lsa, tushadi.  
+Fe’l oxirida o‘qilmaydigan e bo‘lsa, u tushib qoladi:  
 ▸ make — making.  
-Qisqa fe’llarda esa  
-oxirgi harf ikkita bo‘ladi.  
+Ba’zi qisqa fe’llarda oxirgi harf ikkita bo‘ladi. Bu fe’l bitta unli va bitta undosh harf bilan tugaganda bo‘ladi:  
 ▸ run — running.  
-Laylak qochyapti: He is running!  
-Endi siz: play?  
-[KUTING 3 s] [QALAM: playing]  
-write?  
-[KUTING 3 s] [QALAM: writing]  
-swim?  
-[KUTING 3 s] [QALAM: swimming]  
+Laylakka qarang, qochib ketyapti: He is running!  
+Endi o‘zingiz yozing. Play qanday bo‘ladi?  
+[KUTING 3 soniya] [QALAM: playing]  
+Write-chi? Oxiridagi e ni unutmang.  
+[KUTING 3 soniya] [QALAM: writing]  
+Swim-chi?  
+[KUTING 3 soniya] [QALAM: swimming]  
 
-## 18-bet · Sinov boshlanadi · 7:43
+## 18-bet · Sinov boshlanadi · 12:53
 
-**Qalam:** Har bir sinov nomini aytganda yulduzchasini aylantiring.
+**Ekrandagi topshiriq:** Har bir sinov nomini aytganda yulduzchasini aylantiring.
 
-Qoidalar tugadi!  
-Keling, endi bilimingizni  
-sinab ko‘ramiz!  
-Oldinda to‘rtta sinov bor.  
-Xatoni topasiz,  
-to‘g‘risini tanlaysiz,  
-rasmga qarab gapirasiz,  
-oxirida tarjima qilasiz.  
-Daftarga ball yozib boring:  
-har to‘g‘ri javob, bir ball.  
-Tayyormisiz? Boshladik!  
+Qoidalarni ko‘rib chiqdik. Endi ularni amalda sinab ko‘rish vaqti keldi.  
+Oldinda to‘rtta mashq bor.  
+Avval Temurning xatolarini topib, to‘g‘rilaysiz.  
+Keyin har bir savol uchun to‘g‘ri javobni tanlaysiz.  
+So‘ng katta rasmga qarab, inglizcha gaplar tuzasiz.  
+Oxirida esa o‘zbekcha gaplarni inglizchaga tarjima qilasiz.  
+Har bir to‘g‘ri javob uchun daftaringizga bir ball qo‘yib boring. Dars oxirida natijangizni izohda yozasiz.  
+Qani, birinchi mashqdan boshlaymiz.  
 
-## 19-bet · 2-sinov: xatolar · 8:01
+## 19-bet · 2-sinov: xatolar · 13:26
 
-**Qalam:** Hozircha faqat savol belgisi qo‘ying.
+**Ekrandagi topshiriq:** Hozircha faqat savol belgisi qo‘ying.
 
-Temur uchta gap yozdi.  
-Uchalasi ham xato!  
-Bu eng ko‘p uchraydigan xatolar.  
-Balki siz ham shunday yozgansiz.  
+Temur ham bu mavzuni o‘rgandi va uchta gap yozdi. Afsuski, uchalasida ham xato bor.  
+Bular o‘quvchilar eng ko‘p qiladigan xatolar. Keling, Temurga yordam beraylik.  
 ▸ Zuhra cooking plov now.  
 ▸ He doesn’t sleeping.  
 ▸ Are you listen to me?  
-Har birida bitta xato bor.  
-Toping va to‘g‘rilang.  
-[KUTING 10 s]  
-Tayyormisiz?  
+Har bir gapda bittadan xato bor. Ularni toping va to‘g‘ri shaklini daftaringizga yozing.  
+[KUTING 10 soniya]  
+Yozib bo‘ldingizmi? Unda javoblarni ko‘raylik.  
 
-## 20-bet · 2-sinov: javob · 8:33
+## 20-bet · 2-sinov: javob · 14:05
 
-**Qalam:** Tuzatilgan joyni aylana bilan belgilang.
+**Ekrandagi topshiriq:** Tuzatilgan joyni aylana bilan belgilang.
 
-Birinchisi. Nima yo‘q? is!  
+Birinchi gapda nima yetishmayapti? Formulani eslang: ega, am, is yoki are, keyin -ing li fe’l. Bu yerda is tushib qolgan.  
 ▸ Zuhra is cooking plov now.  
-is bo‘lmasa, formula buziladi.  
 [QALAM: is]  
-Ikkinchisi. doesn’t kerak emas.  
-Bu zamonda do va does yo‘q.  
+Ikkinchi gapda doesn’t ishlatilgan. Lekin Present Continuous’da do va does ishlatilmaydi. Inkor uchun is not, qisqasi isn’t kerak.  
 ▸ He isn’t sleeping.  
 [QALAM: isn’t]  
-Uchinchisi. Savolda ham  
--ing joyida qoladi.  
+Uchinchi gapda yordamchi fe’l to‘g‘ri: Are oldinda turibdi. Lekin asosiy fe’lga -ing qo‘shilmagan. Savol gapda ham fe’l -ing bilan qoladi.  
 ▸ Are you listening to me?  
 [QALAM: -ing]  
-Shu uchtasini bilsangiz,  
-ko‘pchilikdan oldindasiz.  
+Shu uchta xatodan qochsangiz, bu zamonda ko‘pchilikdan yaxshiroq gapirasiz.  
 
-## 21-bet · 3-sinov · 9:04
+## 21-bet · 3-sinov · 14:56
 
-**Qalam:** Savolni o‘qiyotganda bo‘sh joyni ko‘rsating.
+**Ekrandagi topshiriq:** Savolni o‘qiyotganda bo‘sh joyni ko‘rsating.
 
-Uchinchi sinov. To‘rtta savol.  
-Javobni ovoz chiqarib ayting.  
-Birinchi savol. Look so‘ziga qarang!  
-[KUTING 5 s]  
-Ikkinchi savol. Kim? We.  
-[KUTING 5 s]  
-Uchinchi savol. Nechta do‘st?  
-[KUTING 5 s]  
-To‘rtinchisi: inkor gap.  
-[KUTING 5 s]  
-Javoblar keyingi betda.  
+Keyingi mashq: to‘g‘ri javobni tanlash. Bu yerda to‘rtta savol bor.  
+Javobni faqat ichingizda o‘ylamang, ovoz chiqarib ayting. Shunda yaxshiroq eslab qolasiz.  
+Birinchi savolda Look! so‘ziga qarang. U ish qachon bo‘layotganini aytib turibdi.  
+[KUTING 5 soniya]  
+Ikkinchi savolda egaga qarang: we. We bilan qaysi yordamchi fe’l keladi?  
+[KUTING 5 soniya]  
+Uchinchi savolda friends so‘ziga e’tibor bering. Do‘st bittami yoki bir nechtami?  
+[KUTING 5 soniya]  
+To‘rtinchisi inkor gap. Qaysi variant formulamizga mos keladi?  
+[KUTING 5 soniya]  
+Javoblarni keyingi sahifada ko‘ramiz.  
 
-## 22-bet · 3-sinov: javob · 9:39
+## 22-bet · 3-sinov: javob · 15:52
 
-**Qalam:** To‘g‘ri javoblarga ✓ qo‘ying.
+**Ekrandagi topshiriq:** To‘g‘ri javoblarga ✓ qo‘ying.
 
-Birinchi: is running.  
+Birinchi savolning javobi — B, is running.  
 ▸ Look! Laylak is running away.  
-Look! Demak, aynan hozir.  
-Ikkinchi: are using.  
-we bilan doim are.  
-Uchinchi: Are.  
-friends, ya’ni bir nechta do‘st.  
-To‘rtinchi: isn’t using.  
-doesn’t emas, isn’t!  
-To‘rttadan nechta?  
-Izohga yozib qo‘ying.  
+Look! — «Qarang!» Laylak aynan hozir qochib ketyapti. Shuning uchun Present Continuous.  
+Ikkinchisi — A, are using. Ega we, we bilan esa doim are.  
+Uchinchisi — C, Are. Friends — bir nechta do‘st, ya’ni ko‘plik. Ko‘plik bilan are keladi.  
+To‘rtinchisi — B, isn’t using. Bu zamonda inkor uchun doesn’t emas, isn’t ishlatamiz.  
+To‘rttadan nechtasini topdingiz? Ballaringizni qo‘shib qo‘ying. Eng qiziq mashq hali oldinda.  
 
-## 23-bet · 4-sinov: rasm · 10:00
+## 23-bet · 4-sinov: rasm · 16:30
 
-**Qalam:** Raqamlarni birma-bir ko‘rsating, javobni aytmang.
+**Ekrandagi topshiriq:** Raqamlarni birma-bir ko‘rsating, javobni aytmang.
 
-To‘rtinchi sinov, eng qizig‘i.  
-Katta hovli. Hamma band.  
-Kim nima qilyapti?  
-Raqam bo‘yicha inglizcha ayting.  
-Birinchisini birga qilamiz.  
-Bobo nima qilyapti?  
+Mana, eng qiziq mashq. Katta hovli, bu yerda hamma o‘z ishi bilan band.  
+Har bir raqamga qarang va o‘sha odam nima qilayotganini inglizcha ayting.  
+Birinchisini birga qilamiz. Bobo nima qilyapti? Gazeta o‘qiyapti.  
 ▸ He is reading.  
-Endi o‘zingiz davom eting!  
-Videoni pauza qiling.  
-[KUTING 12 s]  
-Bitta gapingizni  
-izohga yozib qoldiring.  
+Qolgan yettitasini o‘zingiz ayting. Videoni to‘xtatib, bemalol o‘ylang.  
+[KUTING 12 soniya]  
+Eng yoqqan gapingizni izohga yozib qoldiring.  
 
-## 24-bet · 4-sinov: javob · 10:32
+## 24-bet · 4-sinov: javob · 17:09
 
-**Qalam:** Har bir gapni o‘qiganda odamiga strelka chizing.
+**Ekrandagi topshiriq:** Har bir gapni o‘qiganda odamiga strelka chizing.
 
-Tekshiramiz!  
+Qani, qanday gaplar tuzdingiz? Birga tekshiramiz.  
 ▸ He is reading.  
+Bobo gazeta o‘qiyapti.  
 ▸ She is drinking tea.  
+Buvi choy ichyapti.  
 ▸ Zuhra is watering the flowers.  
+Zuhra gullarga suv quyyapti.  
 ▸ She is eating watermelon.  
+Qizcha tarvuz yeyapti.  
 ▸ Temur is washing the car.  
+Temur mashinani yuvyapti.  
 ▸ They are playing football.  
-Ikkita bola: are!  
+Bolalar futbol o‘ynashyapti. Ular ikkita, shuning uchun is emas, are.  
 [QALAM: are]  
 ▸ The cat is sleeping.  
+Mushuk tomda uxlayapti.  
 ▸ Laylak is dancing.  
-dance: e tushdi, dancing.  
-Ko‘rdingizmi, rasmga qarab  
-inglizcha gapirdingiz!  
+Laylak esa raqsga tushyapti. Dance so‘zining oxiridagi e tushib qoldi: dancing.  
+Rasmga qarab sakkizta inglizcha gap aytdingiz. Dars boshida buni qila olarmidingiz?  
 
-## 25-bet · 5-sinov: tarjima · 11:00
+## 25-bet · 5-sinov: tarjima · 17:59
 
-**Qalam:** Faqat birinchi so‘zni yozib yordam bering.
+**Ekrandagi topshiriq:** Faqat birinchi so‘zni yozib yordam bering.
 
-Oxirgi sinov. Tarjima.  
-Men o‘zbekcha aytaman,  
-siz inglizcha.  
-Men hozir choy damlayapman.  
-[KUTING 6 s]  
-Ular shu hafta  
-Buxoroda turishyapti.  
-[KUTING 6 s]  
-Oxirgisi savol:  
-Akang hozir ishlayaptimi?  
-[KUTING 6 s]  
+Oxirgi mashq — tarjima. Men o‘zbekcha gap aytaman, siz uni inglizcha aytasiz.  
+Birinchi gap: «Men hozir choy damlayapman.»  
+[KUTING 6 soniya]  
+Ikkinchi gap: «Ular shu hafta Buxoroda turishyapti.»  
+[KUTING 6 soniya]  
+Uchinchisi savol: «Akang hozir ishlayaptimi?»  
+[KUTING 6 soniya]  
 
-## 26-bet · 5-sinov: javob · 11:31
+## 26-bet · 5-sinov: javob · 18:34
 
-**Qalam:** -yap va -ing juftliklarini ko‘rsating.
+**Ekrandagi topshiriq:** -yap va -ing juftliklarini ko‘rsating.
 
-Tekshiramiz.  
+Javoblarni solishtiramiz.  
 ▸ I am making tea now.  
-make: e tushdi, making.  
-▸ They are staying in Bukhara  
-this week.  
-Vaqtincha, esladingizmi?  
+Make so‘zining oxiridagi e tushib qoldi va making bo‘ldi. I bilan esa am keladi.  
+▸ They are staying in Bukhara this week.  
+This week — shu hafta. Ular Buxoroda vaqtincha turishyapti. Bu ikkinchi holatni eslatadi.  
 ▸ Is your brother working now?  
-Savol: is oldinga chiqdi.  
-Uchalasi to‘g‘ri bo‘lsa,  
-formula endi sizniki!  
+Bu savol, shuning uchun is gapning boshiga chiqdi.  
+Uchalasini ham to‘g‘ri aytgan bo‘lsangiz, tabriklayman. Bu zamonning asosiy qoidalarini o‘zlashtiribsiz.  
 
-## 27-bet · Osh nima bo‘ldi? · 11:50
+## 27-bet · Osh nima bo‘ldi? · 19:09
 
-**Qalam:** Laylakning qornini aylana bilan belgilang.
+**Ekrandagi topshiriq:** Laylakning qornini aylana bilan belgilang.
 
-Xo‘sh, osh nima bo‘ldi?  
-Mana! Qozon bo‘m-bo‘sh.  
-Laylak endi rostdan uxlayapti.  
+Dars boshidagi voqea esingizdami? Zuhraning oshi nima bo‘ldi?  
+Qozonga qarang — bo‘m-bo‘sh! Laylak hamma oshni yeb qo‘yibdi va endi rostdan ham uxlayapti.  
 ▸ Laylak is sleeping.  
-Zuhra va Temur esa  
-osh yemayapti.  
+Zuhra bilan Temur esa osh yemayapti. Chunki yeyishga osh qolmadi.  
 ▸ They are not eating plov.  
-Bitta rasm, ikkita gap,  
-va ikkalasini ham tushundingiz!  
+Bitta kichkina voqea, lekin endi uni inglizcha bemalol tushuntira olasiz.  
 
-## 28-bet · Xulosa · 12:09
+## 28-bet · Xulosa · 19:36
 
-**Qalam:** Aytgan sari har bir qatorga ✓ qo‘ying.
+**Ekrandagi topshiriq:** Aytgan sari har bir qatorga ✓ qo‘ying.
 
-Bitta betda butun dars.  
-Skrinshot qilib oling.  
-[KUTING 3 s]  
-Darak: He is eating.  
-Inkor: not qo‘shamiz.  
-So‘roq: is oldinga chiqadi.  
-Uchta holat:  
-aynan hozir, vaqtincha,  
-va o‘zgarib boryapti.  
--yap eshitsangiz, -ing’ni eslang.  
+Keling, butun darsni bitta sahifada takrorlaymiz. Xohlasangiz, skrinshot qilib oling.  
+[KUTING 3 soniya]  
+Oddiy gap: ega, am, is yoki are, va -ing li fe’l. He is eating.  
+Inkor gapda is dan keyin not qo‘shamiz: He is not eating.  
+Savol gapda is oldinga chiqadi: Is he eating?  
+I bilan am, you, we, they bilan are, he, she, it bilan is.  
+Bu zamonni uchta holatda ishlatamiz: ish hozir bo‘layotganda, vaqtincha davom etayotganda va asta-sekin o‘zgarayotganda.  
+Va eng muhim maslahat: o‘zbekcha gapda «-yap» eshitsangiz, inglizchada -ing ni eslang.  
 
-## 29-bet · Uyga vazifa · 12:29
+## 29-bet · Uyga vazifa · 20:23
 
-**Qalam:** Birinchi gapni o‘zingiz haqingizda to‘ldiring.
+**Ekrandagi topshiriq:** Birinchi gapni o‘zingiz haqingizda to‘ldiring.
 
-Uyga vazifa.  
-Siz hozir nima qilyapsiz?  
-Izohga uchta gap yozing.  
-Bitta darak, bitta inkor,  
-bitta savol.  
-Masalan, men:  
+Darsimiz tugashiga oz qoldi. Uyga kichkina vazifa beraman.  
+Siz hozir nima qilyapsiz? Shu haqda inglizcha uchta gap yozing: bitta oddiy gap, bitta inkor gap va bitta savol.  
+Masalan, men hozir nima qilyapman?  
 ▸ I am teaching English.  
+Va, albatta:  
 ▸ I am not sleeping!  
-Savolingizni boshqalarga bering.  
-Izohlarni o‘zim o‘qiyman.  
+Gaplaringizni izohga yozing. Savolingizga boshqa o‘quvchilar javob berishsin. Men ham izohlarni o‘qib, xatolarni tuzatib boraman.  
 
-## 30-bet · Keyingi dars · 12:47
+## 30-bet · Xayr · 20:54
 
-**Qalam:** is eating va eats orasiga ≠ belgisini qo‘ying.
+**Ekrandagi topshiriq:** is va -ing ni aylantiring.
 
-Ketishdan oldin bitta savol.  
+Mana, bugungi darsimiz ham oxiriga yetdi.  
+Endi siz hozir bo‘layotgan ishni inglizcha ayta olasiz. Inkor gap va savol ham tuza olasiz.  
+Bugun atrofingizga bir qarang. Odamlar nima qilyapti? Ichingizda inglizcha aytib ko‘ring. Shunda qoida tezroq yodda qoladi.  
+Dars foydali bo‘lgan bo‘lsa, kanalga obuna bo‘ling, shunda keyingi darsni o‘tkazib yubormaysiz.  
+Laylakka qarang, u allaqachon yangi ovqat topibdi:  
 ▸ Laylak is eating fish.  
-▸ Laylak eats fish every day.  
-Ikkalasi ham to‘g‘ri gap.  
-Farqi nimada?  
-[QALAM: ≠]  
-Nega ikkinchisida is yo‘q?  
-Va -s qayerdan keldi?  
-Javobi keyingi darsda:  
-Present Simple.  
-Obuna bo‘ling, ko‘rishguncha!  
-▸ Laylak is waiting for you!  
+Ko‘rishguncha!  
