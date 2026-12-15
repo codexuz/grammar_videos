@@ -35,6 +35,19 @@ def trim(im, cut):
     return out
 
 
+def cutout(im):
+    """White background -> transparent: flood the near-white area that touches the edge, so white inside a figure stays."""
+    from PIL import Image, ImageDraw, ImageFilter
+    m = im.convert("L").point(lambda v: 255 if v >= 246 else 0)
+    for x, y in [(x, y) for x in range(0, m.width, 8) for y in (0, m.height - 1)] + [(x, y) for y in range(0, m.height, 8) for x in (0, m.width - 1)]:
+        if m.getpixel((x, y)) == 255:
+            ImageDraw.floodfill(m, (x, y), 128)
+    alpha = m.point(lambda v: 0 if v == 128 else 255).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(.8))
+    out = im.convert("RGBA")
+    out.putalpha(alpha)
+    return out.crop(alpha.getbbox())
+
+
 def main():
     unit, cmd = sys.argv[1].zfill(3), sys.argv[2]
     U = ROOT / "units" / unit
@@ -59,6 +72,8 @@ def main():
                 im = im.point(lambda v: 255 if v >= 251 else v)
                 im = trim(im, "waist up" in info[key]["p"])
             im.save(U / "img" / f"{key}.jpg", quality=93, subsampling=0)
+            if info[key].get("cut"):  # also a see-through PNG, for a picture placed on a coloured page
+                cutout(im).save(U / "img" / f"{key}.png")
             print(key, im.size)
 
 

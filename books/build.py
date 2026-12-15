@@ -61,6 +61,12 @@ def rows(items, cls=""):
 
 # ---- page templates -------------------------------------------------------------------------
 
+def t_cover(p, d):
+    """First page: the topic and the three characters, no lesson content."""
+    return "drench lattice cover", (f'<div class="cv-tag">{p["tag"]}</div><h1 class="cv-h">{p["title"]}</h1><p class="cv-sub">{p["sub"]}</p>'
+                                    f'<div class="cv-floor"></div><img class="cv-cast" src="../img/{p["img"]}.png" alt="">')
+
+
 def t_hook(p, d):
     return "bleed", f'{img(p["img"], "full")}<div class="shout">{"<br>".join(p["title"])}</div>'
 
@@ -323,6 +329,30 @@ def sound_sheet(unit, d, starts, problems):
     return "\n".join(out) + "\n"
 
 
+THUMB = """<!doctype html><html><meta charset="utf-8"><style>
+@font-face { font-family: Gabarito; src: url(../../../assets/fonts/Gabarito.ttf); font-weight: 400 900; }
+* { margin: 0; box-sizing: border-box; }
+body { width: 1280px; height: 720px; overflow: hidden; position: relative; background: %(lead)s; font-family: Gabarito; }
+body::before { content: ""; position: absolute; inset: 0; background: url(../../../assets/svg/panjara-white.svg) 0 0 / 150px; opacity: .13; }
+.tag { position: absolute; left: 56px; top: 40px; background: #FFC933; color: #0B2E38; font: 800 40px/1 Gabarito; padding: 10px 24px 13px; border-radius: 20px; }
+h1 { position: absolute; left: 50px; top: 98px; font: 900 122px/1 Gabarito; letter-spacing: -.03em; color: #fff; white-space: nowrap;
+     text-shadow: 0 6px 0 #00000030; }
+.floor { position: absolute; left: 640px; bottom: 0; width: 900px; height: 80px; transform: translateX(-50%%); background: radial-gradient(closest-side, #00000040, #0000); }
+img { position: absolute; left: 640px; bottom: 16px; height: 488px; transform: translateX(-50%%); }
+</style><body><div class="tag">%(tag)s</div><h1>%(title)s</h1><div class="floor"></div><img src="../img/%(img)s.png" alt=""></body></html>"""
+
+
+def thumbnail(d, U, B, base, slug):
+    """YouTube thumbnail, 1280x720, from the cover page."""
+    p = next((p for p in d["pages"] if p["type"] == "cover"), None)
+    if not p:
+        return None
+    (B / "thumb.html").write_text(THUMB % {"lead": LEADS[d["lead"]][0], "tag": p["tag"], "title": p["title"], "img": p["img"]}, encoding="utf8")
+    out = U / f"{slug}-thumbnail.png"
+    subprocess.run(base + ["--hide-scrollbars", "--window-size=1280,720", f"--screenshot={out}", (B / "thumb.html").as_uri()], capture_output=True, timeout=120, check=True)
+    return out
+
+
 def main():
     unit = sys.argv[1].zfill(3)
     U = ROOT / "units" / unit
@@ -376,7 +406,7 @@ def main():
     md = [f'# {unit}. {d["topic"]} — video dars ssenariysi', "", f'Taxminiy davomiyligi: {mmss(total)} · {len(d["pages"])} bet · kitob: `{pdf.name}`', "",
           "`▸` inglizcha gap: sekin va aniq o‘qing. `[KUTING]` jim turing. `[QALAM]` shu paytda chizing.", ""]
     for i, (p, s) in enumerate(zip(d["pages"], starts), 1):
-        md += [f'## {i}-bet · {p["label"]} · {mmss(s)}', "", f'**Ekrandagi topshiriq:** {p["pen"]}', ""] + [x + "  " for x in p["script"]] + [""]
+        md += [f'## {i}-bet · {p["label"]} · {mmss(s)}', "", *([f'**Ekrandagi topshiriq:** {p["pen"]}', ""] if p.get("pen") else [])] + [x + "  " for x in p["script"]] + [""]
     (U / "script.md").write_text("\n".join(md), encoding="utf8", newline="\n")
 
     (U / "sounds.md").write_text(sound_sheet(unit, d, starts, problems), encoding="utf8", newline="\n")
@@ -411,7 +441,9 @@ def main():
         for k, im in enumerate(ims):
             sheet.paste(im, (k % 4 * 650, k // 4 * 370))
         sheet.save(B / "contact.png")
+    th = thumbnail(d, U, B, base, slug)
     shutil.rmtree(B / "chrome", ignore_errors=True)
+    if th: print(f"{th.name}: 1280x720")
     print(f"{pdf.name}: {doc.page_count} pages, {pdf.stat().st_size / 1e6:.1f} MB, about {mmss(total)} of speech")
     print("\n".join(problems + long) or "layout check: clean")
 

@@ -53,6 +53,23 @@
  },
  "pages": [
   {
+   "type": "cover",
+   "label": "Muqova",
+   "tag": "1-dars",
+   "title": "Present Continuous",
+   "sub": "hozirgi davomiy zamon",
+   "img": "cover",
+   "pen": "",
+   "script": [],
+   "bg": "music-story",
+   "fx": [
+    [
+     "intro-sting",
+     "start"
+    ]
+   ]
+  },
+  {
    "type": "hook",
    "label": "Kirish: laylak",
    "chapter": "Laylak nima qilyapti?",
@@ -64,7 +81,7 @@
    ],
    "pen": "Laylakning tumshug‘ini aylana bilan belgilang.",
    "script": [
-    "Bir daqiqa! Rasmga qarang.",
+    "Bir daqiqa... Rasmga qarang.",
     "Zuhra telefonda gaplashyapti. Atrofida nima bo‘layotganini umuman sezmayapti.",
     "Endi uning orqasiga qarang. Laylak nima qilyapti?",
     "[KUTING 2 soniya]",
@@ -101,13 +118,7 @@
     "Dars oxirida bitta katta rasmga qarab, o‘zingiz inglizcha gaplar tuzasiz.",
     "Daftar va ruchkangiz yoningizda bo‘lsin. Qani, boshladik."
    ],
-   "bg": "music-story",
-   "fx": [
-    [
-     "intro-sting",
-     "start"
-    ]
-   ]
+   "bg": "music-story"
   },
   {
    "type": "dialogue",

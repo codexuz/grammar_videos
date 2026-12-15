@@ -47,6 +47,13 @@ b { font-weight: inherit; }
 .end h1 { position: static; font-size: 150px; font-weight: 900; letter-spacing: -.025em; }
 .end q { font-size: 70px; line-height: 1.2; margin-top: 44px; }
 
+/* cover: topic and the cast */
+.cv-tag { left: 176px; top: 104px; background: var(--sun); color: var(--ink); font: 800 46px/1 Gabarito; padding: 14px 32px 17px; border-radius: 26px; }
+.cv-h { left: 170px; top: 184px; font: 900 158px/1 Gabarito; letter-spacing: -.03em; white-space: nowrap; color: #fff; }
+.cv-sub { left: 178px; top: 366px; font: 500 58px/1 Atkinson; color: #fff; opacity: .9; }
+.cv-cast { left: 1006px; bottom: 40px; height: 676px; transform: translateX(-50%); z-index: 2; }
+.cv-floor { left: 1006px; width: 1150px; bottom: 6px; height: 110px; transform: translateX(-50%); background: radial-gradient(closest-side, #00000038, #0000); }
+
 /* title */
 .drench { background: var(--lead); color: #fff; }
 .drench aside { background: #00000026; }
