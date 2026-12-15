@@ -53,15 +53,23 @@
  },
  "pages": [
   {
-   "type": "cover",
-   "label": "Muqova",
-   "tag": "1-dars",
+   "type": "title",
+   "label": "Mavzu",
+   "img": "clock",
    "title": "Present Continuous",
    "sub": "hozirgi davomiy zamon",
-   "img": "cover",
-   "pen": "",
-   "script": [],
+   "promise": [],
+   "pen": "«hozirgi davomiy zamon» so‘zlarining tagiga chizing.",
+   "script": [
+    "Assalomu alaykum! Bugungi mavzumiz — Present Continuous.",
+    "O‘zbek tilida uni «hozirgi davomiy zamon» deb ataymiz.",
+    "Nomi biroz murakkab eshitilsa ham, aslida bu juda oddiy mavzu.",
+    "Bu zamon bilan hozir, aynan shu paytda bo‘layotgan ishlar haqida gapiramiz.",
+    "Dars oxirida bitta katta rasmga qarab, o‘zingiz inglizcha gaplar tuzasiz.",
+    "Daftar va ruchkangiz yoningizda bo‘lsin. Qani, boshladik."
+   ],
    "bg": "music-story",
+   "chapter": "Mavzu",
    "fx": [
     [
      "intro-sting",
@@ -81,14 +89,14 @@
    ],
    "pen": "Laylakning tumshug‘ini aylana bilan belgilang.",
    "script": [
-    "Bir daqiqa... Rasmga qarang.",
-    "Zuhra telefonda gaplashyapti. Atrofida nima bo‘layotganini umuman sezmayapti.",
+    "Bu mavzuni quruq qoidalardan emas, bitta kichkina hikoyadan boshlab o‘rganamiz.",
+    "Rasmga qarang. Bu — Zuhra. U telefonda gaplashyapti, atrofida nima bo‘layotganini umuman sezmayapti.",
     "Endi uning orqasiga qarang. Laylak nima qilyapti?",
     "[KUTING 2 soniya]",
     "Ha, Zuhraning oshini yeyapti!",
     "Xo‘sh, «Laylak osh yeyapti» degan gapni inglizcha qanday aytamiz?",
-    "Bugun aynan shuni o‘rganamiz: hozir bo‘layotgan ishni inglizcha qanday aytish kerak.",
-    "Aytgancha, Zuhraning oshidan biror narsa qolarmikan? Buni dars oxirida bilib olamiz."
+    "Present Continuous aynan shu uchun kerak: hozir bo‘layotgan ishni aytish uchun.",
+    "Aytgancha, Zuhraning oshidan biror narsa qolarmikan? Buni hikoya oxirida bilib olamiz."
    ],
    "bg": "kitchen",
    "fx": [
@@ -101,24 +109,6 @@
      "Aytgancha"
     ]
    ]
-  },
-  {
-   "type": "title",
-   "label": "Mavzu",
-   "img": "clock",
-   "title": "Present Continuous",
-   "sub": "hozirgi davomiy zamon",
-   "promise": [],
-   "pen": "«hozirgi davomiy zamon» so‘zlarining tagiga chizing.",
-   "script": [
-    "Bugungi mavzumiz — Present Continuous.",
-    "O‘zbek tilida uni «hozirgi davomiy zamon» deb ataymiz.",
-    "Nomi biroz murakkab eshitilsa ham, aslida bu juda oddiy mavzu.",
-    "Bu zamon bilan hozir, aynan shu paytda bo‘layotgan ishlar haqida gapiramiz.",
-    "Dars oxirida bitta katta rasmga qarab, o‘zingiz inglizcha gaplar tuzasiz.",
-    "Daftar va ruchkangiz yoningizda bo‘lsin. Qani, boshladik."
-   ],
-   "bg": "music-story"
   },
   {
    "type": "dialogue",
@@ -137,7 +127,7 @@
    },
    "pen": "doing va cooking so‘zlarini aylana bilan belgilang.",
    "script": [
-    "Kichkina suhbatdan boshlaymiz. Temur Zuhraga qo‘ng‘iroq qildi.",
+    "Zuhra kim bilan gaplashyapti? Temur bilan. Keling, ularning suhbatini eshitaylik.",
     "Temur so‘rayapti:",
     "▸ Hi, Zuhra! What are you doing?",
     "Ya’ni: «Salom, Zuhra! Nima qilyapsan?»",

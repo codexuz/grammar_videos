@@ -1,41 +1,38 @@
 # 001. Present Continuous — video dars ssenariysi
 
-Taxminiy davomiyligi: 21:29 · 31 bet · kitob: `unit-001-present-continuous.pdf`
+Taxminiy davomiyligi: 21:35 · 30 bet · kitob: `unit-001-present-continuous.pdf`
 
 `▸` inglizcha gap: sekin va aniq o‘qing. `[KUTING]` jim turing. `[QALAM]` shu paytda chizing.
 
-## 1-bet · Muqova · 0:00
-
-
-## 2-bet · Kirish: laylak · 0:01
-
-**Ekrandagi topshiriq:** Laylakning tumshug‘ini aylana bilan belgilang.
-
-Bir daqiqa... Rasmga qarang.  
-Zuhra telefonda gaplashyapti. Atrofida nima bo‘layotganini umuman sezmayapti.  
-Endi uning orqasiga qarang. Laylak nima qilyapti?  
-[KUTING 2 soniya]  
-Ha, Zuhraning oshini yeyapti!  
-Xo‘sh, «Laylak osh yeyapti» degan gapni inglizcha qanday aytamiz?  
-Bugun aynan shuni o‘rganamiz: hozir bo‘layotgan ishni inglizcha qanday aytish kerak.  
-Aytgancha, Zuhraning oshidan biror narsa qolarmikan? Buni dars oxirida bilib olamiz.  
-
-## 3-bet · Mavzu · 0:33
+## 1-bet · Mavzu · 0:00
 
 **Ekrandagi topshiriq:** «hozirgi davomiy zamon» so‘zlarining tagiga chizing.
 
-Bugungi mavzumiz — Present Continuous.  
+Assalomu alaykum! Bugungi mavzumiz — Present Continuous.  
 O‘zbek tilida uni «hozirgi davomiy zamon» deb ataymiz.  
 Nomi biroz murakkab eshitilsa ham, aslida bu juda oddiy mavzu.  
 Bu zamon bilan hozir, aynan shu paytda bo‘layotgan ishlar haqida gapiramiz.  
 Dars oxirida bitta katta rasmga qarab, o‘zingiz inglizcha gaplar tuzasiz.  
 Daftar va ruchkangiz yoningizda bo‘lsin. Qani, boshladik.  
 
-## 4-bet · Suhbat 1 · 1:00
+## 2-bet · Kirish: laylak · 0:28
+
+**Ekrandagi topshiriq:** Laylakning tumshug‘ini aylana bilan belgilang.
+
+Bu mavzuni quruq qoidalardan emas, bitta kichkina hikoyadan boshlab o‘rganamiz.  
+Rasmga qarang. Bu — Zuhra. U telefonda gaplashyapti, atrofida nima bo‘layotganini umuman sezmayapti.  
+Endi uning orqasiga qarang. Laylak nima qilyapti?  
+[KUTING 2 soniya]  
+Ha, Zuhraning oshini yeyapti!  
+Xo‘sh, «Laylak osh yeyapti» degan gapni inglizcha qanday aytamiz?  
+Present Continuous aynan shu uchun kerak: hozir bo‘layotgan ishni aytish uchun.  
+Aytgancha, Zuhraning oshidan biror narsa qolarmikan? Buni hikoya oxirida bilib olamiz.  
+
+## 3-bet · Suhbat 1 · 1:05
 
 **Ekrandagi topshiriq:** doing va cooking so‘zlarini aylana bilan belgilang.
 
-Kichkina suhbatdan boshlaymiz. Temur Zuhraga qo‘ng‘iroq qildi.  
+Zuhra kim bilan gaplashyapti? Temur bilan. Keling, ularning suhbatini eshitaylik.  
 Temur so‘rayapti:  
 ▸ Hi, Zuhra! What are you doing?  
 Ya’ni: «Salom, Zuhra! Nima qilyapsan?»  
@@ -48,7 +45,7 @@ Ikkalasining oxirida nima bor? Ichingizda bo‘lsa ham ayting.
 [KUTING 2 soniya]  
 To‘g‘ri, -ing. Shu kichkina qo‘shimcha bugungi darsning eng muhim qahramoni.  
 
-## 5-bet · Suhbat 2 · 1:35
+## 4-bet · Suhbat 2 · 1:42
 
 **Ekrandagi topshiriq:** Chapdagi gapga katta X qo‘ying, o‘ngdagisiga ✓.
 
@@ -64,7 +61,7 @@ Aslida laylak nima qilyapti?
 [QALAM: ✓]  
 Ikki gapni solishtiring: He is sleeping va He is eating. Ikkalasida ham is bor, ikkalasida ham -ing bor. Shuni eslab qoling.  
 
-## 6-bet · Nima bir xil? · 2:13
+## 5-bet · Nima bir xil? · 2:20
 
 **Ekrandagi topshiriq:** am, is, are so‘zlarini ramkaga oling. -ing tagiga chizing.
 
@@ -80,7 +77,7 @@ Ikkinchidan, -ing li so‘zdan oldin doim kichkina yordamchi so‘z turibdi: am,
 [QALAM: am, is, are]  
 Bu ikkisi doim juft bo‘lib yuradi. Faqat -ing qo‘shsangiz, gap chala bo‘lib qoladi. Am, is yoki are ham kerak.  
 
-## 7-bet · Formula · 3:03
+## 6-bet · Formula · 3:09
 
 **Ekrandagi topshiriq:** Har bir qutidan pastdagi so‘zga strelka chizing.
 
@@ -98,7 +95,7 @@ Bir foydali sir: o‘zbekchadagi «-yap» qo‘shimchasi ko‘pincha inglizchada
 Ye-yap-ti — eating. Pishir-yap-ti — cooking. Uxla-yap-ti — sleeping.  
 Demak, gapda «-yap» eshitsangiz, Present Continuous esingizga tushsin.  
 
-## 8-bet · am, is, are · 4:03
+## 7-bet · am, is, are · 4:10
 
 **Ekrandagi topshiriq:** Har bir qatorni aytganda am, are, is atrofini aylantiring.
 
@@ -120,7 +117,7 @@ Zuhra va Temur haqida-chi?
 [KUTING 3 soniya]  
 Are. Ular ikki kishi, ya’ni they. Bu jadvalni yaxshilab eslab qoling, mashqlarda ko‘p kerak bo‘ladi.  
 
-## 9-bet · Qachon ishlatamiz? · 5:09
+## 8-bet · Qachon ishlatamiz? · 5:16
 
 **Ekrandagi topshiriq:** Har bir holatni aytganda raqamini aylantiring.
 
@@ -133,7 +130,7 @@ Uch — nimadir asta-sekin o‘zgarib boryapti.
 Qisqasi: hozir, vaqtincha, o‘zgaryapti. Shu uch so‘zni bir marta ovoz chiqarib takrorlang.  
 [KUTING 3 soniya]  
 
-## 10-bet · Holat 1: hozir · 5:49
+## 9-bet · Holat 1: hozir · 5:55
 
 **Ekrandagi topshiriq:** Vaqt chizig‘ida HOZIR nuqtasini bo‘yang.
 
@@ -147,7 +144,7 @@ Bunday gaplarda now, right now, at the moment so‘zlari tez-tez uchraydi. Hamma
 Yana bir belgi: kimdir «Look!» — «Qarang!» yoki «Listen!» — «Eshiting!» desa, ortidan odatda shu zamon keladi.  
 Chunki u aynan hozir ko‘rinib yoki eshitilib turgan ishni ko‘rsatyapti.  
 
-## 11-bet · Holat 2: vaqtincha · 6:37
+## 10-bet · Holat 2: vaqtincha · 6:43
 
 **Ekrandagi topshiriq:** Vaqt chizig‘idagi oraliqni bo‘yang.
 
@@ -161,7 +158,7 @@ Vaqt chizig‘iga qarang. Bu ishning boshi bor, oxiri ham bor. Kurs tugaydi, bu 
 Bunday gaplarda this week — shu hafta, this month — shu oy, these days — shu kunlarda kabi so‘zlar ko‘p keladi.  
 Aytgancha, orqa o‘rindiqdagi laylakka qarang. Kim ko‘proq qo‘rqayotganini o‘zingiz aniqlang.  
 
-## 12-bet · Holat 3: o‘zgaryapti · 7:37
+## 11-bet · Holat 3: o‘zgaryapti · 7:43
 
 **Ekrandagi topshiriq:** Rasm ostidan chapdan o‘ngga uzun strelka torting.
 
@@ -174,7 +171,7 @@ Havo bir kunda isib qolmadi. U kundan kunga, asta-sekin isiyapti.
 O‘zbekchada «-ib boryapti» desak, masalan «isib boryapti», «o‘sib boryapti», inglizchada ko‘pincha shu holat bo‘ladi.  
 Bunday gaplarda getting, changing, growing kabi fe’llar ko‘p uchraydi. Ularning hammasi o‘zgarishni bildiradi.  
 
-## 13-bet · 1-sinov · 8:15
+## 12-bet · 1-sinov · 8:21
 
 **Ekrandagi topshiriq:** Javobni hali yozmang. Tomoshabin o‘ylasin.
 
@@ -186,7 +183,7 @@ Bir — hozir. Ikki — vaqtincha. Uch — o‘zgarib boryapti.
 Har bir gapning yoniga raqam yozing. Shoshilmang, kerak bo‘lsa videoni to‘xtatib turing.  
 [KUTING 8 soniya]  
 
-## 14-bet · 1-sinov: javob · 8:53
+## 13-bet · 1-sinov: javob · 8:59
 
 **Ekrandagi topshiriq:** To‘g‘ri topganlarga ✓ qo‘ying.
 
@@ -196,7 +193,7 @@ Ikkinchi gapda at the moment, ya’ni «ayni paytda» deyilgan. Odam hozir bekat
 Uchinchi gapda this week bor. Zuhra xolasinikida faqat shu hafta turadi, keyin uyiga qaytadi. Bu ikkinchi holat — vaqtincha.  
 Uchtasini ham topgan bo‘lsangiz, zo‘r. Xato qilgan bo‘lsangiz ham xavotir olmang: asosiysi, nega aynan shunday javob bo‘lishini tushundingiz.  
 
-## 15-bet · Inkor formula · 9:35
+## 14-bet · Inkor formula · 9:41
 
 **Ekrandagi topshiriq:** not qutisini aylantiring va pastdagi not so‘ziga strelka chizing.
 
@@ -214,7 +211,7 @@ Endi navbat sizga. Mana bu gapni inkor gapga aylantiring:
 ▸ Laylak is not eating.  
 «Laylak ovqat yemayapti.» Is dan keyin not qo‘ydingizmi? Unda hammasi joyida.  
 
-## 16-bet · Qisqa inkor · 10:34
+## 15-bet · Qisqa inkor · 10:41
 
 **Ekrandagi topshiriq:** is not so‘zlarini aylantirib, isn’t ga strelka chizing.
 
@@ -231,7 +228,7 @@ Sinab ko‘ring: «U uxlamayapti» qisqa shaklda qanday bo‘ladi?
 ▸ He isn’t sleeping.  
 To‘g‘ri. Esda tuting: to‘liq shakl ham, qisqa shakl ham to‘g‘ri, ma’nosi bir xil.  
 
-## 17-bet · So‘roq gap · 11:17
+## 16-bet · So‘roq gap · 11:23
 
 **Ekrandagi topshiriq:** Laylak va is orasiga ikki strelka chizing: joy almashdi.
 
@@ -246,7 +243,7 @@ Is ni gapning boshiga olib chiqamiz:
 ▸ What is he doing?  
 Bu savol sizga tanish bo‘lsa kerak. Dars boshida Temur Zuhradan xuddi shunday so‘ragan edi: What are you doing?  
 
-## 18-bet · -ing imlosi · 12:00
+## 17-bet · -ing imlosi · 12:07
 
 **Ekrandagi topshiriq:** O‘ng ustunga yozing: playing, writing, swimming.
 
@@ -265,7 +262,7 @@ Write-chi? Oxiridagi e ni unutmang.
 Swim-chi?  
 [KUTING 3 soniya] [QALAM: swimming]  
 
-## 19-bet · Sinov boshlanadi · 12:54
+## 18-bet · Sinov boshlanadi · 13:01
 
 **Ekrandagi topshiriq:** Har bir sinov nomini aytganda yulduzchasini aylantiring.
 
@@ -278,7 +275,7 @@ Oxirida esa o‘zbekcha gaplarni inglizchaga tarjima qilasiz.
 Har bir to‘g‘ri javob uchun daftaringizga bir ball qo‘yib boring. Dars oxirida natijangizni izohda yozasiz.  
 Qani, birinchi mashqdan boshlaymiz.  
 
-## 20-bet · 2-sinov: xatolar · 13:27
+## 19-bet · 2-sinov: xatolar · 13:34
 
 **Ekrandagi topshiriq:** Hozircha faqat savol belgisi qo‘ying.
 
@@ -291,7 +288,7 @@ Har bir gapda bittadan xato bor. Ularni toping va to‘g‘ri shaklini daftaring
 [KUTING 10 soniya]  
 Yozib bo‘ldingizmi? Unda javoblarni ko‘raylik.  
 
-## 21-bet · 2-sinov: javob · 14:07
+## 20-bet · 2-sinov: javob · 14:13
 
 **Ekrandagi topshiriq:** Tuzatilgan joyni aylana bilan belgilang.
 
@@ -306,7 +303,7 @@ Uchinchi gapda yordamchi fe’l to‘g‘ri: Are oldinda turibdi. Lekin asosiy f
 [QALAM: -ing]  
 Shu uchta xatodan qochsangiz, bu zamonda ko‘pchilikdan yaxshiroq gapirasiz.  
 
-## 22-bet · 3-sinov · 14:58
+## 21-bet · 3-sinov · 15:04
 
 **Ekrandagi topshiriq:** Savolni o‘qiyotganda bo‘sh joyni ko‘rsating.
 
@@ -322,7 +319,7 @@ To‘rtinchisi inkor gap. Qaysi variant formulamizga mos keladi?
 [KUTING 5 soniya]  
 Javoblarni keyingi sahifada ko‘ramiz.  
 
-## 23-bet · 3-sinov: javob · 15:54
+## 22-bet · 3-sinov: javob · 16:00
 
 **Ekrandagi topshiriq:** To‘g‘ri javoblarga ✓ qo‘ying.
 
@@ -334,7 +331,7 @@ Uchinchisi — C, Are. Friends — bir nechta do‘st, ya’ni ko‘plik. Ko‘p
 To‘rtinchisi — B, isn’t using. Bu zamonda inkor uchun doesn’t emas, isn’t ishlatamiz.  
 To‘rttadan nechtasini topdingiz? Ballaringizni qo‘shib qo‘ying. Eng qiziq mashq hali oldinda.  
 
-## 24-bet · 4-sinov: rasm · 16:31
+## 23-bet · 4-sinov: rasm · 16:37
 
 **Ekrandagi topshiriq:** Raqamlarni birma-bir ko‘rsating, javobni aytmang.
 
@@ -346,7 +343,7 @@ Qolgan yettitasini o‘zingiz ayting. Videoni to‘xtatib, bemalol o‘ylang.
 [KUTING 12 soniya]  
 Eng yoqqan gapingizni izohga yozib qoldiring.  
 
-## 25-bet · 4-sinov: javob · 17:10
+## 24-bet · 4-sinov: javob · 17:16
 
 **Ekrandagi topshiriq:** Har bir gapni o‘qiganda odamiga strelka chizing.
 
@@ -370,7 +367,7 @@ Mushuk tomda uxlayapti.
 Laylak esa raqsga tushyapti. Dance so‘zining oxiridagi e tushib qoldi: dancing.  
 Rasmga qarab sakkizta inglizcha gap aytdingiz. Dars boshida buni qila olarmidingiz?  
 
-## 26-bet · 5-sinov: tarjima · 18:01
+## 25-bet · 5-sinov: tarjima · 18:07
 
 **Ekrandagi topshiriq:** Faqat birinchi so‘zni yozib yordam bering.
 
@@ -382,7 +379,7 @@ Ikkinchi gap: «Ular shu hafta Buxoroda turishyapti.»
 Uchinchisi savol: «Akang hozir ishlayaptimi?»  
 [KUTING 6 soniya]  
 
-## 27-bet · 5-sinov: javob · 18:35
+## 26-bet · 5-sinov: javob · 18:42
 
 **Ekrandagi topshiriq:** -yap va -ing juftliklarini ko‘rsating.
 
@@ -395,7 +392,7 @@ This week — shu hafta. Ular Buxoroda vaqtincha turishyapti. Bu ikkinchi holatn
 Bu savol, shuning uchun is gapning boshiga chiqdi.  
 Uchalasini ham to‘g‘ri aytgan bo‘lsangiz, tabriklayman. Bu zamonning asosiy qoidalarini o‘zlashtiribsiz.  
 
-## 28-bet · Osh nima bo‘ldi? · 19:10
+## 27-bet · Osh nima bo‘ldi? · 19:16
 
 **Ekrandagi topshiriq:** Laylakning qornini aylana bilan belgilang.
 
@@ -406,7 +403,7 @@ Zuhra bilan Temur esa osh yemayapti. Chunki yeyishga osh qolmadi.
 ▸ They are not eating plov.  
 Bitta kichkina voqea, lekin endi uni inglizcha bemalol tushuntira olasiz.  
 
-## 29-bet · Xulosa · 19:37
+## 28-bet · Xulosa · 19:43
 
 **Ekrandagi topshiriq:** Aytgan sari har bir qatorga ✓ qo‘ying.
 
@@ -419,7 +416,7 @@ I bilan am, you, we, they bilan are, he, she, it bilan is.
 Bu zamonni uchta holatda ishlatamiz: ish hozir bo‘layotganda, vaqtincha davom etayotganda va asta-sekin o‘zgarayotganda.  
 Va eng muhim maslahat: o‘zbekcha gapda «-yap» eshitsangiz, inglizchada -ing ni eslang.  
 
-## 30-bet · Uyga vazifa · 20:24
+## 29-bet · Uyga vazifa · 20:31
 
 **Ekrandagi topshiriq:** Birinchi gapni o‘zingiz haqingizda to‘ldiring.
 
@@ -431,7 +428,7 @@ Va, albatta:
 ▸ I am not sleeping!  
 Gaplaringizni izohga yozing. Savolingizga boshqa o‘quvchilar javob berishsin. Men ham izohlarni o‘qib, xatolarni tuzatib boraman.  
 
-## 31-bet · Xayr · 20:56
+## 30-bet · Xayr · 21:02
 
 **Ekrandagi topshiriq:** is va -ing ni aylantiring.
 

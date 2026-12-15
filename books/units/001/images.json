@@ -1,12 +1,6 @@
 {
  "images": [
   {
-   "key": "cover",
-   "bg": "white",
-   "ar": "1:1",
-   "p": "ZUHRA, TEMUR and LAYLAK standing side by side, full body, all three waving hello at the viewer with big happy smiles: ZUHRA on the left waving one hand high, TEMUR in the middle waving with one hand and holding a smartphone in the other, LAYLAK on the right lifting one wing like a wave. Small gaps between them, nobody overlapping, feet on the same line."
-  },
-  {
    "key": "hook",
    "bg": "scene",
    "ar": "16:9",
